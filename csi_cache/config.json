@@ -1,0 +1,6 @@
+{
+  "dataset_root": "D:/OUC/summer_vocation/dataset/my_dataset",
+  "cache_root": ".",
+  "cache_dtype": "float32",
+  "scenes": ["E01", "E02", "E03", "E04"]
+}

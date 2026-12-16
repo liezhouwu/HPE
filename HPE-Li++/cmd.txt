@@ -1,0 +1,18 @@
+正式训练：
+
+conda run -n pytorch python "HPE-Li++/my_work/reproduce_hpe_li_pp.py" --config "HPE-Li++/my_work/config.json" --train
+
+训练完成后，最佳源域模型会保存在 HPE-Li++/my_work/checkpoints/seed_43/best.pt。评估命令如下：
+
+1. E04 全量评估（S31–S40）：
+
+conda run -n pytorch python "HPE-Li++/my_work/reproduce_hpe_li_pp.py" --config "HPE-Li++/my_work/config.json" --predict-e04-all
+
+2. 零目标标签评估（源域最佳模型，E04 的 S32–S40）：
+
+conda run -n pytorch python "HPE-Li++/my_work/reproduce_hpe_li_pp.py" --config "HPE-Li++/my_work/config.json" --predict-zero-label
+
+3. S31 标注适配后评估（适配只使用 E04/S31 标签，测试 E04 的 S32–S40）：
+
+conda run -n pytorch python "HPE-Li++/my_work/reproduce_hpe_li_pp.py" --config "HPE-Li++/my_work/config.json" --adapt-s31
+conda run -n pytorch python "HPE-Li++/my_work/reproduce_hpe_li_pp.py" --config "HPE-Li++/my_work/config.json" --predict-s31-adapt

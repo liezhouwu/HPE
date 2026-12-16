@@ -1,0 +1,19 @@
+﻿{
+  "dataset_root": "D:/OUC/summer_vocation/dataset/my_dataset",
+  "protocol": "protocol3",
+  "split_to_use": "cross_scene_split",
+  "seed": 42,
+  "init_rand_seed": 0,
+  "workers": 0,
+  "pretrain_epochs": 100,
+  "warmup_epochs": 10,
+  "pretrain_micro_batch": 256,
+  "pretrain_batch_size": 4096,
+  "pretrain_lr": 0.00015,
+  "pretrain_weight_decay": 0.05,
+  "mask_ratio": 0.8,
+  "epochs": 50,
+  "batch_size": 32,
+  "lr": 0.001,
+  "pose_weight_decay": 0.01
+}

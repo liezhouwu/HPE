@@ -1,0 +1,16 @@
+﻿# Fixed P3 cross-scene protocol for MetaFi++.
+# Formal training is intentionally user-operated.
+dataset_root: D:\OUC\summer_vocation\dataset\my_dataset
+modality: wifi-csi
+protocol: protocol3
+split: cross_scene
+source_scenes: [E01, E02, E03]
+target_scene: E04
+target_subjects: [S32, S33, S34, S35, S36, S37, S38, S39, S40]
+adaptation_subject: S31
+all_actions: [A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24, A25, A26, A27]
+frames_per_sequence: 297
+source_validation_seed: 44
+source_validation_ratio: 0.2
+metrics: [MPJPE, PA-MPJPE]
+

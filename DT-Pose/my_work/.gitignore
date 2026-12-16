@@ -1,0 +1,13 @@
+.deps/
+__pycache__/
+checkpoints/
+manifests/
+results/
+.smoke-*/
+attribution/
+official_p3_run/
+official_p3_tf32_run/
+source_mat_cache_v1/
+official_p3_fp16_pretrain_run/
+official_p3_multiseed_exhaust/
+official_p3_multiseed_adapt10/

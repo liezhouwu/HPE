@@ -1,0 +1,27 @@
+正式命令精简为：
+
+conda activate pytorch
+
+构建 CSI 缓存：
+
+python "MetaFi++\my_work\reproduce_metafi_pp.py" --build-cache
+
+30 轮源域训练：
+
+python "MetaFi++\my_work\reproduce_metafi_pp.py" --train
+
+评估 E04 全部 270 段：
+
+python "MetaFi++\my_work\reproduce_metafi_pp.py" --predict-e04-all
+
+零目标标签评估 E04 的 S32–S40：
+
+python "MetaFi++\my_work\reproduce_metafi_pp.py" --predict-zero-label
+
+使用 E04/S31 标签进行适配：
+
+python "MetaFi++\my_work\reproduce_metafi_pp.py" --adapt-s31
+
+适配后评估 E04 的 S32–S40：
+
+python "MetaFi++\my_work\reproduce_metafi_pp.py" --predict-s31-adapt

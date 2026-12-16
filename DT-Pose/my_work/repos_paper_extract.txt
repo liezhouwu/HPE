@@ -1,0 +1,2317 @@
+PAGE 1
+1
+RePos: Relative-to-Absolute Pose Factorization for
+Cross-Environment WiFi-Based 3D Human Pose Estimation
+Zhangcheng Hou, Graduate Student Member, IEEE, Tomoaki Ohtsuki, Senior Member, IEEE,
+Commodity
+WiFi AP
+RePos
+3D Pose
+Fall
+detection
+AR & HCI
+Health
+monitoring
+CSI
+Unseen environment
+Mobile applications
+Fig. 1.
+RePos as an infrastructure-reuse WiFi sensing system. Commodity
+WiFi access points already deployed in a space provide CSI, which RePos
+turns into 3D human pose for downstream applications such as fall detection,
+augmented reality and human–computer interaction, and health monitoring.
+The deployed model runs in environments unseen during training and needs
+no per-environment calibration.
+Abstract—Device-free 3D human pose estimation from com-
+modity WiFi Channel State Information (CSI) enables human
+sensing that preserves privacy and tolerates poor illumination,
+but its deployment is limited by poor generalization across
+environments. Unlike images, CSI measurements have no spa-
+tially localized correspondence to body parts and are heavily
+affected by multipath propagation. Consequently, models that
+regress absolute poses entangle body structure with location
+cues specific to each environment. Within a single environment
+this coupling is not problematic: RePos-D, a direct model that
+regresses the absolute pose, already achieves the best reported
+accuracy on Person-in-WiFi-3D, a 3.4% gain over the previous
+best WiFi method, DT-Pose. Across environments, however, the
+same model overfits position and degrades sharply. We therefore
+propose RePos, a factorized framework that separates root-
+relative pose estimation from root localization. By shielding the
+structure branch from absolute position, RePos learns robust pose
+representations. Specifically, it groups CSI features into latent
+tokens organized by body part that a skeleton-guided module
+refines into the pose, while a separate network estimates the root
+position from CSI amplitude through a differentiable spatial de-
+composition. Under the strict MM-Fi cross-environment protocol,
+RePos reduces the mean per-joint position error (MPJPE) by 10–
+21% over existing WiFi methods. The improvement is consistent
+across activity protocols, holds when each environment is held
+out in turn, and survives few-shot transfer without data leakage.
+Further analysis shows that the relative pose predictions remain
+largely independent of position, whereas root localization remains
+dependent on the environment.
+Index Terms—WiFi sensing, channel state information (CSI),
+3D human pose estimation, cross-environment generalization,
+domain generalization, representation learning.
+I. INTRODUCTION
+The authors are with the Faculty of Science and Technology, Keio Univer-
+sity, Yokohama 223-8522, Japan (e-mail: zhangcheng@ohtsuki.ics.keio.ac.jp;
+ohtsuki@ics.keio.ac.jp).
+This work has been submitted to the IEEE for possible publication.
+Copyright may be transferred without notice, after which this version may
+no longer be accessible.
+H
+UMAN
+pose
+estimation
+underpins
+many
+mobile
+and ubiquitous computing applications, from human–
+computer interaction and smart-home automation to ambient
+healthcare monitoring. For these settings, WiFi sensing is an
+appealing alternative to cameras: it preserves privacy, tolerates
+poor or changing illumination, and works through visual occlu-
+sions [1]–[3]. Commodity WiFi is already deployed throughout
+indoor spaces, so estimating 3D human pose directly from
+its Channel State Information (CSI) is an infrastructure-reuse
+alternative to camera-based systems that turns the wireless
+medium already surrounding a user into a pose sensor [4]–
+[6]. The premise of this reuse is that one model serves the
+many spaces a deployed network already covers (Fig. 1).
+Cross-environment generalization evaluates whether this
+premise holds in previously unseen environments. The key
+challenge is therefore not achieving high in-room accuracy,
+but maintaining reliable performance after deployment with-
+out per-environment calibration. CSI is shaped by the entire
+propagation channel, so a change of room layout, furniture,
+or transmitter–receiver geometry alters the signal that a fixed
+pose produces, and a model trained in one space degrades
+sharply in another [7], [8]. The cost of recovering accuracy in
+each new space, per-space data collection or fine-tuning, scales
+with the number of spaces and undoes the infrastructure-reuse
+premise that motivated WiFi sensing. A deployable system
+must therefore hold up in an unseen target environment with-
+out target-side tuning, the regime we formalize in Section III.
+This cross-environment gap, not single-room performance, is
+the obstacle we target.
+Existing WiFi-based 3D pose methods fall into three fami-
+lies, each limited against this gap. Direct-regression models
+map raw CSI to absolute joint coordinates [9]. Because
+CSI carries no explicit spatial correspondence to keypoints,
+this mapping is ill-posed and the predicted geometry is of-
+ten physically inconsistent. Graph-based models add skeletal
+structure [8], [10] by porting graph attention from vision-
+based pose estimation [11], [12], yet they operate on joint-
+level graphs without an intermediate representation that im-
+poses anatomy. Domain-adaptation and generalization meth-
+ods instead reshape the feature distribution, aligning environ-
+ments [13], [14] or learning environment-invariant represen-
+tations [15]. Such alignment can suppress pose-discriminative
+signal and rarely separates environment-specific variation from
+body-related variation.
+Despite their differences, these three families share a com-
+mon limitation. Each learns body structure and absolute po-
+sition in a single representation, so the two entangle: the
+training rooms’ position cues leak into structure estimation,
+a coordinate-overfitting effect also observed by Jia et al. [16].
+arXiv:2607.02986v2  [cs.CV]  17 Jul 2026
+
+
+PAGE 2
+This entanglement is harmless when training and deployment
+share a room: the position cues are then consistent, and a
+well-built direct model is hard to beat in-domain. However,
+the same entanglement is exactly what fails to transfer to
+an unseen environment. We instead address this issue at the
+output level. Rather than reshape features or supply geometry,
+our method RePos (Relative-to-absolute Pose) factors the
+prediction into a structure component (the body’s relative joint
+configuration) and a location component (its position in the
+room). It learns the two under separate objectives, so the
+structure branch receives no absolute-position supervision.
+RePos realizes this factorization as a two-stage architec-
+ture, with each branch matched to its sub-problem. Stage 1,
+the structure branch, encodes CSI into Body-Part Latent
+Queries (BP-LQs): anatomically grouped latent tokens that
+a Skeleton Graph Attention (SGA) module refines under
+skeletal-connectivity constraints before they are decoded to
+the root-relative pose. Stage 2, the localization branch, is
+the Amplitude-based Spatial Prior Network (ASPN), which
+predicts the root position from CSI amplitude alone through
+a differentiable spatial-decomposition head that needs no cali-
+brated phase. We further analyze its scope and show that it is a
+partly environment-dependent localizer rather than a physical
+phase or angle estimator. Summing the outputs of the two
+branches gives the absolute pose.
+The contrast between the two deployment regimes makes
+the case for this design. When only a single environment is
+available, the relative/absolute split is unnecessary: a direct
+variant, RePos-D, that regresses the absolute pose end-to-end
+already reaches 86.9 mm MPJPE on the in-domain Person-in-
+WiFi-3D benchmark, a 3.4% improvement over the previous
+best WiFi-based method, DT-Pose [8]. Across environments,
+however, regressing absolute coordinates ties body structure
+to the training rooms’ position cues, and the same direct
+model degrades. Under the strict MM-Fi cross-environment
+protocol (train E01–E03, deploy to unseen E04), the factorized
+RePos instead lowers MPJPE to 254.4–296.1 mm, a 10–21%
+reduction over prior WiFi-only methods across all three ac-
+tivity protocols. The gain holds under leave-one-environment-
+out cross-validation and leakage-free few-shot transfer, and
+feature and pseudo-phase analyses trace its source. Sharing
+one backbone, the two designs show that the factorization is
+what cross-environment deployment specifically needs, not a
+generic accuracy boost.
+Our main contributions are as follows.
+• We propose RePos, a factorized framework that addresses
+coordinate overfitting [16] on the output side: it separates
+root-relative pose from root position into two indepen-
+dently trained branches, so position cues never leak
+into structure estimation and the source-trained model
+transfers to unseen environments without calibration.
+• We
+introduce
+Body-Part
+Latent
+Queries
+(BP-LQs),
+anatomically grouped latent tokens refined by Skeleton
+Graph Attention (SGA), which impose skeletal structure
+before joint decoding rather than on the final joints alone.
+• We design the Amplitude-based Spatial Prior Network
+(ASPN), a calibration-free root-localization branch, and
+delimit its scope as a coarse, partly environment-
+dependent localizer rather than a physical phase or angle
+estimator.
+• Extensive experiments demonstrate state-of-the-art per-
+formance in both in-domain and cross-environment set-
+tings.
+II. RELATED WORK
+A. WiFi-Based Human Pose Estimation
+WiFi-based human pose estimation recovers 2D or 3D body
+pose from the CSI of commodity transceivers [17], [18],
+offering a privacy-preserving alternative to cameras. Early
+methods regress pose from CSI with convolutional or recurrent
+networks [19], [20], and recent advances mainly improve
+the network architecture through transformers, graph neural
+networks, and convolutional backbones [10], [21], [22]. A
+parallel line pursues robustness and cross-environment transfer
+through CSI denoising, counterfactual radio frequency (RF)
+generation, and geometry-conditioned modeling [8], [16], [23],
+[24]. The limitation common to these methods is that they
+map CSI to joint coordinates directly, with no intermediate
+representation between the signal and the body; even graph-
+based models [8], [10] impose their skeleton prior on the
+output joints rather than upstream of joint regression. RePos
+departs from this direct-regression paradigm by learning a
+structured intermediate representation between CSI and body
+structure, so that anatomical grouping and skeletal connectivity
+shape the features before joints are decoded.
+B. Cross-Domain Generalization in WiFi Sensing
+Because CSI changes sharply with room geometry, furni-
+ture, and transceiver placement, cross-environment robustness
+is typically pursued through domain adaptation or domain
+generalization. Representative strategies align feature distri-
+butions across domains [13], [14], learn domain-independent
+representations through counterfactual or causal RF genera-
+tion [24], or condition on calibrated transceiver geometry to
+factor out layout [16]. Others adapt to new users through
+transfer learning [7] or learn environment-independent features
+via meta-learned one-shot adaptation [25], [26]. A broader
+survey catalogues these directions [15]. These approaches
+share two limitations for deployment: they act on the input or
+feature side, leaving the entanglement between body structure
+and absolute position in the output untouched, and their adap-
+tation variants further assume access to target-environment
+data. RePos instead acts on the output side and uses no
+target data, factoring structure from position so that only the
+environment-stable component is shared across rooms; it is
+therefore complementary to these feature-side methods rather
+than a replacement.
+C. Relative and Absolute Pose Estimation
+Separating what the body is doing from where it is located
+is a long-standing idea across pose-estimation modalities.
+In vision-based 3D pose estimation, predicting root-relative
+pose is standard practice because it decouples body structure
+from absolute position [27]–[30], and some methods further
+2
+
+
+PAGE 3
+separate absolute camera-space localization from the relative
+pose [31]. Hierarchical, part-based decomposition of the pose
+has likewise proven effective in both vision [32] and iner-
+tial measurement unit (IMU)-based [33] settings. WiFi-based
+methods, however, have largely overlooked this separation,
+regressing absolute coordinates end-to-end [8], [10]: this is
+effective within a single environment but, across environments,
+ties body structure to environment-dependent position and
+transfers poorly. RePos brings the relative/absolute split to
+WiFi sensing, predicting root-relative pose and root position
+in separate branches so that the environment-stable structure
+is never supervised by absolute-position targets.
+D. Intermediate Representations in WiFi Sensing
+A further line narrows the semantic gap between CSI
+and pose by introducing intermediate representations that
+inject spatial or structural priors. RF-Pose [34] pioneered
+through-wall pose estimation from radio signals via cross-
+modal supervision, WiFi Vision [35] unifies sensing, recog-
+nition, and detection with commodity WiFi, and recent work
+converts temporal CSI into 3D point clouds through trans-
+former networks [36], establishing WiFi-to-point-cloud feasi-
+bility. Related RF systems instead build intermediate keypoint-
+confidence volumes or angle-of-arrival body images before
+decoding pose or mesh [37], [38]. The limitation here is one
+of resolution: unlike radar and LiDAR (light detection and
+ranging) systems that recover body geometry from explicit
+point clouds [39]–[42], WiFi CSI offers far coarser spatial
+resolution (∼6 cm wavelength at 5 GHz vs. ∼4 mm at 77 GHz)
+and lacks the explicit range–Doppler representation of radar,
+so committing to an explicit 3D point cloud is ill-posed. RePos
+therefore relies on BP-LQs, anatomically grouped latent tokens
+that impose body-part structure without committing to 3D
+coordinates.
+III. PROBLEM FORMULATION
+We formulate WiFi-based 3D pose estimation as a deploy-
+ment problem, where the primary challenge is generalization
+beyond the training environment. As Fig. 1 shows, commodity
+WiFi already present in a space is reused to estimate 3D pose
+for downstream mobile applications, and the deployed model
+must run, unchanged, in spaces it never saw during training
+and with no per-environment calibration. The input is a short
+window of commodity WiFi CSI, represented as a complex
+tensor X over frames, antennas, and subcarriers, from which
+we use the amplitude component Xamp. The output is the
+absolute 3D body pose Jabs ∈R17×3 of the person in the
+sensing area, given in room coordinates.
+A. Cross-Environment Deployment Objective
+A WiFi sensing channel is determined by the room layout,
+the furniture, and the transmitter–receiver geometry, so the
+same pose produces different CSI in different rooms [7], [8].
+We therefore separate the environment in which a model is
+trained from the one in which it runs. Training uses a set
+of source environments Esrc, each providing CSI windows
+WiFi CSI
+CSI
+Encoder
+Direct
+Regression
+Absolute
+Pose
+WiFi CSI
+BP-LQ
+Relative
+Pose
+ASPN
+Root
+Position
+Absolute
+Pose
+Existing
+Ours
+Fig. 2. Comparison between existing end-to-end methods and the proposed
+RePos framework. RePos factors the problem into a root-relative pose stage
+and an absolute root-position stage.
+paired with ground-truth pose. Deployment runs in a target
+environment e⋆/∈Esrc for which no labels are available, and
+the model receives only CSI (Fig. 1). A method is admissible
+only if it requires no calibration measurement, no fine-tuning
+step, and no target-domain data at deployment time. The
+parameters fixed on Esrc are the parameters that run in e⋆. The
+objective is to learn a predictor fθ : X 7→Jabs that minimizes
+the expected pose error in the unseen target environment,
+min
+θ
+E(X,Jabs)∼e⋆
+fθ(X) −Jabs
+,
+(1)
+while θ is estimated only from Esrc. The expectation defines
+the deployment goal only. The target pose Jabs is unavailable
+during deployment. This is the setting realized by MM-Fi
+Setting-3 (train on E01–E03, test on the unseen E04), and
+it is the bottleneck that distinguishes deployable WiFi sensing
+from in-room accuracy.
+B. Pose Factorization
+The difficulty in Eq. (1) is that the two quantities packed
+into Jabs generalize differently. Body structure is primarily
+determined by human kinematics and is expected to transfer
+across rooms, whereas the absolute location of that body
+is read out from how the room shapes the channel and is
+environment-dependent. A predictor that regresses Jabs in one
+piece must fit both at once, and the position statistics of the
+source rooms leak into its structure estimate, a coordinate-
+overfitting failure mode also noted by Jia et al. [16]. We adopt
+instead an output-side factorization: predict the root-relative
+pose Jrel ∈R17×3 and the root position r ∈R3 with separate
+predictors and recombine them,
+Jabs = Jrel + r,
+(2)
+where r denotes the pelvis location and is broadcast to all
+joints.
+The structure predictor is trained only against root-relative
+targets, so it receives no absolute-position gradient, substan-
+tially reducing the coordinate-overfitting pathway. We treat
+Jrel as the environment-stable factor and r as the environment-
+dependent one, predicting r from a separate branch that
+acts as a learnable spatial prior over position (Fig. 2). The
+probabilistic reading of this split, the extent to which the two
+3
+
+
+PAGE 4
+WiFi CSI
+(a)
+[B, T=5, 3, 3, 114]
+CSI
+Encoder
+CNN+Transformer
+(b)
+BP-LQ
+Skeleton
+Graph
+Attention
+4 layers,
+intra/inter-part
+(c)
+Part Features
+Head Torso L Arm
+R Arm L Leg R Leg
+attention pooling
+Part-to-
+Joint
+Decoder
+GCN+Transformer
+Relative
+Pose
+Jrel ∈R17×3
+Absolute
+Pose
+Jabs ∈R17×3
+[B, L, 256]
+[B, 150, 256]
+[B, 150, 256]
+[B, 6, 256]
+CSI
+Amplitude
+Xamp
+Latent
+Encoder
+CNN →tanh
+Spatial
+Decomp.
+beamforming + IFFT
+Spatial
+Heatmap
+(d)
+M∈R90×64
+Root
+Regressor
+CNN+MLP,
+XY/Z heads
+Root
+Position
+r∈R3
+[B, 9, 114, T]
+˜H=amp⊙ejπˆϕ
+[B, 1, 90, 64]
+[B, 512]
+Absolute
+Pose
+Jabs =Jrel+r (RePos)
+Stage 1: Structured Pose Decoder / RePos-D
+Stage 2: ASPN (Amplitude-based Spatial Prior Network)
+RePos
+Fig. 3. Overview of RePos. Stage 1 (top) is the Structured Pose Decoder: WiFi CSI (a) is encoded and transformed into BP-LQs (b), refined by SGA and
+aggregated into part-level features (c), then decoded into a root-relative pose. The same backbone doubles as the direct variant RePos-D, which emits an
+absolute pose end-to-end (top right). Stage 2 (bottom) is the ASPN: the amplitude of the same CSI input is processed into a learned spatial heatmap (d) to
+predict the absolute root position. RePos forms the final absolute pose by adding the root position to the root-relative pose.
+factors can be separated, and the networks that realize each
+branch are developed in Section IV.
+IV. METHODOLOGY
+A. Overview
+Fig. 3 shows how RePos realizes the pose factorization of
+Section III. Stage 1, the Structured Pose Decoder, estimates
+the root-relative pose Jrel ∈R17×3 from CSI through BP-
+LQs and SGA; Stage 2, the ASPN, estimates the root position
+r ∈R3 from CSI amplitude. The absolute pose is their sum,
+as in Eq. (2).
+We formulate the pose decomposition as an architectural
+factorization,
+(Jrel, r) =
+ frel(X), fr(X)
+
+,
+(3)
+computed by two separate networks: frel estimates body
+structure (the environment-stable factor) and fr the absolute
+position (the environment-dependent factor). The two are not
+strictly independent, since some activities recur at character-
+istic locations. We therefore treat the split not as a statistical
+claim but as an architectural inductive bias. Estimating the fac-
+tors with separate networks keeps position-specific cues out of
+the structure branch and lets each branch learn a simpler, more
+transferable mapping. Relative-to-absolute decomposition is
+routine in vision [28], yet it does not carry over to WiFi for
+free, as CSI has no spatial correspondence to body parts and
+neither factor can be read off by geometric reasoning. RePos
+bridges this gap with two modality-specific designs: BP-LQs
+for the structure branch and the ASPN for the position branch.
+The branches meet only at the final sum. The ASPN reads
+CSI amplitude directly rather than the Stage 1 pose, so the two
+share no intermediate tensor, and the final error is attributable
+separately to the relative-pose and root-localization branches.
+A poor structure estimate cannot corrupt the root, and no
+error cascades between stages. Because the Structured Pose
+Decoder is self-contained, it also stands alone as a predictor:
+TABLE I
+NOTATION USED THROUGHOUT THE METHOD.
+Symbol
+Meaning
+X, Xamp
+raw CSI (T frames) and its amplitude
+F ∈RB×L×D
+encoded CSI features (L = 570, D = 256)
+qk, ck
+part query and part representation (k = 1, . . . , 6)
+nk
+tokens for part k ({20, 30, 25, 25, 25, 25})
+Pbody ∈R150×D
+Body-Part Latent Queries (BP-LQs)
+A ∈{0, 1}6×6
+body-part adjacency matrix
+ˆϕ, ˜H
+latent modulation code; synthesized complex CSI
+G ∈CNα×Ns
+angular spectrum (Nα = 90, Ns = 114)
+M ∈RNα×Nδ
+spatial heatmap (Nδ = 64 delay bins)
+r ∈R3
+predicted root (pelvis) position
+Jrel, Jabs ∈R17×3
+root-relative and absolute pose
+J(0)
+pelvis (root) joint
+regressing absolute coordinates from it directly yields the in-
+domain variant RePos-D (Section IV-E). Table I collects the
+notation used throughout.
+B. Stage 1: Structured Pose Decoder
+The Structured Pose Decoder maps CSI to the root-relative
+pose through four modules (a CSI encoder, BP-LQ generation,
+SGA, and a part-to-joint decoder) trained end-to-end on root-
+relative targets.
+1) CSI Encoder: The CSI amplitude Xamp (with T frames)
+is reshaped by flattening receive antennas and temporal sam-
+ples into input channels, with the subcarrier and frame axes as
+the spatial dimensions. A 3-layer convolutional neural network
+(CNN) followed by a 4-layer Transformer encoder yields
+features F ∈RB×L×D, where B is the batch size, L = 570
+tokens, and D = 256.
+2) Body-Part Latent Query Generation: BP-LQs are a
+structured intermediate representation between the encoded
+CSI and the pose head. They are learnable latent query tokens,
+not physical 3D points: each is a query vector in a learned
+feature space, assigned to one of six anatomical regions. The
+4
+
+
+PAGE 5
+six-region decomposition follows the major body segments,
+providing sufficient anatomical granularity while avoiding
+unnecessary model complexity. This grouping constitutes their
+only structural prior, and it is what later lets SGA impose
+skeletal connectivity. Six learnable part queries {qk}6
+k=1, one
+per region (head, torso, left/right arms, left/right legs), attend
+to the encoded features F by cross-attention. A part-specific
+multilayer perceptron (MLP) expands each part representation
+ck into nk vectors. A shared linear projection Proj then maps
+them to a common space, and learnable positional encodings
+Ept,k separate tokens within a part:
+Pk = Proj
+ MLPk(ck)
+
++ Ept,k ∈Rnk×D.
+(4)
+Concatenating the six groups gives Pbody ∈R150×D, with a
+token budget of 20 for the head, 30 for the torso, and 25 per
+limb, allocating more capacity to regions of greater structural
+complexity. The query attention follows the DETR (detection
+transformer) family [43], but here the queries carry body-part
+identity rather than acting as generic object slots.
+3) Skeleton Graph Attention: Rather than generic self-
+attention, SGA respects anatomical topology through a binary
+adjacency matrix A ∈{0, 1}6×6 of skeletal connectivity, in
+which the torso connects to all limbs and the head while limbs
+connect only to the torso. Each of the four SGA layers applies
+three steps: intra-part attention within each part, inter-part
+attention between anatomically connected parts as given by A,
+and a feed-forward network. The masks come from expanding
+A to the token level. SGA acts on the 150 tokens before
+joint decoding, so skeletal topology shapes the intermediate
+representation itself rather than regularizing the pose after it
+is predicted. Alternating the intra- and inter-part steps lets
+features settle within a part before they exchange information
+across connected parts.
+4) Part-to-Joint Decoder: After SGA, the 150 token fea-
+tures are aggregated into 6 part-level representations via at-
+tention pooling. Seventeen joint queries attend to part features
+with an anatomical bias, then are refined through alternating
+graph convolutional networks (GCNs, with Chebyshev poly-
+nomials on the skeleton topology) and self-attention layers.
+The decoder outputs 3D coordinates and is trained with root-
+relative ground truth (Jrel = J−J(0), where J(0) is the pelvis),
+so it outputs the root-relative pose.
+C. Stage 2: Amplitude-based Spatial Prior Network
+Although the raw CSI phase measured by commodity WiFi
+devices is often unreliable [44], the ASPN learns a spatial
+representation inspired by beamforming directly from CSI
+amplitude. Specifically, it employs a differentiable spatial
+decomposition that organizes amplitude features into a spatial
+heatmap for root localization. The entire module is optimized
+end-to-end together with the localization objective, allowing it
+to learn localization-friendly spatial features without explicit
+physical signal processing. It should not be interpreted as phys-
+ical angle-of-arrival (AoA) or time-of-flight (ToF) estimation,
+but rather as a learned spatial representation optimized for
+localization.
+1) Latent Modulation Code: ASPN takes only CSI ampli-
+tude Xamp, reshaped to image format with receive antennas
+and temporal samples as channels. A CNN maps it to a latent
+modulation code ˆϕ = tanh(CNNϕ(Xamp)) ∈[−1, 1], which
+modulates the amplitude into a synthesized complex signal:
+˜H = Xamp ⊙ejπ ˆϕ.
+(5)
+The latent modulation code introduces learnable spatial modu-
+lation into the amplitude features before spatial decomposition.
+It is optimized jointly with the localization objective, allowing
+the ASPN to organize CSI measurements into a localization-
+friendly spatial representation. The learned code is not in-
+tended to recover the physical propagation phase. Section V-J
+analyzes the directional information captured by the learned
+representation.
+2) Differentiable Spatial Decomposition: The synthesized
+˜H passes through a physics-motivated decomposition layer
+that produces a spatial heatmap. An angular step projects the
+Nrx = 3 receive channels onto Nα = 90 steering vectors
+by receive-only (RX) beamforming, giving a per-subcarrier
+angular spectrum G ∈CNα×Ns, where Ns is the number of
+subcarriers. An inverse fast Fourier transform (IFFT) along
+the subcarrier dimension converts G to the delay domain with
+Nδ = 64 bins, mapping subcarrier-level variation to a delay-
+like axis. The resulting heatmap is obtained by computing
+power and averaging over T frames:
+M = 1
+T
+T
+X
+t=1
+IFFTNδ(G(t))
+2 ∈RNα×Nδ.
+(6)
+Because the code is learned rather than measured, the two
+axes are not physical AoA and ToF but spatially organized la-
+tent dimensions. This heatmap captures position-discriminative
+spatial patterns while remaining fully differentiable. Although
+inspired by classical beamforming and AoA/ToF processing,
+the decomposition is a learnable architectural prior rather than
+a physical signal-processing algorithm.
+3) Root Position Regression: A CNN encodes the heatmap
+M, followed by separate MLP heads for XY (from the angular
+dimension) and Z (height), reflecting their different signal
+characteristics. The output is the root position r ∈R3,
+combined with the relative pose to obtain Jabs = Jrel + r.
+D. Training Strategy
+RePos trains in two sequential stages. Stage 1 optimizes all
+modules end-to-end on the root-relative pose with a combined
+L1 and L2 term (a common coordinate-regression objective)
+and a limb-length regularizer,
+L1 = ∥ˆJrel −Jrel∥1 + ∥ˆJrel −Jrel∥2
+2 + λℓLlimb,
+(7)
+where the limb term keeps predicted bone lengths consistent
+with the ground truth over the set E of 16 skeleton bones,
+Llimb = 1
+|E|
+X
+(i,j)∈E
+ ∥ˆJi −ˆJj∥2 −∥Ji −Jj∥2
+,
+(8)
+with λℓ= 0.1. Stage 2 freezes Stage 1 and optimizes only the
+ASPN parameters, so the frozen relative pose ˆJrel enters the
+5
+
+
+PAGE 6
+absolute-pose loss as a constant. The loss combines the same
+L1 and L2 term on the absolute pose with an auxiliary L1 loss
+on the root position,
+L2 = ∥ˆJabs −Jabs∥1 + ∥ˆJabs −Jabs∥2
+2 + λr∥ˆr −r∥1,
+(9)
+with λr = 1. As shown in Section V-G, training Stage 1 with
+absolute supervision substantially degrades zero-shot accuracy
+(351.4 vs. 291.3 mm), whereas freezing it keeps Stage 2’s
+position gradients from corrupting the structure branch. Both
+stages use AdamW with cosine annealing.
+E. RePos-D: A Direct Variant for In-Domain Deployment
+The relative-to-absolute factorization is motivated by cross-
+environment deployment, where the absolute root position
+cannot be predicted reliably in an unseen room and must be
+decoupled from the environment-stable body structure. When
+training and testing share a single fixed environment this
+motivation no longer holds, because the mapping from CSI
+to position is then consistent and the global position becomes
+learnable end-to-end. For such in-domain settings we consider
+a direct, single-stage variant, RePos-D. It retains the Stage 1
+backbone (CSI encoder, BP-LQs, SGA, and the part-to-joint
+decoder) but regresses the absolute pose directly, omitting the
+Stage 2 ASPN and the relative-to-absolute split. We addition-
+ally initialize the CSI encoder with self-supervised Masked-
+CSI Pre-training (MCP), a masked-autoencoder objective on
+unlabeled CSI, for more stable optimization in the in-domain
+setting. RePos and RePos-D share this backbone but target
+different regimes: the factorized RePos for cross-environment
+robustness and the direct RePos-D for in-domain accuracy.
+Section V-C shows RePos-D reaches the in-domain state of
+the art, while Table III shows the same direct model degrades
+across environments, confirming that the factorization is what
+cross-environment deployment needs.
+V. EXPERIMENTS
+A. Dataset and Evaluation Setup
+We evaluate on two WiFi benchmarks. Our primary, cross-
+environment benchmark is MM-Fi [45], a multi-modal dataset
+with 40 subjects, 27 activities, and 4 indoor environments
+(E01–E04); WiFi CSI is captured with a 1×3 multiple-input
+multiple-output (MIMO) array across 114 subcarriers, and
+17-joint ground truth comes from stereo infrared cameras.
+For the in-domain regime we additionally use the single-
+environment Person-in-WiFi-3D benchmark [9] (Section V-C).
+Following Setting 3 (cross-environment), we train on E01–E03
+and test on E04, under three activity protocols: Protocol 1
+(14 daily activities), Protocol 2 (13 rehabilitation activities),
+and Protocol 3 (all 27 activities). To further verify that the
+observed gains are not specific to one target environment, we
+additionally report leave-one-environment-out (LOEO) cross-
+validation (Section V-F) and a leakage-free, subject-disjoint
+few-shot transfer comparison (Section V-G).
+We report three metrics following [10], [21]. MPJPE (mm)
+is the mean per-joint position error and reflects both pose accu-
+racy and localization. PA-MPJPE (Procrustes-aligned MPJPE)
+reflects body configuration independent of global translation,
+TABLE II
+IN-DOMAIN RESULTS ON PERSON-IN-WIFI-3D (MM). ALL METHODS USE
+WIFI CSI ONLY. LOWER IS BETTER; BOLD = BEST.
+Method
+MPJPE↓
+PA-MPJPE↓
+MetaFi++ [21] (IoT-J’23)
+132.0
+75.8
+HPE-Li [22] (ECCV’24)
+120.2
+69.5
+Person-in-WiFi-3D [9] (CVPR’24)
+91.7
+—
+DT-Pose [8] (EIS’26)
+90.0
+58.7
+RePos-D (Ours)
+86.9
+57.5
+rotation, and scale. PCK@k (percentage of correct keypoints)
+is the fraction of joints within k% of the torso size.
+B. Implementation Details
+RePos is implemented in PyTorch. Stage 1 uses embedding
+dimension D = 256, a 4-layer Transformer encoder with 8
+heads, 4-layer SGA, and a 3-layer Chebyshev GCN decoder.
+The BP-LQ generator produces 150 tokens as {Head: 20,
+Torso: 30, each limb: 25}. Stage 2 ASPN uses 90 angular
+bins and 64 delay bins. We use AdamW (learning rate 10−4
+for Stage 1 and 3×10−4 for Stage 2, weight decay 0.02) with
+cosine annealing and 5-epoch warmup. Stage 1 trains for up to
+100 epochs and Stage 2 for up to 50 (batch size 64), with early
+stopping (patience 20) and Stage 1 frozen during Stage 2. Data
+augmentation includes random temporal jittering and Gaussian
+noise on CSI amplitude. All experiments are conducted on a
+single NVIDIA RTX PRO 6000 GPU.
+C. In-Domain Evaluation on Person-in-WiFi-3D
+We begin with the in-domain regime, in which training
+and deployment share a single environment. On Person-in-
+WiFi-3D [9], a single-environment WiFi dataset with 14-joint
+3D annotations (28,121 training and 2,586 test samples; a
+3×3 MIMO array with 30 subcarriers), we use the direct
+variant RePos-D (Section IV-E). We adopt the dataset’s official
+evaluation protocol (absolute MPJPE over all 14 joints, no
+alignment, single-person) and additionally report PA-MPJPE
+following DT-Pose [8], using the same computation as our
+MM-Fi evaluation.
+As Table II shows, RePos-D reaches 86.9 mm MPJPE and
+57.5 mm PA-MPJPE, a 3.4% MPJPE improvement over the
+previous best WiFi-based method, DT-Pose (90.0/58.7 mm),
+and 5.2% over the dataset’s native PETR-based baseline [9]
+(91.7 mm). Within a fixed environment, directly predicting
+absolute coordinates is effective because the mapping from
+CSI to position remains relatively consistent. This advantage,
+however, need not transfer to unseen environments, which we
+examine next.
+D. Cross-Environment Evaluation on MM-Fi
+We compare against four representative WiFi-only methods:
+MetaFi++ [21], HPE-Li [22], DT-Pose [8], and GraphPose-
+Fi [10]. All baselines use WiFi CSI input only under identical
+splits, following their official implementations and protocols.
+Results using auxiliary modalities such as mmWave radar are
+excluded.
+6
+
+
+PAGE 7
+TABLE III
+CROSS-ENVIRONMENT RESULTS ON MM-FI UNDER THREE ACTIVITY PROTOCOLS (TRAIN E01–E03, TEST E04). BEST IN BOLD. PA = PA-MPJPE;
+ROOT = ROOT (PELVIS) POSITION ERROR (MM). LOWER MPJPE/PA/ROOT AND HIGHER PCK ARE BETTER.
+Protocol 1 (14 daily activities)
+Method
+PCK10↑
+PCK20↑
+PCK30↑
+PCK40↑
+PCK50↑
+PA↓
+Root↓
+MPJPE↓
+MetaFi++ [21] (IoT-J’23)
+1.9
+11.4
+27.2
+45.0
+61.5
+114.4
+264.0
+323.1
+HPE-Li [22] (ECCV’24)
+1.5
+9.3
+22.4
+39.2
+55.0
+104.0
+316.1
+347.1
+DT-Pose [8] (EIS’26)
+1.0
+7.5
+23.0
+41.5
+59.3
+106.6
+303.5
+337.7
+GraphPose-Fi [10] (ICASSP’26)
+3.4
+13.8
+27.9
+44.9
+61.6
+108.0
+276.9
+320.6
+RePos-D (Ours)
+1.0
+7.4
+22.3
+40.6
+57.3
+112.9
+305.8
+349.3
+RePos (Ours)
+4.9
+22.2
+46.0
+66.7
+80.0
+100.5
+203.0
+254.4
+Protocol 2 (13 rehabilitation activities)
+Method
+PCK10↑
+PCK20↑
+PCK30↑
+PCK40↑
+PCK50↑
+PA↓
+Root↓
+MPJPE↓
+MetaFi++ [21] (IoT-J’23)
+1.7
+10.0
+23.4
+38.8
+54.5
+110.6
+284.1
+319.6
+HPE-Li [22] (ECCV’24)
+0.7
+4.6
+13.6
+26.4
+41.6
+102.2
+349.7
+371.7
+DT-Pose [8] (EIS’26)
+0.8
+5.9
+16.9
+32.1
+48.6
+104.7
+336.8
+342.2
+GraphPose-Fi [10] (ICASSP’26)
+0.7
+4.6
+14.3
+29.9
+48.4
+101.9
+329.0
+348.3
+RePos-D (Ours)
+1.7
+9.8
+24.3
+42.1
+59.0
+100.5
+283.9
+309.6
+RePos (Ours)
+2.9
+14.2
+31.3
+48.5
+64.9
+99.3
+238.2
+284.1
+Protocol 3 (all 27 activities)
+Method
+PCK10↑
+PCK20↑
+PCK30↑
+PCK40↑
+PCK50↑
+PA↓
+Root↓
+MPJPE↓
+MetaFi++ [21] (IoT-J’23)
+1.1
+7.6
+20.2
+36.1
+52.0
+121.5
+325.7
+347.5
+HPE-Li [22] (ECCV’24)
+0.7
+5.6
+15.9
+31.4
+48.5
+105.6
+332.2
+361.1
+DT-Pose [8] (EIS’26)
+1.3
+7.6
+21.6
+40.0
+57.2
+105.4
+307.7
+330.4
+GraphPose-Fi [10] (ICASSP’26)
+1.0
+7.0
+18.9
+34.1
+50.5
+109.6
+325.4
+355.8
+RePos-D (Ours)
+0.5
+4.2
+14.6
+30.8
+47.7
+102.5
+339.2
+370.2
+RePos (Ours)
+1.8
+11.5
+28.5
+47.9
+66.8
+102.0
+261.0
+296.1
+Table III reports the cross-environment results, which
+present a contrasting trend. Run directly across environments,
+RePos-D keeps its body structure (PA-MPJPE stays at 100–
+113 mm, in line with the other methods), but its absolute
+localization degrades substantially. Root error climbs to 284–
+339 mm and MPJPE to 309–370 mm, around the level of the
+published baselines and far short of the factorized model (e.g.,
+370.2 vs. 296.1 mm on Protocol 3). The backbone that is best
+in-domain, used directly, is not consistently better than prior
+work across environments. This behavior indicates coordinate
+overfitting: the model fits environment-specific position cues
+during training that do not transfer to the unseen E04.
+Factorizing the output removes this failure. RePos outper-
+forms every baseline on every protocol and metric, lowering
+MPJPE to 254.4–296.1 mm, a 10–21% improvement over the
+strongest baseline. The improvement is consistent with the mo-
+tivation of the factorization. PA-MPJPE, which reflects body
+configuration, separates RePos from the strongest baselines
+by only ∼3 mm, because structure is the environment-stable
+factor; the Root column is where the methods diverge. RePos
+cuts root error to 203–261 mm, against 264–350 mm for the
+baselines and 284–339 mm for the direct RePos-D, because the
+ASPN estimates position through a dedicated branch separated
+from the structure-prediction pathway. RePos improves cross-
+environment accuracy not by estimating body structure better
+(all methods do that comparably) but by preserving structure
+while explicitly handling the environment-dependent localiza-
+tion that defeats direct regression. The improvement is largest
+on Protocol 1 (the most spatially varied: 254.4 mm MPJPE,
+20.6% over GraphPose-Fi) and smallest on the constrained
+Protocol 2, where limited spatial variation reduces the benefit
+of explicit root prediction. These root errors (200–340 mm)
+TABLE IV
+CROSS-ENVIRONMENT DOMAIN DISCREPANCY ON MM-FI (SOURCE
+E01–E03 VS. TARGET E04). A: PROXY A-DISTANCE; MMD: MAXIMUM
+MEAN DISCREPANCY; SHIFT: ℓ2 CENTROID DISTANCE (MM); GT: GROUND
+TRUTH. LARGER VALUES INDICATE A LARGER DOMAIN GAP.
+Level
+Quantity
+A
+MMD
+Shift (mm)
+Target (GT)
+Relative pose
+0.74
+0.11
+59
+Target (GT)
+Root position
+1.29
+0.75
+278
+Feature
+Raw CSI
+1.47
+0.19
+—
+Feature
+Structure
+1.45
+0.18
+—
+Feature
+Position
+1.38
+0.16
+—
+Prediction
+Relative pose
+1.43
+0.20
+39
+Prediction
+Root position
+0.64
+0.19
+13
+should be read in context: MM-Fi rooms measure ∼8.5×7.8 m
+and WiFi-only localization typically reaches only meter-level
+accuracy across environments [44]; even so, RePos cuts root
+error by 15–23% relative to the best baselines.
+E. Cross-Environment Domain Gap
+The preceding results rest on one claim: relative body struc-
+ture transfers across environments while absolute location does
+not. Table IV tests it directly by measuring how separable the
+source environments (E01–E03) and the unseen target (E04)
+are at three points in the pipeline. For each quantity we draw
+5,000 windows per side and train a linear domain classifier
+with generalization error ϵ. From it we report the proxy A-
+distance ˆdA = 2(1 −2ϵ), a radial basis function (RBF)
+maximum mean discrepancy (MMD) with median-heuristic
+bandwidth, and, where the space is metric, the ℓ2 distance
+between per-environment centroids in millimetres. Intuitively,
+7
+
+
+PAGE 8
+the A-distance (0: indistinguishable, 2: perfectly separable)
+measures domain separability, the MMD measures distribution
+discrepancy, and the shift measures centroid displacement. All
+three are diagnostic metrics, not optimization targets. Features
+are first projected onto a common 64-dimensional principal
+component analysis (PCA) basis so that branches of different
+width are compared fairly. We read the two kinds of quantity
+differently. A ground-truth target does not pass through the
+model, so its A-distance and MMD measure the task-intrinsic
+domain gap. A model prediction is additionally shaped by
+the network’s bias and output variance, which also affect how
+easily a classifier separates environments. For predictions we
+therefore rely on the centroid shift and the prediction error, and
+do not read their A-distance as a domain-discrepancy measure.
+The ground-truth targets (top block) already have opposite
+transferability. The relative pose is only weakly environment-
+dependent (A = 0.74, classifier 69%; centroid shift 59 mm):
+the same activities yield the same body configurations in
+any room. The root position is strongly environment-specific
+(A = 1.29, MMD about seven times larger, centroid shift
+278 mm), fixed by each room’s layout. This contrast is a
+property of the task, not of our model, and it is the premise
+that makes pose factorization worthwhile. Any model that
+regresses absolute pose directly forces a single predictor to fit
+two factors with opposite transfer behavior, the entanglement
+that RePos removes by construction.
+Factorization does not exploit that premise by learning
+environment-invariant features. All three internal represen-
+tations (raw CSI, the Stage-1 structure features, and the
+Stage-2 position features) remain comparably and strongly
+environment-separable (A ≈1.4–1.5, classifier accuracy 84–
+87%; middle block), because every one inherits the environ-
+ment signature of the CSI it is built from. Cross-environment
+robustness does not require complete feature-level invariance.
+It emerges when these environment-sensitive representations
+are mapped onto targets of different intrinsic transferability.
+The two branches behave very differently at the output
+(bottom block). The structure branch maps its environment-
+specific features onto the room-agnostic target: its predicted
+relative pose shifts by only 39 mm across environments, close
+to the 59 mm of the labels, so PA-MPJPE holds near 102 mm
+in Table III. Following the reading above, the higher A-
+distance of the predicted pose (1.43 vs. 0.74 for the labels)
+should be read with caution rather than as greater environment
+dependence: model outputs are more concentrated than the
+noisy labels, so any residual environment structure is easier
+for a classifier to separate. We judge structural transfer by the
+39 mm centroid shift, which tracks the 59 mm label shift, not
+by the prediction A-distance.
+The location branch has no such target to anchor it. A
+small predicted shift could in principle mean either that the
+estimator is stable and environment-invariant or that it has
+collapsed onto a fixed prior; the prediction error settles which.
+The predicted-root centroid barely moves from the source
+rooms to E04 (13 mm) while the true root moves 278 mm,
+so the branch keeps emitting near-training-room positions
+regardless of the actual room. The resulting 261 mm E04 root
+error (Table V) is of the same magnitude as the 278 mm
+TABLE V
+LOEO CROSS-VALIDATION ON MM-FI PROTOCOL 3 (MM). EACH
+ENVIRONMENT IS HELD OUT IN TURN; THE E04 FOLD IS THE MAIN
+SETTING-3 MODEL.
+Held-out env
+MPJPE↓
+PA-MPJPE↓
+Root↓
+E01
+250.7
+106.79
+205.8
+E02
+235.9
+106.15
+189.2
+E03
+243.9
+105.49
+199.3
+E04
+296.1
+102.03
+261.0
+Mean
+256.65±23.4
+105.12±1.84
+213.8±27.9
+displacement it fails to make. The same model is also most
+accurate near its training positions (around 200 mm root error
+on the source rooms) and worse on the displaced E04. A
+genuinely invariant estimator would shift its predictions to
+follow the true positions and keep the error low, whereas
+this branch mainly captures the source-environment positional
+distribution rather than recovering the target-room coordinate
+system. This is direct evidence of a coordinate mismatch
+under cross-environment transfer, consistent with coordinate
+overfitting. It is precisely the residual that a few labelled target
+frames correct, after which the location branch realigns and the
+regime reverts to in-domain (Table VI).
+F. Leave-One-Environment-Out Cross-Validation
+A single fixed split (test E04) risks hyperparameter overtun-
+ing to one target room. To check that the gains are not specific
+to E04, we hold out each environment in turn: for E04 we use
+the main Setting-3 model of Table III, and for E01–E03 we
+train RePos on the remaining three environments (Table V).
+Note that, although MM-Fi provides multiple environments,
+its subject placement is relatively constrained (root X/Y std
+≤7 cm), so LOEO primarily evaluates robustness to room-
+level shift rather than to arbitrary free-space localization,
+which is left to future work. Within this scope, every held-
+out environment lands between 236 and 296 mm MPJPE,
+comparable to or better than the E04 result where RePos
+already beats every baseline, so accuracy does not hinge
+on E04 being the test environment. PA-MPJPE stays in a
+narrow 102–107 mm band across the four splits, indicating
+that the learned structural representation is relatively stable
+across environments. This matches the domain-gap analysis
+(Section V-E), where the ground-truth relative pose shows
+a much smaller cross-environment discrepancy than absolute
+location.
+G. Few-Shot Cross-Environment Transfer
+To quantify the value of the Relative-to-Absolute architec-
+ture over standard transfer learning, we pretrain MetaFi++,
+HPE-Li, DT-Pose, and GraphPose-Fi on E01–E03 and fine-
+tune each on the target environment under a leakage-free
+subject-disjoint split (fine-tune on S31, evaluate on S32–
+S40). No subject is shared between fine-tuning and evaluation.
+Because zero-shot accuracy here is measured on this subject-
+disjoint split rather than the full E04 set, the zero-shot RePos
+8
+
+
+PAGE 9
+TABLE VI
+FEW-SHOT TARGET FINE-TUNING ON E04 UNDER THE LEAKAGE-FREE
+SUBJECT-DISJOINT PROTOCOL (S31 →S32–40, MM). BOLD = BEST IN
+COLUMN. ZS = ZERO-SHOT; +FT = AFTER FINE-TUNING.
+Method
+ZS
++FT
+MetaFi++ [21] (IoT-J’23)
+349.6
+253.0
+HPE-Li [22] (ECCV’24)
+387.6
+254.4
+DT-Pose [8] (EIS’26)
+343.8
+246.6
+GraphPose-Fi [10] (ICASSP’26)
+339.4
+244.4
+RePos w/o ASPN (ours)
+351.4
+241.6
+RePos (ours, full)
+291.3
+242.9
+TABLE VII
+ABLATION ON MM-FI PROTOCOL 3 (CROSS-ENVIRONMENT). EACH ROW
+REMOVES ONE COMPONENT FROM FULL REPOS.
+Variant
+MPJPE↓
+PA-MPJPE↓
+Root↓
+PCK50↑
+w/o BP-LQs (direct reg.)
+363.1
+112.9
+327.7
+48.9
+w/o Stage 2
+349.4
+104.7
+321.3
+52.6
+w/o latent code
+365.0
+102.7
+336.6
+49.1
+w/o spatial decomp.
+359.6
+102.7
+332.9
+50.0
+RePos (full)
+296.1
+102.0
+261.0
+66.8
+result (291.3 mm) differs slightly from the 296.1 mm in Ta-
+ble III. We also report RePos without the ASPN (Stage 1 with
+absolute supervision only). Results are in Table VI.
+Two findings stand out. First, in the deployment-relevant
+zero-shot regime (where labeled target motion-capture (Mo-
+Cap) data is typically unavailable), full RePos beats every
+published baseline by 14–25% (291.3 vs. 339.4 mm best base-
+line). RePos without the ASPN matches MetaFi++ (351.4 vs.
+349.6 mm), indicating that the zero-shot improvement mainly
+comes from the ASPN-based position factorization. Second,
+fine-tuning on a target subject exposes the model to the deploy-
+ment room, so the test reverts from cross-environment to effec-
+tively in-domain (a seen environment with held-out subjects),
+and the ranking inverts accordingly. Both variants still beat
+every baseline (241.6 and 242.9 vs. 244.4 mm). Yet where the
+zero-shot environment was unseen and the factorized RePos
+led (291.3 vs. 351.4 mm), the now-seen environment favors the
+direct variant (241.6 vs. 242.9 mm), mirroring the in-domain
+result on Person-in-WiFi-3D (Table II). The few-shot results
+thus trace the same regime boundary the two designs target: the
+factorization helps precisely while the environment is unseen,
+and its advantage disappears once target supervision makes
+the environment in-domain.
+H. Ablation Study
+We ablate each component under Protocol 3 (cross-
+environment) in Table VII.
+Removing BP-LQs and regressing joints directly from CSI
+raises PA-MPJPE from 102.0 to 112.9 mm (+10.7%) and root
+error from 261.0 to 327.7 mm. The root degradation arises
+through training: the ASPN is optimized against the absolute-
+pose loss with the frozen Stage-1 output as a constant, so
+a weaker structure estimate also shifts the root optimum.
+The anatomical grouping thus ultimately helps both branches.
+Removing Stage 2 reverts the model to direct absolute re-
+gression, forcing the Stage-1 representation to encode both
+TABLE VIII
+SGA ABLATION UNDER PROTOCOL 3 (STAGE 1 ONLY, ROOT-RELATIVE).
+SGA variant
+MPJPE↓
+PA-MPJPE↓
+PCK@50↑
+Skeleton (ours)
+119.45
+102.03
+90.8
+Full attention
+121.5
+102.9
+90.8
+TABLE IX
+TOKEN-ALLOCATION SENSITIVITY (STAGE 1 ONLY, ROOT-RELATIVE,
+E04). ALL ALLOCATIONS TOTAL 150 TOKENS (CAPACITY-MATCHED).
+Allocation (H,T,limb)
+MPJPErel ↓
+PA-MPJPE↓
+PCK@50↑
+20,30,25 (default)
+123.3
+104.3
+90.8
+25,25,25 (uniform)
+122.8
+103.7
+90.8
+16,42,23 (torso-heavy)
+123.1
+104.3
+90.7
+14,20,29 (limb-heavy)
+122.5
+103.9
+90.9
+anatomical configuration and environment-dependent localiza-
+tion: root error rises to 321.3 mm (+23.1%) and PA-MPJPE
+also worsens to 104.7 mm. This is the coordinate-overfitting
+effect the factorization is meant to remove, now visible as
+a structure penalty when the two tasks share one network.
+This controlled ablation differs from the standalone RePos-D
+of Table III: there, self-supervised pretraining keeps structure
+intact (PA 102.5 mm) but position still overfits, whereas here
+the shared network also penalizes structure, so the two single-
+stage routes fail by different mechanisms, both confirming the
+factorization. Removing either the latent code or the spatial
+decomposition leaves PA-MPJPE unchanged (102.7 mm) but
+inflates root error (336.6 and 332.9 mm), so the two ASPN
+components are needed together for localization and neither
+disturbs the structure branch.
+1) Isolating the SGA Module: To isolate SGA from the
+BP-LQ prior, we compare skeleton-masked attention against
+unconstrained full self-attention on Stage 1 only (root-relative
+evaluation), Protocol 3 (Table VIII). Skeleton masking im-
+proves MPJPE by 2.1 mm and PA-MPJPE by 0.9 mm at equal
+PCK@50; since PCK is unchanged, SGA improves structural
+consistency rather than keypoint coverage. The moderate gain
+is expected: BP-LQs already introduce an anatomical induc-
+tive bias through explicit body-part decomposition, so SGA
+mainly improves joint-level consistency rather than recovering
+missing body structure.
+2) Token-Allocation
+Sensitivity:
+A
+natural
+concern
+is
+whether the {20, 30, 25} token budget is a tuned heuristic. We
+sweep four capacity-matched allocations (each summing to
+150 tokens) and train the structure branch on each (Table IX).
+Across distributions as different as uniform, torso-heavy, and
+limb-heavy, PA-MPJPE varies by only 0.6 mm and PCK@50
+is unchanged. The structure branch is relatively insensitive to
+the allocation within the tested range: the default follows the
+relative complexity of each body part, but the result does not
+depend on it. These runs use a short Stage-1 schedule, so the
+absolute values sit 2–4 mm above the main model (Table VIII).
+The relevant quantity is the small spread across allocations, not
+the offset.
+9
+
+
+PAGE 10
+TABLE X
+ROBUSTNESS TO STAGE-1 ERROR ON E04. GAUSSIAN NOISE OF THE
+GIVEN STANDARD DEVIATION IS ADDED TO THE STAGE-1 ROOT-RELATIVE
+POSE BEFORE Jabs = Jrel + r; THE ROOT BRANCH IS UNTOUCHED.
+Stage-1 noise std (mm)
+0
+10
+20
+40
+80
+Absolute MPJPE (mm)
+296.1
+296.5
+297.8
+302.7
+321.4
+Increase (mm)
+0.0
+0.4
+1.7
+6.6
+25.3
+I. Robustness to Stage-1 Error
+A potential concern with factorized prediction is error
+propagation from Stage 1 to the final pose. By construction it
+cannot occur: the ASPN reads CSI amplitude rather than the
+Stage-1 pose (Section IV), so the branches do not cascade.
+We confirm this empirically: on held-out E04 we corrupt the
+Stage-1 root-relative pose with Gaussian noise of increasing
+standard deviation before the combine Jabs
+= Jrel + r
+(Table X). The root prediction is identical in every row, and
+even a severe 80 mm corruption of Stage 1 raises the absolute
+MPJPE by only 25 mm, less than the injected noise itself. A
+failing Stage 1 therefore degrades the final pose gracefully
+and never breaks Stage 2’s localization, which addresses the
+two-stage error-accumulation concern.
+J. Stage-1 Module Roles and Pseudo-Phase Analysis
+We analyze two aspects of Stage 1: what its modules con-
+tribute to the representation, and whether the learned pseudo-
+phase captures real spatial direction.
+What BP-LQ and SGA contribute (Fig. 4). To see what
+each Stage-1 module does, we linearly probe how well the
+features at three stages (the CSI encoder output, the BP-LQ
+tokens, and the post-SGA tokens) decode the root-relative pose
+and the absolute root position. We use RePos-D on Person-in-
+WiFi-3D, where the subject moves across a 2.7×1.9 m area
+so that position genuinely varies. The CSI encoder already
+carries most of the pose information (R2 = 0.47). BP-
+LQ then performs a 3× token compression, mapping the
+features into 150 anatomically-grouped tokens (feature spread
+0.47→0.14), and linear pose decodability dips to 0.37: BP-LQ
+is a structured bottleneck that organizes features by body part,
+not a pose extractor. SGA produces the largest single pose gain
+in the pipeline (+0.23, to R2 = 0.60) as the representation re-
+expands, confirming that the skeleton-graph attention is where
+structural refinement happens. This matches the design intent:
+BP-LQ commits to anatomical grouping and SGA imposes
+skeletal connectivity on top. This organization, visualized in
+Fig. 7(b,c), is confirmed functional by the BP-LQ and SGA
+ablations (Tables VII and VIII). Absolute position stays fully
+decodable at every stage (R2→0.99), as expected for the direct
+RePos-D variant, which regresses absolute pose end-to-end.
+Pseudo-phase (Fig. 5). Regressing the learned inter-antenna
+phase difference ∆ˆϕ1,2 against the subject’s ground-truth
+azimuth gives only a weak correlation (r = +0.17, ρ = +0.17,
+p < 10−5, N = 4032). The learned phase carries little reli-
+able directional information. MM-Fi’s constrained geometry
+(azimuth std ∼12◦, root X/Y std ≤7 cm) under-samples the
+angular range and therefore limits the power of this test; even
+CSI
+encoder
+BP-LQ
+(pre-SGA)
+post-SGA
+points
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+linear decodability R2
+SGA refines
++0.23
+position R2
+pose R2
+spread
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+feature spread (per-dim std)
+3× compression
+(bottleneck)
+Fig. 4.
+Stage-1 module roles (RePos-D on Person-in-WiFi-3D, where the
+root spans 2.7×1.9 m). Linear decodability of pose (R2, bars) and abso-
+lute position (R2, gray line), with feature spread (orange). BP-LQ is a
+3× token-compression bottleneck (pose decodability dips and spread drops
+0.47→0.14), while SGA refines pose the most (+0.23). Position stays fully
+encoded throughout, as the direct variant intends.
+4
+6
+8
+Subject azimuth, atan2(x, z) [deg]
+0.75
+0.50
+0.25
+0.00
+0.25
+0.50
+AHN learned 
+1, 2
+r = +0.17, 
+= +0.17 (N = 4032)
+Fig. 5. ASPN learned inter-antenna phase difference ∆ˆϕ1,2 vs. ground-truth
+subject azimuth on held-out E04 (blue: per-sample values, N = 4032; orange:
+least-squares fit, whose near-flat slope is the correlation r = +0.17, ρ =
++0.17). The learned phase carries limited directional information and acts as
+a spatial regularizer rather than a recovered physical phase.
+so, the weak correlation gives no evidence that ˆϕ corresponds
+to the physical azimuth phase. These observations suggest that
+the ASPN primarily exploits a learned spatial representation
+rather than explicit physical phase information, consistent with
+its design objective of providing a differentiable spatial prior
+for localization.
+K. Error Breakdown Analysis
+We break the error down at three granularities: per joint
+(Table XI), per body part (Table XII), and per activity (Ta-
+ble XIII). Per joint, error grows along the kinematic chain:
+the pelvis and torso joints are most accurate (PA-MPJPE
+44–56 mm) while the wrists are hardest (287 mm PA-MPJPE
+for the left wrist), reflecting that distal limbs produce the
+weakest and most variable CSI returns. The body-part view
+confirms this, with arms carrying the highest error (∼315–
+342 mm) across all protocols and torso and legs the lowest,
+10
+
+
+PAGE 11
+TABLE XI
+PER-JOINT ERROR ON MM-FI PROTOCOL 3 (SETTING 3, MM). MPJPE:
+ABSOLUTE; PA: PROCRUSTES-ALIGNED; REL: STAGE-1 ROOT-RELATIVE.
+Joint
+MPJPE↓
+PA↓
+rel↓
+Pelvis
+261.10
+55.68
+0.00
+L Hip
+269.61
+63.89
+27.94
+L Knee
+258.72
+76.37
+74.90
+L Ankle
+259.38
+103.40
+107.37
+R Hip
+257.52
+65.99
+27.75
+R Knee
+270.15
+78.36
+77.85
+R Ankle
+298.89
+106.14
+113.44
+Spine
+263.88
+44.27
+45.72
+Thorax
+275.29
+50.66
+91.16
+Neck
+282.35
+66.28
+115.48
+Head
+283.92
+67.46
+118.14
+L Shoulder
+279.51
+71.04
+104.72
+L Elbow
+314.04
+126.22
+187.12
+L Wrist
+433.05
+287.22
+333.84
+R Shoulder
+284.94
+69.06
+99.79
+R Elbow
+324.27
+118.75
+177.00
+R Wrist
+417.05
+283.76
+328.35
+Mean
+296.10
+102.03
+119.45
+TABLE XII
+BODY-PART MPJPE (MM) ACROSS PROTOCOLS (SETTING 3).
+Body part
+P1↓
+P2↓
+P3↓
+Head (Neck, Head)
+253.06
+267.72
+283.14
+Torso (Pelvis, Spine, Thorax)
+217.92
+258.62
+266.76
+L Arm (Shoulder, Elbow, Wrist)
+319.09
+321.51
+342.20
+R Arm (Shoulder, Elbow, Wrist)
+314.98
+323.25
+342.09
+L Leg (Hip, Knee, Ankle)
+208.29
+260.83
+262.57
+R Leg (Hip, Knee, Ankle)
+212.86
+267.25
+275.52
+Mean
+254.44
+284.11
+296.10
+Root error
+203.03
+253.86
+261.10
+near-symmetric between left and right. Per activity, the hardest
+classes all involve large-amplitude limb motion (arm raises
+390.9 mm, lunge 375.6 mm, waving hand 356.2 mm) and the
+easiest are small-range motions (head rotation 240.3 mm, wrist
+rotation 243.6 mm). Daily and rehabilitation classes average
+comparably (292.5 vs. 300.0 mm), so the model favors nei-
+ther category. The trunk-motion classes (A25–A27) average
+307.1 mm against 296.1 mm overall, within normal variance,
+so the static token allocation {20, 30, 25} is not a material
+limitation, and dynamic allocation is left to future work.
+Table XIV summarizes Stage 2 root-error statistics. Root
+displacement accounts for the majority of the absolute MPJPE
+(roughly 80–90%). Protocol 1 achieves the lowest root error
+(203 mm), as daily activities (walking, turning) provide a
+richer positional signal; the small gap between mean and
+median (3–16 mm) indicates a roughly symmetric error dis-
+tribution.
+The root branch is the more environment-sensitive of the
+two, and we quantify this rather than claim fading-invariance.
+Amplitude varies with room geometry and materials, so the
+ASPN’s learned amplitude pattern should shift across envi-
+ronments. The LOEO root errors confirm it: the held-out root
+error ranges from 189 mm (E02) to 261 mm (E04) across
+the four environments (Table V), a ∼38% spread, against a
+< 5 mm spread in PA-MPJPE over the same folds. This is the
+TABLE XIII
+PER-ACTIVITY MPJPE ON MM-FI PROTOCOL 3 (SETTING 3, MM). CAT.:
+D = DAILY, R = REHABILITATION. BOLD: THREE EASIEST; UNDERLINE:
+THREE HARDEST.
+ID
+Activity
+Cat.
+MPJPE↓
+Std
+A01
+Stretching
+R
+246.99
+85.21
+A02
+Walking
+D
+267.12
+86.64
+A03
+Jumping
+D
+293.37
+91.59
+A04
+Waving
+D
+290.88
+81.87
+A05
+Pointing
+D
+257.96
+70.09
+A06
+Shoulder rotation
+R
+308.62
+116.59
+A07
+Elbow flexion
+R
+278.63
+91.72
+A08
+Wrist rotation
+R
+243.59
+89.64
+A09
+Arm raises
+R
+390.89
+126.40
+A10
+Shoulder abduction
+R
+293.14
+81.56
+A11
+Hip abduction
+R
+273.97
+80.23
+A12
+Knee raises
+R
+293.38
+80.90
+A13
+Sitting
+D
+276.08
+86.35
+A14
+Standing up
+D
+272.81
+71.11
+A15
+Squat
+R
+308.79
+143.97
+A16
+Lunge
+R
+375.61
+120.53
+A17
+Calling
+D
+324.58
+49.52
+A18
+Drinking
+D
+314.93
+46.29
+A19
+Waving hand
+D
+356.16
+116.80
+A20
+Clapping
+D
+314.10
+144.15
+A21
+Rubbing hands
+D
+309.04
+119.78
+A22
+Thumb up
+D
+287.27
+103.55
+A23
+Turning around
+D
+255.07
+115.26
+A24
+Head rotation
+R
+240.28
+49.39
+A25
+Trunk rotation
+R
+297.61
+92.73
+A26
+Trunk flexion
+R
+348.77
+92.31
+A27
+Lateral bending
+D
+275.02
+78.30
+Daily average (14)
+292.46
+—
+Rehab average (13)
+300.02
+—
+Overall (27)
+296.10
+—
+TABLE XIV
+ROOT POSITION ERROR (MM) OF THE ASPN ACROSS PROTOCOLS.
+Statistic
+P1
+P2
+P3
+Mean
+203.03
+253.86
+261.10
+Std
+94.84
+123.53
+109.79
+Median
+199.33
+238.33
+257.76
+Max
+765.58
+819.49
+898.89
+honest picture behind the factorization. The structure branch is
+largely environment-stable, while the position branch carries
+the residual environment dependence. We therefore present the
+ASPN as a coarse, calibration-free localizer whose accuracy
+degrades gracefully in harder rooms rather than as a fading-
+invariant estimator.
+L. Model Complexity
+Table XV compares complexity, with inference timed under
+torch.compile. RePos achieves a favorable trade-off be-
+tween accuracy and efficiency, using 15.97 M parameters and
+1.83 G floating-point operations (FLOPs), substantially smaller
+and cheaper than the heavier MetaFi++ and GraphPose-Fi
+while far more accurate. At 1.45 ms/frame it enables real-time
+inference under the reported GPU setting, and the direct vari-
+ant RePos-D is slightly lighter and faster (14.68 M, 1.31 ms).
+11
+
+
+PAGE 12
+Person-in-WiFi DT-Pose
+RePos-D
+GraphPose-Fi DT-Pose
+RePos
+Person-in-WiFi
+MM-Fi
+Fig. 6. Qualitative comparison against WiFi baselines on Person-in-WiFi-3D (left) and MM-Fi (right); each row is a test sample and each column a method,
+with the prediction (color) overlaid on the root-centered ground truth (gray). In-domain (left), RePos-D is the most faithful; under the harder cross-environment
+MM-Fi (right), RePos tracks the overall pose while the baselines deviate more in the limbs.
+TABLE XV
+MODEL COMPLEXITY. INFERENCE TIME UNDER T O R C H.C O MP I L E ON AN
+NVIDIA RTX PRO 6000, BATCH SIZE 1.
+Method
+Params (M)
+Time (ms)
+FLOPs (G)
+MetaFi++ (IoT-J’23)
+26.52
+3.30
+15.87
+HPE-Li (ECCV’24)
+2.06
+0.46
+0.35
+DT-Pose (EIS’26)
+4.64
+0.52
+0.91
+GraphPose-Fi (ICASSP’26)
+22.43
+3.02
+14.90
+RePos-D (Ours)
+14.68
+1.31
+1.78
+RePos (Ours)
+15.97
+1.45
+1.83
+M. Qualitative Comparison
+Fig. 6 compares predicted skeletons with ground truth on
+both benchmarks; each method’s prediction is drawn in a
+distinct color and overlaid on the ground truth in gray. On the
+in-domain Person-in-WiFi-3D benchmark (left), all methods
+recover roughly the correct pose, so the differences lie in
+the details, where RePos-D is the most faithful. In the first
+example, the subject’s left arm (image left) reaches farther out,
+matching ground truth more closely than the baselines, which
+pull it inward. In the second example, RePos-D reproduces
+both the degree and the placement of the arm’s retraction,
+whereas the baselines under-bend or misplace it.
+On MM-Fi (right) the pose is harder to recover, for two
+reasons. First, the protocol is strictly cross-environment (train
+E01–E03, test on the unseen room E04), so every method
+must generalize across a domain shift rather than interpolate
+within a single room. Second, MM-Fi’s 1×3 antenna array
+offers less spatial diversity than Person-in-WiFi-3D’s 3×3
+array. Together these compress the recoverable body structure
+and push the dominant error into root placement: the methods’
+PA-MPJPE values lie far closer to one another than their root
+errors (Table III). Even so, RePos recovers a generally correct
+configuration that follows the ground-truth pose, while the
+baselines show larger limb-placement deviations.
+N. Pipeline Visualization
+Fig. 7 visualizes intermediate representations on a held-
+out E04 sample. Stage 1 maps raw CSI (a) to BP-LQs (b)
+in six loosely separated anatomical groups, which SGA (c)
+sharpens into compact, well-separated clusters, yielding a
+relative pose (d) that recovers the overall body configuration.
+In Stage 2, the amplitude heatmap (e) drives the root regressor,
+but the predicted root (f) is offset from the ground truth,
+consistent with the cross-environment root error in Table III.
+The absolute pose (g) therefore inherits this localization gap.
+VI. DISCUSSION AND LIMITATIONS
+Our experiments indicate that cross-environment WiFi pose
+estimation is substantially affected by the entanglement of
+body structure with absolute localization. RePos addresses
+this with an architectural factorization rather than explicit RF-
+propagation modeling: it separates a more transferable relative-
+pose representation from a more environment-dependent root
+position. The experiments above delineate where this is ef-
+fective and where it is not. A central and perhaps counter-
+intuitive finding is that RePos does not succeed by learning
+environment-invariant features: Section V-E shows that every
+internal representation, the structure features included, stays
+strongly environment-separable. What transfers is the relative-
+pose target itself, which is room-agnostic by construction, so
+the contribution is an architectural bias that routes the room-
+specific quantity into a separate branch rather than a learned
+domain-invariant encoder. The LOEO results (Section V-F)
+confirm that the resulting gains are not specific to one target
+room, while the few-shot transfer results (Section V-G) show
+that the model is still not perfectly invariant. Target fine-
+tuning improves accuracy for both variants, so the factorization
+improves zero-shot transfer but does not close the residual
+gap that target-side fine-tuning can still recover. We see four
+main limitations. First, physical coupling: multipath signatures
+depend on absolute position, so factorizing structure and posi-
+tion is an approximation, and combining the architectural bias
+12
+
+
+PAGE 13
+0
+40
+80
+Subcarrier Index
+Rx1,t1
+Rx1,t3
+Rx2,t2
+Rx3,t1
+Rx3,t3
+RX × Temporal
+(b) BP-LQs
+Head
+Torso
+L_Arm
+R_Arm
+L_Leg
+R_Leg
+(c) Refined BP-LQs
+Head
+Torso
+L_Arm
+R_Arm
+L_Leg
+R_Leg
+0.50.0 0.5
+X (m)
+0.5
+0.0
+0.5
+Y (m)
+1.0
+0.5
+0.0
+0.5
+Z (m)
+(d) Relative Pose
+Pelvis
+Head
+0
+30
+60
+Spatial Bin (X)
+0
+25
+50
+Spatial Bin (Y)
+0.60.0 0.6
+X (m)
+0.6
+0.0
+0.6
+Y (m)
+2.4
+3.0
+3.6
+Z (m)
+(f) Root Position
+Pred
+GT
+0.50.0 0.5 1.0
+X (m)
+0.5
+0.0
+0.5
+Y (m)
+2.5
+3.0
+3.5
+4.0
+Z (m)
+(g) Absolute Pose
+Pelvis
+Head
+4
+2
+0
+Amplitude
+3
+2
+1
+0
+Log Power
+(a) Raw WiFi CSI
+(e) Amplitude Heatmap
+Fig. 7. RePos intermediate representations on held-out E04. Top (Stage 1): (a) raw CSI amplitude; (b) BP-LQs via PCA, colored by part; (c) refined BP-LQs
+after SGA; (d) predicted relative pose (color) vs. ground truth (gray). Bottom (Stage 2): (e) amplitude heatmap; (f) predicted root (red star) vs. ground truth
+(blue cross); (g) final absolute pose.
+with explicit domain-invariant feature learning is a promising
+direction. Second, localization precision: the 261 mm root
+error (∼2.3% of MM-Fi’s 8.5×7.8 m room diagonal) may be
+sufficient for coarse localization-aware sensing tasks, while
+fine-grained applications such as augmented and virtual re-
+ality (AR/VR) interaction require further improvement. Third,
+dataset geometry: MM-Fi constrains subject positions (X/Y std
+≤7 cm), so the 261 mm root error reflects the offset between
+each room’s coordinate frame rather than within-room tracking
+error. Our localization results should therefore be read as
+room-level coordinate transfer rather than unconstrained free-
+space localization, and evaluation on free-roaming data is
+needed. Fourth, the single-person, two-stage design precludes
+joint optimization and multi-person association. Addressing
+these through multi-person modeling, temporal context, and
+test-time adaptation is future work.
+a) Broader implications.: The principle behind RePos
+is not specific to pose. Many WiFi-sensing tasks mix an
+environment-stable target with an environment-dependent one:
+gesture shape versus hand location, activity class versus where
+it occurs, or breathing waveform versus subject position.
+Wherever the target factors this way, regressing the entangled
+quantity end-to-end invites the same coordinate-overfitting
+failure, and the same remedy applies: predict the stable factor
+in a normalized frame and the environment-dependent factor
+with a separate head. The cross-environment gain is largest
+exactly where the position factor varies most. On MM-Fi
+the daily activities (Protocol 1), which involve walking and
+turning, benefit most from the ASPN, whereas the fixed-
+location rehabilitation activities (Protocol 2) gain least because
+there is little position variation to recover. Therefore, the
+benefit of RePos is expected to be most pronounced in de-
+ployments involving substantial user mobility and unavoidable
+environment changes.
+Overall, our results suggest that relative-pose estimation
+generalizes substantially better than root localization across
+environments. Although RePos significantly narrows this gap,
+developing more environment-invariant localization remains
+an important direction for future work.
+VII. CONCLUSION
+We presented RePos, a relative-to-absolute framework for
+WiFi CSI-based 3D human pose estimation aimed at cross-
+environment generalization for practical mobile and ubiqui-
+tous sensing. Its premise is that body structure and absolute
+location generalize differently across environments, so RePos
+factors the prediction into a root-relative pose, learned from a
+structured CSI representation, and a root position, estimated
+by a dedicated localization branch from CSI amplitude with
+no calibrated phase. The structure branch encodes CSI into
+BP-LQs refined by SGA, and the localization branch is the
+ASPN. On MM-Fi under the strict cross-environment proto-
+col, RePos reaches state-of-the-art accuracy across all three
+protocols, and LOEO cross-validation, leakage-free few-shot
+transfer, and feature and pseudo-phase analyses locate both the
+source of the gains and their limits. These analyses indicate
+that the improvement comes from preserving body structure
+while resolving the transfer of localization, rather than from
+improving the backbone’s intrinsic pose-reconstruction capa-
+bility. A direct single-stage variant, RePos-D, shares the same
+backbone and attains state-of-the-art in-domain accuracy on
+Person-in-WiFi-3D, where a fixed environment makes direct
+absolute regression sufficient. Together, they provide a unified
+backbone that supports both in-domain single-environment de-
+ployment through direct regression and calibration-free cross-
+environment deployment through factorized prediction. Future
+work includes multi-person extension, temporal modeling,
+evaluation on free-roaming data, and test-time adaptation.
+REFERENCES
+[1] Z. Gao, J. Chen, Y. Liu, Y. Jin, and D. Tian, “A systematic sur-
+vey on human pose estimation: upstream and downstream tasks, ap-
+proaches, lightweight models, and prospects,” Artificial Intelligence
+Review, vol. 58, no. 3, p. 68, 2025.
+13
+
+
+PAGE 14
+[2] A. Avogaro, F. Cunico, B. Rosenhahn, and F. Setti, “Markerless human
+pose estimation for biomedical applications: a survey,” Frontiers in
+Computer Science, vol. 5, p. 1153160, 2023.
+[3] J. Stenum, K. M. Cherry-Allen, C. O. Pyles, R. D. Reetzke, M. F.
+Vignos, and R. T. Roemmich, “Applications of pose estimation in human
+health and performance across the lifespan,” Sensors, vol. 21, no. 21, p.
+7315, 2021.
+[4] F. Miao, Y. Huang, Z. Lu, T. Ohtsuki, G. Gui, and H. Sari, “Wi-fi
+sensing techniques for human activity recognition: Brief survey, potential
+challenges, and research directions,” ACM Computing Surveys, vol. 57,
+no. 5, pp. 1–30, 2025.
+[5] F. Wang, S. Zhou, S. Panev, J. Han, and D. Huang, “Person-in-wifi: Fine-
+grained person perception using wifi,” in Proceedings of the IEEE/CVF
+International Conference on Computer Vision (ICCV), October 2019.
+[6] Y. Ren, Z. Wang, S. Tan, Y. Chen, and J. Yang, “Winect: 3d human pose
+tracking for free-form activity using commodity wifi,” Proceedings of
+the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies,
+vol. 5, no. 4, pp. 1–29, 2021.
+[7] Z. He, M. Bouazizi, G. Gui, and T. Ohtsuki, “A cross-subject transfer
+learning method for csi-based wireless sensing,” IEEE Internet of Things
+Journal, 2025.
+[8] Y.
+Chen
+and
+J.
+Guo,
+“DT-Pose:
+Towards
+robust
+and
+realistic
+human
+pose
+estimation
+using
+WiFi
+signals,”
+Edge
+Intelligence
+and
+Systems,
+vol.
+1,
+no.
+1,
+p.
+2,
+2026.
+[Online].
+Available:
+https://www.sciltp.com/journals/eis/articles/2606004157
+[9] K. Yan, F. Wang, B. Qian, H. Ding, J. Han, and X. Wei, “Person-
+in-wifi 3d: End-to-end multi-person 3d pose estimation with wi-fi,”
+in Proceedings of the IEEE/CVF Conference on Computer Vision and
+Pattern Recognition, 2024, pp. 969–978.
+[10] J. Chen, Y. Qu, R. Tang, and D. Slock, “Graph-based 3D human
+pose estimation using WiFi signals,” in ICASSP 2026 – 2026 IEEE
+International Conference on Acoustics, Speech and Signal Processing
+(ICASSP).
+IEEE, 2026, pp. 19 992–19 996.
+[11] J. Liu, J. Rojas, Y. Li, Z. Liang, Y. Guan, N. Xi, and H. Zhu, “A
+graph attention spatio-temporal convolutional network for 3d human
+pose estimation in video,” in 2021 IEEE international conference on
+robotics and automation (ICRA).
+IEEE, 2021, pp. 3374–3380.
+[12] T. Wang, H. Liu, R. Ding, W. Li, Y. You, and X. Li, “Interweaved graph
+and attention network for 3d human pose estimation,” in ICASSP 2023-
+2023 IEEE International Conference on Acoustics, Speech and Signal
+Processing (ICASSP).
+IEEE, 2023, pp. 1–5.
+[13] Y. Zhou, J. Yang, H. Huang, and L. Xie, “Adapose: Toward cross-site
+device-free human pose estimation with commodity wifi,” IEEE Internet
+of Things Journal, vol. 11, no. 24, pp. 40 255–40 267, 2024.
+[14] D. Wang, J. Yang, W. Cui, L. Xie, and S. Sun, “Airfi: Empowering
+wifi-based passive human gesture recognition to unseen environment
+via domain generalization,” IEEE Transactions on Mobile Computing,
+vol. 23, no. 2, pp. 1156–1168, 2022.
+[15] F. Wang, T. Zhang, W. Xi, H. Ding, G. Wang, D. Zhang, Y. Cui,
+F. Liu, J. Han, J. Xu et al., “A survey on wi-fi sensing generalizability:
+Taxonomy, techniques, datasets, and future research prospects,” arXiv
+preprint arXiv:2503.08008, 2025.
+[16] S. Jia, Y. Lu, B. Liu, X. Zhang, P. Zhao, X. Tang, Y. Wei, J. Huang,
+H. Yan, and Z. Liu, “Breaking coordinate overfitting: Geometry-
+aware wifi sensing for cross-layout 3d pose estimation,” arXiv preprint
+arXiv:2601.12252, 2026.
+[17] Y. Ren, Z. Wang, Y. Wang, S. Tan, Y. Chen, and J. Yang, “Gopose:
+3d human pose estimation using wifi,” Proceedings of the ACM on
+Interactive, Mobile, Wearable and Ubiquitous Technologies, vol. 6, no. 2,
+pp. 1–25, 2022.
+[18] J. Geng, D. Huang, and F. De la Torre, “Densepose from wifi,” arXiv
+preprint arXiv:2301.00250, 2022.
+[19] F. Wang, S. Panev, Z. Dai, J. Han, and D. Huang, “Can wifi estimate
+person pose?” arXiv preprint arXiv:1904.00277, 2019.
+[20] W. Jiang, H. Xue, C. Miao, S. Wang, S. Lin, C. Tian, S. Murali, H. Hu,
+Z. Sun, and L. Su, “Towards 3d human pose construction using wifi,”
+in Proceedings of the 26th annual international conference on mobile
+computing and networking, 2020, pp. 1–14.
+[21] Y. Zhou, H. Huang, S. Yuan, H. Zou, L. Xie, and J. Yang, “Metafi++:
+Wifi-enabled transformer-based human pose estimation for metaverse
+avatar simulation,” IEEE Internet of Things Journal, vol. 10, no. 16, pp.
+14 128–14 136, 2023.
+[22] T. D. Gian, T. Dac Lai, T. Van Luong, K.-S. Wong, and V.-D. Nguyen,
+“Hpe-li: Wifi-enabled lightweight dual selective kernel convolution for
+human pose estimation,” in European Conference on Computer Vision.
+Springer, 2024, pp. 93–111.
+[23] X. H. Nguyen, V.-D. Nguyen, Q.-T. Luu, T. D. Gian, and O.-S. Shin,
+“Robust wifi sensing-based human pose estimation using denoising
+autoencoder and cnn with dynamic subcarrier attention,” IEEE Internet
+of Things Journal, vol. 12, no. 11, pp. 17 066–17 079, 2025.
+[24] S. Huang and J. A. McCann, “Genhpe: Generative counterfactuals for
+3d human pose estimation with radio frequency signals,” arXiv preprint
+arXiv:2503.09537, 2025.
+[25] W. Jiang, C. Miao, F. Ma, S. Yao, Y. Wang, Y. Yuan, H. Xue, C. Song,
+X. Ma, D. Koutsonikolas et al., “Towards environment independent
+device free human activity recognition,” in Proceedings of the 24th
+annual international conference on mobile computing and networking,
+2018, pp. 289–304.
+[26] S. Ding, Z. Chen, T. Zheng, and J. Luo, “Rf-net: A unified meta-
+learning framework for rf-enabled one-shot human activity recognition,”
+in Proceedings of the 18th Conference on Embedded Networked Sensor
+Systems, 2020, pp. 517–530.
+[27] J. Martinez, R. Hossain, J. Romero, and J. J. Little, “A simple yet
+effective baseline for 3d human pose estimation,” in Proceedings of
+the IEEE international conference on computer vision, 2017, pp. 2640–
+2649.
+[28] G. Moon, J. Y. Chang, and K. M. Lee, “Camera distance-aware top-
+down approach for 3d multi-person pose estimation from a single rgb
+image,” in Proceedings of the IEEE/CVF international conference on
+computer vision, 2019, pp. 10 133–10 142.
+[29] C. Zheng, S. Zhu, M. Mendieta, T. Yang, C. Chen, and Z. Ding,
+“3d human pose estimation with spatial and temporal transformers,”
+in Proceedings of the IEEE/CVF international conference on computer
+vision, 2021, pp. 11 656–11 665.
+[30] S. Mehraban, V. Adeli, and B. Taati, “Motionagformer: Enhancing
+3d human pose estimation with a transformer-gcnformer network,” in
+Proceedings of the IEEE/CVF winter conference on applications of
+computer vision, 2024, pp. 6920–6930.
+[31] J. Lin and G. H. Lee, “Hdnet: Human depth estimation for multi-person
+camera-space localization,” in European Conference on Computer Vi-
+sion.
+Springer, 2020, pp. 633–648.
+[32] X. Sun, J. Shang, S. Liang, and Y. Wei, “Compositional human pose
+regression,” in Proceedings of the IEEE international conference on
+computer vision, 2017, pp. 2602–2611.
+[33] G. Liao, C. Zheng, L. Cheng, H. Xie, S. Huang, J. Liao, H. Li, and
+L. Liu, “Hiposer: 3d human pose estimation with hierarchical shared
+learning at parts-level using inertial measurement units,” in Proceedings
+of the AAAI Conference on Artificial Intelligence, vol. 39, 2025, pp.
+14 309–14 317.
+[34] M. Zhao, T. Li, M. Abu Alsheikh, Y. Tian, H. Zhao, A. Torralba, and
+D. Katabi, “Through-wall human pose estimation using radio signals,”
+in Proceedings of the IEEE conference on computer vision and pattern
+recognition, 2018, pp. 7356–7365.
+[35] Y. He, Y. Chen, Y. Hu, and B. Zeng, “Wifi vision: Sensing, recognition,
+and detection with commodity mimo-ofdm wifi,” IEEE Internet of
+Things Journal, vol. 7, no. 9, pp. 8296–8317, 2020.
+[36] T. M¨a¨att¨a, S. Sharifipour, M. B. L´opez, and C. A. Casado, “Spatio-
+temporal 3d point clouds from wi-fi-csi data via transformer networks,”
+in 2025 IEEE 5th International Symposium on Joint Communications &
+Sensing (JC&S).
+IEEE, 2025, pp. 1–6.
+[37] M. Zhao, Y. Tian, H. Zhao, M. A. Alsheikh, T. Li, R. Hristov, Z. Kabelac,
+D. Katabi, and A. Torralba, “Rf-based 3d skeletons,” in Proceedings
+of the 2018 conference of the ACM special interest group on data
+communication, 2018, pp. 267–281.
+[38] Y. Wang, Y. Ren, Y. Chen, and J. Yang, “Wi-mesh: A wifi vision-based
+approach for 3d human mesh construction,” in Proceedings of the 20th
+ACM Conference on Embedded Networked Sensor Systems, 2022, pp.
+362–376.
+[39] A. Sengupta, F. Jin, R. Zhang, and S. Cao, “mm-pose: Real-time human
+skeletal posture estimation using mmwave radars and cnns,” IEEE
+sensors journal, vol. 20, no. 17, pp. 10 032–10 044, 2020.
+[40] S. An and U. Y. Ogras, “Fast and scalable human pose estimation using
+mmwave point cloud,” in Proceedings of the 59th ACM/IEEE Design
+Automation Conference, 2022, pp. 889–894.
+[41] Z. Cao, G. Mei, X. Guo, and G. Wang, “Virteach: mmwave radar
+point-cloud-based pose estimation with virtual data as a teacher,” IEEE
+Internet of Things Journal, vol. 11, no. 10, pp. 17 615–17 628, 2024.
+[42] B. Zhu, Z. He, W. Xiong, G. Ding, T. Huang, and W. Xiang, “Pro-
+bradarm3f: mmwave radar-based human skeletal pose estimation with
+probability map guided multi-format feature fusion,” IEEE Transactions
+on Aerospace and Electronic Systems, 2025.
+14
+
+
+PAGE 15
+[43] N. Carion, F. Massa, G. Synnaeve, N. Usunier, A. Kirillov, and
+S. Zagoruyko, “End-to-end object detection with transformers,” in
+European conference on computer vision, 2020, pp. 213–229.
+[44] J. Yang, X. Chen, H. Zou, C. X. Lu, D. Wang, S. Sun, and L. Xie,
+“Sensefi: A library and benchmark on deep-learning-empowered wifi
+human sensing,” Patterns, vol. 4, no. 3, 2023.
+[45] J. Yang, H. Huang, Y. Zhou, X. Chen, Y. Xu, S. Yuan, H. Zou, C. X.
+Lu, and L. Xie, “Mm-fi: Multi-modal non-intrusive 4d human dataset for
+versatile wireless sensing,” Advances in Neural Information Processing
+Systems, vol. 36, pp. 18 756–18 768, 2023.
+15

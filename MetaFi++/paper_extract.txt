@@ -1,0 +1,962 @@
+14128
+IEEE INTERNET OF THINGS JOURNAL, VOL. 10, NO. 16, 15 AUGUST 2023
+MetaFi++: WiFi-Enabled Transformer-Based
+Human Pose Estimation for Metaverse
+Avatar Simulation
+Yunjiao Zhou, He Huang, Shenghai Yuan
+, Han Zou
+, Lihua Xie
+, Fellow, IEEE,
+and Jianfei Yang, Member, IEEE
+Abstract—In the metaverse, digital avatar plays an important
+role in representing human beings for various interaction with
+virtual objects and environments, which puts a high demand
+on effective pose estimation. Though camera-based solutions
+yield remarkable performance, they encounter privacy issues and
+degraded performance caused by varying illumination, especially
+in the smart home. In this article, we propose a WiFi-based
+Internet of Things-enabled human pose estimation scheme for
+metaverse avatar simulation, namely, MetaFi++. Speciﬁcally,
+WPFormer is designed with a shared convolutional module and a
+Transformer block to map the channel state information of WiFi
+signals to human pose landmarks, effectively exploring spatial
+information of human pose through self-attention. It is enforced
+to learn the annotations from the accurate computer vision
+model, thus achieving cross-modal supervision. Due to the ubiq-
+uitous existence of WiFi and robustness to various illumination
+conditions, WiFi-based human poses are suitable to instruct the
+movement of digital avatars in the metaverse, promoting avatar
+applications in smart homes. The experiments are conducted in
+the real world, and the results show that the MetaFi++ achieves
+very high performance with a PCK@50 of 97.30%. Our codes are
+available in https://github.com/pridy999/metaﬁ_pose_estimation.
+Index Terms—Avatar control, channel state information (CSI),
+deep learning, human–computer interaction (HCI), human pose
+estimation, metaverse, WiFi sensing.
+I. INTRODUCTION
+M
+ETAVERSE refers to a synthetic environment that is
+mapped from the physical world. Enabled by the rapid
+development of computer graphics (CGs), human–computer
+interaction (HCI), Internet of Things (IoT), and artiﬁcial intel-
+ligence (AI), the metaverse era has come and many related
+applications are emerging. In the metaverse [1], a virtual envi-
+ronment parallel to the real world, the digital avatar is a
+vital technology that enables users to interact with the vir-
+tual world synchronously. Each user in the metaverse will
+have a customized avatar and experience an alternate life in a
+virtuality [2].
+To create a synchronous digital avatar, human pose esti-
+mation captures 2-D or 3-D human landmarks that are used
+Manuscript received 31 October 2022; revised 6 February 2023; accepted
+25 March 2023. Date of publication 29 March 2023; date of current version
+8 August 2023. (Corresponding author: Jianfei Yang.)
+The
+authors
+are
+with
+the
+School
+of
+Electrical
+and
+Electronics
+Engineering,
+Nanyang
+Technological
+University,
+Singapore
+(e-mail:
+yunjiao001@e.ntu.edu.sg;
+he008@e.ntu.edu.sg;
+syuan003@e.ntu.edu.sg;
+enthalpyzou@gmail.com; elhxie@ntu.edu.sg; yang0478@e.ntu.edu.sg).
+Digital Object Identiﬁer 10.1109/JIOT.2023.3262940
+as a human skeleton by CG developers. Current approaches
+for human pose estimation mainly rely on cameras or wear-
+able devices to collect the metadata for prediction. Based on
+the well developing deep learning techniques, pose estima-
+tion methods have achieved very high accuracy and facili-
+tated avatar digitization [3]. Nevertheless, these methods still
+encounter practical difﬁculties hindering the application of
+avatar generation in the smart home. First, as a relatively pri-
+vate place, a smart home has high requirements for privacy
+protection. However, vision-based solutions, dealing with ﬁne-
+grained appearance information, are more likely to raise severe
+privacy concerns. Additionally, though wearable devices, such
+as IMU [4], accelerators [5], and HTC Vive [6], overcome the
+privacy issues, they are not friendly to users and are limited to
+speciﬁc application scenarios. Meanwhile, the high cost also
+prohibits its wider development. Regarding these challenges, a
+cost-effective privacy-preserving device-free solution for pose
+estimation is highly desired in digital avatar simulation in the
+smart home.
+Recently, WiFi-based sensing has attracted great atten-
+tion since it is cost-effective, device-free, and simultaneously
+preserves user privacy [7]. In the smart home and build-
+ings, WiFi infrastructure is ubiquitous for Internet access and
+indoor localization [8], [9]. Previous research has shown that
+human pose can affect the propagation of WiFi signals whose
+variations are reﬂected in channel state information (CSI).
+Enabled by advanced deep learning methods, many works
+have been conducted to enable various applications, such as
+human activity recognition (HAR) [10], [11], [12], gesture
+recognition [13], [14], human identiﬁcation [15], [16], and
+people counting [17], [18]. Moreover, some advanced learning
+methods are applied to improve the performance, including
+transfer learning [19], [20], unsupervised learning [21], and
+model-robust learning [22].
+However, in contrast to the above applications, WiFi CSI
+data is barely reported for more sophisticated tasks such as
+pose estimation because of two main reasons. First, WiFi
+CSI data cannot directly provide enough ﬁne-grained con-
+text for complex learning tasks. Also, the inﬂuence of human
+motions is usually mixed with the environmental impact in
+CSI sensing data, degrading the discriminability for more
+intelligent applications. Nevertheless, existing WiFi-based
+works [23], [24], [25], [26] mainly rely on the convolutional
+network for regression, where the ﬁxed convolutional kernel
+2327-4662 c⃝2023 IEEE. Personal use is permitted, but republication/redistribution requires IEEE permission.
+See https://www.ieee.org/publications/rights/index.html for more information.
+Authorized licensed use limited to: Ocean University of China. Downloaded on August 26,2026 at 07:49:57 UTC from IEEE Xplore.  Restrictions apply. 
+
+ZHOU et al.: MetaFi++: WiFi-ENABLED TRANSFORMER-BASED HUMAN POSE ESTIMATION
+14129
+Fig. 1. Illustration of the MetaFi++ that connects smart home and metaverse
+using WiFi.
+only focuses on local perception, but can hardly learn global
+and enough ﬁne-grained features. From another perspective,
+inspired by the great success of Transformer in computer
+vision [27], [28], we leverage the multihead attention mech-
+anism of Transformer to capture more representative features
+and reduce the interference from environments. To begin with,
+Transformer can capture the global contexture over the entire
+features to alleviate the restricted receptive ﬁeld problem, thus
+mining the ﬁne-grained information across subcarriers and
+time series for better expression ability of WiFi. In addition,
+the relationships between different viewpoints of the anten-
+nas are explored with the help of self-attention calculation to
+assign the weights of importance for features, emphasizing
+the spatial structure of the primary target while removing the
+environmental static information. Therefore, the Transformer,
+with the powerful capability to model global dependency, is
+suitable to deal with WiFi CSI data.
+To this end, our work utilizes commercial off-the-shelf
+(COTS) WiFi devices to estimate human poses, as illustrated
+in Fig. 1. Though some previous works have similar goals [23],
+they rely on laptops with speciﬁc network cards [29] and
+expensive annotation systems. In this article, we only leverage
+COTS WiFi devices for pose estimation. Our method, namely,
+MetaFi++, relies on cross-modal supervision between WiFi
+and camera at the training stage, and enables pure WiFi
+devices to estimate human pose. Speciﬁcally, we develop an
+IoT-enabled WiFi sensing system to extract CSI data and
+obtain the annotations by an accurate visual pose estimation
+method. Then, to improve the interpretability of CSI data, a
+shared CNN module is customized to extract features from
+each pair of the antenna, and a Transformer is adopted to
+integrate spatial features of different viewpoints to eliminate
+the impact of the environment, as self-attention can capture the
+relationship across the feature-level and focus on the principal
+target. The model is trained using the supervision from the
+image modality, i.e., the synchronous landmarks estimated by
+computer vision methods. The human pose landmarks are used
+for avatar simulation in the metaverse. Realistic experiments
+show that our method achieves high accuracy.
+We summarize the contributions of this work as follows.
+1) We design a MetaFi++ system leveraging COTS WiFi
+for human pose estimation, which is the ﬁrst solu-
+tion based on wireless sensing for metaverse avatar
+simulation.
+2) We propose a novel transformer-based network, named
+WPFormer, that ﬁrst uses self-attention to learn the
+integrated spatial features and conducts cross-modal
+supervision for pose estimation.
+3) The real-world experiments are conducted and the
+results demonstrate that MetaFi++ can generate accu-
+rate human pose landmarks, able to be implemented in
+the metaverse.
+II. RELATED WORK
+A. Metaverse Avatar
+Digital human, also known as an avatar in the metaverse, has
+always been the core from virtual worlds in computer games to
+emerging metaverse applications, e.g., enhanced social media
+experience, immerse sales and marketing, etc. [30]. Avatar is
+the representative of a physical user in the virtual world that
+is capable of engaging in different activities and interacting
+with other digital objects, including NPCs, virtually con-
+structed environments, and other connecting users [31], [32].
+The research of device-free sensing for human perception
+on various environments [33], [34], [35] brings convenience
+to capturing physical characteristics and generating real-time
+avatar. Features of physical users, including facial expression,
+body movement, and even psychological status, are vital for
+metaverse avatar creation [32]. Recently, related works have
+been proposed to develop an avatar that mimics the physical
+users in social media applications [36], [37].
+B. Pose Estimation
+For the development of metaverse avatars, motion estima-
+tion plays an important role since it can not only reﬂect the
+body status but also serve as clues for emotion analysis [32].
+Human pose estimation mainly relies on vision sensing, i.e.,
+recognizing poses from images, and usually adopts two-step
+structure, including human bounding box detection and pose
+estimation within the detected boxes. One challenge for such
+framework is the inaccurate bounding box detection that
+degrades the recognition performance [38]. AlphaPose was
+proposed to deal with the inaccurate problems, which consists
+of a symmetric spatial transformer network (SSTN), parame-
+ter pose non-maximum-suppression (NMS), and pose-guided
+proposal generator (PGPG) to extract high accuracy single-
+person pose estimators and reduce redundant poses produced
+in detection stage [39]. However, due to the drawbacks of
+vision methods in privacy-preserving and range of cameras,
+other sensors are used for pose estimation, such as WiFi [24],
+Radar [40], IMU [4], and so on. This article focuses on the
+performance of cost-effective and device-free WiFi CSI data
+and will introduce it thoroughly in the following sections.
+C. WiFi-Based Human Sensing
+WiFi-based sensing has attracted increasing attention in
+recent years [41]. WiFi sensing is usually categorized into
+two parts: 1) received signal strength (RSS) and 2) CSI. WiFi
+RSS has been widely used as an alternate solution for GPS
+in indoor localization due to the ubiquitous access in indoor
+environments and the popularity of smart devices equipped
+with network cards [41]. In contrast to RSS, CSI describes
+Authorized licensed use limited to: Ocean University of China. Downloaded on August 26,2026 at 07:49:57 UTC from IEEE Xplore.  Restrictions apply. 
+
+14130
+IEEE INTERNET OF THINGS JOURNAL, VOL. 10, NO. 16, 15 AUGUST 2023
+the propagation of wireless signals from the transmitter to the
+receiver at speciﬁc carrier frequencies along multiple paths,
+containing more contextual information. It is represented as a
+3-D matrix of complex values, indicating the amplitude atten-
+uation and phase shift of the multipath channels. As a result,
+the variations in amplitude and phase of different channels
+are regarded as a new type of pattern, which can be used for
+recognition and inference.
+Recent years have witnessed the emerging applications
+of human perception based on WiFi CSI sensing, such as
+HAR and pose estimation. In the ﬁeld of HAR, there have
+been a lot of research and good results have been achieved.
+Chen et al. [42] proposed an RNN-based approach, namely,
+ABLSTM, to learn representative features from raw CSI
+sequence measurements by the utilization of a two-directional
+long short-term memory (LSTM) and an attention mecha-
+nism. However, many deep models cannot be deployed on
+edge devices due to the limited computation resources. To
+enable edge computing for CSI sensing, Yang et al. [20]
+proposed a new teacher–student framework named MobileDA
+for HAR with edge computing adaptability. In [20], the large
+training data set is processed by the teacher network on the
+cloud server, whereas the testing data set is used to train
+the student network on the edge device via cross-domain
+knowledge distillation. The utilization of HAR has proved
+the effectiveness of WiFi CSI sensing for activity classiﬁ-
+cation. However, little research has been conducted to study
+whether WiFi CSI can be further used for human pose estima-
+tion, the higher resolution task. Currently, the existing works
+of pose estimation have different WiFi systems with no uni-
+ﬁed setup. WiPose [23] utilized the antennas on laptops and
+desktops as transmitters and receivers and used the VICON
+system to capture the ground truth, realizing 3-D human
+pose estimation with the help of kinematic and deep learn-
+ing algorithms. Though the accurate performance of WiPose,
+its WiFi system is complex and expensive, hard to imple-
+ment in practice. In WiSPPN [24], the baseline of our work,
+two commodity WiFi devices are adopted to transmit the CSI
+signals with 30 subcarriers, which are processed by a fully
+convolutional network for 2-D human skeleton. Due to the
+limitation of the subcarrier number, WiSPPN is hard to gen-
+erate high-precision results. Therefore, a high-resolution and
+easy-to-implement commodity WiFi system is needed for wide
+application in reality.
+D. Transformer Network
+Transformer was ﬁrst proposed by [43] to deal with
+language tasks and became mainstream in the natural lan-
+guage processing ﬁeld. With great public attention, the
+Transformer has been extended to computer vision ﬁelds,
+such
+as
+object
+detection
+and
+segmentation
+[44],
+[45],
+image classiﬁcation [27], [28], and multimodal vision–
+language tasks [46], [47]. Recently, the Transformer demon-
+strates promising performance in 2-D vision pose estimation
+tasks [48], [49]. Besides, GraFormer [50] innovatively replaces
+MLP of the Transformer with a graph convolution operation
+to compensate for the loss of structure information due to the
+self-attention module, realizing 2-D to 3-D pose conversion.
+As for 3-D poses, Hand-Transformer [51] designed a nonau-
+toregressive Transformer at the decoder stage to retain the vital
+pose information and reduce the sequential inference. To the
+best of our knowledge, there is no existing work leveraging
+the powerful capability of Transformer in WiFi-based pose
+estimation.
+Thus, in this work, we will investigate the potentiality of
+WiFi CSI-based human pose estimation for a future-prooﬁng
+metaverse sensing solution without violating user privacy. And
+we aim to take advantage of self-attention to learn the spa-
+tial information for human poses, enhancing the interpretable
+ability of CSI data.
+III. MAIN WORK
+A. MetaFi++ System Design
+The MetaFi++ system consists of two COTS WiFi routers
+(i.e., TP-Link N750) that are utilized as transmitter and
+receiver. The camera and the receiver are placed in parallel
+with a height of 1 m. We upgrade the openwrt systems of
+two WiFi routers using the IoT-enabled real-time system [52].
+The transmitter continues to send packages to the receiver, and
+the high-quality sensing data is collected at the receiver side.
+Such data is then transmitted to a powerful server for AI model
+inference, and then the estimated human pose landmarks will
+be reported via API for Metaverse avatar simulation.
+To begin with, we introduce the IoT-enabled WiFi system
+for pose estimation. In wireless communication, CSI reports
+the channel properties of a communication link, which
+describes how WiFi signals propagate in a physical environ-
+ment with the multipath effect and physical changes, such
+as reﬂections, diffraction, and scattering. Following the IEEE
+802.11 standard, current WiFi devices employ orthogonal
+frequency-division multiplexing (OFDM) at the physical layer,
+and thus multiple antennas are enabled. For each pair of anten-
+nas, the amplitude attenuation and phase shift of multipaths on
+each communication subcarrier is recorded by CSI data. Thus,
+it is able to reﬂect human motions that affect the propagation
+of WiFi signals. The WiFi signals are modeled as channel
+impulse response (CIR) h(τ) in the frequency domain
+h(τ) =
+L
+
+l=1
+αlejφlδ(τ −τl)
+(1)
+where αl and φl represent the amplitude and phase of the
+lth multipath component, respectively, τl is the time delay, L
+indicates the total number of multipath, and δ(τ) denotes the
+Dirac delta function. Based on the CSI tool (e.g., the Atheros
+Tool [53]), the OFDM receiver samples the signal spectrum
+at the subcarrier level, which comprises amplitude attenuation
+and phase shift via complex numbers. The estimation of CSI
+is denoted by
+Hi = ||Hi||ej∠Hi
+(2)
+where ||Hi|| and ∠Hi are the amplitude and phase of the
+ith subcarrier, respectively. Compared to the prevailing Intel
+5300 NIC that can only obtain 30 subcarriers of CSI, our
+Authorized licensed use limited to: Ocean University of China. Downloaded on August 26,2026 at 07:49:57 UTC from IEEE Xplore.  Restrictions apply. 
+
+ZHOU et al.: MetaFi++: WiFi-ENABLED TRANSFORMER-BASED HUMAN POSE ESTIMATION
+14131
+Fig. 2.
+Framework of MetaFi++. The HRNet processes the video frame and extracts the pose annotation that is leveraged for cross-modal supervision of
+the WPFormer.
+system has 114 subcarriers of CSI for each pair of anten-
+nas. In MetaFi++, we leverage three antennas at the receiver
+side and one antenna at the transmitter side, and only use the
+amplitude data, as the phase shift is quite noisy. Finally, the
+CSI data has a size of 3 × 114 × T, where T is the package
+number of a speciﬁc duration. We synchronize the WiFi CSI
+and vision sensing to make one video frame correspond to a
+bunch of CSI frames with T = 10.
+Let us denote the CSI frame and video frame by xc and xv,
+respectively. We use the HRNet [54] in MMPose [55] for each
+video frame to generate the 17 pose landmarks, used as the
+annotation. The 17 pose landmarks consist of the coordinates of
+pixels (a, b) in the image, written as y = {(ai, bi)|i ∈[1, 17]}.
+The objective of our MetaFi++ system is to estimate the pose
+landmarks ˆy using only WiFi CSI input xc.
+B. WPFormer: WiFi Pose Transformer Network
+For the synchronized video frame and CSI frame, the
+MetaFi++ aims to transfer knowledge from the computer
+vision model to the WiFi model so that the WiFi model
+can learn to estimate human poses. As shown in Fig. 2,
+MetaFi++ is a cross-modal supervision process consisting
+of an HRNet [54] to generate the pose landmarks y from
+video frame, and a self-designed WPFormer to map WiFi
+CSI frame to the predicted human poses. WPFormer learns
+the different importance of CSI from three pairs of anten-
+nas to gain position-aware features through a shared CNN
+module and a self-attention Transformer, which are further
+processed by a decoder and average pooling layer for the
+pose results. Finally, the MetaFi++ minimizes the pose error
+between HRNet and WPFormer to obtain robust WiFi-based
+pose estimation results, realizing vision-to-WiFi knowledge
+transferring.
+Given the collected CSI data xc ∈R3×114×10, the ﬁrst
+dimension represents three pairs of antennas with one antenna
+at the transmitter side ﬁxed and three antennas at the receivers
+side distributed from left to right. Each pair reﬂects pose
+information from one speciﬁc viewpoint, and exploring the
+difference of them contributes to spatial awareness of the
+network. Thus, in WPFormer, we ﬁrst split the CSI data xc into
+TABLE I
+NETWORK ARCHITECTURE OF WPFORMER
+three pieces xcl, xcm, xcr ∈R114×10 along antenna dimension
+and extract the features of them in parallel with a shared CNN
+module. Speciﬁcally, the split CSI features can be regarded
+as 2-D images, and are upsampled to 1 × 136 × 32 for the
+preparation of the following convolutional layers. Inspired by
+the experience of state-of-the-art network design in computer
+vision, we design the CNN module using convolutional layers
+and residual block [56], as shown in blocks 1–5 of Table I. In
+Table I, each CNN block consists of a convolutional kernel of
+3 × 3 with c channels. The residual block is established every
+2 layers in the 2nd–5th blocks. The output size of each block
+is shown in the middle column. Utilizing a shared module not
+only saves computational costs but reﬂects the spatial differ-
+ence between separate antennas. Then, the last block generates
+a tensor size of 512 × 17 × 4 containing representative pose
+Authorized licensed use limited to: Ocean University of China. Downloaded on August 26,2026 at 07:49:57 UTC from IEEE Xplore.  Restrictions apply. 
+
+14132
+IEEE INTERNET OF THINGS JOURNAL, VOL. 10, NO. 16, 15 AUGUST 2023
+features of one pair of antennas, which is one-sided and needs
+to be integrated with features from other viewpoints.
+After extracting the pose features of different antenna pairs,
+how to integrate them reasonably is crucial for precise pose
+estimation. Motivated by Transformer, we learn self-attention
+weights of three pairs of features to analyze the relationship
+between different locations to acquire a spatial recognition of
+the whole scene, so as to eliminate the environmental inﬂuence
+and generate robust human poses. In WPFormer, ycl, ycm, and
+ycr are concatenated together into yc ∈R512×17×12 and ﬂatten
+into a 2-D sequence as ˆyc ∈R512×204, which is added with
+a learned embedding to retain the position information. The
+ﬁrst dimension 512 encodes the extracted features of subcarrier
+information, while the other dimension 204 retains the spatial
+variance of different viewpoints. To capture information from
+different representation subspaces, a multihead self-attention
+mechanism is adopted to linearly project yc N times to generate
+N groups of queries (Q), keys (K), and values (V)
+Qi = ˆycWQi, Ki = ˆycWKi, Vi = ˆycWVi
+(3)
+where WQi, WKi, WVi
+∈R204×204 are projection matrices
+learned through iterations, and i ∈[1, N] denotes the ith
+head in Transformer. And the ith head of attention map Ai
+is computed as
+Ai = σ
+
+ψ
+
+QiKT
+i
+√dk
+
+Vi
+(4)
+where σ and ψ denote the softmax function and instance nor-
+malization, respectively, and dk, equal to 204, is the second
+dimension of K. The dot product between queries and keys is
+calculated to gain the similarity among the vectors, and then
+divided by a scalar to prevent excessive value. After normal-
+ization, the obtained weight mask is multiplied with values
+to generate the attentions, capturing the important information
+along all the subcarriers and antennas. Since three pairs of
+features are concatenated together, conducting a self-attention
+module on
+ˆyc can take all the viewpoints into considera-
+tion, and drive the network to focus on the principal target.
+Then, the multihead attention ˆA is calculated by averaging the
+multiple-head attentions
+ˆA = (A1 + A2 + · · · + AN)/N.
+(5)
+Similar to [43], multihead attention then goes through a resid-
+ual connection and normalization layer before the output
+from the Transformer to improve the training performance
+and convergence ability of the network. The reweighted fea-
+tures integrate information from three different perspectives by
+attentions, reconstructing pose contexture in real-world space.
+To decode the attention features yt ∈R512×17×12, a bot-
+tleneck layer with 2 1 × 1 convolution ﬁlters is used to
+downsample the channel number, which is equivalent to a fully
+connected (FC) layer. This directly maps the channel number
+to the 2-D coordinates in an efﬁcient manner. Finally, the pose
+landmarks ˆy = {( ˆai, ˆbi)|i ∈[1, 17]} are generated by average
+pooling from 2 × 17 × 12 to 2 × 17 that are the coordinates
+of 17 human pose landmarks. In a glimpse, the feature extrac-
+tion of WPFormer is achieved by convolutional layers, spatial
+feature integration is accomplished by the Transformer, while
+the regression function is realized by the bottleneck layer with
+the average pooling.
+C. Learning Objective
+To train the WPFormer, we use the mean-squared error
+(MSE) between the prediction and the annotation generated
+by the visual pose estimation model as the loss function. The
+MSE loss is deﬁned by
+LMSE = ||ˆy −y||2
+2.
+(6)
+Though existing works use pose adjacency matrix [24], we
+ﬁnd that using such a transformation matrix degrades the
+performance in the MetaFi++. The reason behind it might
+stem from the different granularity of CSI data. As our system
+can generate 114 subcarriers of CSI data for each pair of anten-
+nas, higher resolution data is acquired and thus the task will
+be more feasible to achieve. It is not necessary to design a
+more complicated loss function.
+IV. EXPERIMENTS
+A. Setup
+Our data set contains data from 22 volunteers (including
+both men and women) collected at two different background
+scenes. Each volunteer was invited to perform daily-life
+actions continuously for 6 m at different positions, contribut-
+ing to totally 132 m of synchronized video and CSI data
+stream. The sampling rates of video and CSI are about 100
+and 1000 Hz, respectively, which means one video frame cor-
+responds to ten CSI packets. We employ 60% of the data as a
+training set, 20% as a validation set and 20% as a testing set,
+with the data size as 47 044, 15 682, and 15 682, respectively.
+We scramble all the continuous sequences frame by frame, so
+that the training, veriﬁcation, and testing sets contain data of
+each subject in two different scenes.
+Our WPFormer is implemented based on the PyTorch plat-
+form. We train the model for 50 epochs and employ the
+stochastic gradient descent with momentum (SGDM) algo-
+rithm to optimize the model parameters with a batch size of
+32, learning rate of 0.001, and momentum of 0.9. The learning
+rate follows a lambda decay rule that was gradually reduced
+from the original value to 0.
+In MetaFi++, we use the typical human joint skeleton
+with 17 keypoints as the landmarks, including a nose, two
+eyes, two ears, two shoulders, two elbows, two wrists, two
+hips, two knees, and two ankles. The 17 keypoints structure,
+widely adopted by vision-based pose estimation methods [39],
+provides key information for the recognition of human pos-
+ture. However, as we may focus on movement changes rather
+than facial expression in most cases, the joint of the head
+is proposed to simplify facial information by calculating the
+center of nose, eyes, and ears. The widely used percentage of
+correct keypoint (PCK) in pose estimation [24] serves as our
+evaluation metric, deﬁned by
+PCKi@a = 1
+N
+N
+
+i=1
+I
+
+∥pdi −gti∥2
+2
+√
+rs2 + lh2 ≤a
+
+(7)
+Authorized licensed use limited to: Ocean University of China. Downloaded on August 26,2026 at 07:49:57 UTC from IEEE Xplore.  Restrictions apply. 
+
+ZHOU et al.: MetaFi++: WiFi-ENABLED TRANSFORMER-BASED HUMAN POSE ESTIMATION
+14133
+TABLE II
+RESULTS OF METAFI++ IN THE REAL WORLD, WHILE L. DENOTES LEFT
+AND R. DENOTES RIGHT. *HEAD IS NOT IN 17 KEYPOINTS
+where I(·) is a logic indicator that outputs 1 while true
+and 0 while false. N is the amount of test frames, and
+i ∈{1, 2, . . . , 17} is the index of body joints. a is the man-
+ually set threshold to adjust the rigidness of the evaluation.
+∥pdi −gti∥2
+2 represents the Euclidean distance between the
+predicted results (pd) and ground truth (gt), while
+√
+rs2 + lh2
+denotes the length between right shoulder (rs) and the left
+hip (lh), also termed as the length of torso, which is used to
+normalize the prediction error.
+B. Results
+We evaluate the performance of WPFormer via PCK@10,
+PCK@20, PCK@30, PCK@40, and PCK@50. As shown in
+Table II, WPFormer achieves a good overall pose estimation
+performance with average results of 93.05% and 97.30% for
+PCK@30 and PCK@50, respectively. As for speciﬁc body
+joints, WPFormer predicts accurate results for the nose, eyes,
+ears, shoulders, and hips with PCK@50 above 99%. However,
+the prediction of arms and legs is not satisfactory, especially
+for the wrists, since the motions of limbs and wrists are subtle.
+Moreover, the rapid and sophisticated movements of limbs are
+difﬁcult to distinguish in current CSI sensing. It is assumed
+that more pairs of antennas will provide better the granu-
+larity of CSI data and improve the recognition accuracy for
+limbs and wrists, which will be realized and tested in future
+works.
+As WiFi-based work can be greatly affected by the environ-
+ment, it is necessary to verify whether MetaFi++ takes effect
+in both of the scenes. We train the WPFormer with data from
+both the environments, and test the performance separately on
+two scenes. Fig. 3 illustrates the performance of MetaFi++ at
+different scenes. At the data collection stage, candidates were
+divided into two groups to perform actions at scene 1 and
+scene 2, which are shown in Fig. 4(a) and (b), respectively. It
+can be observed that WPFormer produces similar pose esti-
+mation results for different scenes, with both of the PCK@50
+above 96.80%. Thus, MetaFi++ is validated to have a strong
+ability for spatial recognition and perform well in different
+environmental settings.
+Fig. 3.
+Performance comparison of different scenes.
+TABLE III
+PERFORMANCE COMPARISON ON OUR DATA SET
+To further evaluate the performance improvement brought
+by MetaFi++, we also implement some previous CSI-based
+works and make a comparison with MetaFi++ utilizing our
+self-collected data, whose results are listed in Table III. Our
+proposed algorithm outperforms WiMose and WiSPPN by a
+large margin among all the ﬁve evaluation criteria, achieving
+state-of-the-art results. Compared with our previous method
+WPNet, WPFormer also improves the estimation results of
+PCK@20, PCK@30, PCK@40, and PCK@50 signiﬁcantly
+by about 2%, illustrating the effectiveness of self-attention to
+learn the spatial information of human poses.
+C. Visualization and Analysis
+Besides quantitative evaluation, we also compare the visu-
+alization results between HRNet (vision-based solution) and
+WPFormer in Fig. 4, which contains two sequences of human
+poses performing different actions in varying environments.
+It can be observed that our method can obtain competitive
+performance to vision-based methods, inferring positions and
+various body movements with high accuracy. In addition,
+MetaFi++ generates accurate poses regardless of the scenes or
+standing positions, proving the robust spatial perception abil-
+ity of WPFormer to resist the interference of environmental
+changes. It is admitted that MetaFi++ still has certain limita-
+tions in the prediction of limbs, including the angle deviation
+of arms and lack of the bending of legs, which will be studied
+in future research.
+To optimize the performance of MetaFi++, we conduct
+two groups of experiments to explore the best setting of the
+network. Speciﬁcally, we ﬁrst set the number of multihead
+attentions to be 2, 3, 4, and 5 with four layers of CNN, and
+then ﬁx the three-head attentions to explore the proper layers
+of CNN between 1 and 4. Fig. 5 shows PCK@50 reaches the
+peak when three heads are used. As for the layers of CNN,
+Authorized licensed use limited to: Ocean University of China. Downloaded on August 26,2026 at 07:49:57 UTC from IEEE Xplore.  Restrictions apply. 
+
+14134
+IEEE INTERNET OF THINGS JOURNAL, VOL. 10, NO. 16, 15 AUGUST 2023
+Fig. 4.
+Visualization of the human pose landmarks generated by vision model (up) and WiFi model (down). The candidates perform actions at two different
+scenes, with (a) swinging the legs and (b) circling the arm anti-clockwise.
+Fig. 5.
+Ablation of WPFormer structure, where (a) and (b) represent the
+performance of WPFormer with the change of the number of multihead
+attentions and CNN layers, respectively.
+the improvement increases along with the number of layers
+from 1 to 4, so we choose a 4-layer CNN structure.
+As our MetaFi++ aims to simulate an avatar in the smart
+home, its efﬁciency also matters. The consistent poses in Fig. 4
+reﬂect the actions people are doing in real time, where we
+can hardly ﬁnd the time delay during inference. With one
+NVIDIA RTX 3090 GPU, the inference time for each CSI
+frame is 0.011 s, which means that over 90 frames per second
+(FPS) can be achieved. Therefore, it is efﬁcient enough for the
+application of metaverse avatar simulation in the smart home.
+Finally, the estimated human poses can be utilized to pro-
+duce a digital avatar in the metaverse, beneﬁting the interaction
+with the virtual world. As Fig. 6 shows, MetaFi++ collects
+WiFi CSI data of human actions and generates pose land-
+marks in real time. Then, the 17 keypoints of pose guide
+the movement of human skeleton joints in virtual space,
+generating vivid and intuitive human avatars.
+D. Limitations of MetaFi++ for Metaverse Applications
+Though the MetaFi++ attains excellent performance,
+it
+still
+confronts
+difﬁculties
+in
+real-world
+metaverse
+applications. First, the environmental dynamics may degrade
+Fig. 6.
+Illustration of metaverse avatar simulation.
+the
+performance.
+Second,
+current
+WiFi
+sensing
+cannot
+achieve satisfactory accuracy for multiuser scenarios. Third,
+the method should be deployed conveniently in a different
+environment. These challenges deserve future work.
+V. CONCLUSION
+In this article, we propose a WiFi-based pose estima-
+tion system for metaverse avatar applications in the smart
+home. The system only leverages two COTS WiFi routers for
+Authorized licensed use limited to: Ocean University of China. Downloaded on August 26,2026 at 07:49:57 UTC from IEEE Xplore.  Restrictions apply. 
+
+ZHOU et al.: MetaFi++: WiFi-ENABLED TRANSFORMER-BASED HUMAN POSE ESTIMATION
+14135
+accurate pose estimation, so it is ubiquitous and cost effec-
+tive. In MetaFi++, the WPFormer is designed to extract the
+spatial–temporal features from CSI data and learn the capacity
+of pose estimation from advanced computer vision algorithms.
+The real-world experiments show that our method achieves the
+PCK@50 of 97.30%, and the visualization demonstrates the
+high quality of human pose estimation, which is sufﬁcient for
+real-time avatar simulation in the metaverse.
+REFERENCES
+[1] T. J. Chua, W. Yu, and J. Zhao, “Resource allocation for mobile meta-
+verse with the Internet of Vehicles: A deep reinforcement learning
+approach,” in Proc. 8th IEEE World Forum Internet Things (WFIoT),
+2022, pp. 1–7.
+[2] L.-H. Lee et al., “All one needs to know about metaverse: A com-
+plete survey on technological singularity, virtual ecosystem, and research
+agenda,” 2021, arXiv:2110.05352.
+[3] Z. Li et al., “3D human avatar digitization from a single image,” in Proc.
+17th Int. Conf. Virtual-Real. Continuum Appl. Ind., 2019, pp. 1–8.
+[4] T. McGrath and L. Stirling, “Body-worn IMU human skeletal pose esti-
+mation using a factor graph-based optimization framework,” Sensors,
+vol. 20, no. 23, p. 6887, 2020.
+[5] F. Bianchi, S. J. Redmond, M. R. Narayanan, S. Cerutti, and
+N. H. Lovell, “Barometric pressure and triaxial accelerometry-based falls
+event detection,” IEEE Trans. Neural Syst. Rehabil. Eng., vol. 18, no. 6,
+pp. 619–627, Dec. 2010.
+[6] D. C. Niehorster, L. Li, and M. Lappe, “The accuracy and precision
+of position and orientation tracking in the HTC vive virtual real-
+ity system for scientiﬁc research,” I-Perception, vol. 8, no. 3, 2017,
+Art. no. 2041669517708205.
+[7] J. Yang et al., “SenseFi: A library and benchmark on deep-learning-
+empowered WiFi human sensing,” Patterns, vol. 4, no. 3, 2023,
+Art. no. 100703.
+[8] H. Zou, H. Jiang, J. Yang, L. Xie, and C. Spanos, “Non-intrusive
+occupancy sensing in commercial buildings,” Energy Build., vol. 154,
+pp. 633–643, Nov. 2017.
+[9] H. Zou, Y. Zhou, J. Yang, and C. J. Spanos, “Unsupervised WiFi-enabled
+IoT device-user association for personalized location-based service,”
+IEEE Internet Things J., vol. 6, no. 1, pp. 1238–1245, Feb. 2019.
+[10] H. Zou, Y. Zhou, J. Yang, H. Jiang, L. Xie, and C. J. Spanos,
+“Deepsense: Device-free human activity recognition via autoencoder
+long-term recurrent convolutional network,” in Proc. IEEE Int. Conf.
+Commun. (ICC), 2018, pp. 1–6.
+[11] J. Yang, H. Zou, H. Jiang, and L. Xie, “CareFi: Sedentary behavior
+monitoring system via commodity WiFi infrastructures,” IEEE Trans.
+Veh. Technol., vol. 67, no. 8, pp. 7620–7629, Aug. 2018.
+[12] H. Zou, J. Yang, H. P. Das, H. Liu, Y. Zhou, and C. J. Spanos, “WiFi and
+vision multimodal learning for accurate and robust device-free human
+activity recognition,” in Proc. IEEE/CVF Conf. Comput. Vis. Pattern
+Recognit. Workshops, 2019, pp. 426–433.
+[13] J. Yang, H. Zou, Y. Zhou, and L. Xie, “Learning gestures from WiFi: A
+siamese recurrent convolutional architecture,” IEEE Internet Things J.,
+vol. 6, no. 6, pp. 10763–10772, Dec. 2019.
+[14] H. Zou, Y. Zhou, J. Yang, H. Jiang, L. Xie, and C. J. Spanos, “WiFi-
+enabled device-free gesture recognition for smart home automation,” in
+Proc. IEEE 14th Int. Conf. Control Autom. (ICCA), 2018, pp. 476–481.
+[15] H. Zou, Y. Zhou, J. Yang, W. Gu, L. Xie, and C. J. Spanos, “WiFi-based
+human identiﬁcation via convex tensor shapelet learning,” in Proc. 32nd
+AAAI Conf. Artif. Intell., 2018, pp. 1–8.
+[16] D. Wang, J. Yang, W. Cui, L. Xie, and S. Sun, “CAUTION: A robust
+WiFi-based human authentication system via few-shot open-set gait
+recognition,” IEEE Internet Things J., vol. 9, no. 18, pp. 17323–17333,
+Sep. 2022.
+[17] H. Zou, Y. Zhou, J. Yang, and C. J. Spanos, “Device-free occupancy
+detection and crowd counting in smart buildings with WiFi-enabled IoT,”
+Energy Build., vol. 174, pp. 309–322, Sep. 2018.
+[18] H. Zou, Y. Zhou, J. Yang, L. Xie, and C. Spanos, “FreeCount: Device-
+free crowd counting with commodity WiFi,” in Proc. IEEE Global
+Commun. Conf. (GLOBECOM), 2017, pp. 1–6.
+[19] H. Zou, J. Yang, Y. Zhou, L. Xie, and C. J. Spanos, “Robust WiFi-
+enabled device-free gesture recognition via unsupervised adversarial
+domain adaptation,” in Proc. 27th Int. Conf. Comput. Commun. Netw.
+(ICCCN), 2018, pp. 1–8.
+[20] J. Yang, H. Zou, S. Cao, Z. Chen, and L. Xie, “MobileDA: Toward
+edge-domain adaptation,” IEEE Internet Things J., vol. 7, no. 8,
+pp. 6909–6918, Aug. 2020.
+[21] J. Yang, X. Chen, H. Zou, D. Wang, and L. Xie, “AutoFi: Towards
+automatic WiFi human sensing via geometric self-supervised learning,”
+2022, arXiv:2205.01629.
+[22] J. Yang, H. Zou, and L. Xie, “RobustSense: Defending adversar-
+ial attack for secure device-free human activity recognition,” 2022,
+arXiv:2204.01560.
+[23] W. Jiang et al., “Towards 3D human pose construction using WiFi,” in
+Proc. 26th Annu. Int. Conf. Mobile Comput. Netw., 2020, pp. 1–14.
+[24] F. Wang, S. Panev, Z. Dai, J. Han, and D. Huang, “Can WiFi estimate
+person pose?” 2019, arXiv:1904.00277.
+[25] Y. Wang, L. Guo, Z. Lu, X. Wen, S. Zhou, and W. Meng, “From point
+to space: 3D moving human pose estimation using commodity WiFi,”
+IEEE Commun. Lett., vol. 25, no. 7, pp. 2235–2239, Jul. 2021.
+[26] J. Yang, Y. Zhou, H. Huang, H. Zou, and L. Xie, “MetaFi: Device-free
+pose estimation via commodity WiFi for metaverse avatar simulation,”
+2022, arXiv:2208.10414.
+[27] A. Dosovitskiy et al., “An image is worth 16x16 words: Transformers
+for image recognition at scale,” 2020, arXiv:2010.11929.
+[28] Z. Liu et al., “Swin transformer: Hierarchical vision transformer using
+shifted windows,” in Proc. IEEE/CVF Int. Conf. Comput. Vis., 2021,
+pp. 10012–10022.
+[29] D. Halperin, W. Hu, A. Sheth, and D. Wetherall, “Tool release: Gathering
+802.11 n traces with channel state information,” ACM SIGCOMM
+Comput. Commun. Rev., vol. 41, no. 1, p. 53, 2011.
+[30] H. Ning et al., “A survey on metaverse: The state-of-the-art, technolo-
+gies, applications, and challenges,” 2021, arXiv:2111.09673.
+[31] M.-H. Heo and D. Kim, “Effect of augmented reality affordance
+on motor performance: In the sport climbing,” in Human-Centric
+Computing and Information Sciences, vol. 11. Cham, Switzerland:
+Springer, 2021.
+[32] Y. Zhao et al., “Metaverse: Perspectives from graphics, interactions and
+visualization,” Vis. Inform., vol. 6, no. 1, pp. 56–67, 2022.
+[33] Y. Zhong, J. Wang, S. Wu, T. Jiang, Y. Huang, and Q. Wu, “Multilocation
+human activity recognition via MIMO-OFDM-based wireless networks:
+An IoT-inspired device-free sensing approach,” IEEE Internet Things J.,
+vol. 8, no. 20, pp. 15148–15159, Oct. 2021.
+[34] Y. Huang, Y. Zhong, Q. Wu, E. Dutkiewicz, and T. Jiang, “Cost-effective
+foliage penetration human detection under severe weather conditions
+based on auto-encoder/decoder neural network,” IEEE Internet Things
+J., vol. 6, no. 4, pp. 6190–6200, Aug. 2019.
+[35] Y. Zhong, E. Dutkiewicz, Y. Yang, X. Zhu, Z. Zhou, and T. Jiang,
+“Internet of mission-critical things: Human and animal classiﬁcation—
+A device-free sensing approach,” IEEE Internet Things J., vol. 5, no. 5,
+pp. 3369–3377, Oct. 2018.
+[36] H. C. V. Vugt, J. N. Bailenson, J. F. Hoorn, and E. A. Konijn, “Effects
+of facial similarity on user responses to embodied agents,” ACM Trans.
+Comput.-Human Interact., vol. 17, no. 2, pp. 1–27, 2008.
+[37] J. Grubert, T. Langlotz, S. Zollmann, and H. Regenbrecht, “Towards
+pervasive augmented reality: Context-awareness in augmented reality,”
+IEEE Trans. Vis. Comput. Graph., vol. 23, no. 6, pp. 1706–1724,
+Jun. 2017.
+[38] J. Li, C. Wang, H. Zhu, Y. Mao, H.-S. Fang, and C. Lu, “CrowdPose:
+Efﬁcient crowded scenes pose estimation and a new benchmark,” 2018,
+arXiv:1812.00324.
+[39] H.-S. Fang, S. Xie, Y.-W. Tai, and C. Lu, “RMPE: Regional multi-person
+pose estimation,” in Proc. ICCV, 2017, pp. 1–10.
+[40] A. Sengupta and S. Cao, “mmPose-NLP: A natural language processing
+approach to precise skeletal pose estimation using mmWave radars,”
+IEEE Trans. Neural Netw. Learn. Syst., early access, Mar. 1, 2022,
+doi: 10.1109/TNNLS.2022.3151101
+[41] H. Zou et al., “Adversarial learning-enabled automatic WiFi indoor radio
+map construction and adaptation with mobile robot,” IEEE Internet
+Things J., vol. 7, no. 8, pp. 6946–6954, Aug. 2020.
+[42] Z. Chen, L. Zhang, C. Jiang, Z. Cao, and W. Cui, “WiFi CSI based
+passive human activity recognition using attention based BLSTM,” IEEE
+Trans. Mobile Comput., vol. 18, no. 11, pp. 2714–2724, Nov. 2019.
+[43] A. Vaswani et al., “Attention is all you need,” in Proc. Adv. Neural Inf.
+Process. Syst., vol. 30, 2017, pp. 1–15.
+[44] N. Carion, F. Massa, G. Synnaeve, N. Usunier, A. Kirillov, and
+S. Zagoruyko, “End-to-end object detection with transformers,” in Proc.
+Eur. Conf. Comput. Vis., 2020, pp. 213–229.
+[45] S. Zheng et al., “Rethinking semantic segmentation from a sequence-
+to-sequence perspective with transformers,” in Proc. IEEE/CVF Conf.
+Comput. Vis. Pattern Recognit., 2021, pp. 6881–6890.
+Authorized licensed use limited to: Ocean University of China. Downloaded on August 26,2026 at 07:49:57 UTC from IEEE Xplore.  Restrictions apply. 
+
+14136
+IEEE INTERNET OF THINGS JOURNAL, VOL. 10, NO. 16, 15 AUGUST 2023
+[46] W. Kim, B. Son, and I. Kim, “ViLT: Vision-and-language transformer
+without convolution or region supervision,” in Proc. Int. Conf. Mach.
+Learn., 2021, pp. 5583–5594.
+[47] R. Hu and A. Singh, “Unit: Multimodal multitask learning with a uni-
+ﬁed transformer,” in Proc. IEEE/CVF Int. Conf. Comput. Vis., 2021,
+pp. 1439–1449.
+[48] V. Mazzia, S. Angarano, F. Salvetti, F. Angelini, and M. Chiaberge,
+“Action transformer: A self-attention model for short-time pose-based
+human action recognition,” Pattern Recognit., vol. 124, Apr. 2022,
+Art. no. 108487.
+[49] Y. Li, M. Hao, Z. Di, N. B. Gundavarapu, and X. Wang, “Test-time
+personalization with a transformer for human pose estimation,” in Proc.
+Adv. Neural Inf. Process. Syst., vol. 34, 2021, pp. 2583–2597.
+[50] W. Zhao, Y. Tian, Q. Ye, J. Jiao, and W. Wang, “Graformer: Graph con-
+volution transformer for 3D pose estimation,” 2021, arXiv:2109.08364.
+[51] L. Huang, J. Tan, J. Liu, and J. Yuan, “Hand-transformer: Non-
+autoregressive structured modeling for 3D hand pose estimation,” in
+Proc. Eur. Conf. Comput. Vis., 2020, pp. 17–33.
+[52] J. Yang, H. Zou, H. Jiang, and L. Xie, “Device-free occupant activity
+sensing using WiFi-enabled IoT devices for smart homes,” IEEE Internet
+Things J., vol. 5, no. 5, pp. 3991–4002, Oct. 2018.
+[53] Y. Xie, Z. Li, and M. Li, “Precise power delay proﬁling with commod-
+ity WiFi,” in Proc. 21st Annu. Int. Conf. Mobile Comput. Netw., 2015,
+pp. 53–64.
+[54] K. Sun, B. Xiao, D. Liu, and J. Wang, “Deep high-resolution repre-
+sentation learning for human pose estimation,” in Proc. CVPR, 2019,
+pp. 1–11.
+[55] “OpenMMLab pose estimation toolbox and benchmark.” 2020. [Online].
+Available: https://github.com/open-mmlab/mmpose
+[56] K. He, X. Zhang, S. Ren, and J. Sun, “Deep residual learning for image
+recognition,” in Proc. IEEE Conf. Comput. Vis. Pattern Recognit., 2016,
+pp. 770–778.
+Yunjiao Zhou received the B.Eng. degree from
+the School of Information Science and Technology,
+Southwest Jiaotong University, Chengdu, China,
+in 2021, and the M.Sc. degree in electrical and
+electronic engineering from Nanyang Technological
+University, Singapore, in 2022.
+She is currently working as a Research Associate
+with the Internet of Thing Laboratory, Nanyang
+Technological University. Her research interests
+include multimodal learning for multisensor appli-
+cations and human perception in smart home.
+He Huang received the B.Eng. degree from the
+School of Electrical Engineering, Xi’an Jiaotong
+University, Xi’an, China, in 2019, and the M.Sc.
+degree in electrical and electronic engineering from
+Nanyang Technological University, Singapore, in
+2020, where he is currently pursuing the Ph.D.
+degree with the School of Electrical and Electronic
+Engineering.
+His research interests include data analytics and
+machine learning with applications in indoor local-
+ization, smart sensing, and Internet of Things.
+Shenghai Yuan received the bachelor’s and Ph.D.
+degrees in electrical and electronic engineering from
+Nanyang Technological University, Singapore, in
+2013 and 2019, respectively.
+He is a Research Fellow with the EEE Internet of
+Things Lab, Nanyang Technological University. His
+research interests include the area of perception, sen-
+sor fusion for robust navigation, machine learning,
+and autonomous system.
+Han Zou received the B.Eng. (First-Class Hons.)
+and Ph.D. degrees in electrical and electronic engi-
+neering from Nanyang Technological University,
+Singapore, in 2012 and 2016, respectively.
+He is currently a Postdoctoral Scholar with the
+Department of Electrical Engineering and Computer
+Sciences, University of California at Berkeley,
+Berkeley, CA, USA. His research interests include
+ubiquitous computing, statistical learning, signal
+processing, and data analytics with applications in
+occupancy sensing, indoor localization, smart build-
+ings, and Internet of Things.
+Lihua Xie (Fellow, IEEE) received the B.E. and
+M.E. degrees in electrical engineering from Nanjing
+University of Science and Technology, Nanjing,
+China, in 1983 and 1986, respectively, and the Ph.D.
+degree in electrical engineering from the University
+of Newcastle, Callaghan, NSW, Australia, in 1992.
+Since 1992, he has been with the School of
+Electrical and Electronic Engineering, Nanyang
+Technological University, Singapore, where he is
+currently a Professor and served as the Head of the
+Division of Control and Instrumentation from July
+2011 to June 2014. He held teaching appointments with the Department of
+Automatic Control, Nanjing University of Science and Technology from 1986
+to 1989 and a Changjiang Visiting Professorship with South China University
+of Technology, Guangzhou, China, from 2006 to 2011. His research interests
+include robust control and estimation, networked control systems, multiagent
+control, and unmanned systems.
+Dr. Xie has served as an Editor for IET Book Series in Control and an
+Associate Editor of a number of journals, including IEEE TRANSACTIONS ON
+AUTOMATIC CONTROL, Automatica, IEEE TRANSACTIONS ON CONTROL
+SYSTEMS TECHNOLOGY, and IEEE TRANSACTIONS ON CIRCUITS AND
+SYSTEMS—PART II: EXPRESS BRIEFS. He is a Fellow of IFAC.
+Jianfei Yang (Member, IEEE) received the B.Eng.
+degree from the School of Data and Computer
+Science, Sun Yat-sen University, Guangzhou, China,
+in 2016, and the Ph.D. degree from Nanyang
+Technological
+University
+(NTU),
+Singapore,
+in
+2021.
+He was a Senior Research Engineer with BEARS,
+University of California at Berkeley, Berkeley, CA,
+USA. He is currently a Presidential Postdoctoral
+Research Fellow and an Independent PI with NTU.
+His research interests include deep transfer learning
+with applications in Internet of Things and computer vision.
+Dr. Yang won many international AI challenges in computer vision and
+interdisciplinary research ﬁelds. He received the Best Ph.D. Thesis Award
+from NTU.
+Authorized licensed use limited to: Ocean University of China. Downloaded on August 26,2026 at 07:49:57 UTC from IEEE Xplore.  Restrictions apply. 

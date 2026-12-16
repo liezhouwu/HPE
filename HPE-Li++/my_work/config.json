@@ -1,0 +1,22 @@
+{
+    "dataset_root":  "D:/OUC/summer_vocation/dataset/my_dataset",
+    "seed":  42,
+    "validation_ratio":  0.2,
+    "epochs":  30,
+    "batch_size":  32,
+    "lr":  0.001,
+    "workers":  0,
+    "amp":  false,
+    "cache_root":  "../../csi_cache",
+    "max_batches":  0,
+    "device":  "cuda",
+    "source_checkpoint":  "checkpoints/seed_42/best.pt",
+    "checkpoint":  "checkpoints/seed_42/best.pt",
+    "adapt_epochs":  5,
+    "adapt_lr":  0.0001,
+    "source_train_shot":  "full",
+    "adapt_shot":  "full",
+    "log_interval":  200,
+    "cudnn_benchmark":  true,
+    "validation_interval":  5
+}
