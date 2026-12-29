@@ -1,0 +1,3700 @@
+{
+  "seed": 43,
+  "held": "E02",
+  "split": {
+    "fit": [
+      "S01",
+      "S03",
+      "S04",
+      "S05",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S21",
+      "S22",
+      "S23",
+      "S24",
+      "S25",
+      "S27",
+      "S29",
+      "S30"
+    ],
+    "select": [
+      "S02",
+      "S06",
+      "S26",
+      "S28"
+    ],
+    "held": [
+      "S11",
+      "S12",
+      "S13",
+      "S14",
+      "S15",
+      "S16",
+      "S17",
+      "S18",
+      "S19",
+      "S20"
+    ]
+  },
+  "batches": 32,
+  "epochs": 3,
+  "frames": [
+    0,
+    19,
+    39,
+    59,
+    78,
+    98,
+    118,
+    138,
+    157,
+    177,
+    197,
+    217,
+    236,
+    256,
+    276,
+    296
+  ],
+  "scale_fit": [
+    0.019274501129984856,
+    0.011540913954377174
+  ],
+  "fit_mean": [
+    [
+      -0.04127643629908562,
+      0.027066655457019806,
+      3.139315605163574
+    ],
+    [
+      -0.14316807687282562,
+      0.026643119752407074,
+      3.1378235816955566
+    ],
+    [
+      -0.17342402040958405,
+      0.3906897008419037,
+      3.1178481578826904
+    ],
+    [
+      -0.18288156390190125,
+      0.7499080300331116,
+      3.1524314880371094
+    ],
+    [
+      0.060615211725234985,
+      0.02749018743634224,
+      3.140807628631592
+    ],
+    [
+      0.08796107023954391,
+      0.3895416855812073,
+      3.122164249420166
+    ],
+    [
+      0.09766670316457748,
+      0.7555697560310364,
+      3.149623394012451
+    ],
+    [
+      -0.036751892417669296,
+      -0.24006257951259613,
+      3.1221766471862793
+    ],
+    [
+      -0.032227348536252975,
+      -0.5071917772293091,
+      3.105037212371826
+    ],
+    [
+      -0.02617991901934147,
+      -0.615018904209137,
+      3.0769619941711426
+    ],
+    [
+      -0.026302099227905273,
+      -0.6744965314865112,
+      3.1073012351989746
+    ],
+    [
+      0.09983380883932114,
+      -0.4496197998523712,
+      3.1186492443084717
+    ],
+    [
+      0.20097696781158447,
+      -0.2858254313468933,
+      3.1356945037841797
+    ],
+    [
+      0.21751460433006287,
+      -0.21959809958934784,
+      3.0996148586273193
+    ],
+    [
+      -0.17033594846725464,
+      -0.45693665742874146,
+      3.1195006370544434
+    ],
+    [
+      -0.2727198898792267,
+      -0.2965552806854248,
+      3.133425712585449
+    ],
+    [
+      -0.2903303802013397,
+      -0.2314787656068802,
+      3.0968894958496094
+    ]
+  ],
+  "complete": true,
+  "arms": {
+    "shared_add": {
+      "parameters": 22433583,
+      "train_loss_mm": [
+        240.48137882103524,
+        85.0832023554378,
+        65.59474400624082
+      ],
+      "fit_first_clip_per_person": {
+        "E01": {
+          "skill_pct": 73.50165572540696,
+          "accuracy_pct": 100.0,
+          "x_rmse_mm": 64.34567812141825,
+          "articulation_false_motion_mm": 7.590844631195068,
+          "mpjpe_mm": 98.5777458097728,
+          "pa_mpjpe_mm": 54.328546470778186,
+          "root_mm": 61.67401123046875
+        },
+        "E03": {
+          "skill_pct": 75.04497087979114,
+          "accuracy_pct": 100.0,
+          "x_rmse_mm": 62.44376109774805,
+          "articulation_false_motion_mm": 7.772094249725342,
+          "mpjpe_mm": 97.21587905847994,
+          "pa_mpjpe_mm": 54.4749359809675,
+          "root_mm": 61.00931167602539
+        },
+        "by_subject": {
+          "S01": {
+            "skill_pct": 74.52017101761359,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 63.09693557137205,
+            "articulation_false_motion_mm": 6.842741966247559,
+            "mpjpe_mm": 98.29486603777104,
+            "pa_mpjpe_mm": 54.951577780596374,
+            "root_mm": 60.79045104980469
+          },
+          "S03": {
+            "skill_pct": 73.84624966816602,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 63.92592188892591,
+            "articulation_false_motion_mm": 7.49589729309082,
+            "mpjpe_mm": 98.72838996880793,
+            "pa_mpjpe_mm": 54.48902391334442,
+            "root_mm": 62.222755432128906
+          },
+          "S04": {
+            "skill_pct": 73.42299061663557,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 64.44111820996507,
+            "articulation_false_motion_mm": 7.56297492980957,
+            "mpjpe_mm": 98.84822606990656,
+            "pa_mpjpe_mm": 54.27325770984998,
+            "root_mm": 61.64717102050781
+          },
+          "S05": {
+            "skill_pct": 69.14140186285618,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 69.43814484077699,
+            "articulation_false_motion_mm": 7.496082782745361,
+            "mpjpe_mm": 101.86152356218834,
+            "pa_mpjpe_mm": 54.223527875601896,
+            "root_mm": 63.559234619140625
+          },
+          "S07": {
+            "skill_pct": 74.23763264350363,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 63.44580285135146,
+            "articulation_false_motion_mm": 7.8184332847595215,
+            "mpjpe_mm": 97.55122804685823,
+            "pa_mpjpe_mm": 54.153680296564254,
+            "root_mm": 61.465003967285156
+          },
+          "S08": {
+            "skill_pct": 73.93662297926599,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 63.8153794902897,
+            "articulation_false_motion_mm": 8.139074325561523,
+            "mpjpe_mm": 97.37945401079484,
+            "pa_mpjpe_mm": 53.83833326280731,
+            "root_mm": 60.83977127075195
+          },
+          "S09": {
+            "skill_pct": 74.65893139507153,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 62.924891493907815,
+            "articulation_false_motion_mm": 7.306267738342285,
+            "mpjpe_mm": 98.56778270029595,
+            "pa_mpjpe_mm": 54.72001704637515,
+            "root_mm": 62.409339904785156
+          },
+          "S10": {
+            "skill_pct": 74.24924562014321,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 63.43150141572106,
+            "articulation_false_motion_mm": 7.988245964050293,
+            "mpjpe_mm": 97.3904960815594,
+            "pa_mpjpe_mm": 53.97895388108613,
+            "root_mm": 60.45838165283203
+          },
+          "S21": {
+            "skill_pct": 74.90318133946653,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 62.62090637884728,
+            "articulation_false_motion_mm": 8.025341987609863,
+            "mpjpe_mm": 97.38701102276406,
+            "pa_mpjpe_mm": 54.30704029822153,
+            "root_mm": 60.49715805053711
+          },
+          "S22": {
+            "skill_pct": 75.38984744699022,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 62.010775970050375,
+            "articulation_false_motion_mm": 8.483094215393066,
+            "mpjpe_mm": 96.95336660356608,
+            "pa_mpjpe_mm": 54.493949492050085,
+            "root_mm": 60.9585075378418
+          },
+          "S23": {
+            "skill_pct": 76.294979890521,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 60.85975182422364,
+            "articulation_false_motion_mm": 6.956413269042969,
+            "mpjpe_mm": 95.48693099675309,
+            "pa_mpjpe_mm": 54.06002832125476,
+            "root_mm": 57.22513198852539
+          },
+          "S24": {
+            "skill_pct": 75.00530742441207,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 62.49336536733811,
+            "articulation_false_motion_mm": 8.217447280883789,
+            "mpjpe_mm": 97.0268107401095,
+            "pa_mpjpe_mm": 54.55616971531118,
+            "root_mm": 61.581809997558594
+          },
+          "S25": {
+            "skill_pct": 74.46381818103771,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 63.16667166483332,
+            "articulation_false_motion_mm": 8.165912628173828,
+            "mpjpe_mm": 97.09656766670176,
+            "pa_mpjpe_mm": 54.12343966319235,
+            "root_mm": 60.67551040649414
+          },
+          "S27": {
+            "skill_pct": 76.591093438377,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 60.47843954876477,
+            "articulation_false_motion_mm": 7.160454750061035,
+            "mpjpe_mm": 96.76471488371885,
+            "pa_mpjpe_mm": 54.929921885008696,
+            "root_mm": 63.20124053955078
+          },
+          "S29": {
+            "skill_pct": 72.13909422279359,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 65.97928862672363,
+            "articulation_false_motion_mm": 7.498767375946045,
+            "mpjpe_mm": 100.05678202059302,
+            "pa_mpjpe_mm": 54.61304919071753,
+            "root_mm": 61.98314666748047
+          },
+          "S30": {
+            "skill_pct": 75.57244509473102,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 61.780299885548295,
+            "articulation_false_motion_mm": 7.534633159637451,
+            "mpjpe_mm": 96.95484853363327,
+            "pa_mpjpe_mm": 54.715889281983856,
+            "root_mm": 61.95198440551758
+          }
+        }
+      },
+      "valid": {
+        "3.0": {
+          "E01": {
+            "skill_pct": 74.18193792392695,
+            "accuracy_pct": 99.88425925925925,
+            "x_rmse_mm": 63.51434640603973,
+            "articulation_false_motion_mm": 7.4575676918029785,
+            "mpjpe_mm": 98.17455421393085,
+            "pa_mpjpe_mm": 54.47442224286079,
+            "root_mm": 62.260005950927734
+          },
+          "E02": {
+            "skill_pct": 73.20665510027142,
+            "accuracy_pct": 99.76851851851852,
+            "x_rmse_mm": 64.70286037404057,
+            "articulation_false_motion_mm": 7.563213348388672,
+            "mpjpe_mm": 99.18684184569229,
+            "pa_mpjpe_mm": 54.80757073265573,
+            "root_mm": 64.04682159423828
+          },
+          "E03": {
+            "skill_pct": 74.49582167514762,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 63.12707710054524,
+            "articulation_false_motion_mm": 7.616403579711914,
+            "mpjpe_mm": 97.87391416298125,
+            "pa_mpjpe_mm": 54.612992062508546,
+            "root_mm": 61.601097106933594
+          },
+          "held": {
+            "skill_pct": 73.20665510027142,
+            "accuracy_pct": 99.76851851851852,
+            "x_rmse_mm": 64.70286037404057,
+            "articulation_false_motion_mm": 7.563213348388672,
+            "mpjpe_mm": 99.18684184569229,
+            "pa_mpjpe_mm": 54.80757073265573,
+            "root_mm": 64.04682159423828
+          },
+          "seen": {
+            "skill_pct": 74.33887979953728,
+            "accuracy_pct": 99.94212962962963,
+            "x_rmse_mm": 63.32100781985626,
+            "articulation_false_motion_mm": 7.5374040603637695,
+            "mpjpe_mm": 98.02423418845605,
+            "pa_mpjpe_mm": 54.54370715268467,
+            "root_mm": 61.9305534362793
+          },
+          "by_subject": {
+            "S02": {
+              "skill_pct": 75.6547598750412,
+              "accuracy_pct": 99.76851851851852,
+              "x_rmse_mm": 61.67611992923042,
+              "articulation_false_motion_mm": 7.3620686531066895,
+              "mpjpe_mm": 96.96053413189586,
+              "pa_mpjpe_mm": 54.36567364158399,
+              "root_mm": 62.203125
+            },
+            "S06": {
+              "skill_pct": 72.70911597281273,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 65.30084707910007,
+              "articulation_false_motion_mm": 7.551860332489014,
+              "mpjpe_mm": 99.38857429596585,
+              "pa_mpjpe_mm": 54.583170844137584,
+              "root_mm": 62.31688690185547
+            },
+            "S11": {
+              "skill_pct": 71.79557753998075,
+              "accuracy_pct": 99.76851851851852,
+              "x_rmse_mm": 66.3847950164645,
+              "articulation_false_motion_mm": 7.7234601974487305,
+              "mpjpe_mm": 100.40063443533583,
+              "pa_mpjpe_mm": 54.800962491250445,
+              "root_mm": 65.04425811767578
+            },
+            "S12": {
+              "skill_pct": 68.75494673798939,
+              "accuracy_pct": 98.37962962962963,
+              "x_rmse_mm": 69.87159345677725,
+              "articulation_false_motion_mm": 7.838986873626709,
+              "mpjpe_mm": 101.4949738538571,
+              "pa_mpjpe_mm": 54.8619217136189,
+              "root_mm": 66.43257141113281
+            },
+            "S13": {
+              "skill_pct": 73.33395576069448,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 64.54896910401814,
+              "articulation_false_motion_mm": 7.438078880310059,
+              "mpjpe_mm": 99.46505853317383,
+              "pa_mpjpe_mm": 54.808124113269486,
+              "root_mm": 64.10597229003906
+            },
+            "S14": {
+              "skill_pct": 73.84831601597448,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 63.923396518833286,
+              "articulation_false_motion_mm": 7.521665573120117,
+              "mpjpe_mm": 98.64365705947255,
+              "pa_mpjpe_mm": 54.72744061734644,
+              "root_mm": 64.48007202148438
+            },
+            "S15": {
+              "skill_pct": 75.02512031723629,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 62.46859171160999,
+              "articulation_false_motion_mm": 7.325838088989258,
+              "mpjpe_mm": 97.57828511222482,
+              "pa_mpjpe_mm": 54.56276867838513,
+              "root_mm": 61.73806381225586
+            },
+            "S16": {
+              "skill_pct": 72.05237248880852,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 66.08189463554801,
+              "articulation_false_motion_mm": 7.401569843292236,
+              "mpjpe_mm": 100.01131204360374,
+              "pa_mpjpe_mm": 54.83146580905783,
+              "root_mm": 64.31331634521484
+            },
+            "S17": {
+              "skill_pct": 75.35965050160057,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 62.04880828126283,
+              "articulation_false_motion_mm": 7.469820022583008,
+              "mpjpe_mm": 97.40143840192763,
+              "pa_mpjpe_mm": 54.85998054733719,
+              "root_mm": 63.3848762512207
+            },
+            "S18": {
+              "skill_pct": 75.22293367641886,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 62.22070887622184,
+              "articulation_false_motion_mm": 7.681180953979492,
+              "mpjpe_mm": 98.00183436124684,
+              "pa_mpjpe_mm": 54.81350882706593,
+              "root_mm": 64.02800750732422
+            },
+            "S19": {
+              "skill_pct": 72.9951057623201,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 64.95779187008658,
+              "articulation_false_motion_mm": 7.6042094230651855,
+              "mpjpe_mm": 100.10038670944319,
+              "pa_mpjpe_mm": 55.06765601032666,
+              "root_mm": 65.28030395507812
+            },
+            "S20": {
+              "skill_pct": 73.67857220169086,
+              "accuracy_pct": 99.53703703703704,
+              "x_rmse_mm": 64.13051608622689,
+              "articulation_false_motion_mm": 7.612232685089111,
+              "mpjpe_mm": 98.77083794663737,
+              "pa_mpjpe_mm": 54.74187851889943,
+              "root_mm": 61.66077423095703
+            },
+            "S26": {
+              "skill_pct": 75.10562742800676,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 62.36782595516654,
+              "articulation_false_motion_mm": 7.671234130859375,
+              "mpjpe_mm": 97.49912621664257,
+              "pa_mpjpe_mm": 54.75119962412344,
+              "root_mm": 61.69841384887695
+            },
+            "S28": {
+              "skill_pct": 73.8860159222885,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 63.87730435876597,
+              "articulation_false_motion_mm": 7.561175346374512,
+              "mpjpe_mm": 98.24870210931995,
+              "pa_mpjpe_mm": 54.47478450089365,
+              "root_mm": 61.5037841796875
+            }
+          }
+        },
+        "1.0": {
+          "E01": {
+            "skill_pct": 40.039729196319826,
+            "accuracy_pct": 74.42129629629629,
+            "x_rmse_mm": 96.79252198943381,
+            "articulation_false_motion_mm": 4.949764251708984
+          },
+          "E02": {
+            "skill_pct": 43.3040273589421,
+            "accuracy_pct": 76.08796296296296,
+            "x_rmse_mm": 94.12091013778658,
+            "articulation_false_motion_mm": 5.204337120056152
+          },
+          "E03": {
+            "skill_pct": 46.154540905320516,
+            "accuracy_pct": 73.8425925925926,
+            "x_rmse_mm": 91.72433146959246,
+            "articulation_false_motion_mm": 4.899267196655273
+          },
+          "held": {
+            "skill_pct": 43.3040273589421,
+            "accuracy_pct": 76.08796296296296,
+            "x_rmse_mm": 94.12091013778658,
+            "articulation_false_motion_mm": 5.204337120056152
+          },
+          "seen": {
+            "skill_pct": 43.09713505082017,
+            "accuracy_pct": 74.13194444444444,
+            "x_rmse_mm": 94.2924845802111,
+            "articulation_false_motion_mm": 4.9245805740356445
+          },
+          "by_subject": {
+            "S02": {
+              "skill_pct": 35.45029814189168,
+              "accuracy_pct": 73.14814814814815,
+              "x_rmse_mm": 100.42853635958967,
+              "articulation_false_motion_mm": 4.897953510284424
+            },
+            "S06": {
+              "skill_pct": 44.62916025074798,
+              "accuracy_pct": 75.69444444444444,
+              "x_rmse_mm": 93.01448118879462,
+              "articulation_false_motion_mm": 5.001038551330566
+            },
+            "S11": {
+              "skill_pct": 40.719535182653054,
+              "accuracy_pct": 72.22222222222221,
+              "x_rmse_mm": 96.24226009248983,
+              "articulation_false_motion_mm": 5.137712001800537
+            },
+            "S12": {
+              "skill_pct": 36.18743925242166,
+              "accuracy_pct": 71.52777777777779,
+              "x_rmse_mm": 99.85345570789785,
+              "articulation_false_motion_mm": 5.368518829345703
+            },
+            "S13": {
+              "skill_pct": 51.30225662013201,
+              "accuracy_pct": 80.78703703703704,
+              "x_rmse_mm": 87.22971055268023,
+              "articulation_false_motion_mm": 5.120766639709473
+            },
+            "S14": {
+              "skill_pct": 45.35793826262198,
+              "accuracy_pct": 78.00925925925925,
+              "x_rmse_mm": 92.40033628978476,
+              "articulation_false_motion_mm": 5.1992011070251465
+            },
+            "S15": {
+              "skill_pct": 42.61827279948031,
+              "accuracy_pct": 73.8425925925926,
+              "x_rmse_mm": 94.68840940200232,
+              "articulation_false_motion_mm": 4.982112884521484
+            },
+            "S16": {
+              "skill_pct": 46.6102796246481,
+              "accuracy_pct": 77.54629629629629,
+              "x_rmse_mm": 91.33533712998893,
+              "articulation_false_motion_mm": 5.091865062713623
+            },
+            "S17": {
+              "skill_pct": 52.880182082211256,
+              "accuracy_pct": 82.4074074074074,
+              "x_rmse_mm": 85.80484572362151,
+              "articulation_false_motion_mm": 5.083795070648193
+            },
+            "S18": {
+              "skill_pct": 37.260827308230084,
+              "accuracy_pct": 73.61111111111111,
+              "x_rmse_mm": 99.01007894698928,
+              "articulation_false_motion_mm": 5.481820583343506
+            },
+            "S19": {
+              "skill_pct": 45.31612048067725,
+              "accuracy_pct": 79.39814814814815,
+              "x_rmse_mm": 92.43568669563817,
+              "articulation_false_motion_mm": 5.43798303604126
+            },
+            "S20": {
+              "skill_pct": 34.787421976345335,
+              "accuracy_pct": 71.52777777777779,
+              "x_rmse_mm": 100.94288145380061,
+              "articulation_false_motion_mm": 5.115142345428467
+            },
+            "S26": {
+              "skill_pct": 45.687721605386145,
+              "accuracy_pct": 74.30555555555556,
+              "x_rmse_mm": 92.12108064476021,
+              "articulation_false_motion_mm": 4.914157390594482
+            },
+            "S28": {
+              "skill_pct": 46.62136020525489,
+              "accuracy_pct": 73.37962962962963,
+              "x_rmse_mm": 91.32585870348508,
+              "articulation_false_motion_mm": 4.884332180023193
+            }
+          }
+        },
+        "0.0": {
+          "E01": {
+            "skill_pct": -36.05296859903322,
+            "accuracy_pct": 45.48611111111111,
+            "x_rmse_mm": 145.80218223195064,
+            "articulation_false_motion_mm": 4.429022789001465
+          },
+          "E02": {
+            "skill_pct": -28.86252182270368,
+            "accuracy_pct": 49.72222222222222,
+            "x_rmse_mm": 141.89703673719706,
+            "articulation_false_motion_mm": 4.595371246337891
+          },
+          "E03": {
+            "skill_pct": -9.338005876567014,
+            "accuracy_pct": 51.504629629629626,
+            "x_rmse_mm": 130.70601905885434,
+            "articulation_false_motion_mm": 4.435230255126953
+          },
+          "held": {
+            "skill_pct": -28.86252182270368,
+            "accuracy_pct": 49.72222222222222,
+            "x_rmse_mm": 141.89703673719706,
+            "articulation_false_motion_mm": 4.595371246337891
+          },
+          "seen": {
+            "skill_pct": -22.695487237800105,
+            "accuracy_pct": 48.495370370370374,
+            "x_rmse_mm": 138.4599937920924,
+            "articulation_false_motion_mm": 4.432127475738525
+          },
+          "by_subject": {
+            "S02": {
+              "skill_pct": -43.36942675653308,
+              "accuracy_pct": 43.75,
+              "x_rmse_mm": 149.67121610619824,
+              "articulation_false_motion_mm": 4.384875297546387
+            },
+            "S06": {
+              "skill_pct": -28.736510441533337,
+              "accuracy_pct": 47.22222222222222,
+              "x_rmse_mm": 141.82764101715006,
+              "articulation_false_motion_mm": 4.472734451293945
+            },
+            "S11": {
+              "skill_pct": -24.075812709328083,
+              "accuracy_pct": 51.388888888888886,
+              "x_rmse_mm": 139.23665370811133,
+              "articulation_false_motion_mm": 4.477844715118408
+            },
+            "S12": {
+              "skill_pct": -33.65848886621636,
+              "accuracy_pct": 48.61111111111111,
+              "x_rmse_mm": 144.51345572418614,
+              "articulation_false_motion_mm": 4.707889556884766
+            },
+            "S13": {
+              "skill_pct": -24.774693487465505,
+              "accuracy_pct": 49.30555555555556,
+              "x_rmse_mm": 139.62824161829326,
+              "articulation_false_motion_mm": 4.477517127990723
+            },
+            "S14": {
+              "skill_pct": -28.4799450991847,
+              "accuracy_pct": 47.68518518518518,
+              "x_rmse_mm": 141.686242881049,
+              "articulation_false_motion_mm": 4.580765247344971
+            },
+            "S15": {
+              "skill_pct": -25.12256470443719,
+              "accuracy_pct": 50.0,
+              "x_rmse_mm": 139.8227475594308,
+              "articulation_false_motion_mm": 4.349318027496338
+            },
+            "S16": {
+              "skill_pct": -21.8853707278446,
+              "accuracy_pct": 50.46296296296296,
+              "x_rmse_mm": 138.00213467995965,
+              "articulation_false_motion_mm": 4.492448806762695
+            },
+            "S17": {
+              "skill_pct": -20.242549125457863,
+              "accuracy_pct": 50.231481481481474,
+              "x_rmse_mm": 137.06895454789458,
+              "articulation_false_motion_mm": 4.438202857971191
+            },
+            "S18": {
+              "skill_pct": -34.72464846181029,
+              "accuracy_pct": 48.148148148148145,
+              "x_rmse_mm": 145.08868433533283,
+              "articulation_false_motion_mm": 4.878579616546631
+            },
+            "S19": {
+              "skill_pct": -25.102476750952697,
+              "accuracy_pct": 48.379629629629626,
+              "x_rmse_mm": 139.81152310284142,
+              "articulation_false_motion_mm": 4.934995651245117
+            },
+            "S20": {
+              "skill_pct": -50.55866829433944,
+              "accuracy_pct": 53.00925925925925,
+              "x_rmse_mm": 153.37793818209494,
+              "articulation_false_motion_mm": 4.580008506774902
+            },
+            "S26": {
+              "skill_pct": -1.6716911637910448,
+              "accuracy_pct": 53.00925925925925,
+              "x_rmse_mm": 126.04047661105677,
+              "articulation_false_motion_mm": 4.438931941986084
+            },
+            "S28": {
+              "skill_pct": -17.00432058934298,
+              "accuracy_pct": 50.0,
+              "x_rmse_mm": 135.21066929826523,
+              "articulation_false_motion_mm": 4.431525230407715
+            }
+          }
+        }
+      },
+      "wrong_condition": {
+        "E01": {
+          "skill_pct": 74.0515306038696,
+          "accuracy_pct": 99.88425925925925,
+          "x_rmse_mm": 63.674550199788435,
+          "articulation_false_motion_mm": 7.4890007972717285
+        },
+        "E02": {
+          "skill_pct": 73.17432280897629,
+          "accuracy_pct": 99.74537037037037,
+          "x_rmse_mm": 64.74188799453917,
+          "articulation_false_motion_mm": 7.493280410766602
+        },
+        "E03": {
+          "skill_pct": 74.47463845054799,
+          "accuracy_pct": 100.0,
+          "x_rmse_mm": 63.15328765869501,
+          "articulation_false_motion_mm": 7.67609977722168
+        },
+        "held": {
+          "skill_pct": 73.17432280897629,
+          "accuracy_pct": 99.74537037037037,
+          "x_rmse_mm": 64.74188799453917,
+          "articulation_false_motion_mm": 7.493280410766602
+        },
+        "seen": {
+          "skill_pct": 74.26308452720878,
+          "accuracy_pct": 99.94212962962963,
+          "x_rmse_mm": 63.41445452437186,
+          "articulation_false_motion_mm": 7.583127975463867
+        },
+        "by_subject": {
+          "S02": {
+            "skill_pct": 75.5531965829928,
+            "accuracy_pct": 99.76851851851852,
+            "x_rmse_mm": 61.8046360227724,
+            "articulation_false_motion_mm": 7.4133381843566895
+          },
+          "S06": {
+            "skill_pct": 72.54986462474639,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 65.49109597787609,
+            "articulation_false_motion_mm": 7.563906669616699
+          },
+          "S11": {
+            "skill_pct": 71.85497952074,
+            "accuracy_pct": 99.76851851851852,
+            "x_rmse_mm": 66.31485089996337,
+            "articulation_false_motion_mm": 7.623861789703369
+          },
+          "S12": {
+            "skill_pct": 68.82135597131077,
+            "accuracy_pct": 98.37962962962963,
+            "x_rmse_mm": 69.7973003022516,
+            "articulation_false_motion_mm": 7.6669487953186035
+          },
+          "S13": {
+            "skill_pct": 73.00255208165484,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 64.94883553414512,
+            "articulation_false_motion_mm": 7.289089202880859
+          },
+          "S14": {
+            "skill_pct": 73.166451475277,
+            "accuracy_pct": 99.53703703703704,
+            "x_rmse_mm": 64.75138575341818,
+            "articulation_false_motion_mm": 7.49587869644165
+          },
+          "S15": {
+            "skill_pct": 74.85190819815857,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 62.684841421493,
+            "articulation_false_motion_mm": 7.332266807556152
+          },
+          "S16": {
+            "skill_pct": 72.54455850130275,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 65.49742540109074,
+            "articulation_false_motion_mm": 7.3954758644104
+          },
+          "S17": {
+            "skill_pct": 75.40652923414856,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 61.989755663047156,
+            "articulation_false_motion_mm": 7.458807945251465
+          },
+          "S18": {
+            "skill_pct": 75.33359315509279,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 62.08160814216038,
+            "articulation_false_motion_mm": 7.557129383087158
+          },
+          "S19": {
+            "skill_pct": 73.1714030148987,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 64.74541125764883,
+            "articulation_false_motion_mm": 7.4053497314453125
+          },
+          "S20": {
+            "skill_pct": 73.58989693717895,
+            "accuracy_pct": 99.76851851851852,
+            "x_rmse_mm": 64.2384511298785,
+            "articulation_false_motion_mm": 7.696083068847656
+          },
+          "S26": {
+            "skill_pct": 75.07024537349751,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 62.4121315161645,
+            "articulation_false_motion_mm": 7.72020149230957
+          },
+          "S28": {
+            "skill_pct": 73.87903152759844,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 63.88584603660455,
+            "articulation_false_motion_mm": 7.631744384765625
+          }
+        }
+      }
+    },
+    "visible_add": {
+      "parameters": 22433583,
+      "train_loss_mm": [
+        290.91028434534866,
+        135.0373386370915,
+        65.46033615315402
+      ],
+      "fit_first_clip_per_person": {
+        "E01": {
+          "skill_pct": 93.03820363398617,
+          "accuracy_pct": 100.0,
+          "x_rmse_mm": 32.98152031349769,
+          "articulation_false_motion_mm": 11.409899711608887,
+          "mpjpe_mm": 46.187610812948,
+          "pa_mpjpe_mm": 12.037107867065924,
+          "root_mm": 52.205406188964844
+        },
+        "E03": {
+          "skill_pct": 92.81634326134709,
+          "accuracy_pct": 100.0,
+          "x_rmse_mm": 33.50293069888837,
+          "articulation_false_motion_mm": 10.942638397216797,
+          "mpjpe_mm": 46.61790644300939,
+          "pa_mpjpe_mm": 11.697733099720041,
+          "root_mm": 51.31194305419922
+        },
+        "by_subject": {
+          "S01": {
+            "skill_pct": 95.34236842668129,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 26.97693335668547,
+            "articulation_false_motion_mm": 9.922094345092773,
+            "mpjpe_mm": 42.03201902722569,
+            "pa_mpjpe_mm": 10.935618832135791,
+            "root_mm": 49.1605339050293
+          },
+          "S03": {
+            "skill_pct": 86.8844884305348,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 45.2691802745415,
+            "articulation_false_motion_mm": 9.67941665649414,
+            "mpjpe_mm": 52.63362743153933,
+            "pa_mpjpe_mm": 11.359247199376604,
+            "root_mm": 58.287681579589844
+          },
+          "S04": {
+            "skill_pct": 93.73088571180587,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 31.297749240645608,
+            "articulation_false_motion_mm": 9.391499519348145,
+            "mpjpe_mm": 45.24612938863505,
+            "pa_mpjpe_mm": 11.283375513050212,
+            "root_mm": 51.07225036621094
+          },
+          "S05": {
+            "skill_pct": 95.49265244595937,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 26.538143403765996,
+            "articulation_false_motion_mm": 11.649218559265137,
+            "mpjpe_mm": 42.966874408966675,
+            "pa_mpjpe_mm": 11.740961041180634,
+            "root_mm": 49.374698638916016
+          },
+          "S07": {
+            "skill_pct": 94.60288814674865,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 29.03960617967335,
+            "articulation_false_motion_mm": 11.623128890991211,
+            "mpjpe_mm": 44.1533251239523,
+            "pa_mpjpe_mm": 12.021048003288474,
+            "root_mm": 50.36069869995117
+          },
+          "S08": {
+            "skill_pct": 95.37400499567856,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 26.885157976571854,
+            "articulation_false_motion_mm": 12.740843772888184,
+            "mpjpe_mm": 42.927009754739885,
+            "pa_mpjpe_mm": 12.432730994116685,
+            "root_mm": 49.16545867919922
+          },
+          "S09": {
+            "skill_pct": 93.32968890797518,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 32.283681762290946,
+            "articulation_false_motion_mm": 14.183154106140137,
+            "mpjpe_mm": 47.152887838622824,
+            "pa_mpjpe_mm": 13.661838274288733,
+            "root_mm": 52.98579406738281
+          },
+          "S10": {
+            "skill_pct": 89.54865200650566,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 40.41068081563946,
+            "articulation_false_motion_mm": 11.262982368469238,
+            "mpjpe_mm": 52.3890135299023,
+            "pa_mpjpe_mm": 12.862043079090256,
+            "root_mm": 57.23612976074219
+          },
+          "S21": {
+            "skill_pct": 93.22871229551042,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 32.527122587565245,
+            "articulation_false_motion_mm": 11.857697486877441,
+            "mpjpe_mm": 47.78587168510752,
+            "pa_mpjpe_mm": 11.84437996926763,
+            "root_mm": 50.058494567871094
+          },
+          "S22": {
+            "skill_pct": 92.74495023555201,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 33.668999475704645,
+            "articulation_false_motion_mm": 10.252628326416016,
+            "mpjpe_mm": 48.288158862366465,
+            "pa_mpjpe_mm": 11.471688509638023,
+            "root_mm": 52.72688293457031
+          },
+          "S23": {
+            "skill_pct": 93.5143774626205,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 31.83360679322322,
+            "articulation_false_motion_mm": 10.520354270935059,
+            "mpjpe_mm": 45.10166431456168,
+            "pa_mpjpe_mm": 11.76671165896325,
+            "root_mm": 50.53856658935547
+          },
+          "S24": {
+            "skill_pct": 91.697931287805,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 36.01663832564706,
+            "articulation_false_motion_mm": 10.151080131530762,
+            "mpjpe_mm": 49.27237688885099,
+            "pa_mpjpe_mm": 11.369820884722586,
+            "root_mm": 53.49277877807617
+          },
+          "S25": {
+            "skill_pct": 92.81017698559997,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 33.51730666387149,
+            "articulation_false_motion_mm": 11.122453689575195,
+            "mpjpe_mm": 47.35346205522196,
+            "pa_mpjpe_mm": 11.747988827306521,
+            "root_mm": 50.81700897216797
+          },
+          "S27": {
+            "skill_pct": 94.72578704168419,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 28.707068375869483,
+            "articulation_false_motion_mm": 11.036985397338867,
+            "mpjpe_mm": 43.250506132589585,
+            "pa_mpjpe_mm": 11.766029901072343,
+            "root_mm": 50.578369140625
+          },
+          "S29": {
+            "skill_pct": 88.74993345040164,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 41.926398585792505,
+            "articulation_false_motion_mm": 12.007281303405762,
+            "mpjpe_mm": 49.34956381664457,
+            "pa_mpjpe_mm": 11.61254254044176,
+            "root_mm": 53.68745803833008
+          },
+          "S30": {
+            "skill_pct": 95.05887733160301,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 27.78579523672173,
+            "articulation_false_motion_mm": 10.430156707763672,
+            "mpjpe_mm": 42.54164778873227,
+            "pa_mpjpe_mm": 12.002702506348225,
+            "root_mm": 48.596004486083984
+          }
+        }
+      },
+      "valid": {
+        "3.0": {
+          "E01": {
+            "skill_pct": 92.50768263848028,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 34.21512220842499,
+            "articulation_false_motion_mm": 10.74227523803711,
+            "mpjpe_mm": 46.378259640035246,
+            "pa_mpjpe_mm": 11.801242252533463,
+            "root_mm": 52.5121955871582
+          },
+          "E02": {
+            "skill_pct": 87.67734210090224,
+            "accuracy_pct": 98.8425925925926,
+            "x_rmse_mm": 43.879554427250355,
+            "articulation_false_motion_mm": 11.178089141845703,
+            "mpjpe_mm": 51.30446007581033,
+            "pa_mpjpe_mm": 12.183451571372013,
+            "root_mm": 56.73249816894531
+          },
+          "E03": {
+            "skill_pct": 92.54792363459869,
+            "accuracy_pct": 99.76851851851852,
+            "x_rmse_mm": 34.12311433755652,
+            "articulation_false_motion_mm": 11.786101341247559,
+            "mpjpe_mm": 46.43341830861966,
+            "pa_mpjpe_mm": 12.030496771995164,
+            "root_mm": 51.87611389160156
+          },
+          "held": {
+            "skill_pct": 87.67734210090224,
+            "accuracy_pct": 98.8425925925926,
+            "x_rmse_mm": 43.879554427250355,
+            "articulation_false_motion_mm": 11.178089141845703,
+            "mpjpe_mm": 51.30446007581033,
+            "pa_mpjpe_mm": 12.183451571372013,
+            "root_mm": 56.73249816894531
+          },
+          "seen": {
+            "skill_pct": 92.52780313653948,
+            "accuracy_pct": 99.88425925925925,
+            "x_rmse_mm": 34.16914924190689,
+            "articulation_false_motion_mm": 11.276272773742676,
+            "mpjpe_mm": 46.40583897432745,
+            "pa_mpjpe_mm": 11.915869512264315,
+            "root_mm": 52.19415283203125
+          },
+          "by_subject": {
+            "S02": {
+              "skill_pct": 92.51175816445738,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 34.20581510216551,
+              "articulation_false_motion_mm": 10.334799766540527,
+              "mpjpe_mm": 46.11092467476878,
+              "pa_mpjpe_mm": 11.76756916129763,
+              "root_mm": 52.48451232910156
+            },
+            "S06": {
+              "skill_pct": 92.50360711250318,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 34.22442678367864,
+              "articulation_false_motion_mm": 11.134848594665527,
+              "mpjpe_mm": 46.64559460530171,
+              "pa_mpjpe_mm": 11.834915343769296,
+              "root_mm": 52.539878845214844
+            },
+            "S11": {
+              "skill_pct": 87.44753510616499,
+              "accuracy_pct": 98.61111111111111,
+              "x_rmse_mm": 44.28682241549646,
+              "articulation_false_motion_mm": 10.825594902038574,
+              "mpjpe_mm": 52.27077652451059,
+              "pa_mpjpe_mm": 12.094093187291469,
+              "root_mm": 57.251285552978516
+            },
+            "S12": {
+              "skill_pct": 85.31769057215999,
+              "accuracy_pct": 98.8425925925926,
+              "x_rmse_mm": 47.896877227017654,
+              "articulation_false_motion_mm": 11.792814254760742,
+              "mpjpe_mm": 54.95231205715776,
+              "pa_mpjpe_mm": 12.513710057508206,
+              "root_mm": 59.86497116088867
+            },
+            "S13": {
+              "skill_pct": 92.02251257619348,
+              "accuracy_pct": 99.53703703703704,
+              "x_rmse_mm": 35.30555777734957,
+              "articulation_false_motion_mm": 10.684224128723145,
+              "mpjpe_mm": 46.92319534325617,
+              "pa_mpjpe_mm": 11.97500272146647,
+              "root_mm": 52.46023941040039
+            },
+            "S14": {
+              "skill_pct": 87.7197296560525,
+              "accuracy_pct": 99.30555555555556,
+              "x_rmse_mm": 43.80402083418597,
+              "articulation_false_motion_mm": 10.646007537841797,
+              "mpjpe_mm": 50.92599885732658,
+              "pa_mpjpe_mm": 11.804512920110755,
+              "root_mm": 56.12390899658203
+            },
+            "S15": {
+              "skill_pct": 92.5196769903617,
+              "accuracy_pct": 99.76851851851852,
+              "x_rmse_mm": 34.18772397010343,
+              "articulation_false_motion_mm": 10.118266105651855,
+              "mpjpe_mm": 46.46085104080961,
+              "pa_mpjpe_mm": 11.686596771935028,
+              "root_mm": 52.92726135253906
+            },
+            "S16": {
+              "skill_pct": 90.3395819662425,
+              "accuracy_pct": 99.53703703703704,
+              "x_rmse_mm": 38.851516286685744,
+              "articulation_false_motion_mm": 10.112242698669434,
+              "mpjpe_mm": 48.438958959794654,
+              "pa_mpjpe_mm": 11.670685709966184,
+              "root_mm": 54.06241989135742
+            },
+            "S17": {
+              "skill_pct": 90.34318287436598,
+              "accuracy_pct": 99.76851851851852,
+              "x_rmse_mm": 38.84427468598579,
+              "articulation_false_motion_mm": 9.870567321777344,
+              "mpjpe_mm": 48.69704629105149,
+              "pa_mpjpe_mm": 11.54623922509732,
+              "root_mm": 54.5872802734375
+            },
+            "S18": {
+              "skill_pct": 80.4779846937778,
+              "accuracy_pct": 97.22222222222221,
+              "x_rmse_mm": 55.22965590692395,
+              "articulation_false_motion_mm": 12.568612098693848,
+              "mpjpe_mm": 56.562238105566735,
+              "pa_mpjpe_mm": 13.08595331579297,
+              "root_mm": 61.97909927368164
+            },
+            "S19": {
+              "skill_pct": 88.37434860119001,
+              "accuracy_pct": 99.76851851851852,
+              "x_rmse_mm": 42.6205118583067,
+              "articulation_false_motion_mm": 11.725194931030273,
+              "mpjpe_mm": 52.738770135654285,
+              "pa_mpjpe_mm": 12.761377253653896,
+              "root_mm": 58.00652313232422
+            },
+            "S20": {
+              "skill_pct": 82.21117797251337,
+              "accuracy_pct": 96.06481481481481,
+              "x_rmse_mm": 52.72099621398277,
+              "articulation_false_motion_mm": 12.970259666442871,
+              "mpjpe_mm": 55.07445344297551,
+              "pa_mpjpe_mm": 12.696344550897813,
+              "root_mm": 60.061973571777344
+            },
+            "S26": {
+              "skill_pct": 92.41168807995444,
+              "accuracy_pct": 99.76851851851852,
+              "x_rmse_mm": 34.433613483152165,
+              "articulation_false_motion_mm": 11.915510177612305,
+              "mpjpe_mm": 47.05584253776257,
+              "pa_mpjpe_mm": 12.148953476889028,
+              "root_mm": 51.941158294677734
+            },
+            "S28": {
+              "skill_pct": 92.68415918924293,
+              "accuracy_pct": 99.76851851851852,
+              "x_rmse_mm": 33.80976377735864,
+              "articulation_false_motion_mm": 11.655254364013672,
+              "mpjpe_mm": 45.810994079476735,
+              "pa_mpjpe_mm": 11.912040067101298,
+              "root_mm": 51.811058044433594
+            }
+          }
+        },
+        "1.0": {
+          "E01": {
+            "skill_pct": 49.12425677277077,
+            "accuracy_pct": 88.42592592592592,
+            "x_rmse_mm": 89.15904261068849,
+            "articulation_false_motion_mm": 14.566877365112305
+          },
+          "E02": {
+            "skill_pct": 42.797864256273556,
+            "accuracy_pct": 87.43055555555556,
+            "x_rmse_mm": 94.54011693433246,
+            "articulation_false_motion_mm": 13.405878067016602
+          },
+          "E03": {
+            "skill_pct": 52.432643453251075,
+            "accuracy_pct": 90.74074074074075,
+            "x_rmse_mm": 86.21136503054292,
+            "articulation_false_motion_mm": 13.145293235778809
+          },
+          "held": {
+            "skill_pct": 42.797864256273556,
+            "accuracy_pct": 87.43055555555556,
+            "x_rmse_mm": 94.54011693433246,
+            "articulation_false_motion_mm": 13.405878067016602
+          },
+          "seen": {
+            "skill_pct": 50.77845011301092,
+            "accuracy_pct": 89.58333333333334,
+            "x_rmse_mm": 87.69758930462139,
+            "articulation_false_motion_mm": 13.87430477142334
+          },
+          "by_subject": {
+            "S02": {
+              "skill_pct": 62.34514919539986,
+              "accuracy_pct": 93.75,
+              "x_rmse_mm": 76.70443558373121,
+              "articulation_false_motion_mm": 13.98565673828125
+            },
+            "S06": {
+              "skill_pct": 35.90336435014167,
+              "accuracy_pct": 83.10185185185185,
+              "x_rmse_mm": 100.07546812426293,
+              "articulation_false_motion_mm": 15.125778198242188
+            },
+            "S11": {
+              "skill_pct": 18.315696234910472,
+              "accuracy_pct": 80.32407407407408,
+              "x_rmse_mm": 112.97421149667406,
+              "articulation_false_motion_mm": 13.143531799316406
+            },
+            "S12": {
+              "skill_pct": 27.643238572718854,
+              "accuracy_pct": 81.01851851851852,
+              "x_rmse_mm": 106.32847207127863,
+              "articulation_false_motion_mm": 13.516485214233398
+            },
+            "S13": {
+              "skill_pct": 65.94185581511184,
+              "accuracy_pct": 95.83333333333334,
+              "x_rmse_mm": 72.9491948474332,
+              "articulation_false_motion_mm": 12.654297828674316
+            },
+            "S14": {
+              "skill_pct": 59.29459886550135,
+              "accuracy_pct": 95.83333333333334,
+              "x_rmse_mm": 79.75098072917608,
+              "articulation_false_motion_mm": 13.113092422485352
+            },
+            "S15": {
+              "skill_pct": 68.37295841473282,
+              "accuracy_pct": 96.06481481481481,
+              "x_rmse_mm": 70.29740569678228,
+              "articulation_false_motion_mm": 13.973024368286133
+            },
+            "S16": {
+              "skill_pct": 68.1524807355004,
+              "accuracy_pct": 95.83333333333334,
+              "x_rmse_mm": 70.54200794617391,
+              "articulation_false_motion_mm": 13.597128868103027
+            },
+            "S17": {
+              "skill_pct": 60.30255355103134,
+              "accuracy_pct": 93.98148148148148,
+              "x_rmse_mm": 78.75738700370495,
+              "articulation_false_motion_mm": 13.262849807739258
+            },
+            "S18": {
+              "skill_pct": 10.836905763345694,
+              "accuracy_pct": 77.54629629629629,
+              "x_rmse_mm": 118.03276441089243,
+              "articulation_false_motion_mm": 13.53115463256836
+            },
+            "S19": {
+              "skill_pct": 40.673565855916706,
+              "accuracy_pct": 84.49074074074075,
+              "x_rmse_mm": 96.27956862706134,
+              "articulation_false_motion_mm": 13.381369590759277
+            },
+            "S20": {
+              "skill_pct": 8.444788753966037,
+              "accuracy_pct": 73.37962962962963,
+              "x_rmse_mm": 119.60560922127695,
+              "articulation_false_motion_mm": 13.836899757385254
+            },
+            "S26": {
+              "skill_pct": 30.882025787825683,
+              "accuracy_pct": 84.95370370370371,
+              "x_rmse_mm": 103.92152554043959,
+              "articulation_false_motion_mm": 14.304133415222168
+            },
+            "S28": {
+              "skill_pct": 73.98326111867645,
+              "accuracy_pct": 96.52777777777779,
+              "x_rmse_mm": 63.7582578981484,
+              "articulation_false_motion_mm": 11.873888969421387
+            }
+          }
+        },
+        "0.0": {
+          "E01": {
+            "skill_pct": -36.82375859014684,
+            "accuracy_pct": 47.33796296296296,
+            "x_rmse_mm": 146.2146103496858,
+            "articulation_false_motion_mm": 6.302907943725586
+          },
+          "E02": {
+            "skill_pct": -41.303476371835444,
+            "accuracy_pct": 51.736111111111114,
+            "x_rmse_mm": 148.58892348724817,
+            "articulation_false_motion_mm": 7.249776363372803
+          },
+          "E03": {
+            "skill_pct": -41.983329357241495,
+            "accuracy_pct": 46.52777777777778,
+            "x_rmse_mm": 148.94594728313015,
+            "articulation_false_motion_mm": 6.494917869567871
+          },
+          "held": {
+            "skill_pct": -41.303476371835444,
+            "accuracy_pct": 51.736111111111114,
+            "x_rmse_mm": 148.58892348724817,
+            "articulation_false_motion_mm": 7.249776363372803
+          },
+          "seen": {
+            "skill_pct": -39.40354397369417,
+            "accuracy_pct": 46.932870370370374,
+            "x_rmse_mm": 147.58659744668455,
+            "articulation_false_motion_mm": 6.399633407592773
+          },
+          "by_subject": {
+            "S02": {
+              "skill_pct": -36.32401760164596,
+              "accuracy_pct": 45.83333333333333,
+              "x_rmse_mm": 145.94734581436273,
+              "articulation_false_motion_mm": 6.388921737670898
+            },
+            "S06": {
+              "skill_pct": -37.32349957864771,
+              "accuracy_pct": 48.842592592592595,
+              "x_rmse_mm": 146.48138724480904,
+              "articulation_false_motion_mm": 6.215703964233398
+            },
+            "S11": {
+              "skill_pct": -40.9323092896785,
+              "accuracy_pct": 55.55555555555556,
+              "x_rmse_mm": 148.39364314724625,
+              "articulation_false_motion_mm": 6.446977615356445
+            },
+            "S12": {
+              "skill_pct": -63.61322392342403,
+              "accuracy_pct": 52.31481481481482,
+              "x_rmse_mm": 159.88923115092837,
+              "articulation_false_motion_mm": 6.884219169616699
+            },
+            "S13": {
+              "skill_pct": -15.39304556531096,
+              "accuracy_pct": 53.00925925925925,
+              "x_rmse_mm": 134.27644383725627,
+              "articulation_false_motion_mm": 6.949994087219238
+            },
+            "S14": {
+              "skill_pct": -24.370621035801165,
+              "accuracy_pct": 48.148148148148145,
+              "x_rmse_mm": 139.4019710651321,
+              "articulation_false_motion_mm": 6.6367669105529785
+            },
+            "S15": {
+              "skill_pct": -29.227924123772866,
+              "accuracy_pct": 49.53703703703704,
+              "x_rmse_mm": 142.09807579393717,
+              "articulation_false_motion_mm": 6.290286064147949
+            },
+            "S16": {
+              "skill_pct": -26.691752949286606,
+              "accuracy_pct": 52.54629629629629,
+              "x_rmse_mm": 140.69678886998818,
+              "articulation_false_motion_mm": 6.622744560241699
+            },
+            "S17": {
+              "skill_pct": -20.367181544640502,
+              "accuracy_pct": 53.24074074074075,
+              "x_rmse_mm": 137.1399727152885,
+              "articulation_false_motion_mm": 6.4803466796875
+            },
+            "S18": {
+              "skill_pct": -55.232291795697996,
+              "accuracy_pct": 48.61111111111111,
+              "x_rmse_mm": 155.74031460440105,
+              "articulation_false_motion_mm": 7.49525785446167
+            },
+            "S19": {
+              "skill_pct": -27.434521889244046,
+              "accuracy_pct": 53.47222222222222,
+              "x_rmse_mm": 141.10862498513117,
+              "articulation_false_motion_mm": 7.721246242523193
+            },
+            "S20": {
+              "skill_pct": -109.77189160149794,
+              "accuracy_pct": 50.92592592592593,
+              "x_rmse_mm": 181.04380150321097,
+              "articulation_false_motion_mm": 10.152223587036133
+            },
+            "S26": {
+              "skill_pct": -33.38596999201005,
+              "accuracy_pct": 46.99074074074074,
+              "x_rmse_mm": 144.36605491337488,
+              "articulation_false_motion_mm": 6.478636741638184
+            },
+            "S28": {
+              "skill_pct": -50.58068872247292,
+              "accuracy_pct": 46.06481481481482,
+              "x_rmse_mm": 153.38915415662998,
+              "articulation_false_motion_mm": 6.511159896850586
+            }
+          }
+        }
+      },
+      "wrong_condition": {
+        "E01": {
+          "skill_pct": -94.77347265170604,
+          "accuracy_pct": 50.57870370370371,
+          "x_rmse_mm": 174.45158383296229,
+          "articulation_false_motion_mm": 10.602330207824707
+        },
+        "E02": {
+          "skill_pct": -97.49989839442831,
+          "accuracy_pct": 49.675925925925924,
+          "x_rmse_mm": 175.668321344884,
+          "articulation_false_motion_mm": 11.313509941101074
+        },
+        "E03": {
+          "skill_pct": -96.15394963350434,
+          "accuracy_pct": 48.379629629629626,
+          "x_rmse_mm": 175.0687140246225,
+          "articulation_false_motion_mm": 11.57089614868164
+        },
+        "held": {
+          "skill_pct": -97.49989839442831,
+          "accuracy_pct": 49.675925925925924,
+          "x_rmse_mm": 175.668321344884,
+          "articulation_false_motion_mm": 11.313509941101074
+        },
+        "seen": {
+          "skill_pct": -95.46371114260519,
+          "accuracy_pct": 49.47916666666667,
+          "x_rmse_mm": 174.76042133741856,
+          "articulation_false_motion_mm": 11.097185134887695
+        },
+        "by_subject": {
+          "S02": {
+            "skill_pct": -98.75882409239694,
+            "accuracy_pct": 50.46296296296296,
+            "x_rmse_mm": 176.22731418380357,
+            "articulation_false_motion_mm": 10.308259010314941
+          },
+          "S06": {
+            "skill_pct": -90.78812121101511,
+            "accuracy_pct": 50.69444444444444,
+            "x_rmse_mm": 172.65759160610668,
+            "articulation_false_motion_mm": 10.888460159301758
+          },
+          "S11": {
+            "skill_pct": -93.20350684424695,
+            "accuracy_pct": 51.388888888888886,
+            "x_rmse_mm": 173.74708039104883,
+            "articulation_false_motion_mm": 11.096138000488281
+          },
+          "S12": {
+            "skill_pct": -100.50633372664777,
+            "accuracy_pct": 50.231481481481474,
+            "x_rmse_mm": 177.00032385503908,
+            "articulation_false_motion_mm": 11.936214447021484
+          },
+          "S13": {
+            "skill_pct": -115.87721366128876,
+            "accuracy_pct": 47.4537037037037,
+            "x_rmse_mm": 183.65950733511286,
+            "articulation_false_motion_mm": 11.244508743286133
+          },
+          "S14": {
+            "skill_pct": -111.3028295511827,
+            "accuracy_pct": 47.68518518518518,
+            "x_rmse_mm": 181.70323914936765,
+            "articulation_false_motion_mm": 10.653280258178711
+          },
+          "S15": {
+            "skill_pct": -100.46315126979111,
+            "accuracy_pct": 48.148148148148145,
+            "x_rmse_mm": 176.98126281023326,
+            "articulation_false_motion_mm": 9.994832038879395
+          },
+          "S16": {
+            "skill_pct": -100.20382335987068,
+            "accuracy_pct": 47.91666666666667,
+            "x_rmse_mm": 176.8667504082658,
+            "articulation_false_motion_mm": 10.217106819152832
+          },
+          "S17": {
+            "skill_pct": -99.48933604705843,
+            "accuracy_pct": 51.388888888888886,
+            "x_rmse_mm": 176.55086733673352,
+            "articulation_false_motion_mm": 10.167115211486816
+          },
+          "S18": {
+            "skill_pct": -91.82696832865005,
+            "accuracy_pct": 49.53703703703704,
+            "x_rmse_mm": 173.12701638205277,
+            "articulation_false_motion_mm": 12.447649955749512
+          },
+          "S19": {
+            "skill_pct": -88.91232181084972,
+            "accuracy_pct": 50.92592592592593,
+            "x_rmse_mm": 171.80672362554753,
+            "articulation_false_motion_mm": 11.626445770263672
+          },
+          "S20": {
+            "skill_pct": -73.21349934469706,
+            "accuracy_pct": 52.083333333333336,
+            "x_rmse_mm": 164.51324953513293,
+            "articulation_false_motion_mm": 13.291038513183594
+          },
+          "S26": {
+            "skill_pct": -88.97304735913865,
+            "accuracy_pct": 49.53703703703704,
+            "x_rmse_mm": 171.8343348980797,
+            "articulation_false_motion_mm": 11.69918441772461
+          },
+          "S28": {
+            "skill_pct": -103.33485190787002,
+            "accuracy_pct": 47.22222222222222,
+            "x_rmse_mm": 178.24441256489553,
+            "articulation_false_motion_mm": 11.441170692443848
+          }
+        }
+      }
+    },
+    "visible_product": {
+      "parameters": 22433583,
+      "train_loss_mm": [
+        227.07289036501336,
+        68.22742908089249,
+        56.899229806192494
+      ],
+      "fit_first_clip_per_person": {
+        "E01": {
+          "skill_pct": 99.51341833127239,
+          "accuracy_pct": 100.0,
+          "x_rmse_mm": 8.719425768861646,
+          "articulation_false_motion_mm": 4.221322059631348,
+          "mpjpe_mm": 48.334563131403115,
+          "pa_mpjpe_mm": 12.133478247941916,
+          "root_mm": 43.6305046081543
+        },
+        "E03": {
+          "skill_pct": 99.50637516785442,
+          "accuracy_pct": 100.0,
+          "x_rmse_mm": 8.782304937927565,
+          "articulation_false_motion_mm": 4.142046928405762,
+          "mpjpe_mm": 48.45094448044966,
+          "pa_mpjpe_mm": 12.137197987966674,
+          "root_mm": 43.2808837890625
+        },
+        "by_subject": {
+          "S01": {
+            "skill_pct": 99.51155596333001,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.736096424014928,
+            "articulation_false_motion_mm": 4.021960735321045,
+            "mpjpe_mm": 48.50556338771222,
+            "pa_mpjpe_mm": 11.722731258134752,
+            "root_mm": 44.14012908935547
+          },
+          "S03": {
+            "skill_pct": 99.52871452519153,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.581279359094589,
+            "articulation_false_motion_mm": 4.461762428283691,
+            "mpjpe_mm": 47.83743011535785,
+            "pa_mpjpe_mm": 12.224753743054402,
+            "root_mm": 43.79953384399414
+          },
+          "S04": {
+            "skill_pct": 99.52892548267431,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.579358561812102,
+            "articulation_false_motion_mm": 3.860342025756836,
+            "mpjpe_mm": 48.43720714660681,
+            "pa_mpjpe_mm": 12.379307664177063,
+            "root_mm": 43.24437713623047
+          },
+          "S05": {
+            "skill_pct": 99.48658186467111,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.956650246891414,
+            "articulation_false_motion_mm": 4.276491165161133,
+            "mpjpe_mm": 48.657079507483346,
+            "pa_mpjpe_mm": 12.100779307743181,
+            "root_mm": 44.784725189208984
+          },
+          "S07": {
+            "skill_pct": 99.52995907227755,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.569941362496762,
+            "articulation_false_motion_mm": 4.126210689544678,
+            "mpjpe_mm": 47.917005215906705,
+            "pa_mpjpe_mm": 12.07777106135001,
+            "root_mm": 42.73982238769531
+          },
+          "S08": {
+            "skill_pct": 99.49508097518958,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.88220679936183,
+            "articulation_false_motion_mm": 4.375822067260742,
+            "mpjpe_mm": 48.67582860066381,
+            "pa_mpjpe_mm": 12.166259202131025,
+            "root_mm": 44.60972595214844
+          },
+          "S09": {
+            "skill_pct": 99.52275931529961,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.635326107590604,
+            "articulation_false_motion_mm": 4.114200115203857,
+            "mpjpe_mm": 48.06778789475937,
+            "pa_mpjpe_mm": 11.974806562678904,
+            "root_mm": 43.392120361328125
+          },
+          "S10": {
+            "skill_pct": 99.50376945154547,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.80545417318277,
+            "articulation_false_motion_mm": 4.492470741271973,
+            "mpjpe_mm": 48.578603182734824,
+            "pa_mpjpe_mm": 12.42141718426601,
+            "root_mm": 42.33354949951172
+          },
+          "S21": {
+            "skill_pct": 99.49336077539499,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.897324251961006,
+            "articulation_false_motion_mm": 4.100113868713379,
+            "mpjpe_mm": 48.381032032889145,
+            "pa_mpjpe_mm": 12.380711878110455,
+            "root_mm": 44.13108444213867
+          },
+          "S22": {
+            "skill_pct": 99.4994288529602,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.843881598312459,
+            "articulation_false_motion_mm": 4.366806983947754,
+            "mpjpe_mm": 48.41605087220517,
+            "pa_mpjpe_mm": 12.523993630719742,
+            "root_mm": 41.94218063354492
+          },
+          "S23": {
+            "skill_pct": 99.5003346561667,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.835876299154133,
+            "articulation_false_motion_mm": 4.349767208099365,
+            "mpjpe_mm": 48.438769876734106,
+            "pa_mpjpe_mm": 11.790094934464626,
+            "root_mm": 44.65802764892578
+          },
+          "S24": {
+            "skill_pct": 99.50254217416757,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.816336273436743,
+            "articulation_false_motion_mm": 4.142831802368164,
+            "mpjpe_mm": 48.84589055704797,
+            "pa_mpjpe_mm": 12.364073490951798,
+            "root_mm": 43.284698486328125
+          },
+          "S25": {
+            "skill_pct": 99.52552894597437,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.610232412165473,
+            "articulation_false_motion_mm": 3.9392759799957275,
+            "mpjpe_mm": 48.60463343857906,
+            "pa_mpjpe_mm": 11.761689901275764,
+            "root_mm": 45.31013870239258
+          },
+          "S27": {
+            "skill_pct": 99.51006358285855,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.749432277488076,
+            "articulation_false_motion_mm": 4.195147514343262,
+            "mpjpe_mm": 48.36859534512779,
+            "pa_mpjpe_mm": 12.132190521988996,
+            "root_mm": 41.46803283691406
+          },
+          "S29": {
+            "skill_pct": 99.51510681792125,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.704283985475488,
+            "articulation_false_motion_mm": 4.010978698730469,
+            "mpjpe_mm": 47.947658591155765,
+            "pa_mpjpe_mm": 11.777453684011897,
+            "root_mm": 43.550148010253906
+          },
+          "S30": {
+            "skill_pct": 99.50463553739172,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.797766607642059,
+            "articulation_false_motion_mm": 4.010467529296875,
+            "mpjpe_mm": 48.60492512985822,
+            "pa_mpjpe_mm": 12.36737586221012,
+            "root_mm": 41.90275955200195
+          }
+        }
+      },
+      "valid": {
+        "3.0": {
+          "E01": {
+            "skill_pct": 99.4563820559927,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 9.216306405015988,
+            "articulation_false_motion_mm": 4.085087776184082,
+            "mpjpe_mm": 48.2696043369694,
+            "pa_mpjpe_mm": 12.11898898337915,
+            "root_mm": 43.30280685424805
+          },
+          "E02": {
+            "skill_pct": 96.63095479475439,
+            "accuracy_pct": 99.12037037037037,
+            "x_rmse_mm": 22.943698771550057,
+            "articulation_false_motion_mm": 4.153160095214844,
+            "mpjpe_mm": 50.30945525342703,
+            "pa_mpjpe_mm": 12.322042913089229,
+            "root_mm": 45.2183837890625
+          },
+          "E03": {
+            "skill_pct": 99.50491160730878,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 8.795314738996137,
+            "articulation_false_motion_mm": 4.082685947418213,
+            "mpjpe_mm": 48.400215343761474,
+            "pa_mpjpe_mm": 12.13222458790244,
+            "root_mm": 43.48092269897461
+          },
+          "held": {
+            "skill_pct": 96.63095479475439,
+            "accuracy_pct": 99.12037037037037,
+            "x_rmse_mm": 22.943698771550057,
+            "articulation_false_motion_mm": 4.153160095214844,
+            "mpjpe_mm": 50.30945525342703,
+            "pa_mpjpe_mm": 12.322042913089229,
+            "root_mm": 45.2183837890625
+          },
+          "seen": {
+            "skill_pct": 99.48064683165074,
+            "accuracy_pct": 100.0,
+            "x_rmse_mm": 9.008270230991672,
+            "articulation_false_motion_mm": 4.083886623382568,
+            "mpjpe_mm": 48.334909840365434,
+            "pa_mpjpe_mm": 12.125606785640795,
+            "root_mm": 43.39186477661133
+          },
+          "by_subject": {
+            "S02": {
+              "skill_pct": 99.40443502408314,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 9.646607045329922,
+              "articulation_false_motion_mm": 4.0544610023498535,
+              "mpjpe_mm": 48.17457998930028,
+              "pa_mpjpe_mm": 12.168621819223242,
+              "root_mm": 42.85016632080078
+            },
+            "S06": {
+              "skill_pct": 99.50832908790228,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 8.76490616123576,
+              "articulation_false_motion_mm": 4.115486145019531,
+              "mpjpe_mm": 48.364628684638525,
+              "pa_mpjpe_mm": 12.069356147535055,
+              "root_mm": 43.75545120239258
+            },
+            "S11": {
+              "skill_pct": 98.58983169515825,
+              "accuracy_pct": 99.76851851851852,
+              "x_rmse_mm": 14.843813446399963,
+              "articulation_false_motion_mm": 3.9820191860198975,
+              "mpjpe_mm": 48.841424378176406,
+              "pa_mpjpe_mm": 12.208228999072395,
+              "root_mm": 43.409507751464844
+            },
+            "S12": {
+              "skill_pct": 91.36060042314571,
+              "accuracy_pct": 97.45370370370371,
+              "x_rmse_mm": 36.74106944392722,
+              "articulation_false_motion_mm": 4.200733184814453,
+              "mpjpe_mm": 53.91962285150845,
+              "pa_mpjpe_mm": 12.243285546369536,
+              "root_mm": 49.444580078125
+            },
+            "S13": {
+              "skill_pct": 97.10537189990468,
+              "accuracy_pct": 99.30555555555556,
+              "x_rmse_mm": 21.267008267264433,
+              "articulation_false_motion_mm": 4.1806159019470215,
+              "mpjpe_mm": 49.67744863863391,
+              "pa_mpjpe_mm": 12.239751548473388,
+              "root_mm": 44.543548583984375
+            },
+            "S14": {
+              "skill_pct": 94.41485481566892,
+              "accuracy_pct": 98.14814814814815,
+              "x_rmse_mm": 29.541139704685268,
+              "articulation_false_motion_mm": 4.161726474761963,
+              "mpjpe_mm": 51.713847278385664,
+              "pa_mpjpe_mm": 12.163286290625635,
+              "root_mm": 46.98036575317383
+            },
+            "S15": {
+              "skill_pct": 98.14261549298648,
+              "accuracy_pct": 99.53703703703704,
+              "x_rmse_mm": 17.035736826473368,
+              "articulation_false_motion_mm": 4.06491231918335,
+              "mpjpe_mm": 49.245306699234376,
+              "pa_mpjpe_mm": 12.317295776397618,
+              "root_mm": 44.0513916015625
+            },
+            "S16": {
+              "skill_pct": 95.38036337105822,
+              "accuracy_pct": 98.8425925925926,
+              "x_rmse_mm": 26.866674957503605,
+              "articulation_false_motion_mm": 4.064975261688232,
+              "mpjpe_mm": 50.756907784772984,
+              "pa_mpjpe_mm": 12.215842271941503,
+              "root_mm": 45.415855407714844
+            },
+            "S17": {
+              "skill_pct": 97.02259270692058,
+              "accuracy_pct": 99.30555555555556,
+              "x_rmse_mm": 21.568956616945098,
+              "articulation_false_motion_mm": 4.096172332763672,
+              "mpjpe_mm": 50.25918539069218,
+              "pa_mpjpe_mm": 12.265216582592306,
+              "root_mm": 44.96088790893555
+            },
+            "S18": {
+              "skill_pct": 97.7504307998083,
+              "accuracy_pct": 99.53703703703704,
+              "x_rmse_mm": 18.748204914869966,
+              "articulation_false_motion_mm": 4.261327743530273,
+              "mpjpe_mm": 49.79354481154858,
+              "pa_mpjpe_mm": 12.455622064718577,
+              "root_mm": 45.019569396972656
+            },
+            "S19": {
+              "skill_pct": 99.42328791826311,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 9.4926952321977,
+              "articulation_false_motion_mm": 4.244672775268555,
+              "mpjpe_mm": 48.686197100454336,
+              "pa_mpjpe_mm": 12.514622804115175,
+              "root_mm": 43.22334671020508
+            },
+            "S20": {
+              "skill_pct": 97.11959882462958,
+              "accuracy_pct": 99.30555555555556,
+              "x_rmse_mm": 21.214680851986135,
+              "articulation_false_motion_mm": 4.264371871948242,
+              "mpjpe_mm": 50.20106760086342,
+              "pa_mpjpe_mm": 12.597277246586167,
+              "root_mm": 45.134769439697266
+            },
+            "S26": {
+              "skill_pct": 99.49498239873687,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 8.88307380344018,
+              "articulation_false_motion_mm": 4.103321552276611,
+              "mpjpe_mm": 48.53840054309028,
+              "pa_mpjpe_mm": 12.210723462362965,
+              "root_mm": 43.80812454223633
+            },
+            "S28": {
+              "skill_pct": 99.5148408158807,
+              "accuracy_pct": 100.0,
+              "x_rmse_mm": 8.706671150252559,
+              "articulation_false_motion_mm": 4.06194543838501,
+              "mpjpe_mm": 48.26203014443265,
+              "pa_mpjpe_mm": 12.053725713441917,
+              "root_mm": 43.153717041015625
+            }
+          }
+        },
+        "1.0": {
+          "E01": {
+            "skill_pct": 69.93872864860724,
+            "accuracy_pct": 90.50925925925925,
+            "x_rmse_mm": 68.53520007014731,
+            "articulation_false_motion_mm": 4.0025248527526855
+          },
+          "E02": {
+            "skill_pct": 49.71641824319393,
+            "accuracy_pct": 83.19444444444444,
+            "x_rmse_mm": 88.6386464782769,
+            "articulation_false_motion_mm": 4.090165138244629
+          },
+          "E03": {
+            "skill_pct": 67.33431270247398,
+            "accuracy_pct": 89.00462962962963,
+            "x_rmse_mm": 71.4423798612451,
+            "articulation_false_motion_mm": 4.02239465713501
+          },
+          "held": {
+            "skill_pct": 49.71641824319393,
+            "accuracy_pct": 83.19444444444444,
+            "x_rmse_mm": 88.6386464782769,
+            "articulation_false_motion_mm": 4.090165138244629
+          },
+          "seen": {
+            "skill_pct": 68.6365206755406,
+            "accuracy_pct": 89.75694444444444,
+            "x_rmse_mm": 70.00388306691836,
+            "articulation_false_motion_mm": 4.012472629547119
+          },
+          "by_subject": {
+            "S02": {
+              "skill_pct": 69.80252177559004,
+              "accuracy_pct": 90.97222222222221,
+              "x_rmse_mm": 68.69029023496739,
+              "articulation_false_motion_mm": 4.047746658325195
+            },
+            "S06": {
+              "skill_pct": 70.07493552162443,
+              "accuracy_pct": 90.04629629629629,
+              "x_rmse_mm": 68.37975815068508,
+              "articulation_false_motion_mm": 3.9567863941192627
+            },
+            "S11": {
+              "skill_pct": 45.58236945751594,
+              "accuracy_pct": 81.94444444444444,
+              "x_rmse_mm": 92.21038321286349,
+              "articulation_false_motion_mm": 3.9723451137542725
+            },
+            "S12": {
+              "skill_pct": 22.67345179016358,
+              "accuracy_pct": 73.14814814814815,
+              "x_rmse_mm": 109.91939391111534,
+              "articulation_false_motion_mm": 4.067045211791992
+            },
+            "S13": {
+              "skill_pct": 68.80125789420943,
+              "accuracy_pct": 91.20370370370371,
+              "x_rmse_mm": 69.81979270973078,
+              "articulation_false_motion_mm": 4.099312782287598
+            },
+            "S14": {
+              "skill_pct": 43.372632990102545,
+              "accuracy_pct": 79.86111111111111,
+              "x_rmse_mm": 94.06394684094687,
+              "articulation_false_motion_mm": 4.139259338378906
+            },
+            "S15": {
+              "skill_pct": 72.47282603338451,
+              "accuracy_pct": 93.05555555555556,
+              "x_rmse_mm": 65.58293171461361,
+              "articulation_false_motion_mm": 3.9734957218170166
+            },
+            "S16": {
+              "skill_pct": 58.00286636079336,
+              "accuracy_pct": 86.3425925925926,
+              "x_rmse_mm": 81.0064943762291,
+              "articulation_false_motion_mm": 4.039981365203857
+            },
+            "S17": {
+              "skill_pct": 41.33620886371951,
+              "accuracy_pct": 79.86111111111111,
+              "x_rmse_mm": 95.74036434568143,
+              "articulation_false_motion_mm": 4.0770039558410645
+            },
+            "S18": {
+              "skill_pct": 45.3561440603803,
+              "accuracy_pct": 81.71296296296296,
+              "x_rmse_mm": 92.40185328534044,
+              "articulation_false_motion_mm": 4.2009148597717285
+            },
+            "S19": {
+              "skill_pct": 57.98413582686648,
+              "accuracy_pct": 85.18518518518519,
+              "x_rmse_mm": 81.02455662977806,
+              "articulation_false_motion_mm": 4.1447601318359375
+            },
+            "S20": {
+              "skill_pct": 41.58228915480366,
+              "accuracy_pct": 79.62962962962963,
+              "x_rmse_mm": 95.53934958728748,
+              "articulation_false_motion_mm": 4.18060827255249
+            },
+            "S26": {
+              "skill_pct": 51.13158016213386,
+              "accuracy_pct": 82.63888888888889,
+              "x_rmse_mm": 87.38243873723475,
+              "articulation_false_motion_mm": 4.03379487991333
+            },
+            "S28": {
+              "skill_pct": 83.53704524281412,
+              "accuracy_pct": 95.37037037037037,
+              "x_rmse_mm": 50.71820857256588,
+              "articulation_false_motion_mm": 4.01096248626709
+            }
+          }
+        },
+        "0.0": {
+          "E01": {
+            "skill_pct": -20.06692027372057,
+            "accuracy_pct": 48.495370370370374,
+            "x_rmse_mm": 136.96881503747062,
+            "articulation_false_motion_mm": 4.042703628540039
+          },
+          "E02": {
+            "skill_pct": -25.13719731270616,
+            "accuracy_pct": 49.93055555555556,
+            "x_rmse_mm": 139.83092318979496,
+            "articulation_false_motion_mm": 4.076283931732178
+          },
+          "E03": {
+            "skill_pct": -10.075443118405714,
+            "accuracy_pct": 49.18981481481482,
+            "x_rmse_mm": 131.14605593478933,
+            "articulation_false_motion_mm": 4.019687652587891
+          },
+          "held": {
+            "skill_pct": -25.13719731270616,
+            "accuracy_pct": 49.93055555555556,
+            "x_rmse_mm": 139.83092318979496,
+            "articulation_false_motion_mm": 4.076283931732178
+          },
+          "seen": {
+            "skill_pct": -15.07118169606314,
+            "accuracy_pct": 48.842592592592595,
+            "x_rmse_mm": 134.08904556305063,
+            "articulation_false_motion_mm": 4.031211853027344
+          },
+          "by_subject": {
+            "S02": {
+              "skill_pct": -20.09229877510885,
+              "accuracy_pct": 46.52777777777778,
+              "x_rmse_mm": 136.98328979700682,
+              "articulation_false_motion_mm": 4.0982255935668945
+            },
+            "S06": {
+              "skill_pct": -20.041541772332305,
+              "accuracy_pct": 50.46296296296296,
+              "x_rmse_mm": 136.95433874809123,
+              "articulation_false_motion_mm": 3.9864089488983154
+            },
+            "S11": {
+              "skill_pct": -37.00730084316008,
+              "accuracy_pct": 50.0,
+              "x_rmse_mm": 146.3126472890972,
+              "articulation_false_motion_mm": 3.8997433185577393
+            },
+            "S12": {
+              "skill_pct": -49.94521749245238,
+              "accuracy_pct": 45.13888888888889,
+              "x_rmse_mm": 153.0651502896583,
+              "articulation_false_motion_mm": 3.996675729751587
+            },
+            "S13": {
+              "skill_pct": -14.162658417304087,
+              "accuracy_pct": 51.85185185185185,
+              "x_rmse_mm": 133.55865893944787,
+              "articulation_false_motion_mm": 4.128689765930176
+            },
+            "S14": {
+              "skill_pct": -23.613660621525234,
+              "accuracy_pct": 49.76851851851852,
+              "x_rmse_mm": 138.97710053139446,
+              "articulation_false_motion_mm": 4.058722496032715
+            },
+            "S15": {
+              "skill_pct": -15.935802008128563,
+              "accuracy_pct": 52.31481481481482,
+              "x_rmse_mm": 134.5918610606529,
+              "articulation_false_motion_mm": 3.9831371307373047
+            },
+            "S16": {
+              "skill_pct": -20.73019453541558,
+              "accuracy_pct": 52.77777777777778,
+              "x_rmse_mm": 137.34661588899337,
+              "articulation_false_motion_mm": 4.029900550842285
+            },
+            "S17": {
+              "skill_pct": -27.318841042098963,
+              "accuracy_pct": 50.0,
+              "x_rmse_mm": 141.04456357062458,
+              "articulation_false_motion_mm": 4.077563762664795
+            },
+            "S18": {
+              "skill_pct": -26.093173542230353,
+              "accuracy_pct": 48.148148148148145,
+              "x_rmse_mm": 140.36402090982395,
+              "articulation_false_motion_mm": 4.1917572021484375
+            },
+            "S19": {
+              "skill_pct": -16.542148509076647,
+              "accuracy_pct": 48.379629629629626,
+              "x_rmse_mm": 134.94336109843724,
+              "articulation_false_motion_mm": 4.152044296264648
+            },
+            "S20": {
+              "skill_pct": -20.022976115669742,
+              "accuracy_pct": 50.92592592592593,
+              "x_rmse_mm": 136.94374764140713,
+              "articulation_false_motion_mm": 4.232950687408447
+            },
+            "S26": {
+              "skill_pct": -9.808900803007049,
+              "accuracy_pct": 50.69444444444444,
+              "x_rmse_mm": 130.9871778093942,
+              "articulation_false_motion_mm": 4.05503511428833
+            },
+            "S28": {
+              "skill_pct": -10.341985433804401,
+              "accuracy_pct": 47.68518518518518,
+              "x_rmse_mm": 131.30474181853424,
+              "articulation_false_motion_mm": 3.9840266704559326
+            }
+          }
+        }
+      },
+      "wrong_condition": {
+        "E01": {
+          "skill_pct": -98.18601648872587,
+          "accuracy_pct": 50.46296296296296,
+          "x_rmse_mm": 175.9731941983307,
+          "articulation_false_motion_mm": 4.114784240722656
+        },
+        "E02": {
+          "skill_pct": -99.28366407866915,
+          "accuracy_pct": 49.629629629629626,
+          "x_rmse_mm": 176.45983257470255,
+          "articulation_false_motion_mm": 4.165343284606934
+        },
+        "E03": {
+          "skill_pct": -109.04001542727562,
+          "accuracy_pct": 48.148148148148145,
+          "x_rmse_mm": 180.72770238818347,
+          "articulation_false_motion_mm": 4.0836029052734375
+        },
+        "held": {
+          "skill_pct": -99.28366407866915,
+          "accuracy_pct": 49.629629629629626,
+          "x_rmse_mm": 176.45983257470255,
+          "articulation_false_motion_mm": 4.165343284606934
+        },
+        "seen": {
+          "skill_pct": -103.61301595800074,
+          "accuracy_pct": 49.30555555555556,
+          "x_rmse_mm": 178.36629093928488,
+          "articulation_false_motion_mm": 4.099222660064697
+        },
+        "by_subject": {
+          "S02": {
+            "skill_pct": -97.78774062899298,
+            "accuracy_pct": 50.46296296296296,
+            "x_rmse_mm": 175.79628685862554,
+            "articulation_false_motion_mm": 4.057031631469727
+          },
+          "S06": {
+            "skill_pct": -98.58429234845876,
+            "accuracy_pct": 50.46296296296296,
+            "x_rmse_mm": 176.1499238701132,
+            "articulation_false_motion_mm": 4.171738147735596
+          },
+          "S11": {
+            "skill_pct": -93.24772000319629,
+            "accuracy_pct": 50.69444444444444,
+            "x_rmse_mm": 173.76695960538476,
+            "articulation_false_motion_mm": 4.024251937866211
+          },
+          "S12": {
+            "skill_pct": -97.24432682161492,
+            "accuracy_pct": 49.53703703703704,
+            "x_rmse_mm": 175.55462416546405,
+            "articulation_false_motion_mm": 4.229038715362549
+          },
+          "S13": {
+            "skill_pct": -110.21298209664829,
+            "accuracy_pct": 46.75925925925926,
+            "x_rmse_mm": 181.23404330478667,
+            "articulation_false_motion_mm": 4.149267673492432
+          },
+          "S14": {
+            "skill_pct": -108.12219086223793,
+            "accuracy_pct": 47.4537037037037,
+            "x_rmse_mm": 180.33050857307722,
+            "articulation_false_motion_mm": 4.187000274658203
+          },
+          "S15": {
+            "skill_pct": -105.47879247062788,
+            "accuracy_pct": 48.61111111111111,
+            "x_rmse_mm": 179.18164337770654,
+            "articulation_false_motion_mm": 4.113439559936523
+          },
+          "S16": {
+            "skill_pct": -107.27957712743321,
+            "accuracy_pct": 48.379629629629626,
+            "x_rmse_mm": 179.96509085420274,
+            "articulation_false_motion_mm": 4.0954670906066895
+          },
+          "S17": {
+            "skill_pct": -90.08738823660832,
+            "accuracy_pct": 51.388888888888886,
+            "x_rmse_mm": 172.34022865242477,
+            "articulation_false_motion_mm": 4.05856466293335
+          },
+          "S18": {
+            "skill_pct": -100.0847709310289,
+            "accuracy_pct": 49.76851851851852,
+            "x_rmse_mm": 176.8141551402864,
+            "articulation_false_motion_mm": 4.269585609436035
+          },
+          "S19": {
+            "skill_pct": -96.53316999351769,
+            "accuracy_pct": 50.92592592592593,
+            "x_rmse_mm": 175.23786066797078,
+            "articulation_false_motion_mm": 4.213397026062012
+          },
+          "S20": {
+            "skill_pct": -84.54572224377823,
+            "accuracy_pct": 52.77777777777778,
+            "x_rmse_mm": 169.80950827497958,
+            "articulation_false_motion_mm": 4.304283142089844
+          },
+          "S26": {
+            "skill_pct": -103.09513665832868,
+            "accuracy_pct": 49.53703703703704,
+            "x_rmse_mm": 178.13931374871706,
+            "articulation_false_motion_mm": 4.084347724914551
+          },
+          "S28": {
+            "skill_pct": -114.98489419622251,
+            "accuracy_pct": 46.75925925925926,
+            "x_rmse_mm": 183.27953982417068,
+            "articulation_false_motion_mm": 4.082857131958008
+          }
+        }
+      }
+    },
+    "hidden_product": {
+      "parameters": 22433583,
+      "train_loss_mm": [
+        301.1457584798336,
+        155.02806601149064,
+        145.52543736580344
+      ],
+      "fit_first_clip_per_person": {
+        "E01": {
+          "skill_pct": -29.318569999061772,
+          "accuracy_pct": 53.125,
+          "x_rmse_mm": 142.14790382680079,
+          "articulation_false_motion_mm": 8.951407432556152,
+          "mpjpe_mm": 134.3291436434255,
+          "pa_mpjpe_mm": 17.92836843598701,
+          "root_mm": 131.73959350585938
+        },
+        "E03": {
+          "skill_pct": -36.69584481249019,
+          "accuracy_pct": 53.90625,
+          "x_rmse_mm": 146.14624782029676,
+          "articulation_false_motion_mm": 8.406160354614258,
+          "mpjpe_mm": 135.11756600777608,
+          "pa_mpjpe_mm": 17.667754070119777,
+          "root_mm": 133.73533630371094
+        },
+        "by_subject": {
+          "S01": {
+            "skill_pct": -95.66215533554382,
+            "accuracy_pct": 43.75,
+            "x_rmse_mm": 174.84911143948864,
+            "articulation_false_motion_mm": 7.114785671234131,
+            "mpjpe_mm": 158.50142525813592,
+            "pa_mpjpe_mm": 15.535414342631853,
+            "root_mm": 148.4603271484375
+          },
+          "S03": {
+            "skill_pct": -32.568064565128466,
+            "accuracy_pct": 43.75,
+            "x_rmse_mm": 143.92275736762872,
+            "articulation_false_motion_mm": 7.251199245452881,
+            "mpjpe_mm": 141.2168534092928,
+            "pa_mpjpe_mm": 19.450000182218815,
+            "root_mm": 137.90866088867188
+          },
+          "S04": {
+            "skill_pct": 0.3306403555255688,
+            "accuracy_pct": 56.25,
+            "x_rmse_mm": 124.79317867755886,
+            "articulation_false_motion_mm": 10.331487655639648,
+            "mpjpe_mm": 120.04108423441207,
+            "pa_mpjpe_mm": 17.438432791347225,
+            "root_mm": 117.7249526977539
+          },
+          "S05": {
+            "skill_pct": -58.3134903237696,
+            "accuracy_pct": 37.5,
+            "x_rmse_mm": 157.27836107706932,
+            "articulation_false_motion_mm": 8.620148658752441,
+            "mpjpe_mm": 153.86099336470588,
+            "pa_mpjpe_mm": 17.600749532623883,
+            "root_mm": 147.2904052734375
+          },
+          "S07": {
+            "skill_pct": -17.75090294778574,
+            "accuracy_pct": 56.25,
+            "x_rmse_mm": 135.64136015829214,
+            "articulation_false_motion_mm": 10.062956809997559,
+            "mpjpe_mm": 131.30393467334093,
+            "pa_mpjpe_mm": 19.312999187077104,
+            "root_mm": 132.84707641601562
+          },
+          "S08": {
+            "skill_pct": -0.16069899562374257,
+            "accuracy_pct": 75.0,
+            "x_rmse_mm": 125.10039655439232,
+            "articulation_false_motion_mm": 10.290721893310547,
+            "mpjpe_mm": 110.28668776221119,
+            "pa_mpjpe_mm": 17.675502479162752,
+            "root_mm": 115.4521255493164
+          },
+          "S09": {
+            "skill_pct": -22.38595347652832,
+            "accuracy_pct": 50.0,
+            "x_rmse_mm": 138.28523142659722,
+            "articulation_false_motion_mm": 7.030467510223389,
+            "mpjpe_mm": 137.0177641583291,
+            "pa_mpjpe_mm": 18.871721955771736,
+            "root_mm": 131.5673828125
+          },
+          "S10": {
+            "skill_pct": -8.037934703640204,
+            "accuracy_pct": 62.5,
+            "x_rmse_mm": 129.92662274316137,
+            "articulation_false_motion_mm": 10.009267807006836,
+            "mpjpe_mm": 122.40440628697634,
+            "pa_mpjpe_mm": 17.542127017062725,
+            "root_mm": 122.665771484375
+          },
+          "S21": {
+            "skill_pct": -87.69742051896048,
+            "accuracy_pct": 50.0,
+            "x_rmse_mm": 171.25338523978897,
+            "articulation_false_motion_mm": 9.423389434814453,
+            "mpjpe_mm": 152.96378067890495,
+            "pa_mpjpe_mm": 17.29662804103899,
+            "root_mm": 144.75125122070312
+          },
+          "S22": {
+            "skill_pct": -24.471439402204666,
+            "accuracy_pct": 50.0,
+            "x_rmse_mm": 139.45846122266832,
+            "articulation_false_motion_mm": 7.671058177947998,
+            "mpjpe_mm": 134.8066411016177,
+            "pa_mpjpe_mm": 18.374084096966563,
+            "root_mm": 131.30987548828125
+          },
+          "S23": {
+            "skill_pct": -24.291569078974007,
+            "accuracy_pct": 50.0,
+            "x_rmse_mm": 139.35766096124635,
+            "articulation_false_motion_mm": 5.894349575042725,
+            "mpjpe_mm": 137.3908080518144,
+            "pa_mpjpe_mm": 18.766410583320308,
+            "root_mm": 137.14573669433594
+          },
+          "S24": {
+            "skill_pct": -14.817534336437577,
+            "accuracy_pct": 62.5,
+            "x_rmse_mm": 133.94118015034948,
+            "articulation_false_motion_mm": 7.533444404602051,
+            "mpjpe_mm": 124.75355891859125,
+            "pa_mpjpe_mm": 17.630040891999595,
+            "root_mm": 132.51889038085938
+          },
+          "S25": {
+            "skill_pct": -14.962737247344226,
+            "accuracy_pct": 62.5,
+            "x_rmse_mm": 134.0258471150156,
+            "articulation_false_motion_mm": 10.055010795593262,
+            "mpjpe_mm": 120.04037651220217,
+            "pa_mpjpe_mm": 16.955730323302898,
+            "root_mm": 115.45941162109375
+          },
+          "S27": {
+            "skill_pct": -17.261117455373643,
+            "accuracy_pct": 56.25,
+            "x_rmse_mm": 135.3589657259619,
+            "articulation_false_motion_mm": 7.658604145050049,
+            "mpjpe_mm": 128.15119935329534,
+            "pa_mpjpe_mm": 17.86652037166936,
+            "root_mm": 129.0570831298828
+          },
+          "S29": {
+            "skill_pct": -65.65903724635271,
+            "accuracy_pct": 43.75,
+            "x_rmse_mm": 160.88575005183836,
+            "articulation_false_motion_mm": 7.3926825523376465,
+            "mpjpe_mm": 150.36040598190425,
+            "pa_mpjpe_mm": 17.736825694392756,
+            "root_mm": 143.84161376953125
+          },
+          "S30": {
+            "skill_pct": -44.405903214274225,
+            "accuracy_pct": 56.25,
+            "x_rmse_mm": 150.21125915599785,
+            "articulation_false_motion_mm": 10.571541786193848,
+            "mpjpe_mm": 132.47375746387846,
+            "pa_mpjpe_mm": 16.71579255826777,
+            "root_mm": 135.79873657226562
+          }
+        }
+      },
+      "valid": {
+        "3.0": {
+          "E01": {
+            "skill_pct": -29.06081381749017,
+            "accuracy_pct": 52.31481481481482,
+            "x_rmse_mm": 142.00616943986216,
+            "articulation_false_motion_mm": 7.660086631774902,
+            "mpjpe_mm": 135.49659165111154,
+            "pa_mpjpe_mm": 18.2766080639337,
+            "root_mm": 136.4497528076172
+          },
+          "E02": {
+            "skill_pct": -49.99976987051369,
+            "accuracy_pct": 48.7962962962963,
+            "x_rmse_mm": 153.09299148644186,
+            "articulation_false_motion_mm": 8.635720252990723,
+            "mpjpe_mm": 143.35412572165455,
+            "pa_mpjpe_mm": 17.70919580147874,
+            "root_mm": 140.9287872314453
+          },
+          "E03": {
+            "skill_pct": -54.39321002997622,
+            "accuracy_pct": 52.77777777777778,
+            "x_rmse_mm": 155.31883036896647,
+            "articulation_false_motion_mm": 8.460289001464844,
+            "mpjpe_mm": 140.93415737197014,
+            "pa_mpjpe_mm": 17.27313576103874,
+            "root_mm": 138.99649047851562
+          },
+          "held": {
+            "skill_pct": -49.99976987051369,
+            "accuracy_pct": 48.7962962962963,
+            "x_rmse_mm": 153.09299148644186,
+            "articulation_false_motion_mm": 8.635720252990723,
+            "mpjpe_mm": 143.35412572165455,
+            "pa_mpjpe_mm": 17.70919580147874,
+            "root_mm": 140.9287872314453
+          },
+          "seen": {
+            "skill_pct": -41.7270119237332,
+            "accuracy_pct": 52.54629629629629,
+            "x_rmse_mm": 148.81144315234403,
+            "articulation_false_motion_mm": 8.070112228393555,
+            "mpjpe_mm": 138.21537451154083,
+            "pa_mpjpe_mm": 17.77487191248622,
+            "root_mm": 137.72312927246094
+          },
+          "by_subject": {
+            "S02": {
+              "skill_pct": -24.62697022941258,
+              "accuracy_pct": 52.54629629629629,
+              "x_rmse_mm": 139.54556280421716,
+              "articulation_false_motion_mm": 7.039219856262207,
+              "mpjpe_mm": 134.55884450909858,
+              "pa_mpjpe_mm": 18.597935220917897,
+              "root_mm": 136.58999633789062
+            },
+            "S06": {
+              "skill_pct": -33.49465740556772,
+              "accuracy_pct": 52.083333333333336,
+              "x_rmse_mm": 144.42486011632468,
+              "articulation_false_motion_mm": 8.234272003173828,
+              "mpjpe_mm": 136.4343387931245,
+              "pa_mpjpe_mm": 17.9552809069495,
+              "root_mm": 136.3095245361328
+            },
+            "S11": {
+              "skill_pct": -54.95404632469716,
+              "accuracy_pct": 44.44444444444444,
+              "x_rmse_mm": 155.60067396458774,
+              "articulation_false_motion_mm": 7.628850936889648,
+              "mpjpe_mm": 147.4846710916406,
+              "pa_mpjpe_mm": 17.4865654354487,
+              "root_mm": 142.26902770996094
+            },
+            "S12": {
+              "skill_pct": -58.79804574864438,
+              "accuracy_pct": 49.76851851851852,
+              "x_rmse_mm": 157.51887076863423,
+              "articulation_false_motion_mm": 9.116900444030762,
+              "mpjpe_mm": 144.98352226120875,
+              "pa_mpjpe_mm": 17.547768350392452,
+              "root_mm": 142.81759643554688
+            },
+            "S13": {
+              "skill_pct": -51.497058673763284,
+              "accuracy_pct": 46.2962962962963,
+              "x_rmse_mm": 153.85517676625483,
+              "articulation_false_motion_mm": 7.967483043670654,
+              "mpjpe_mm": 145.18223787796288,
+              "pa_mpjpe_mm": 17.596066946713623,
+              "root_mm": 140.05316162109375
+            },
+            "S14": {
+              "skill_pct": -54.588784044956725,
+              "accuracy_pct": 50.92592592592593,
+              "x_rmse_mm": 155.41717249720023,
+              "articulation_false_motion_mm": 9.231057167053223,
+              "mpjpe_mm": 142.88124230115758,
+              "pa_mpjpe_mm": 17.591110284797992,
+              "root_mm": 140.71910095214844
+            },
+            "S15": {
+              "skill_pct": -27.8084458715659,
+              "accuracy_pct": 51.388888888888886,
+              "x_rmse_mm": 141.31549691181138,
+              "articulation_false_motion_mm": 7.062088489532471,
+              "mpjpe_mm": 136.59725077695717,
+              "pa_mpjpe_mm": 18.361575070565298,
+              "root_mm": 135.3534393310547
+            },
+            "S16": {
+              "skill_pct": -33.18183519364797,
+              "accuracy_pct": 50.231481481481474,
+              "x_rmse_mm": 144.25554321760913,
+              "articulation_false_motion_mm": 8.182576179504395,
+              "mpjpe_mm": 138.08450580330646,
+              "pa_mpjpe_mm": 18.223342329231933,
+              "root_mm": 136.60032653808594
+            },
+            "S17": {
+              "skill_pct": -53.534371657944014,
+              "accuracy_pct": 47.68518518518518,
+              "x_rmse_mm": 154.88623428682664,
+              "articulation_false_motion_mm": 8.290543556213379,
+              "mpjpe_mm": 146.2206435408836,
+              "pa_mpjpe_mm": 17.64216427836073,
+              "root_mm": 143.22470092773438
+            },
+            "S18": {
+              "skill_pct": -62.5394964983913,
+              "accuracy_pct": 49.53703703703704,
+              "x_rmse_mm": 159.36372337478073,
+              "articulation_false_motion_mm": 9.637449264526367,
+              "mpjpe_mm": 145.91316509386706,
+              "pa_mpjpe_mm": 17.066487841273698,
+              "root_mm": 143.19789123535156
+            },
+            "S19": {
+              "skill_pct": -64.95217788177412,
+              "accuracy_pct": 47.91666666666667,
+              "x_rmse_mm": 160.5421371292509,
+              "articulation_false_motion_mm": 9.504626274108887,
+              "mpjpe_mm": 147.17388354877568,
+              "pa_mpjpe_mm": 17.530900285513866,
+              "root_mm": 142.32582092285156
+            },
+            "S20": {
+              "skill_pct": -38.14343680975203,
+              "accuracy_pct": 49.76851851851852,
+              "x_rmse_mm": 146.91804518684475,
+              "articulation_false_motion_mm": 9.325616836547852,
+              "mpjpe_mm": 139.02013492078552,
+              "pa_mpjpe_mm": 18.045977192489058,
+              "root_mm": 142.72671508789062
+            },
+            "S26": {
+              "skill_pct": -60.85882705516013,
+              "accuracy_pct": 52.77777777777778,
+              "x_rmse_mm": 158.53766658863367,
+              "articulation_false_motion_mm": 8.615204811096191,
+              "mpjpe_mm": 142.55828959038791,
+              "pa_mpjpe_mm": 17.103640986646052,
+              "root_mm": 139.42999267578125
+            },
+            "S28": {
+              "skill_pct": -47.92759300479232,
+              "accuracy_pct": 52.77777777777778,
+              "x_rmse_mm": 152.0318598419384,
+              "articulation_false_motion_mm": 8.302482604980469,
+              "mpjpe_mm": 139.31002515355235,
+              "pa_mpjpe_mm": 17.442630535431434,
+              "root_mm": 138.56301879882812
+            }
+          }
+        },
+        "1.0": {
+          "E01": {
+            "skill_pct": -32.22751115595428,
+            "accuracy_pct": 52.54629629629629,
+            "x_rmse_mm": 143.7377772825149,
+            "articulation_false_motion_mm": 7.227231979370117
+          },
+          "E02": {
+            "skill_pct": -53.955586758766685,
+            "accuracy_pct": 48.7037037037037,
+            "x_rmse_mm": 155.09855070585698,
+            "articulation_false_motion_mm": 8.501548767089844
+          },
+          "E03": {
+            "skill_pct": -59.26631196364396,
+            "accuracy_pct": 52.77777777777778,
+            "x_rmse_mm": 157.75094688882018,
+            "articulation_false_motion_mm": 8.171310424804688
+          },
+          "held": {
+            "skill_pct": -53.955586758766685,
+            "accuracy_pct": 48.7037037037037,
+            "x_rmse_mm": 155.09855070585698,
+            "articulation_false_motion_mm": 8.501548767089844
+          },
+          "seen": {
+            "skill_pct": -45.74691155979911,
+            "accuracy_pct": 52.66203703703704,
+            "x_rmse_mm": 150.90710696060214,
+            "articulation_false_motion_mm": 7.713727951049805
+          },
+          "by_subject": {
+            "S02": {
+              "skill_pct": -26.667143493898738,
+              "accuracy_pct": 53.00925925925925,
+              "x_rmse_mm": 140.6831232626063,
+              "articulation_false_motion_mm": 6.520122528076172
+            },
+            "S06": {
+              "skill_pct": -37.7878788180098,
+              "accuracy_pct": 52.083333333333336,
+              "x_rmse_mm": 146.72885219108758,
+              "articulation_false_motion_mm": 7.871071815490723
+            },
+            "S11": {
+              "skill_pct": -60.03657168485732,
+              "accuracy_pct": 44.675925925925924,
+              "x_rmse_mm": 158.13195226063252,
+              "articulation_false_motion_mm": 7.302777290344238
+            },
+            "S12": {
+              "skill_pct": -62.017565001177076,
+              "accuracy_pct": 49.074074074074076,
+              "x_rmse_mm": 159.10765076335557,
+              "articulation_false_motion_mm": 9.014044761657715
+            },
+            "S13": {
+              "skill_pct": -55.33929434559764,
+              "accuracy_pct": 46.06481481481482,
+              "x_rmse_mm": 155.79398172426184,
+              "articulation_false_motion_mm": 7.772688388824463
+            },
+            "S14": {
+              "skill_pct": -59.074834633200155,
+              "accuracy_pct": 50.92592592592593,
+              "x_rmse_mm": 157.6560906258858,
+              "articulation_false_motion_mm": 9.118332862854004
+            },
+            "S15": {
+              "skill_pct": -30.02231718184165,
+              "accuracy_pct": 51.388888888888886,
+              "x_rmse_mm": 142.53416102697193,
+              "articulation_false_motion_mm": 6.797544002532959
+            },
+            "S16": {
+              "skill_pct": -35.60346319601726,
+              "accuracy_pct": 50.46296296296296,
+              "x_rmse_mm": 145.56112504503974,
+              "articulation_false_motion_mm": 8.167543411254883
+            },
+            "S17": {
+              "skill_pct": -57.43793973567575,
+              "accuracy_pct": 47.4537037037037,
+              "x_rmse_mm": 156.8428451785396,
+              "articulation_false_motion_mm": 8.076603889465332
+            },
+            "S18": {
+              "skill_pct": -68.89047979485103,
+              "accuracy_pct": 49.074074074074076,
+              "x_rmse_mm": 162.44733752187346,
+              "articulation_false_motion_mm": 9.7637357711792
+            },
+            "S19": {
+              "skill_pct": -71.46775004256727,
+              "accuracy_pct": 48.379629629629626,
+              "x_rmse_mm": 163.68211858401375,
+              "articulation_false_motion_mm": 9.350929260253906
+            },
+            "S20": {
+              "skill_pct": -39.66565197188166,
+              "accuracy_pct": 49.53703703703704,
+              "x_rmse_mm": 147.72527921993077,
+              "articulation_false_motion_mm": 9.148971557617188
+            },
+            "S26": {
+              "skill_pct": -66.88344836321671,
+              "accuracy_pct": 52.77777777777778,
+              "x_rmse_mm": 161.47922097518494,
+              "articulation_false_motion_mm": 8.318462371826172
+            },
+            "S28": {
+              "skill_pct": -51.64917556407123,
+              "accuracy_pct": 52.77777777777778,
+              "x_rmse_mm": 153.93239971456993,
+              "articulation_false_motion_mm": 8.021459579467773
+            }
+          }
+        },
+        "0.0": {
+          "E01": {
+            "skill_pct": -33.308362700169724,
+            "accuracy_pct": 52.66203703703704,
+            "x_rmse_mm": 144.32405091287288,
+            "articulation_false_motion_mm": 7.209115982055664
+          },
+          "E02": {
+            "skill_pct": -55.095625547978486,
+            "accuracy_pct": 48.75,
+            "x_rmse_mm": 155.67174275337075,
+            "articulation_false_motion_mm": 8.55317497253418
+          },
+          "E03": {
+            "skill_pct": -60.88376106611262,
+            "accuracy_pct": 52.77777777777778,
+            "x_rmse_mm": 158.54995322162696,
+            "articulation_false_motion_mm": 8.153563499450684
+          },
+          "held": {
+            "skill_pct": -55.095625547978486,
+            "accuracy_pct": 48.75,
+            "x_rmse_mm": 155.67174275337075,
+            "articulation_false_motion_mm": 8.55317497253418
+          },
+          "seen": {
+            "skill_pct": -47.09606188314115,
+            "accuracy_pct": 52.719907407407405,
+            "x_rmse_mm": 151.60395664111408,
+            "articulation_false_motion_mm": 7.695841312408447
+          },
+          "by_subject": {
+            "S02": {
+              "skill_pct": -27.269038122556456,
+              "accuracy_pct": 53.00925925925925,
+              "x_rmse_mm": 141.01697488830715,
+              "articulation_false_motion_mm": 6.470444202423096
+            },
+            "S06": {
+              "skill_pct": -39.34768727778302,
+              "accuracy_pct": 52.31481481481482,
+              "x_rmse_mm": 147.55702672917207,
+              "articulation_false_motion_mm": 7.878836154937744
+            },
+            "S11": {
+              "skill_pct": -62.29980687248711,
+              "accuracy_pct": 44.675925925925924,
+              "x_rmse_mm": 159.2461767950054,
+              "articulation_false_motion_mm": 7.239117622375488
+            },
+            "S12": {
+              "skill_pct": -62.50707102808184,
+              "accuracy_pct": 49.30555555555556,
+              "x_rmse_mm": 159.34782661880828,
+              "articulation_false_motion_mm": 9.022162437438965
+            },
+            "S13": {
+              "skill_pct": -56.09724888423331,
+              "accuracy_pct": 46.06481481481482,
+              "x_rmse_mm": 156.17360576666422,
+              "articulation_false_motion_mm": 7.760416507720947
+            },
+            "S14": {
+              "skill_pct": -59.99161792162768,
+              "accuracy_pct": 50.69444444444444,
+              "x_rmse_mm": 158.1097413199273,
+              "articulation_false_motion_mm": 9.247995376586914
+            },
+            "S15": {
+              "skill_pct": -30.56522134344477,
+              "accuracy_pct": 51.388888888888886,
+              "x_rmse_mm": 142.8314245357556,
+              "articulation_false_motion_mm": 6.764076232910156
+            },
+            "S16": {
+              "skill_pct": -36.42653171050154,
+              "accuracy_pct": 50.231481481481474,
+              "x_rmse_mm": 146.00221087286954,
+              "articulation_false_motion_mm": 8.324740409851074
+            },
+            "S17": {
+              "skill_pct": -58.47396160301681,
+              "accuracy_pct": 47.4537037037037,
+              "x_rmse_mm": 157.35805190860546,
+              "articulation_false_motion_mm": 8.136351585388184
+            },
+            "S18": {
+              "skill_pct": -71.04031257857315,
+              "accuracy_pct": 49.53703703703704,
+              "x_rmse_mm": 163.4779766219354,
+              "articulation_false_motion_mm": 10.014450073242188
+            },
+            "S19": {
+              "skill_pct": -73.42665640037562,
+              "accuracy_pct": 48.379629629629626,
+              "x_rmse_mm": 164.61444366324204,
+              "articulation_false_motion_mm": 9.302898406982422
+            },
+            "S20": {
+              "skill_pct": -40.127827137442765,
+              "accuracy_pct": 49.76851851851852,
+              "x_rmse_mm": 147.96950020266146,
+              "articulation_false_motion_mm": 9.16117000579834
+            },
+            "S26": {
+              "skill_pct": -69.27368433779861,
+              "accuracy_pct": 52.77777777777778,
+              "x_rmse_mm": 162.63152578076932,
+              "articulation_false_motion_mm": 8.224419593811035
+            },
+            "S28": {
+              "skill_pct": -52.493837794426625,
+              "accuracy_pct": 52.77777777777778,
+              "x_rmse_mm": 154.36049415371525,
+              "articulation_false_motion_mm": 8.082085609436035
+            }
+          }
+        }
+      },
+      "wrong_condition": {
+        "E01": {
+          "skill_pct": -28.501380812285927,
+          "accuracy_pct": 52.43055555555556,
+          "x_rmse_mm": 141.69806192012535,
+          "articulation_false_motion_mm": 7.66471004486084
+        },
+        "E02": {
+          "skill_pct": -50.415774832377046,
+          "accuracy_pct": 48.842592592592595,
+          "x_rmse_mm": 153.30513630520966,
+          "articulation_false_motion_mm": 8.621330261230469
+        },
+        "E03": {
+          "skill_pct": -54.304117779910776,
+          "accuracy_pct": 52.77777777777778,
+          "x_rmse_mm": 155.27401071367694,
+          "articulation_false_motion_mm": 8.447967529296875
+        },
+        "held": {
+          "skill_pct": -50.415774832377046,
+          "accuracy_pct": 48.842592592592595,
+          "x_rmse_mm": 153.30513630520966,
+          "articulation_false_motion_mm": 8.621330261230469
+        },
+        "seen": {
+          "skill_pct": -41.40274929609835,
+          "accuracy_pct": 52.604166666666664,
+          "x_rmse_mm": 148.6411099848066,
+          "articulation_false_motion_mm": 8.065852165222168
+        },
+        "by_subject": {
+          "S02": {
+            "skill_pct": -23.26909915463331,
+            "accuracy_pct": 52.77777777777778,
+            "x_rmse_mm": 138.78327256161478,
+            "articulation_false_motion_mm": 6.910114288330078
+          },
+          "S06": {
+            "skill_pct": -33.73366246993852,
+            "accuracy_pct": 52.083333333333336,
+            "x_rmse_mm": 144.5540893953813,
+            "articulation_false_motion_mm": 8.351400375366211
+          },
+          "S11": {
+            "skill_pct": -56.34952691725299,
+            "accuracy_pct": 44.675925925925924,
+            "x_rmse_mm": 156.29975553666353,
+            "articulation_false_motion_mm": 7.640847682952881
+          },
+          "S12": {
+            "skill_pct": -59.32940846992896,
+            "accuracy_pct": 50.231481481481474,
+            "x_rmse_mm": 157.78219187673366,
+            "articulation_false_motion_mm": 9.207015991210938
+          },
+          "S13": {
+            "skill_pct": -52.075292248708635,
+            "accuracy_pct": 46.06481481481482,
+            "x_rmse_mm": 154.14851414743097,
+            "articulation_false_motion_mm": 7.891858100891113
+          },
+          "S14": {
+            "skill_pct": -54.2424793464062,
+            "accuracy_pct": 51.157407407407405,
+            "x_rmse_mm": 155.24299468213042,
+            "articulation_false_motion_mm": 9.212067604064941
+          },
+          "S15": {
+            "skill_pct": -27.96783976946959,
+            "accuracy_pct": 51.388888888888886,
+            "x_rmse_mm": 141.4035889359942,
+            "articulation_false_motion_mm": 6.91944694519043
+          },
+          "S16": {
+            "skill_pct": -33.47864925211279,
+            "accuracy_pct": 50.0,
+            "x_rmse_mm": 144.41620042655404,
+            "articulation_false_motion_mm": 8.188556671142578
+          },
+          "S17": {
+            "skill_pct": -53.566733165125214,
+            "accuracy_pct": 47.68518518518518,
+            "x_rmse_mm": 154.90255665111152,
+            "articulation_false_motion_mm": 8.10981559753418
+          },
+          "S18": {
+            "skill_pct": -63.35858616990184,
+            "accuracy_pct": 49.074074074074076,
+            "x_rmse_mm": 159.76476172500355,
+            "articulation_false_motion_mm": 9.800642967224121
+          },
+          "S19": {
+            "skill_pct": -65.88713463616543,
+            "accuracy_pct": 48.148148148148145,
+            "x_rmse_mm": 160.99647445488006,
+            "articulation_false_motion_mm": 9.459671974182129
+          },
+          "S20": {
+            "skill_pct": -37.90209834869893,
+            "accuracy_pct": 50.0,
+            "x_rmse_mm": 146.78965517700559,
+            "articulation_false_motion_mm": 9.3134183883667
+          },
+          "S26": {
+            "skill_pct": -60.526040112177014,
+            "accuracy_pct": 52.77777777777778,
+            "x_rmse_mm": 158.37358923610861,
+            "articulation_false_motion_mm": 8.58818244934082
+          },
+          "S28": {
+            "skill_pct": -48.082195447644516,
+            "accuracy_pct": 52.77777777777778,
+            "x_rmse_mm": 152.11128504714716,
+            "articulation_false_motion_mm": 8.30538558959961
+          }
+        }
+      }
+    }
+  },
+  "oracle": {
+    "shared_add": {
+      "3.0": {
+        "E01": {
+          "skill_pct": 83.1723689269809,
+          "accuracy_pct": 94.09722222222221,
+          "x_rmse_mm": 51.276869592041535,
+          "articulation_false_motion_mm": 4.804012496606447e-05
+        },
+        "E02": {
+          "skill_pct": 83.03514514786052,
+          "accuracy_pct": 96.08796296296296,
+          "x_rmse_mm": 51.485518067188515,
+          "articulation_false_motion_mm": 4.807369623449631e-05
+        },
+        "E03": {
+          "skill_pct": 91.55982720234704,
+          "accuracy_pct": 98.8425925925926,
+          "x_rmse_mm": 36.31496936021393,
+          "articulation_false_motion_mm": 4.812225961359218e-05
+        },
+        "held": {
+          "skill_pct": 83.03514514786052,
+          "accuracy_pct": 96.08796296296296,
+          "x_rmse_mm": 51.485518067188515,
+          "articulation_false_motion_mm": 4.807369623449631e-05
+        },
+        "seen": {
+          "skill_pct": 87.36609806466397,
+          "accuracy_pct": 96.4699074074074,
+          "x_rmse_mm": 44.430250701478776,
+          "articulation_false_motion_mm": 4.808121229871176e-05
+        },
+        "by_subject": {
+          "S02": {
+            "skill_pct": 76.18048747904676,
+            "accuracy_pct": 90.97222222222221,
+            "x_rmse_mm": 61.00654744696626,
+            "articulation_false_motion_mm": 4.802055991603993e-05
+          },
+          "S06": {
+            "skill_pct": 90.16425037491506,
+            "accuracy_pct": 97.22222222222221,
+            "x_rmse_mm": 39.20249837599031,
+            "articulation_false_motion_mm": 4.8059679102152586e-05
+          },
+          "S11": {
+            "skill_pct": 88.95119415925987,
+            "accuracy_pct": 98.8425925925926,
+            "x_rmse_mm": 41.54968005431143,
+            "articulation_false_motion_mm": 4.800296665052883e-05
+          },
+          "S12": {
+            "skill_pct": 90.15120658606845,
+            "accuracy_pct": 98.14814814814815,
+            "x_rmse_mm": 39.22848417829579,
+            "articulation_false_motion_mm": 4.800800161319785e-05
+          },
+          "S13": {
+            "skill_pct": 83.59260563094415,
+            "accuracy_pct": 98.14814814814815,
+            "x_rmse_mm": 50.63255247530956,
+            "articulation_false_motion_mm": 4.807506047654897e-05
+          },
+          "S14": {
+            "skill_pct": 78.42247366292739,
+            "accuracy_pct": 95.13888888888889,
+            "x_rmse_mm": 58.0645200631814,
+            "articulation_false_motion_mm": 4.804092532140203e-05
+          },
+          "S15": {
+            "skill_pct": 78.03023045539636,
+            "accuracy_pct": 94.44444444444444,
+            "x_rmse_mm": 58.589900933047474,
+            "articulation_false_motion_mm": 4.811796679859981e-05
+          },
+          "S16": {
+            "skill_pct": 80.3934580144505,
+            "accuracy_pct": 95.60185185185185,
+            "x_rmse_mm": 55.34909380687374,
+            "articulation_false_motion_mm": 4.81316092191264e-05
+          },
+          "S17": {
+            "skill_pct": 85.03327228861254,
+            "accuracy_pct": 97.22222222222221,
+            "x_rmse_mm": 48.35856909488009,
+            "articulation_false_motion_mm": 4.811094913748093e-05
+          },
+          "S18": {
+            "skill_pct": 77.37304004475855,
+            "accuracy_pct": 91.89814814814815,
+            "x_rmse_mm": 59.45975523836669,
+            "articulation_false_motion_mm": 4.802908006240614e-05
+          },
+          "S19": {
+            "skill_pct": 75.99474545748032,
+            "accuracy_pct": 91.66666666666666,
+            "x_rmse_mm": 61.24394682145086,
+            "articulation_false_motion_mm": 4.804542913916521e-05
+          },
+          "S20": {
+            "skill_pct": 92.40922517870699,
+            "accuracy_pct": 99.76851851851852,
+            "x_rmse_mm": 34.43920100448083,
+            "articulation_false_motion_mm": 4.817465742235072e-05
+          },
+          "S26": {
+            "skill_pct": 89.08156188491189,
+            "accuracy_pct": 98.14814814814815,
+            "x_rmse_mm": 41.30382494978542,
+            "articulation_false_motion_mm": 4.8006466386141255e-05
+          },
+          "S28": {
+            "skill_pct": 94.03809251978217,
+            "accuracy_pct": 99.53703703703704,
+            "x_rmse_mm": 30.521271988304097,
+            "articulation_false_motion_mm": 4.823777999263257e-05
+          }
+        }
+      },
+      "1.0": {
+        "E01": {
+          "skill_pct": 21.68772614134258,
+          "accuracy_pct": 76.27314814814815,
+          "x_rmse_mm": 110.61777791302454,
+          "articulation_false_motion_mm": 4.799020098289475e-05
+        },
+        "E02": {
+          "skill_pct": 0.7155139611058514,
+          "accuracy_pct": 68.40277777777779,
+          "x_rmse_mm": 124.55200096175577,
+          "articulation_false_motion_mm": 4.80400885862764e-05
+        },
+        "E03": {
+          "skill_pct": 41.04184081162364,
+          "accuracy_pct": 81.82870370370371,
+          "x_rmse_mm": 95.98027074969004,
+          "articulation_false_motion_mm": 4.802725015906617e-05
+        },
+        "held": {
+          "skill_pct": 0.7155139611058514,
+          "accuracy_pct": 68.40277777777779,
+          "x_rmse_mm": 124.55200096175577,
+          "articulation_false_motion_mm": 4.80400885862764e-05
+        },
+        "seen": {
+          "skill_pct": 31.364783476483115,
+          "accuracy_pct": 79.05092592592592,
+          "x_rmse_mm": 103.55796725409162,
+          "articulation_false_motion_mm": 4.8008729208959267e-05
+        },
+        "by_subject": {
+          "S02": {
+            "skill_pct": 4.0946147385586436,
+            "accuracy_pct": 72.45370370370371,
+            "x_rmse_mm": 122.41411865916534,
+            "articulation_false_motion_mm": 4.795207132701762e-05
+          },
+          "S06": {
+            "skill_pct": 39.28083754412653,
+            "accuracy_pct": 80.0925925925926,
+            "x_rmse_mm": 97.40312691967456,
+            "articulation_false_motion_mm": 4.802830517292023e-05
+          },
+          "S11": {
+            "skill_pct": 23.045557703831054,
+            "accuracy_pct": 74.53703703703704,
+            "x_rmse_mm": 109.6546014026607,
+            "articulation_false_motion_mm": 4.799754606210627e-05
+          },
+          "S12": {
+            "skill_pct": 36.21236015845531,
+            "accuracy_pct": 80.0925925925926,
+            "x_rmse_mm": 99.83395577277982,
+            "articulation_false_motion_mm": 4.7915113100316375e-05
+          },
+          "S13": {
+            "skill_pct": -16.75993789426533,
+            "accuracy_pct": 61.342592592592595,
+            "x_rmse_mm": 135.06939067005135,
+            "articulation_false_motion_mm": 4.806789002032019e-05
+          },
+          "S14": {
+            "skill_pct": -24.82587618581329,
+            "accuracy_pct": 60.879629629629626,
+            "x_rmse_mm": 139.65687650106358,
+            "articulation_false_motion_mm": 4.8133846576092765e-05
+          },
+          "S15": {
+            "skill_pct": -28.22248456941083,
+            "accuracy_pct": 58.333333333333336,
+            "x_rmse_mm": 141.54420939752512,
+            "articulation_false_motion_mm": 4.803529009222984e-05
+          },
+          "S16": {
+            "skill_pct": -13.353326143932943,
+            "accuracy_pct": 63.42592592592593,
+            "x_rmse_mm": 133.08439882266262,
+            "articulation_false_motion_mm": 4.809846359421499e-05
+          },
+          "S17": {
+            "skill_pct": 10.267259533229012,
+            "accuracy_pct": 71.06481481481481,
+            "x_rmse_mm": 118.40920867032669,
+            "articulation_false_motion_mm": 4.8004676500568166e-05
+          },
+          "S18": {
+            "skill_pct": -4.963690736821835,
+            "accuracy_pct": 68.75,
+            "x_rmse_mm": 128.06473627673003,
+            "articulation_false_motion_mm": 4.8025904106907547e-05
+          },
+          "S19": {
+            "skill_pct": -14.667427152949685,
+            "accuracy_pct": 65.97222222222221,
+            "x_rmse_mm": 133.85359723462193,
+            "articulation_false_motion_mm": 4.80495800729841e-05
+          },
+          "S20": {
+            "skill_pct": 40.422704898736875,
+            "accuracy_pct": 79.62962962962963,
+            "x_rmse_mm": 96.48291226726296,
+            "articulation_false_motion_mm": 4.807226650882512e-05
+          },
+          "S26": {
+            "skill_pct": 28.21550664961715,
+            "accuracy_pct": 78.70370370370371,
+            "x_rmse_mm": 105.90716258118391,
+            "articulation_false_motion_mm": 4.791034007212147e-05
+          },
+          "S28": {
+            "skill_pct": 53.86817497363015,
+            "accuracy_pct": 84.95370370370371,
+            "x_rmse_mm": 84.90051625502811,
+            "articulation_false_motion_mm": 4.8143876483663917e-05
+          }
+        }
+      }
+    },
+    "visible_product": {
+      "3.0": {
+        "E01": {
+          "skill_pct": 70.20998167093833,
+          "accuracy_pct": 91.31944444444444,
+          "x_rmse_mm": 68.22529123364653,
+          "articulation_false_motion_mm": 4.8065234295791015e-05
+        },
+        "E02": {
+          "skill_pct": 64.3484229024043,
+          "accuracy_pct": 89.9074074074074,
+          "x_rmse_mm": 74.63617702896718,
+          "articulation_false_motion_mm": 4.808073572348803e-05
+        },
+        "E03": {
+          "skill_pct": 87.77407693039746,
+          "accuracy_pct": 99.53703703703704,
+          "x_rmse_mm": 43.70698433460489,
+          "articulation_false_motion_mm": 4.800406168214977e-05
+        },
+        "held": {
+          "skill_pct": 64.3484229024043,
+          "accuracy_pct": 89.9074074074074,
+          "x_rmse_mm": 74.63617702896718,
+          "articulation_false_motion_mm": 4.808073572348803e-05
+        },
+        "seen": {
+          "skill_pct": 78.9920293006679,
+          "accuracy_pct": 95.42824074074075,
+          "x_rmse_mm": 57.29306608805852,
+          "articulation_false_motion_mm": 4.803465708391741e-05
+        },
+        "by_subject": {
+          "S02": {
+            "skill_pct": 67.23125612223004,
+            "accuracy_pct": 90.27777777777779,
+            "x_rmse_mm": 71.5549874634994,
+            "articulation_false_motion_mm": 4.807883669855073e-05
+          },
+          "S06": {
+            "skill_pct": 73.18870721964664,
+            "accuracy_pct": 92.36111111111111,
+            "x_rmse_mm": 64.72452778452859,
+            "articulation_false_motion_mm": 4.8051635531010106e-05
+          },
+          "S11": {
+            "skill_pct": 71.22398569287695,
+            "accuracy_pct": 94.9074074074074,
+            "x_rmse_mm": 67.0540993190422,
+            "articulation_false_motion_mm": 4.801878458238207e-05
+          },
+          "S12": {
+            "skill_pct": 63.44582574164437,
+            "accuracy_pct": 88.42592592592592,
+            "x_rmse_mm": 75.57506022404527,
+            "articulation_false_motion_mm": 4.814616477233358e-05
+          },
+          "S13": {
+            "skill_pct": 49.656684193251564,
+            "accuracy_pct": 85.18518518518519,
+            "x_rmse_mm": 88.69127969989182,
+            "articulation_false_motion_mm": 4.812092811334878e-05
+          },
+          "S14": {
+            "skill_pct": 61.088788820907006,
+            "accuracy_pct": 89.35185185185185,
+            "x_rmse_mm": 77.97356440956948,
+            "articulation_false_motion_mm": 4.8061283450806513e-05
+          },
+          "S15": {
+            "skill_pct": 66.0993262705105,
+            "accuracy_pct": 90.97222222222221,
+            "x_rmse_mm": 72.78035634862427,
+            "articulation_false_motion_mm": 4.802625335287303e-05
+          },
+          "S16": {
+            "skill_pct": 62.64322921455477,
+            "accuracy_pct": 90.27777777777779,
+            "x_rmse_mm": 76.40023190557615,
+            "articulation_false_motion_mm": 4.8084810259751976e-05
+          },
+          "S17": {
+            "skill_pct": 57.388478610589836,
+            "accuracy_pct": 85.41666666666666,
+            "x_rmse_mm": 81.5968762704513,
+            "articulation_false_motion_mm": 4.7986515710363165e-05
+          },
+          "S18": {
+            "skill_pct": 63.43930820002737,
+            "accuracy_pct": 87.26851851851852,
+            "x_rmse_mm": 75.58179737043652,
+            "articulation_false_motion_mm": 4.806596189155243e-05
+          },
+          "S19": {
+            "skill_pct": 66.99591666156478,
+            "accuracy_pct": 89.58333333333334,
+            "x_rmse_mm": 71.81147555669986,
+            "articulation_false_motion_mm": 4.8185032937908545e-05
+          },
+          "S20": {
+            "skill_pct": 81.50268561811572,
+            "accuracy_pct": 97.68518518518519,
+            "x_rmse_mm": 53.76063031782104,
+            "articulation_false_motion_mm": 4.8111265641637146e-05
+          },
+          "S26": {
+            "skill_pct": 85.32708781135132,
+            "accuracy_pct": 99.30555555555556,
+            "x_rmse_mm": 47.88154685759803,
+            "articulation_false_motion_mm": 4.8123289161594585e-05
+          },
+          "S28": {
+            "skill_pct": 90.22106604944359,
+            "accuracy_pct": 99.76851851851852,
+            "x_rmse_mm": 39.08910883832528,
+            "articulation_false_motion_mm": 4.788453588844277e-05
+          }
+        }
+      },
+      "1.0": {
+        "E01": {
+          "skill_pct": -12.857466062049006,
+          "accuracy_pct": 63.31018518518518,
+          "x_rmse_mm": 132.7929933098699,
+          "articulation_false_motion_mm": 4.802766125067137e-05
+        },
+        "E02": {
+          "skill_pct": -22.037412938885794,
+          "accuracy_pct": 59.166666666666664,
+          "x_rmse_mm": 138.0881811441548,
+          "articulation_false_motion_mm": 4.8006691940827295e-05
+        },
+        "E03": {
+          "skill_pct": 28.507787143084627,
+          "accuracy_pct": 75.23148148148148,
+          "x_rmse_mm": 105.69133483352847,
+          "articulation_false_motion_mm": 4.8078156396513805e-05
+        },
+        "held": {
+          "skill_pct": -22.037412938885794,
+          "accuracy_pct": 59.166666666666664,
+          "x_rmse_mm": 138.0881811441548,
+          "articulation_false_motion_mm": 4.8006691940827295e-05
+        },
+        "seen": {
+          "skill_pct": 7.8251605405178175,
+          "accuracy_pct": 69.27083333333334,
+          "x_rmse_mm": 120.00966071756095,
+          "articulation_false_motion_mm": 4.80529160995502e-05
+        },
+        "by_subject": {
+          "S02": {
+            "skill_pct": -20.626055692207768,
+            "accuracy_pct": 62.731481481481474,
+            "x_rmse_mm": 137.28736723350573,
+            "articulation_false_motion_mm": 4.800054739462212e-05
+          },
+          "S06": {
+            "skill_pct": -5.0888764318902435,
+            "accuracy_pct": 63.888888888888886,
+            "x_rmse_mm": 128.14108218086363,
+            "articulation_false_motion_mm": 4.8054764192784205e-05
+          },
+          "S11": {
+            "skill_pct": -14.65834540884796,
+            "accuracy_pct": 58.10185185185185,
+            "x_rmse_mm": 133.84829647826112,
+            "articulation_false_motion_mm": 4.795784116140567e-05
+          },
+          "S12": {
+            "skill_pct": -9.405021710983764,
+            "accuracy_pct": 64.58333333333334,
+            "x_rmse_mm": 130.74606931889468,
+            "articulation_false_motion_mm": 4.803101546713151e-05
+          },
+          "S13": {
+            "skill_pct": -49.412167996802346,
+            "accuracy_pct": 53.93518518518518,
+            "x_rmse_mm": 152.79283769045054,
+            "articulation_false_motion_mm": 4.809603706235066e-05
+          },
+          "S14": {
+            "skill_pct": -35.10954675564517,
+            "accuracy_pct": 56.481481481481474,
+            "x_rmse_mm": 145.29579030573996,
+            "articulation_false_motion_mm": 4.8050096665974706e-05
+          },
+          "S15": {
+            "skill_pct": -23.985792917958637,
+            "accuracy_pct": 57.638888888888886,
+            "x_rmse_mm": 139.18613488214635,
+            "articulation_false_motion_mm": 4.7972556785680354e-05
+          },
+          "S16": {
+            "skill_pct": -30.924698211647694,
+            "accuracy_pct": 54.629629629629626,
+            "x_rmse_mm": 143.02791369369112,
+            "articulation_false_motion_mm": 4.808573066839017e-05
+          },
+          "S17": {
+            "skill_pct": -36.720870571568675,
+            "accuracy_pct": 55.78703703703704,
+            "x_rmse_mm": 146.1596251596439,
+            "articulation_false_motion_mm": 4.7964662371668965e-05
+          },
+          "S18": {
+            "skill_pct": -11.550514533822454,
+            "accuracy_pct": 63.888888888888886,
+            "x_rmse_mm": 132.021846282764,
+            "articulation_false_motion_mm": 4.7959045332390815e-05
+          },
+          "S19": {
+            "skill_pct": -16.559770757301596,
+            "accuracy_pct": 61.80555555555556,
+            "x_rmse_mm": 134.95356305347545,
+            "articulation_false_motion_mm": 4.804005584446713e-05
+          },
+          "S20": {
+            "skill_pct": 7.95259947572049,
+            "accuracy_pct": 64.81481481481481,
+            "x_rmse_mm": 119.92667064468468,
+            "articulation_false_motion_mm": 4.7909521526889876e-05
+          },
+          "S26": {
+            "skill_pct": 18.18995451387815,
+            "accuracy_pct": 71.99074074074075,
+            "x_rmse_mm": 113.0611321684271,
+            "articulation_false_motion_mm": 4.8087513278005645e-05
+          },
+          "S28": {
+            "skill_pct": 38.825619772291105,
+            "accuracy_pct": 78.47222222222221,
+            "x_rmse_mm": 97.76756573925482,
+            "articulation_false_motion_mm": 4.8068799515021965e-05
+          }
+        }
+      }
+    },
+    "hidden_product": {
+      "3.0": {
+        "E01": {
+          "skill_pct": -54.2617436257097,
+          "accuracy_pct": 51.157407407407405,
+          "x_rmse_mm": 155.25268899931217,
+          "articulation_false_motion_mm": 4.808408993994817e-05
+        },
+        "E02": {
+          "skill_pct": -50.165721068421966,
+          "accuracy_pct": 49.21296296296296,
+          "x_rmse_mm": 153.17765475728154,
+          "articulation_false_motion_mm": 4.810632890439592e-05
+        },
+        "E03": {
+          "skill_pct": -67.32032897938956,
+          "accuracy_pct": 49.88425925925926,
+          "x_rmse_mm": 161.69044932533777,
+          "articulation_false_motion_mm": 4.8020989197539166e-05
+        },
+        "held": {
+          "skill_pct": -50.165721068421966,
+          "accuracy_pct": 49.21296296296296,
+          "x_rmse_mm": 153.17765475728154,
+          "articulation_false_motion_mm": 4.810632890439592e-05
+        },
+        "seen": {
+          "skill_pct": -60.79103630254963,
+          "accuracy_pct": 50.520833333333336,
+          "x_rmse_mm": 158.50425679543557,
+          "articulation_false_motion_mm": 4.8052548663690686e-05
+        },
+        "by_subject": {
+          "S02": {
+            "skill_pct": -61.5251242273628,
+            "accuracy_pct": 49.53703703703704,
+            "x_rmse_mm": 158.86566860251915,
+            "articulation_false_motion_mm": 4.813516352442093e-05
+          },
+          "S06": {
+            "skill_pct": -46.9983630240566,
+            "accuracy_pct": 52.77777777777778,
+            "x_rmse_mm": 151.55360181305107,
+            "articulation_false_motion_mm": 4.80329581478145e-05
+          },
+          "S11": {
+            "skill_pct": -62.76504622231085,
+            "accuracy_pct": 46.52777777777778,
+            "x_rmse_mm": 159.4742564561317,
+            "articulation_false_motion_mm": 4.812322367797606e-05
+          },
+          "S12": {
+            "skill_pct": -53.862414329738215,
+            "accuracy_pct": 47.91666666666667,
+            "x_rmse_mm": 155.05161153313304,
+            "articulation_false_motion_mm": 4.824243296752684e-05
+          },
+          "S13": {
+            "skill_pct": -34.891561183249365,
+            "accuracy_pct": 50.46296296296296,
+            "x_rmse_mm": 145.17853296848924,
+            "articulation_false_motion_mm": 4.8170946683967486e-05
+          },
+          "S14": {
+            "skill_pct": -35.68812668120964,
+            "accuracy_pct": 54.39814814814815,
+            "x_rmse_mm": 145.60655821060743,
+            "articulation_false_motion_mm": 4.80242888443172e-05
+          },
+          "S15": {
+            "skill_pct": -48.58854383459379,
+            "accuracy_pct": 48.379629629629626,
+            "x_rmse_mm": 152.3711257888294,
+            "articulation_false_motion_mm": 4.8002340918174013e-05
+          },
+          "S16": {
+            "skill_pct": -41.3158831459735,
+            "accuracy_pct": 50.46296296296296,
+            "x_rmse_mm": 148.59544657074238,
+            "articulation_false_motion_mm": 4.80804119433742e-05
+          },
+          "S17": {
+            "skill_pct": -56.28417756814612,
+            "accuracy_pct": 45.13888888888889,
+            "x_rmse_mm": 156.2670878496903,
+            "articulation_false_motion_mm": 4.8061418056022376e-05
+          },
+          "S18": {
+            "skill_pct": -41.995076378358974,
+            "accuracy_pct": 55.32407407407407,
+            "x_rmse_mm": 148.95210869309165,
+            "articulation_false_motion_mm": 4.816272485186346e-05
+          },
+          "S19": {
+            "skill_pct": -60.7591948059085,
+            "accuracy_pct": 46.2962962962963,
+            "x_rmse_mm": 158.48856169586247,
+            "articulation_false_motion_mm": 4.812840779777616e-05
+          },
+          "S20": {
+            "skill_pct": -65.50718653473066,
+            "accuracy_pct": 47.22222222222222,
+            "x_rmse_mm": 160.811995498009,
+            "articulation_false_motion_mm": 4.806660217582248e-05
+          },
+          "S26": {
+            "skill_pct": -62.66423851750906,
+            "accuracy_pct": 51.157407407407405,
+            "x_rmse_mm": 159.42486402177295,
+            "articulation_false_motion_mm": 4.8066136514535174e-05
+          },
+          "S28": {
+            "skill_pct": -71.9764194412701,
+            "accuracy_pct": 48.61111111111111,
+            "x_rmse_mm": 163.9247252177,
+            "articulation_false_motion_mm": 4.797579094883986e-05
+          }
+        }
+      },
+      "1.0": {
+        "E01": {
+          "skill_pct": -61.665220339809856,
+          "accuracy_pct": 49.65277777777778,
+          "x_rmse_mm": 158.93454840938546,
+          "articulation_false_motion_mm": 4.8005676944740117e-05
+        },
+        "E02": {
+          "skill_pct": -54.939749434176676,
+          "accuracy_pct": 50.34722222222222,
+          "x_rmse_mm": 155.59349552307805,
+          "articulation_false_motion_mm": 4.80178277939558e-05
+        },
+        "E03": {
+          "skill_pct": -52.3820396256393,
+          "accuracy_pct": 49.65277777777778,
+          "x_rmse_mm": 154.3039004416484,
+          "articulation_false_motion_mm": 4.80649177916348e-05
+        },
+        "held": {
+          "skill_pct": -54.939749434176676,
+          "accuracy_pct": 50.34722222222222,
+          "x_rmse_mm": 155.59349552307805,
+          "articulation_false_motion_mm": 4.80178277939558e-05
+        },
+        "seen": {
+          "skill_pct": -57.023629982724586,
+          "accuracy_pct": 49.65277777777778,
+          "x_rmse_mm": 156.63633737035835,
+          "articulation_false_motion_mm": 4.803530828212388e-05
+        },
+        "by_subject": {
+          "S02": {
+            "skill_pct": -73.70017737682002,
+            "accuracy_pct": 48.379629629629626,
+            "x_rmse_mm": 164.74420388932694,
+            "articulation_false_motion_mm": 4.810466998605989e-05
+          },
+          "S06": {
+            "skill_pct": -49.63026330279972,
+            "accuracy_pct": 50.92592592592593,
+            "x_rmse_mm": 152.90431204208224,
+            "articulation_false_motion_mm": 4.790648017660715e-05
+          },
+          "S11": {
+            "skill_pct": -55.29033841774322,
+            "accuracy_pct": 48.61111111111111,
+            "x_rmse_mm": 155.76943017733734,
+            "articulation_false_motion_mm": 4.795210770680569e-05
+          },
+          "S12": {
+            "skill_pct": -58.27821869028953,
+            "accuracy_pct": 49.30555555555556,
+            "x_rmse_mm": 157.26083959574214,
+            "articulation_false_motion_mm": 4.8035813961178064e-05
+          },
+          "S13": {
+            "skill_pct": -58.69141310581849,
+            "accuracy_pct": 51.157407407407405,
+            "x_rmse_mm": 157.46597504789452,
+            "articulation_false_motion_mm": 4.8057503590825945e-05
+          },
+          "S14": {
+            "skill_pct": -56.12543786325443,
+            "accuracy_pct": 51.157407407407405,
+            "x_rmse_mm": 156.1877065140964,
+            "articulation_false_motion_mm": 4.807970981346443e-05
+          },
+          "S15": {
+            "skill_pct": -52.445633648033876,
+            "accuracy_pct": 52.083333333333336,
+            "x_rmse_mm": 154.33609512199436,
+            "articulation_false_motion_mm": 4.797632936970331e-05
+          },
+          "S16": {
+            "skill_pct": -47.53980757675586,
+            "accuracy_pct": 52.54629629629629,
+            "x_rmse_mm": 151.83245678664395,
+            "articulation_false_motion_mm": 4.808257654076442e-05
+          },
+          "S17": {
+            "skill_pct": -64.99765272249849,
+            "accuracy_pct": 47.22222222222222,
+            "x_rmse_mm": 160.56426513359187,
+            "articulation_false_motion_mm": 4.801879185833968e-05
+          },
+          "S18": {
+            "skill_pct": -47.82263136324194,
+            "accuracy_pct": 52.54629629629629,
+            "x_rmse_mm": 151.9779133641022,
+            "articulation_false_motion_mm": 4.806619472219609e-05
+          },
+          "S19": {
+            "skill_pct": -51.64233378445222,
+            "accuracy_pct": 51.620370370370374,
+            "x_rmse_mm": 153.92892728080923,
+            "articulation_false_motion_mm": 4.804074706044048e-05
+          },
+          "S20": {
+            "skill_pct": -56.56402716967879,
+            "accuracy_pct": 47.22222222222222,
+            "x_rmse_mm": 156.4069347735653,
+            "articulation_false_motion_mm": 4.786806312040426e-05
+          },
+          "S26": {
+            "skill_pct": -52.655037919672324,
+            "accuracy_pct": 50.231481481481474,
+            "x_rmse_mm": 154.44205928097696,
+            "articulation_false_motion_mm": 4.803057527169585e-05
+          },
+          "S28": {
+            "skill_pct": -52.10904133160628,
+            "accuracy_pct": 49.074074074074076,
+            "x_rmse_mm": 154.16561778834955,
+            "articulation_false_motion_mm": 4.80992384837009e-05
+          }
+        }
+      }
+    }
+  },
+  "acceptance": {
+    "shared": true,
+    "visible_add": true,
+    "visible_product": true,
+    "hidden_negative": true,
+    "condition_gap_pp": 195.91461887342354,
+    "explicit_gain_pp": 8.95361269385215
+  }
+}

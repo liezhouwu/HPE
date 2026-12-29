@@ -1,0 +1,18 @@
+{
+  "model": "metafipp",
+  "cpu_threads": 1,
+  "input_shapes": [
+    [
+      1,
+      3,
+      114,
+      10
+    ]
+  ],
+  "scope": "One 50-frame clip, each frame forwarded at batch=1; excludes CSI I/O and preprocessing",
+  "total_params": 26517868,
+  "trainable_params": 26517868,
+  "flops_per_clip_counted": 1613431104000,
+  "macs_per_clip_2flop_equivalent": 806715552000.0,
+  "profiler": "torch.utils.flop_counter.FlopCounterMode (counted ops only; unsupported ops excluded)"
+}

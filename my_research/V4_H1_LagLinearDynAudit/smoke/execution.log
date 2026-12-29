@@ -1,0 +1,52 @@
+Extracted 9/162 clips (16.7s)
+Extracted 18/162 clips (24.4s)
+Extracted 27/162 clips (32.8s)
+Extracted 36/162 clips (41.8s)
+Extracted 45/162 clips (53.4s)
+Extracted 54/162 clips (62.8s)
+Extracted 63/162 clips (72.8s)
+Extracted 72/162 clips (83.5s)
+Extracted 81/162 clips (93.3s)
+Extracted 90/162 clips (104.2s)
+Extracted 99/162 clips (115.2s)
+Extracted 108/162 clips (124.1s)
+Extracted 117/162 clips (138.0s)
+Extracted 126/162 clips (149.7s)
+Extracted 135/162 clips (160.2s)
+Extracted 144/162 clips (170.3s)
+Extracted 153/162 clips (182.1s)
+Extracted 162/162 clips (188.6s)
+Part A: 9.91s
+Part B E01 B0 seed=42: 1.77s
+Part B E01 B0_tf seed=42: 0.36s
+Part B E01 B1 seed=42: 0.28s
+Part B E01 B2 seed=42: 0.34s
+Part B E01 B3 seed=42: 0.25s
+Part B E01 B3_clip_label_shuffle seed=42: 0.24s
+Part B E02 B0 seed=42: 0.27s
+Part B E02 B0_tf seed=42: 0.22s
+Part B E02 B1 seed=42: 0.26s
+Part B E02 B2 seed=42: 0.23s
+Part B E02 B3 seed=42: 0.22s
+Part B E02 B3_clip_label_shuffle seed=42: 0.20s
+Part B E03 B0 seed=42: 0.23s
+Part B E03 B0_tf seed=42: 0.24s
+Part B E03 B1 seed=42: 0.20s
+Part B E03 B2 seed=42: 0.20s
+Part B E03 B3 seed=42: 0.20s
+Part B E03 B3_clip_label_shuffle seed=42: 0.21s
+Part B: 9.33s
+Part C E01 C0: 0.19s
+Part C E01 C1: 0.07s
+Part C E01 C2: 0.07s
+Part C E01 C3: 0.07s
+Part C E02 C0: 0.07s
+Part C E02 C1: 0.07s
+Part C E02 C2: 0.08s
+Part C E02 C3: 0.09s
+Part C E03 C0: 0.07s
+Part C E03 C1: 0.10s
+Part C E03 C2: 0.09s
+Part C E03 C3: 0.07s
+Part C: 3.50s
+Finished in 214.44s: D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V4_H1_LagLinearDynAudit\smoke

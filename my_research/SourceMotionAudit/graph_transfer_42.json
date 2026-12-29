@@ -1,0 +1,2009 @@
+{
+  "seed": 42,
+  "fit_subjects": [
+    "S01",
+    "S02",
+    "S11",
+    "S12",
+    "S21",
+    "S22"
+  ],
+  "val_subjects": [
+    "S08",
+    "S17",
+    "S23",
+    "S25",
+    "S26",
+    "S30"
+  ],
+  "frames": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90,
+    96,
+    102,
+    108,
+    114,
+    120,
+    126,
+    132,
+    138,
+    144,
+    150,
+    156,
+    162,
+    168,
+    174,
+    180,
+    186,
+    192,
+    198,
+    204,
+    210,
+    216,
+    222,
+    228,
+    234,
+    240,
+    246,
+    252,
+    258,
+    264,
+    270,
+    276,
+    282,
+    288,
+    294
+  ],
+  "teacher_archive": {
+    "best_epoch": 15,
+    "epochs_logged": 30,
+    "reproduction_train_frames_per_clip": 296,
+    "selection_mpjpe_mm": 206.20593383063184,
+    "checkpoint": "GraphPose-Fi\\my_work\\checkpoints\\seed_42\\best.pt",
+    "sha256": "c5c2316089ce6d32f7a301de015477a30aeb8e7cd9b36b8e752194eed8abce1e",
+    "manifest": "GraphPose-Fi\\my_work\\manifests\\source_seed_42.json",
+    "training_log": "GraphPose-Fi\\my_work\\checkpoints\\seed_42\\source_validation.csv"
+  },
+  "batch": 128,
+  "arms": {
+    "teacher": {
+      "parameters": 220035,
+      "epochs": {
+        "10": {
+          "fit": {
+            "pooled": {
+              "teacher": {
+                "skill_pct": 1.100743735940224,
+                "alignment_pp": 1.2901118636517561,
+                "rms_ratio_pct": 4.775648434536564,
+                "target_rms_mm": 85.90590593225807
+              },
+              "true": {
+                "skill_pct": 0.9055234744897556,
+                "alignment_pp": 1.0466890349658942,
+                "rms_ratio_pct": 4.343262893051807,
+                "target_rms_mm": 94.45811024682544
+              }
+            },
+            "by_room": {
+              "E01": {
+                "teacher": {
+                  "skill_pct": 1.498996076325132,
+                  "alignment_pp": 1.5611808139555496,
+                  "rms_ratio_pct": 6.194185660464209,
+                  "target_rms_mm": 80.4615146324871
+                },
+                "true": {
+                  "skill_pct": 1.2303716325505087,
+                  "alignment_pp": 1.2103863447036074,
+                  "rms_ratio_pct": 5.665307352622566,
+                  "target_rms_mm": 87.97290758198103
+                }
+              },
+              "E02": {
+                "teacher": {
+                  "skill_pct": 1.489682964613781,
+                  "alignment_pp": 1.7337939185960662,
+                  "rms_ratio_pct": 4.335801526712267,
+                  "target_rms_mm": 89.83075954485689
+                },
+                "true": {
+                  "skill_pct": 1.276309816258947,
+                  "alignment_pp": 1.4325348691998856,
+                  "rms_ratio_pct": 4.124805587503724,
+                  "target_rms_mm": 94.42586713911676
+                }
+              },
+              "E03": {
+                "teacher": {
+                  "skill_pct": 0.34811227081034124,
+                  "alignment_pp": 0.587723797703522,
+                  "rms_ratio_pct": 3.715027676073743,
+                  "target_rms_mm": 87.15419281231443
+                },
+                "true": {
+                  "skill_pct": 0.32993315113081234,
+                  "alignment_pp": 0.5811621838444734,
+                  "rms_ratio_pct": 3.219896909590282,
+                  "target_rms_mm": 100.55608843228927
+                }
+              }
+            },
+            "by_subject": {
+              "S01": {
+                "teacher": {
+                  "skill_pct": 2.3759484966837996,
+                  "alignment_pp": 1.9175231974521936,
+                  "rms_ratio_pct": 6.211395640617797,
+                  "target_rms_mm": 86.3014186802668
+                },
+                "true": {
+                  "skill_pct": 1.9798051561076724,
+                  "alignment_pp": 1.4820380370302635,
+                  "rms_ratio_pct": 5.6392535253080425,
+                  "target_rms_mm": 95.05730738368582
+                }
+              },
+              "S02": {
+                "teacher": {
+                  "skill_pct": 0.31149139720376695,
+                  "alignment_pp": 1.078648081337684,
+                  "rms_ratio_pct": 6.1708046645303725,
+                  "target_rms_mm": 74.16317015662939
+                },
+                "true": {
+                  "skill_pct": 0.17926986266577627,
+                  "alignment_pp": 0.8293871424775192,
+                  "rms_ratio_pct": 5.7016480054105525,
+                  "target_rms_mm": 80.26564177665946
+                }
+              },
+              "S11": {
+                "teacher": {
+                  "skill_pct": 1.9134674632503623,
+                  "alignment_pp": 2.2220225717470683,
+                  "rms_ratio_pct": 4.852268344561304,
+                  "target_rms_mm": 96.71582206023172
+                },
+                "true": {
+                  "skill_pct": 1.6693152115675347,
+                  "alignment_pp": 1.87417723747979,
+                  "rms_ratio_pct": 4.747999699243911,
+                  "target_rms_mm": 98.83975390222074
+                }
+              },
+              "S12": {
+                "teacher": {
+                  "skill_pct": 0.9054598742036402,
+                  "alignment_pp": 1.0607290625469001,
+                  "rms_ratio_pct": 3.5010467234264007,
+                  "target_rms_mm": 82.37220698770551
+                },
+                "true": {
+                  "skill_pct": 0.8001477086572395,
+                  "alignment_pp": 0.8974446047997334,
+                  "rms_ratio_pct": 3.211627094099654,
+                  "target_rms_mm": 89.7952772616506
+                }
+              },
+              "S21": {
+                "teacher": {
+                  "skill_pct": 0.8724136656886539,
+                  "alignment_pp": 1.2327574603986042,
+                  "rms_ratio_pct": 3.591803391893679,
+                  "target_rms_mm": 100.07782599124468
+                },
+                "true": {
+                  "skill_pct": 0.585417255649745,
+                  "alignment_pp": 0.9087282150674444,
+                  "rms_ratio_pct": 2.986629776705814,
+                  "target_rms_mm": 120.35635539841641
+                }
+              },
+              "S22": {
+                "teacher": {
+                  "skill_pct": -0.6663855310155231,
+                  "alignment_pp": -0.6603850940527557,
+                  "rms_ratio_pct": 3.9425398461634313,
+                  "target_rms_mm": 71.94536395347728
+                },
+                "true": {
+                  "skill_pct": -0.3151069189608613,
+                  "alignment_pp": -0.2458685863773873,
+                  "rms_ratio_pct": 3.744736655068368,
+                  "target_rms_mm": 75.7456372130755
+                }
+              }
+            }
+          },
+          "val": {
+            "pooled": {
+              "teacher": {
+                "skill_pct": -0.20453535502544806,
+                "alignment_pp": -0.10448661821129328,
+                "rms_ratio_pct": 3.1851819293110832,
+                "target_rms_mm": 105.01375213360718
+              },
+              "true": {
+                "skill_pct": -0.3127913250758452,
+                "alignment_pp": -0.24155010968874696,
+                "rms_ratio_pct": 3.5569276437274797,
+                "target_rms_mm": 94.03843404432945
+              }
+            },
+            "by_room": {
+              "E01": {
+                "teacher": {
+                  "skill_pct": -1.1371108195089796,
+                  "alignment_pp": -1.045278350156505,
+                  "rms_ratio_pct": 3.3418343890212414,
+                  "target_rms_mm": 97.54276210208388
+                },
+                "true": {
+                  "skill_pct": -0.18645337578142573,
+                  "alignment_pp": -0.1904264489415324,
+                  "rms_ratio_pct": 3.2670851170344246,
+                  "target_rms_mm": 99.7744916694275
+                }
+              },
+              "E02": {
+                "teacher": {
+                  "skill_pct": 0.383590563364411,
+                  "alignment_pp": 0.4875524131708659,
+                  "rms_ratio_pct": 2.5847814138201586,
+                  "target_rms_mm": 111.38151268103903
+                },
+                "true": {
+                  "skill_pct": 0.39362714531828713,
+                  "alignment_pp": 0.4800737953560836,
+                  "rms_ratio_pct": 2.8961883732857854,
+                  "target_rms_mm": 99.40543456242766
+                }
+              },
+              "E03": {
+                "teacher": {
+                  "skill_pct": -0.1688972231695285,
+                  "alignment_pp": -0.06817885836347579,
+                  "rms_ratio_pct": 3.3010341687016984,
+                  "target_rms_mm": 105.17473201469535
+                },
+                "true": {
+                  "skill_pct": -0.5607558864789253,
+                  "alignment_pp": -0.47149994294865405,
+                  "rms_ratio_pct": 3.8095368928126887,
+                  "target_rms_mm": 91.1358503233229
+                }
+              }
+            },
+            "by_subject": {
+              "S08": {
+                "teacher": {
+                  "skill_pct": -1.1371108195089796,
+                  "alignment_pp": -1.045278350156505,
+                  "rms_ratio_pct": 3.3418343890212414,
+                  "target_rms_mm": 97.54276210208388
+                },
+                "true": {
+                  "skill_pct": -0.18645337578142573,
+                  "alignment_pp": -0.1904264489415324,
+                  "rms_ratio_pct": 3.2670851170344246,
+                  "target_rms_mm": 99.7744916694275
+                }
+              },
+              "S17": {
+                "teacher": {
+                  "skill_pct": 0.383590563364411,
+                  "alignment_pp": 0.4875524131708659,
+                  "rms_ratio_pct": 2.5847814138201586,
+                  "target_rms_mm": 111.38151268103903
+                },
+                "true": {
+                  "skill_pct": 0.39362714531828713,
+                  "alignment_pp": 0.4800737953560836,
+                  "rms_ratio_pct": 2.8961883732857854,
+                  "target_rms_mm": 99.40543456242766
+                }
+              },
+              "S23": {
+                "teacher": {
+                  "skill_pct": -0.3061744797002275,
+                  "alignment_pp": -0.2876447157907458,
+                  "rms_ratio_pct": 2.0085069827762694,
+                  "target_rms_mm": 130.94559342909494
+                },
+                "true": {
+                  "skill_pct": -0.6755719424088147,
+                  "alignment_pp": -0.797075636428622,
+                  "rms_ratio_pct": 2.820606357981796,
+                  "target_rms_mm": 93.24418418822025
+                }
+              },
+              "S25": {
+                "teacher": {
+                  "skill_pct": -0.3476752630428015,
+                  "alignment_pp": -0.2531833110407609,
+                  "rms_ratio_pct": 2.4594129233047877,
+                  "target_rms_mm": 101.2204915946302
+                },
+                "true": {
+                  "skill_pct": -0.22433753958370772,
+                  "alignment_pp": -0.0555054966021635,
+                  "rms_ratio_pct": 2.590633904270451,
+                  "target_rms_mm": 96.09346373516334
+                }
+              },
+              "S26": {
+                "teacher": {
+                  "skill_pct": 0.07311976574122525,
+                  "alignment_pp": 0.08745319996373095,
+                  "rms_ratio_pct": 2.7778996111907612,
+                  "target_rms_mm": 107.01962160855346
+                },
+                "true": {
+                  "skill_pct": -0.3471505917046036,
+                  "alignment_pp": -0.15840134119056742,
+                  "rms_ratio_pct": 3.7480347868257944,
+                  "target_rms_mm": 79.3188383152541
+                }
+              },
+              "S30": {
+                "teacher": {
+                  "skill_pct": 0.0928286287740887,
+                  "alignment_pp": 0.649440285170467,
+                  "rms_ratio_pct": 6.9729511716564305,
+                  "target_rms_mm": 73.49395384014613
+                },
+                "true": {
+                  "skill_pct": -0.9441919245782415,
+                  "alignment_pp": -0.8025445875577986,
+                  "rms_ratio_pct": 5.400986473450823,
+                  "target_rms_mm": 94.88447231971702
+                }
+              }
+            }
+          }
+        },
+        "20": {
+          "fit": {
+            "pooled": {
+              "teacher": {
+                "skill_pct": 4.270871674391074,
+                "alignment_pp": 5.261312130461868,
+                "rms_ratio_pct": 9.827192415326648,
+                "target_rms_mm": 85.90590593225807
+              },
+              "true": {
+                "skill_pct": 3.3936650828353843,
+                "alignment_pp": 4.236973223739004,
+                "rms_ratio_pct": 8.937441845949099,
+                "target_rms_mm": 94.45811024682544
+              }
+            },
+            "by_room": {
+              "E01": {
+                "teacher": {
+                  "skill_pct": 2.89809938872001,
+                  "alignment_pp": 3.2818306755337265,
+                  "rms_ratio_pct": 9.650935239141855,
+                  "target_rms_mm": 80.4615146324871
+                },
+                "true": {
+                  "skill_pct": 2.5278600263581086,
+                  "alignment_pp": 2.846950865289298,
+                  "rms_ratio_pct": 8.826909196308632,
+                  "target_rms_mm": 87.97290758198103
+                }
+              },
+              "E02": {
+                "teacher": {
+                  "skill_pct": 6.417257238381224,
+                  "alignment_pp": 7.33884454515895,
+                  "rms_ratio_pct": 10.697657249071666,
+                  "target_rms_mm": 89.83075954485689
+                },
+                "true": {
+                  "skill_pct": 5.548489424440928,
+                  "alignment_pp": 6.218364883266135,
+                  "rms_ratio_pct": 10.177070173142821,
+                  "target_rms_mm": 94.42586713911676
+                }
+              },
+              "E03": {
+                "teacher": {
+                  "skill_pct": 3.1606613406444217,
+                  "alignment_pp": 4.741355917220647,
+                  "rms_ratio_pct": 8.973264029653397,
+                  "target_rms_mm": 87.15419281231443
+                },
+                "true": {
+                  "skill_pct": 2.1562383390776096,
+                  "alignment_pp": 3.553706873913565,
+                  "rms_ratio_pct": 7.777327018073361,
+                  "target_rms_mm": 100.55608843228927
+                }
+              }
+            },
+            "by_subject": {
+              "S01": {
+                "teacher": {
+                  "skill_pct": 4.681522432073814,
+                  "alignment_pp": 4.534902544270553,
+                  "rms_ratio_pct": 10.143546067480552,
+                  "target_rms_mm": 86.3014186802668
+                },
+                "true": {
+                  "skill_pct": 4.212579590744747,
+                  "alignment_pp": 3.923377389843509,
+                  "rms_ratio_pct": 9.209206952799228,
+                  "target_rms_mm": 95.05730738368582
+                }
+              },
+              "S02": {
+                "teacher": {
+                  "skill_pct": 0.4831186444178015,
+                  "alignment_pp": 1.5850126123694446,
+                  "rms_ratio_pct": 8.940721131520798,
+                  "target_rms_mm": 74.16317015662939
+                },
+                "true": {
+                  "skill_pct": 0.1649930605449379,
+                  "alignment_pp": 1.3372321383507793,
+                  "rms_ratio_pct": 8.260972041374304,
+                  "target_rms_mm": 80.26564177665946
+                }
+              },
+              "S11": {
+                "teacher": {
+                  "skill_pct": 9.067819430845203,
+                  "alignment_pp": 10.026981653327447,
+                  "rms_ratio_pct": 12.27508011976797,
+                  "target_rms_mm": 96.71582206023172
+                },
+                "true": {
+                  "skill_pct": 8.395164817331068,
+                  "alignment_pp": 9.191733453502165,
+                  "rms_ratio_pct": 12.011305347977935,
+                  "target_rms_mm": 98.83975390222074
+                }
+              },
+              "S12": {
+                "teacher": {
+                  "skill_pct": 2.76323109918174,
+                  "alignment_pp": 3.6330181786140736,
+                  "rms_ratio_pct": 8.03013572837455,
+                  "target_rms_mm": 82.37220698770551
+                },
+                "true": {
+                  "skill_pct": 2.0994809097558798,
+                  "alignment_pp": 2.6158559559559844,
+                  "rms_ratio_pct": 7.366311709575079,
+                  "target_rms_mm": 89.7952772616506
+                }
+              },
+              "S21": {
+                "teacher": {
+                  "skill_pct": 4.106692161159797,
+                  "alignment_pp": 6.086529966667565,
+                  "rms_ratio_pct": 8.890240496938393,
+                  "target_rms_mm": 100.07782599124468
+                },
+                "true": {
+                  "skill_pct": 2.5543685965471408,
+                  "alignment_pp": 4.124637868891034,
+                  "rms_ratio_pct": 7.392346989302598,
+                  "target_rms_mm": 120.35635539841641
+                }
+              },
+              "S22": {
+                "teacher": {
+                  "skill_pct": 1.330137528868025,
+                  "alignment_pp": 2.1385092920390885,
+                  "rms_ratio_pct": 9.13176746737248,
+                  "target_rms_mm": 71.94536395347728
+                },
+                "true": {
+                  "skill_pct": 1.1510487220275256,
+                  "alignment_pp": 2.1122341462413416,
+                  "rms_ratio_pct": 8.673612872653012,
+                  "target_rms_mm": 75.7456372130755
+                }
+              }
+            }
+          },
+          "val": {
+            "pooled": {
+              "teacher": {
+                "skill_pct": -0.4557974932667408,
+                "alignment_pp": -0.0025149401115773418,
+                "rms_ratio_pct": 7.090234227815263,
+                "target_rms_mm": 105.01375213360718
+              },
+              "true": {
+                "skill_pct": -0.7110581455997744,
+                "alignment_pp": -0.09791324123981703,
+                "rms_ratio_pct": 7.917742435162421,
+                "target_rms_mm": 94.03843404432945
+              }
+            },
+            "by_room": {
+              "E01": {
+                "teacher": {
+                  "skill_pct": -1.8457867383264492,
+                  "alignment_pp": -0.9577437042492033,
+                  "rms_ratio_pct": 8.008631906475665,
+                  "target_rms_mm": 97.54276210208388
+                },
+                "true": {
+                  "skill_pct": -0.8645516505894513,
+                  "alignment_pp": 0.044751934450665255,
+                  "rms_ratio_pct": 7.829496935997737,
+                  "target_rms_mm": 99.7744916694275
+                }
+              },
+              "E02": {
+                "teacher": {
+                  "skill_pct": 0.5006402086142558,
+                  "alignment_pp": 0.869886166490342,
+                  "rms_ratio_pct": 6.280186661474464,
+                  "target_rms_mm": 111.38151268103903
+                },
+                "true": {
+                  "skill_pct": 0.34739794900295884,
+                  "alignment_pp": 0.8280392824124553,
+                  "rms_ratio_pct": 7.036805315055678,
+                  "target_rms_mm": 99.40543456242766
+                }
+              },
+              "E03": {
+                "teacher": {
+                  "skill_pct": -0.42506620892228675,
+                  "alignment_pp": -0.04170998853425647,
+                  "rms_ratio_pct": 7.094101393948003,
+                  "target_rms_mm": 105.17473201469535
+                },
+                "true": {
+                  "skill_pct": -0.9798796876176574,
+                  "alignment_pp": -0.4160656629155793,
+                  "rms_ratio_pct": 8.186901316513154,
+                  "target_rms_mm": 91.1358503233229
+                }
+              }
+            },
+            "by_subject": {
+              "S08": {
+                "teacher": {
+                  "skill_pct": -1.8457867383264492,
+                  "alignment_pp": -0.9577437042492033,
+                  "rms_ratio_pct": 8.008631906475665,
+                  "target_rms_mm": 97.54276210208388
+                },
+                "true": {
+                  "skill_pct": -0.8645516505894513,
+                  "alignment_pp": 0.044751934450665255,
+                  "rms_ratio_pct": 7.829496935997737,
+                  "target_rms_mm": 99.7744916694275
+                }
+              },
+              "S17": {
+                "teacher": {
+                  "skill_pct": 0.5006402086142558,
+                  "alignment_pp": 0.869886166490342,
+                  "rms_ratio_pct": 6.280186661474464,
+                  "target_rms_mm": 111.38151268103903
+                },
+                "true": {
+                  "skill_pct": 0.34739794900295884,
+                  "alignment_pp": 0.8280392824124553,
+                  "rms_ratio_pct": 7.036805315055678,
+                  "target_rms_mm": 99.40543456242766
+                }
+              },
+              "S23": {
+                "teacher": {
+                  "skill_pct": -0.7613771042529027,
+                  "alignment_pp": -0.42229032235785074,
+                  "rms_ratio_pct": 6.56451567357971,
+                  "target_rms_mm": 130.94559342909494
+                },
+                "true": {
+                  "skill_pct": -1.7021680183611387,
+                  "alignment_pp": -1.2064454169966652,
+                  "rms_ratio_pct": 9.218745468525261,
+                  "target_rms_mm": 93.24418418822025
+                }
+              },
+              "S25": {
+                "teacher": {
+                  "skill_pct": 0.39258513805168205,
+                  "alignment_pp": 0.5807652892295534,
+                  "rms_ratio_pct": 5.993913929549671,
+                  "target_rms_mm": 101.2204915946302
+                },
+                "true": {
+                  "skill_pct": 0.798475743652427,
+                  "alignment_pp": 1.363208610146628,
+                  "rms_ratio_pct": 6.31371678095633,
+                  "target_rms_mm": 96.09346373516334
+                }
+              },
+              "S26": {
+                "teacher": {
+                  "skill_pct": -0.383664368590364,
+                  "alignment_pp": -0.21545194599669176,
+                  "rms_ratio_pct": 6.0806198040340185,
+                  "target_rms_mm": 107.01962160855346
+                },
+                "true": {
+                  "skill_pct": -1.3745182933938116,
+                  "alignment_pp": -0.4938335521724574,
+                  "rms_ratio_pct": 8.204175003002407,
+                  "target_rms_mm": 79.3188383152541
+                }
+              },
+              "S30": {
+                "teacher": {
+                  "skill_pct": -0.9961933438641601,
+                  "alignment_pp": 0.35411455353700133,
+                  "rms_ratio_pct": 11.354068566858293,
+                  "target_rms_mm": 73.49395384014613
+                },
+                "true": {
+                  "skill_pct": -1.8305314825504349,
+                  "alignment_pp": -1.423336414285569,
+                  "rms_ratio_pct": 8.794435704282645,
+                  "target_rms_mm": 94.88447231971702
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "teacher_shift": {
+      "parameters": 220035,
+      "epochs": {
+        "10": {
+          "fit": {
+            "pooled": {
+              "teacher": {
+                "skill_pct": 0.012663337991469792,
+                "alignment_pp": 0.04022320578473655,
+                "rms_ratio_pct": 1.3729811685233395,
+                "target_rms_mm": 85.90590593225807
+              },
+              "true": {
+                "skill_pct": 0.03944102706475716,
+                "alignment_pp": 0.06174243392164524,
+                "rms_ratio_pct": 1.2486719330052627,
+                "target_rms_mm": 94.45811024682544
+              }
+            },
+            "by_room": {
+              "E01": {
+                "teacher": {
+                  "skill_pct": 0.06416659123927859,
+                  "alignment_pp": 0.1664978402069786,
+                  "rms_ratio_pct": 1.541545349774751,
+                  "target_rms_mm": 80.4615146324871
+                },
+                "true": {
+                  "skill_pct": 0.013193273942802008,
+                  "alignment_pp": 0.0917413408272289,
+                  "rms_ratio_pct": 1.4099235449499787,
+                  "target_rms_mm": 87.97290758198103
+                }
+              },
+              "E02": {
+                "teacher": {
+                  "skill_pct": 0.13464957901384578,
+                  "alignment_pp": 0.09772471907099078,
+                  "rms_ratio_pct": 1.1858039592092549,
+                  "target_rms_mm": 89.83075954485689
+                },
+                "true": {
+                  "skill_pct": 0.13999541294277273,
+                  "alignment_pp": 0.11006200948205562,
+                  "rms_ratio_pct": 1.1280984072947773,
+                  "target_rms_mm": 94.42586713911676
+                }
+              },
+              "E03": {
+                "teacher": {
+                  "skill_pct": -0.16082748656973678,
+                  "alignment_pp": -0.12849005603016014,
+                  "rms_ratio_pct": 1.4054051800694647,
+                  "target_rms_mm": 87.15419281231443
+                },
+                "true": {
+                  "skill_pct": -0.02913714324681571,
+                  "alignment_pp": -0.003826066642990873,
+                  "rms_ratio_pct": 1.218095850314203,
+                  "target_rms_mm": 100.55608843228927
+                }
+              }
+            },
+            "by_subject": {
+              "S01": {
+                "teacher": {
+                  "skill_pct": -0.053553153808638676,
+                  "alignment_pp": 0.019594702164503187,
+                  "rms_ratio_pct": 1.2797557188507824,
+                  "target_rms_mm": 86.3014186802668
+                },
+                "true": {
+                  "skill_pct": -0.07012188701909228,
+                  "alignment_pp": -0.013908223248365487,
+                  "rms_ratio_pct": 1.1618752638890992,
+                  "target_rms_mm": 95.05730738368582
+                }
+              },
+              "S02": {
+                "teacher": {
+                  "skill_pct": 0.22357404006322357,
+                  "alignment_pp": 0.3654233004180459,
+                  "rms_ratio_pct": 1.837526307464867,
+                  "target_rms_mm": 74.16317015662939
+                },
+                "true": {
+                  "skill_pct": 0.1300451499165356,
+                  "alignment_pp": 0.23991785054659304,
+                  "rms_ratio_pct": 1.6978220467855014,
+                  "target_rms_mm": 80.26564177665946
+                }
+              },
+              "S11": {
+                "teacher": {
+                  "skill_pct": 0.1519934703470116,
+                  "alignment_pp": 0.15403821944558482,
+                  "rms_ratio_pct": 0.9629511819144208,
+                  "target_rms_mm": 96.71582206023172
+                },
+                "true": {
+                  "skill_pct": 0.13219970467910347,
+                  "alignment_pp": 0.13906833123347712,
+                  "rms_ratio_pct": 0.9422586710895529,
+                  "target_rms_mm": 98.83975390222074
+                }
+              },
+              "S12": {
+                "teacher": {
+                  "skill_pct": 0.11073954495889327,
+                  "alignment_pp": 0.02009175390474536,
+                  "rms_ratio_pct": 1.4374543310481855,
+                  "target_rms_mm": 82.37220698770551
+                },
+                "true": {
+                  "skill_pct": 0.14944062901716126,
+                  "alignment_pp": 0.07491818839512988,
+                  "rms_ratio_pct": 1.3186248687384294,
+                  "target_rms_mm": 89.7952772616506
+                }
+              },
+              "S21": {
+                "teacher": {
+                  "skill_pct": -0.012954428223022063,
+                  "alignment_pp": 0.030777513550125524,
+                  "rms_ratio_pct": 1.306908578501268,
+                  "target_rms_mm": 100.07782599124468
+                },
+                "true": {
+                  "skill_pct": 0.06643719630481382,
+                  "alignment_pp": 0.10352681954750931,
+                  "rms_ratio_pct": 1.0867109499348941,
+                  "target_rms_mm": 120.35635539841641
+                }
+              },
+              "S22": {
+                "teacher": {
+                  "skill_pct": -0.44695469147038036,
+                  "alignment_pp": -0.4366650882153502,
+                  "rms_ratio_pct": 1.5786364890961309,
+                  "target_rms_mm": 71.94536395347728
+                },
+                "true": {
+                  "skill_pct": -0.2704409175048328,
+                  "alignment_pp": -0.2748680297555306,
+                  "rms_ratio_pct": 1.4994339071802654,
+                  "target_rms_mm": 75.7456372130755
+                }
+              }
+            }
+          },
+          "val": {
+            "pooled": {
+              "teacher": {
+                "skill_pct": -0.02255972095541736,
+                "alignment_pp": -0.02589398702171465,
+                "rms_ratio_pct": 0.9824768185411679,
+                "target_rms_mm": 105.01375213360718
+              },
+              "true": {
+                "skill_pct": 0.0026597018548568663,
+                "alignment_pp": -0.015432942388367552,
+                "rms_ratio_pct": 1.0971426539351075,
+                "target_rms_mm": 94.03843404432945
+              }
+            },
+            "by_room": {
+              "E01": {
+                "teacher": {
+                  "skill_pct": -0.3188450123534414,
+                  "alignment_pp": -0.381384768735221,
+                  "rms_ratio_pct": 1.2393637538819076,
+                  "target_rms_mm": 97.54276210208388
+                },
+                "true": {
+                  "skill_pct": -0.08080975210280616,
+                  "alignment_pp": -0.15311585375399717,
+                  "rms_ratio_pct": 1.2116419916563852,
+                  "target_rms_mm": 99.7744916694275
+                }
+              },
+              "E02": {
+                "teacher": {
+                  "skill_pct": -0.045865770664765826,
+                  "alignment_pp": -0.0291508740567429,
+                  "rms_ratio_pct": 0.8633367955990975,
+                  "target_rms_mm": 111.38151268103903
+                },
+                "true": {
+                  "skill_pct": 0.023200913129495238,
+                  "alignment_pp": 0.042427114583273945,
+                  "rms_ratio_pct": 0.9673491059147188,
+                  "target_rms_mm": 99.40543456242766
+                }
+              },
+              "E03": {
+                "teacher": {
+                  "skill_pct": 0.04768620736282925,
+                  "alignment_pp": 0.051461801684192156,
+                  "rms_ratio_pct": 0.9508866335913534,
+                  "target_rms_mm": 105.17473201469535
+                },
+                "true": {
+                  "skill_pct": 0.021561003078696128,
+                  "alignment_pp": 0.008613240487532274,
+                  "rms_ratio_pct": 1.0973645004630266,
+                  "target_rms_mm": 91.1358503233229
+                }
+              }
+            },
+            "by_subject": {
+              "S08": {
+                "teacher": {
+                  "skill_pct": -0.3188450123534414,
+                  "alignment_pp": -0.381384768735221,
+                  "rms_ratio_pct": 1.2393637538819076,
+                  "target_rms_mm": 97.54276210208388
+                },
+                "true": {
+                  "skill_pct": -0.08080975210280616,
+                  "alignment_pp": -0.15311585375399717,
+                  "rms_ratio_pct": 1.2116419916563852,
+                  "target_rms_mm": 99.7744916694275
+                }
+              },
+              "S17": {
+                "teacher": {
+                  "skill_pct": -0.045865770664765826,
+                  "alignment_pp": -0.0291508740567429,
+                  "rms_ratio_pct": 0.8633367955990975,
+                  "target_rms_mm": 111.38151268103903
+                },
+                "true": {
+                  "skill_pct": 0.023200913129495238,
+                  "alignment_pp": 0.042427114583273945,
+                  "rms_ratio_pct": 0.9673491059147188,
+                  "target_rms_mm": 99.40543456242766
+                }
+              },
+              "S23": {
+                "teacher": {
+                  "skill_pct": 0.009308118388395847,
+                  "alignment_pp": 0.006847502357397535,
+                  "rms_ratio_pct": 0.7246615914378581,
+                  "target_rms_mm": 130.94559342909494
+                },
+                "true": {
+                  "skill_pct": 0.1937035798575848,
+                  "alignment_pp": 0.2069109844106082,
+                  "rms_ratio_pct": 1.017663921371844,
+                  "target_rms_mm": 93.24418418822025
+                }
+              },
+              "S25": {
+                "teacher": {
+                  "skill_pct": 0.05391402892189756,
+                  "alignment_pp": 0.02162865017703058,
+                  "rms_ratio_pct": 0.9670974861974737,
+                  "target_rms_mm": 101.2204915946302
+                },
+                "true": {
+                  "skill_pct": 0.02651524732799615,
+                  "alignment_pp": -0.002526938572899357,
+                  "rms_ratio_pct": 1.0186965810976236,
+                  "target_rms_mm": 96.09346373516334
+                }
+              },
+              "S26": {
+                "teacher": {
+                  "skill_pct": 0.10093215511414177,
+                  "alignment_pp": 0.13485873268672322,
+                  "rms_ratio_pct": 0.8905048830312283,
+                  "target_rms_mm": 107.01962160855346
+                },
+                "true": {
+                  "skill_pct": -0.05527729446666019,
+                  "alignment_pp": -0.07450891955496979,
+                  "rms_ratio_pct": 1.201498882822688,
+                  "target_rms_mm": 79.3188383152541
+                }
+              },
+              "S30": {
+                "teacher": {
+                  "skill_pct": 0.04480087665910126,
+                  "alignment_pp": 0.07284283096837577,
+                  "rms_ratio_pct": 1.5113825602250384,
+                  "target_rms_mm": 73.49395384014613
+                },
+                "true": {
+                  "skill_pct": -0.09606681001224082,
+                  "alignment_pp": -0.11337481952535489,
+                  "rms_ratio_pct": 1.1706602503062973,
+                  "target_rms_mm": 94.88447231971702
+                }
+              }
+            }
+          }
+        },
+        "20": {
+          "fit": {
+            "pooled": {
+              "teacher": {
+                "skill_pct": -0.42641689857600973,
+                "alignment_pp": -0.24720718730943522,
+                "rms_ratio_pct": 4.336455575073436,
+                "target_rms_mm": 85.90590593225807
+              },
+              "true": {
+                "skill_pct": -0.32649745417148157,
+                "alignment_pp": -0.14935263350245107,
+                "rms_ratio_pct": 3.943834401707127,
+                "target_rms_mm": 94.45811024682544
+              }
+            },
+            "by_room": {
+              "E01": {
+                "teacher": {
+                  "skill_pct": -0.32554981935122296,
+                  "alignment_pp": 0.35388340397963625,
+                  "rms_ratio_pct": 5.360906573853299,
+                  "target_rms_mm": 80.4615146324871
+                },
+                "true": {
+                  "skill_pct": -0.4458523356623667,
+                  "alignment_pp": 0.16642291462712708,
+                  "rms_ratio_pct": 4.903176154926174,
+                  "target_rms_mm": 87.97290758198103
+                }
+              },
+              "E02": {
+                "teacher": {
+                  "skill_pct": -0.23996192846502673,
+                  "alignment_pp": -0.3572277929448982,
+                  "rms_ratio_pct": 3.8960373422770367,
+                  "target_rms_mm": 89.83075954485689
+                },
+                "true": {
+                  "skill_pct": -0.07375423801760927,
+                  "alignment_pp": -0.16969615794173298,
+                  "rms_ratio_pct": 3.706441934562736,
+                  "target_rms_mm": 94.42586713911676
+                }
+              },
+              "E03": {
+                "teacher": {
+                  "skill_pct": -0.7104705168345937,
+                  "alignment_pp": -0.6426433751789213,
+                  "rms_ratio_pct": 3.766883401135169,
+                  "target_rms_mm": 87.15419281231443
+                },
+                "true": {
+                  "skill_pct": -0.4580112322772223,
+                  "alignment_pp": -0.373104452291893,
+                  "rms_ratio_pct": 3.2648414169879536,
+                  "target_rms_mm": 100.55608843228927
+                }
+              }
+            },
+            "by_subject": {
+              "S01": {
+                "teacher": {
+                  "skill_pct": -1.0460842110893154,
+                  "alignment_pp": -0.3017779641784145,
+                  "rms_ratio_pct": 4.473129458125528,
+                  "target_rms_mm": 86.3014186802668
+                },
+                "true": {
+                  "skill_pct": -1.0405589519009384,
+                  "alignment_pp": -0.3136920699830841,
+                  "rms_ratio_pct": 4.061101968926375,
+                  "target_rms_mm": 95.05730738368582
+                }
+              },
+              "S02": {
+                "teacher": {
+                  "skill_pct": 0.6501450322655034,
+                  "alignment_pp": 1.2417319628425414,
+                  "rms_ratio_pct": 6.368785636531641,
+                  "target_rms_mm": 74.16317015662939
+                },
+                "true": {
+                  "skill_pct": 0.3882405588261362,
+                  "alignment_pp": 0.8397977960664433,
+                  "rms_ratio_pct": 5.884576792738515,
+                  "target_rms_mm": 80.26564177665946
+                }
+              },
+              "S11": {
+                "teacher": {
+                  "skill_pct": -0.08567006667019594,
+                  "alignment_pp": -0.05329457365152122,
+                  "rms_ratio_pct": 2.581800505620742,
+                  "target_rms_mm": 96.71582206023172
+                },
+                "true": {
+                  "skill_pct": -0.09504716172636929,
+                  "alignment_pp": -0.06524482412967535,
+                  "rms_ratio_pct": 2.5263211252392814,
+                  "target_rms_mm": 98.83975390222074
+                }
+              },
+              "S12": {
+                "teacher": {
+                  "skill_pct": -0.45266642476655683,
+                  "alignment_pp": -0.7762256685754776,
+                  "rms_ratio_pct": 5.188022104812308,
+                  "target_rms_mm": 82.37220698770551
+                },
+                "true": {
+                  "skill_pct": -0.047955906617636046,
+                  "alignment_pp": -0.2962485357041449,
+                  "rms_ratio_pct": 4.759145956297431,
+                  "target_rms_mm": 89.7952772616506
+                }
+              },
+              "S21": {
+                "teacher": {
+                  "skill_pct": -0.6369282962541245,
+                  "alignment_pp": -0.6307882811847513,
+                  "rms_ratio_pct": 3.1647930721654443,
+                  "target_rms_mm": 100.07782599124468
+                },
+                "true": {
+                  "skill_pct": -0.34210922267272625,
+                  "alignment_pp": -0.31810392787676434,
+                  "rms_ratio_pct": 2.6315653155665206,
+                  "target_rms_mm": 120.35635539841641
+                }
+              },
+              "S22": {
+                "teacher": {
+                  "skill_pct": -0.8527711512581249,
+                  "alignment_pp": -0.6655824077945321,
+                  "rms_ratio_pct": 4.718572022351414,
+                  "target_rms_mm": 71.94536395347728
+                },
+                "true": {
+                  "skill_pct": -0.7506378148186776,
+                  "alignment_pp": -0.5119684422478191,
+                  "rms_ratio_pct": 4.481834122456436,
+                  "target_rms_mm": 75.7456372130755
+                }
+              }
+            }
+          },
+          "val": {
+            "pooled": {
+              "teacher": {
+                "skill_pct": -0.6746558887759324,
+                "alignment_pp": -0.6518433078257064,
+                "rms_ratio_pct": 3.4381379143350785,
+                "target_rms_mm": 105.01375213360718
+              },
+              "true": {
+                "skill_pct": -0.38437657225853794,
+                "alignment_pp": -0.35058636353489686,
+                "rms_ratio_pct": 3.8394063704521315,
+                "target_rms_mm": 94.03843404432945
+              }
+            },
+            "by_room": {
+              "E01": {
+                "teacher": {
+                  "skill_pct": -1.338034031964086,
+                  "alignment_pp": -1.537444729738654,
+                  "rms_ratio_pct": 3.869802508367806,
+                  "target_rms_mm": 97.54276210208388
+                },
+                "true": {
+                  "skill_pct": -0.2822712829372964,
+                  "alignment_pp": -0.34388850206623284,
+                  "rms_ratio_pct": 3.7832437844575018,
+                  "target_rms_mm": 99.7744916694275
+                }
+              },
+              "E02": {
+                "teacher": {
+                  "skill_pct": -1.385486992673024,
+                  "alignment_pp": -1.320807500128035,
+                  "rms_ratio_pct": 3.10297581587229,
+                  "target_rms_mm": 111.38151268103903
+                },
+                "true": {
+                  "skill_pct": -0.49388518390061087,
+                  "alignment_pp": -0.3709232261074847,
+                  "rms_ratio_pct": 3.4768133322478216,
+                  "target_rms_mm": 99.40543456242766
+                }
+              },
+              "E03": {
+                "teacher": {
+                  "skill_pct": -0.33270582511200075,
+                  "alignment_pp": -0.27384621427484185,
+                  "rms_ratio_pct": 3.428867397083984,
+                  "target_rms_mm": 105.17473201469535
+                },
+                "true": {
+                  "skill_pct": -0.3824005343297854,
+                  "alignment_pp": -0.3465445631263678,
+                  "rms_ratio_pct": 3.9570619939664273,
+                  "target_rms_mm": 91.1358503233229
+                }
+              }
+            },
+            "by_subject": {
+              "S08": {
+                "teacher": {
+                  "skill_pct": -1.338034031964086,
+                  "alignment_pp": -1.537444729738654,
+                  "rms_ratio_pct": 3.869802508367806,
+                  "target_rms_mm": 97.54276210208388
+                },
+                "true": {
+                  "skill_pct": -0.2822712829372964,
+                  "alignment_pp": -0.34388850206623284,
+                  "rms_ratio_pct": 3.7832437844575018,
+                  "target_rms_mm": 99.7744916694275
+                }
+              },
+              "S17": {
+                "teacher": {
+                  "skill_pct": -1.385486992673024,
+                  "alignment_pp": -1.320807500128035,
+                  "rms_ratio_pct": 3.10297581587229,
+                  "target_rms_mm": 111.38151268103903
+                },
+                "true": {
+                  "skill_pct": -0.49388518390061087,
+                  "alignment_pp": -0.3709232261074847,
+                  "rms_ratio_pct": 3.4768133322478216,
+                  "target_rms_mm": 99.40543456242766
+                }
+              },
+              "S23": {
+                "teacher": {
+                  "skill_pct": -0.32182200355945767,
+                  "alignment_pp": -0.30273348027983715,
+                  "rms_ratio_pct": 2.1576846785934154,
+                  "target_rms_mm": 130.94559342909494
+                },
+                "true": {
+                  "skill_pct": 0.20203190615227795,
+                  "alignment_pp": 0.36516027395052153,
+                  "rms_ratio_pct": 3.0301010527472094,
+                  "target_rms_mm": 93.24418418822025
+                }
+              },
+              "S25": {
+                "teacher": {
+                  "skill_pct": -0.800787127633984,
+                  "alignment_pp": -0.8329616390598966,
+                  "rms_ratio_pct": 4.063430006373159,
+                  "target_rms_mm": 101.2204915946302
+                },
+                "true": {
+                  "skill_pct": -1.0235992060862342,
+                  "alignment_pp": -1.1426274300869939,
+                  "rms_ratio_pct": 4.280232669508355,
+                  "target_rms_mm": 96.09346373516334
+                }
+              },
+              "S26": {
+                "teacher": {
+                  "skill_pct": 0.0031565826912660633,
+                  "alignment_pp": 0.15628417709240158,
+                  "rms_ratio_pct": 3.8190893567775905,
+                  "target_rms_mm": 107.01962160855346
+                },
+                "true": {
+                  "skill_pct": -0.21745071961170037,
+                  "alignment_pp": -0.21504933783815247,
+                  "rms_ratio_pct": 5.152842710922426,
+                  "target_rms_mm": 79.3188383152541
+                }
+              },
+              "S30": {
+                "teacher": {
+                  "skill_pct": -0.19154754634074234,
+                  "alignment_pp": -0.03364384306327853,
+                  "rms_ratio_pct": 4.391537320301142,
+                  "target_rms_mm": 73.49395384014613
+                },
+                "true": {
+                  "skill_pct": -0.4044279467603662,
+                  "alignment_pp": -0.30924713544221055,
+                  "rms_ratio_pct": 3.401520114038968,
+                  "target_rms_mm": 94.88447231971702
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "true": {
+      "parameters": 220035,
+      "epochs": {
+        "10": {
+          "fit": {
+            "pooled": {
+              "teacher": {
+                "skill_pct": 1.049585720879831,
+                "alignment_pp": 1.2450051584358728,
+                "rms_ratio_pct": 5.589246894336197,
+                "target_rms_mm": 85.90590593225807
+              },
+              "true": {
+                "skill_pct": 1.0685119059592907,
+                "alignment_pp": 1.2144193553000266,
+                "rms_ratio_pct": 5.083198432430504,
+                "target_rms_mm": 94.45811024682544
+              }
+            },
+            "by_room": {
+              "E01": {
+                "teacher": {
+                  "skill_pct": 1.8695112891851107,
+                  "alignment_pp": 1.9205702462249963,
+                  "rms_ratio_pct": 7.562273341176197,
+                  "target_rms_mm": 80.4615146324871
+                },
+                "true": {
+                  "skill_pct": 1.7405189785038355,
+                  "alignment_pp": 1.6882619778279866,
+                  "rms_ratio_pct": 6.916583568968513,
+                  "target_rms_mm": 87.97290758198103
+                }
+              },
+              "E02": {
+                "teacher": {
+                  "skill_pct": 1.4767645477995472,
+                  "alignment_pp": 1.7335533483790357,
+                  "rms_ratio_pct": 4.843349322622363,
+                  "target_rms_mm": 89.83075954485689
+                },
+                "true": {
+                  "skill_pct": 1.4477219589431933,
+                  "alignment_pp": 1.6360566169424064,
+                  "rms_ratio_pct": 4.60765425379926,
+                  "target_rms_mm": 94.42586713911676
+                }
+              },
+              "E03": {
+                "teacher": {
+                  "skill_pct": -0.10306831171653652,
+                  "alignment_pp": 0.15019500914015416,
+                  "rms_ratio_pct": 4.1701942536411245,
+                  "target_rms_mm": 87.15419281231443
+                },
+                "true": {
+                  "skill_pct": 0.2197826756747845,
+                  "alignment_pp": 0.47995074991759756,
+                  "rms_ratio_pct": 3.6143998808324556,
+                  "target_rms_mm": 100.55608843228927
+                }
+              }
+            },
+            "by_subject": {
+              "S01": {
+                "teacher": {
+                  "skill_pct": 3.122489393511707,
+                  "alignment_pp": 2.5114507263268466,
+                  "rms_ratio_pct": 8.33495412886333,
+                  "target_rms_mm": 86.3014186802668
+                },
+                "true": {
+                  "skill_pct": 2.8382073896430327,
+                  "alignment_pp": 2.1866695585023797,
+                  "rms_ratio_pct": 7.567207464150259,
+                  "target_rms_mm": 95.05730738368582
+                }
+              },
+              "S02": {
+                "teacher": {
+                  "skill_pct": 0.17282019491131617,
+                  "alignment_pp": 1.1204432169439933,
+                  "rms_ratio_pct": 6.368248340204713,
+                  "target_rms_mm": 74.16317015662939
+                },
+                "true": {
+                  "skill_pct": 0.2009798526665718,
+                  "alignment_pp": 0.9892312116511489,
+                  "rms_ratio_pct": 5.884080346213745,
+                  "target_rms_mm": 80.26564177665946
+                }
+              },
+              "S11": {
+                "teacher": {
+                  "skill_pct": 1.9300736461322243,
+                  "alignment_pp": 2.2108114763993174,
+                  "rms_ratio_pct": 5.179132718591525,
+                  "target_rms_mm": 96.71582206023172
+                },
+                "true": {
+                  "skill_pct": 1.8398832698711898,
+                  "alignment_pp": 2.0491897111558366,
+                  "rms_ratio_pct": 5.067840202568208,
+                  "target_rms_mm": 98.83975390222074
+                }
+              },
+              "S12": {
+                "teacher": {
+                  "skill_pct": 0.8518392775478834,
+                  "alignment_pp": 1.0756122972730529,
+                  "rms_ratio_pct": 4.338036995015526,
+                  "target_rms_mm": 82.37220698770551
+                },
+                "true": {
+                  "skill_pct": 0.972582537041089,
+                  "alignment_pp": 1.1355079547383757,
+                  "rms_ratio_pct": 3.979426225641284,
+                  "target_rms_mm": 89.7952772616506
+                }
+              },
+              "S21": {
+                "teacher": {
+                  "skill_pct": 0.45328275703652166,
+                  "alignment_pp": 0.8246058951347458,
+                  "rms_ratio_pct": 3.919417435896897,
+                  "target_rms_mm": 100.07782599124468
+                },
+                "true": {
+                  "skill_pct": 0.5470038801812849,
+                  "alignment_pp": 0.8777415290062794,
+                  "rms_ratio_pct": 3.2590449821971013,
+                  "target_rms_mm": 120.35635539841641
+                }
+              },
+              "S22": {
+                "teacher": {
+                  "skill_pct": -1.1795806799974384,
+                  "alignment_pp": -1.1547573866621077,
+                  "rms_ratio_pct": 4.6169179476914435,
+                  "target_rms_mm": 71.94536395347728
+                },
+                "true": {
+                  "skill_pct": -0.606377484417453,
+                  "alignment_pp": -0.5243817603509756,
+                  "rms_ratio_pct": 4.3852801865750575,
+                  "target_rms_mm": 75.7456372130755
+                }
+              }
+            }
+          },
+          "val": {
+            "pooled": {
+              "teacher": {
+                "skill_pct": -0.27275341279267007,
+                "alignment_pp": -0.12417569661366999,
+                "rms_ratio_pct": 3.7352658401167202,
+                "target_rms_mm": 105.01375213360718
+              },
+              "true": {
+                "skill_pct": -0.295332869937992,
+                "alignment_pp": -0.16489746745384287,
+                "rms_ratio_pct": 4.171212388566995,
+                "target_rms_mm": 94.03843404432945
+              }
+            },
+            "by_room": {
+              "E01": {
+                "teacher": {
+                  "skill_pct": -0.918819622344258,
+                  "alignment_pp": -0.6217769674541452,
+                  "rms_ratio_pct": 4.0787079636869885,
+                  "target_rms_mm": 97.54276210208388
+                },
+                "true": {
+                  "skill_pct": -0.16416057264587725,
+                  "alignment_pp": 0.026749719845544234,
+                  "rms_ratio_pct": 3.9874764975395216,
+                  "target_rms_mm": 99.7744916694275
+                }
+              },
+              "E02": {
+                "teacher": {
+                  "skill_pct": -0.02721439062667308,
+                  "alignment_pp": 0.10363062070111148,
+                  "rms_ratio_pct": 3.1470103667967715,
+                  "target_rms_mm": 111.38151268103903
+                },
+                "true": {
+                  "skill_pct": 0.3525577652007894,
+                  "alignment_pp": 0.4360208212043127,
+                  "rms_ratio_pct": 3.5261530380072577,
+                  "target_rms_mm": 99.40543456242766
+                }
+              },
+              "E03": {
+                "teacher": {
+                  "skill_pct": -0.20267082100353662,
+                  "alignment_pp": -0.08104627088381966,
+                  "rms_ratio_pct": 3.809232785708759,
+                  "target_rms_mm": 105.17473201469535
+                },
+                "true": {
+                  "skill_pct": -0.5273381843877045,
+                  "alignment_pp": -0.4010526216725225,
+                  "rms_ratio_pct": 4.396020183025408,
+                  "target_rms_mm": 91.1358503233229
+                }
+              }
+            },
+            "by_subject": {
+              "S08": {
+                "teacher": {
+                  "skill_pct": -0.918819622344258,
+                  "alignment_pp": -0.6217769674541452,
+                  "rms_ratio_pct": 4.0787079636869885,
+                  "target_rms_mm": 97.54276210208388
+                },
+                "true": {
+                  "skill_pct": -0.16416057264587725,
+                  "alignment_pp": 0.026749719845544234,
+                  "rms_ratio_pct": 3.9874764975395216,
+                  "target_rms_mm": 99.7744916694275
+                }
+              },
+              "S17": {
+                "teacher": {
+                  "skill_pct": -0.02721439062667308,
+                  "alignment_pp": 0.10363062070111148,
+                  "rms_ratio_pct": 3.1470103667967715,
+                  "target_rms_mm": 111.38151268103903
+                },
+                "true": {
+                  "skill_pct": 0.3525577652007894,
+                  "alignment_pp": 0.4360208212043127,
+                  "rms_ratio_pct": 3.5261530380072577,
+                  "target_rms_mm": 99.40543456242766
+                }
+              },
+              "S23": {
+                "teacher": {
+                  "skill_pct": -0.47830575028831035,
+                  "alignment_pp": -0.442500085546057,
+                  "rms_ratio_pct": 2.828835270067259,
+                  "target_rms_mm": 130.94559342909494
+                },
+                "true": {
+                  "skill_pct": -0.7036138206776288,
+                  "alignment_pp": -0.7743626054300313,
+                  "rms_ratio_pct": 3.9726178782837995,
+                  "target_rms_mm": 93.24418418822025
+                }
+              },
+              "S25": {
+                "teacher": {
+                  "skill_pct": -0.21222948309487233,
+                  "alignment_pp": -0.17897999572688617,
+                  "rms_ratio_pct": 2.716847462901365,
+                  "target_rms_mm": 101.2204915946302
+                },
+                "true": {
+                  "skill_pct": -0.12705921070303994,
+                  "alignment_pp": -0.010288162104259703,
+                  "rms_ratio_pct": 2.8618037595190713,
+                  "target_rms_mm": 96.09346373516334
+                }
+              },
+              "S26": {
+                "teacher": {
+                  "skill_pct": 0.07020907715608038,
+                  "alignment_pp": 0.1168146619919893,
+                  "rms_ratio_pct": 2.8930383835418367,
+                  "target_rms_mm": 107.01962160855346
+                },
+                "true": {
+                  "skill_pct": -0.44651352919589105,
+                  "alignment_pp": -0.20118418653154332,
+                  "rms_ratio_pct": 3.9033838578814115,
+                  "target_rms_mm": 79.3188383152541
+                }
+              },
+              "S30": {
+                "teacher": {
+                  "skill_pct": 0.11184786026852134,
+                  "alignment_pp": 0.8326133181206259,
+                  "rms_ratio_pct": 7.855775003903852,
+                  "target_rms_mm": 73.49395384014613
+                },
+                "true": {
+                  "skill_pct": -0.8241304472952349,
+                  "alignment_pp": -0.5809950953412898,
+                  "rms_ratio_pct": 6.084788705680662,
+                  "target_rms_mm": 94.88447231971702
+                }
+              }
+            }
+          }
+        },
+        "20": {
+          "fit": {
+            "pooled": {
+              "teacher": {
+                "skill_pct": 2.481964134827419,
+                "alignment_pp": 3.089587348523537,
+                "rms_ratio_pct": 7.932313058428192,
+                "target_rms_mm": 85.90590593225807
+              },
+              "true": {
+                "skill_pct": 2.301711318117694,
+                "alignment_pp": 2.8077214192539683,
+                "rms_ratio_pct": 7.214124204284049,
+                "target_rms_mm": 94.45811024682544
+              }
+            },
+            "by_room": {
+              "E01": {
+                "teacher": {
+                  "skill_pct": 1.6821949268919334,
+                  "alignment_pp": 2.0546110119290493,
+                  "rms_ratio_pct": 8.291486604481857,
+                  "target_rms_mm": 80.4615146324871
+                },
+                "true": {
+                  "skill_pct": 1.6841776392584995,
+                  "alignment_pp": 2.0348670865361616,
+                  "rms_ratio_pct": 7.583534398131397,
+                  "target_rms_mm": 87.97290758198103
+                }
+              },
+              "E02": {
+                "teacher": {
+                  "skill_pct": 4.335004275009158,
+                  "alignment_pp": 4.926551826060914,
+                  "rms_ratio_pct": 8.696417824162076,
+                  "target_rms_mm": 89.83075954485689
+                },
+                "true": {
+                  "skill_pct": 3.9749379046894573,
+                  "alignment_pp": 4.354217977928688,
+                  "rms_ratio_pct": 8.27321836836264,
+                  "target_rms_mm": 94.42586713911676
+                }
+              },
+              "E03": {
+                "teacher": {
+                  "skill_pct": 1.1950147955328116,
+                  "alignment_pp": 2.0201866514093645,
+                  "rms_ratio_pct": 6.66757196308017,
+                  "target_rms_mm": 87.15419281231443
+                },
+                "true": {
+                  "skill_pct": 1.298928994641435,
+                  "alignment_pp": 2.035568808309762,
+                  "rms_ratio_pct": 5.778932549186882,
+                  "target_rms_mm": 100.55608843228927
+                }
+              }
+            },
+            "by_subject": {
+              "S01": {
+                "teacher": {
+                  "skill_pct": 2.8468838781610772,
+                  "alignment_pp": 2.747844436074683,
+                  "rms_ratio_pct": 8.105558654523804,
+                  "target_rms_mm": 86.3014186802668
+                },
+                "true": {
+                  "skill_pct": 2.8786454308829423,
+                  "alignment_pp": 2.7028095509746,
+                  "rms_ratio_pct": 7.35894199335983,
+                  "target_rms_mm": 95.05730738368582
+                }
+              },
+              "S02": {
+                "teacher": {
+                  "skill_pct": 0.10505853129669784,
+                  "alignment_pp": 1.1158851292186622,
+                  "rms_ratio_pct": 8.536804682736735,
+                  "target_rms_mm": 74.16317015662939
+                },
+                "true": {
+                  "skill_pct": 0.008902687735745651,
+                  "alignment_pp": 1.098058838060648,
+                  "rms_ratio_pct": 7.887764730535298,
+                  "target_rms_mm": 80.26564177665946
+                }
+              },
+              "S11": {
+                "teacher": {
+                  "skill_pct": 5.843638375324023,
+                  "alignment_pp": 6.4966748429290115,
+                  "rms_ratio_pct": 9.828887847437727,
+                  "target_rms_mm": 96.71582206023172
+                },
+                "true": {
+                  "skill_pct": 5.493604131214614,
+                  "alignment_pp": 5.994695249641811,
+                  "rms_ratio_pct": 9.617678419587836,
+                  "target_rms_mm": 98.83975390222074
+                }
+              },
+              "S12": {
+                "teacher": {
+                  "skill_pct": 2.2552234448474318,
+                  "alignment_pp": 2.7620032779427883,
+                  "rms_ratio_pct": 6.834168152840765,
+                  "target_rms_mm": 82.37220698770551
+                },
+                "true": {
+                  "skill_pct": 2.1349343836234214,
+                  "alignment_pp": 2.3666291954432266,
+                  "rms_ratio_pct": 6.269210707309715,
+                  "target_rms_mm": 89.7952772616506
+                }
+              },
+              "S21": {
+                "teacher": {
+                  "skill_pct": 1.7257893333107233,
+                  "alignment_pp": 2.8219807747839956,
+                  "rms_ratio_pct": 6.904134295427722,
+                  "target_rms_mm": 100.07782599124468
+                },
+                "true": {
+                  "skill_pct": 1.6068845639053086,
+                  "alignment_pp": 2.4962827172933073,
+                  "rms_ratio_pct": 5.740874658016534,
+                  "target_rms_mm": 120.35635539841641
+                }
+              },
+              "S22": {
+                "teacher": {
+                  "skill_pct": 0.16799177575658186,
+                  "alignment_pp": 0.46875386174612155,
+                  "rms_ratio_pct": 6.184193437423522,
+                  "target_rms_mm": 71.94536395347728
+                },
+                "true": {
+                  "skill_pct": 0.5214102431044476,
+                  "alignment_pp": 0.8723695059399772,
+                  "rms_ratio_pct": 5.873923092924177,
+                  "target_rms_mm": 75.7456372130755
+                }
+              }
+            }
+          },
+          "val": {
+            "pooled": {
+              "teacher": {
+                "skill_pct": -0.5828524098032917,
+                "alignment_pp": -0.27172085229001525,
+                "rms_ratio_pct": 5.570405077524743,
+                "target_rms_mm": 105.01375213360718
+              },
+              "true": {
+                "skill_pct": -0.7037289782211742,
+                "alignment_pp": -0.310903654982262,
+                "rms_ratio_pct": 6.220532530552534,
+                "target_rms_mm": 94.03843404432945
+              }
+            },
+            "by_room": {
+              "E01": {
+                "teacher": {
+                  "skill_pct": -1.6810267589755679,
+                  "alignment_pp": -1.1754178212705295,
+                  "rms_ratio_pct": 6.512043530714,
+                  "target_rms_mm": 97.54276210208388
+                },
+                "true": {
+                  "skill_pct": -0.41328717529851566,
+                  "alignment_pp": 0.17704826031534304,
+                  "rms_ratio_pct": 6.366383855097969,
+                  "target_rms_mm": 99.7744916694275
+                }
+              },
+              "E02": {
+                "teacher": {
+                  "skill_pct": -0.2782576832096817,
+                  "alignment_pp": -0.09653577131579878,
+                  "rms_ratio_pct": 4.919066273750037,
+                  "target_rms_mm": 111.38151268103903
+                },
+                "true": {
+                  "skill_pct": 0.23058837119168674,
+                  "alignment_pp": 0.5910128272299923,
+                  "rms_ratio_pct": 5.511701095220086,
+                  "target_rms_mm": 99.40543456242766
+                }
+              },
+              "E03": {
+                "teacher": {
+                  "skill_pct": -0.43210906388158055,
+                  "alignment_pp": -0.12651319595694577,
+                  "rms_ratio_pct": 5.522544895416677,
+                  "target_rms_mm": 105.17473201469535
+                },
+                "true": {
+                  "skill_pct": -1.0686491996764191,
+                  "alignment_pp": -0.7253689879203147,
+                  "rms_ratio_pct": 6.373256817750125,
+                  "target_rms_mm": 91.1358503233229
+                }
+              }
+            },
+            "by_subject": {
+              "S08": {
+                "teacher": {
+                  "skill_pct": -1.6810267589755679,
+                  "alignment_pp": -1.1754178212705295,
+                  "rms_ratio_pct": 6.512043530714,
+                  "target_rms_mm": 97.54276210208388
+                },
+                "true": {
+                  "skill_pct": -0.41328717529851566,
+                  "alignment_pp": 0.17704826031534304,
+                  "rms_ratio_pct": 6.366383855097969,
+                  "target_rms_mm": 99.7744916694275
+                }
+              },
+              "S17": {
+                "teacher": {
+                  "skill_pct": -0.2782576832096817,
+                  "alignment_pp": -0.09653577131579878,
+                  "rms_ratio_pct": 4.919066273750037,
+                  "target_rms_mm": 111.38151268103903
+                },
+                "true": {
+                  "skill_pct": 0.23058837119168674,
+                  "alignment_pp": 0.5910128272299923,
+                  "rms_ratio_pct": 5.511701095220086,
+                  "target_rms_mm": 99.40543456242766
+                }
+              },
+              "S23": {
+                "teacher": {
+                  "skill_pct": -0.4753272253230634,
+                  "alignment_pp": -0.2904114721712228,
+                  "rms_ratio_pct": 3.174242123715688,
+                  "target_rms_mm": 130.94559342909494
+                },
+                "true": {
+                  "skill_pct": -0.6572309439804913,
+                  "alignment_pp": -0.5112558001698242,
+                  "rms_ratio_pct": 4.4576830415348505,
+                  "target_rms_mm": 93.24418418822025
+                }
+              },
+              "S25": {
+                "teacher": {
+                  "skill_pct": -0.06750549302168007,
+                  "alignment_pp": 0.05754000892084809,
+                  "rms_ratio_pct": 3.6913040643280626,
+                  "target_rms_mm": 101.2204915946302
+                },
+                "true": {
+                  "skill_pct": 0.1342697101771595,
+                  "alignment_pp": 0.29414793198086564,
+                  "rms_ratio_pct": 3.8882520984600433,
+                  "target_rms_mm": 96.09346373516334
+                }
+              },
+              "S26": {
+                "teacher": {
+                  "skill_pct": 0.06980308267811042,
+                  "alignment_pp": 0.16789490892658834,
+                  "rms_ratio_pct": 4.633927104563106,
+                  "target_rms_mm": 107.01962160855346
+                },
+                "true": {
+                  "skill_pct": -0.7602028784000625,
+                  "alignment_pp": -0.40635588715758136,
+                  "rms_ratio_pct": 6.2522489716871075,
+                  "target_rms_mm": 79.3188383152541
+                }
+              },
+              "S30": {
+                "teacher": {
+                  "skill_pct": -2.050780078942016,
+                  "alignment_pp": -0.5796074067884884,
+                  "rms_ratio_pct": 12.102616266596488,
+                  "target_rms_mm": 73.49395384014613
+                },
+                "true": {
+                  "skill_pct": -2.915281579007978,
+                  "alignment_pp": -2.200737792558748,
+                  "rms_ratio_pct": 9.374232679981002,
+                  "target_rms_mm": 94.88447231971702
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "teacher_score": {
+    "pooled": {
+      "teacher": {
+        "skill_pct": 100.0,
+        "alignment_pp": 205.780696243643,
+        "rms_ratio_pct": 100.0,
+        "target_rms_mm": 105.01375213360718
+      },
+      "true": {
+        "skill_pct": -81.12309350555198,
+        "alignment_pp": 48.99837723812227,
+        "rms_ratio_pct": 111.67109831295573,
+        "target_rms_mm": 94.03843404432945
+      }
+    },
+    "by_room": {
+      "E01": {
+        "teacher": {
+          "skill_pct": 100.0,
+          "alignment_pp": 210.7890149603865,
+          "rms_ratio_pct": 100.0,
+          "target_rms_mm": 97.54276210208388
+        },
+        "true": {
+          "skill_pct": -31.952211994580537,
+          "alignment_pp": 73.09840706370372,
+          "rms_ratio_pct": 97.76322632167572,
+          "target_rms_mm": 99.7744916694275
+        }
+      },
+      "E02": {
+        "teacher": {
+          "skill_pct": 100.0,
+          "alignment_pp": 204.1038314840677,
+          "rms_ratio_pct": 100.0,
+          "target_rms_mm": 111.38151268103903
+        },
+        "true": {
+          "skill_pct": -73.46616585890678,
+          "alignment_pp": 59.92065568683976,
+          "rms_ratio_pct": 112.04770963612685,
+          "target_rms_mm": 99.40543456242766
+        }
+      },
+      "E03": {
+        "teacher": {
+          "skill_pct": 100.0,
+          "alignment_pp": 205.17389249052744,
+          "rms_ratio_pct": 100.0,
+          "target_rms_mm": 105.17473201469535
+        },
+        "true": {
+          "skill_pct": -98.13406671825588,
+          "alignment_pp": 38.5284407399907,
+          "rms_ratio_pct": 115.40434597533975,
+          "target_rms_mm": 91.1358503233229
+        }
+      }
+    },
+    "by_subject": {
+      "S08": {
+        "teacher": {
+          "skill_pct": 100.0,
+          "alignment_pp": 210.7890149603865,
+          "rms_ratio_pct": 100.0,
+          "target_rms_mm": 97.54276210208388
+        },
+        "true": {
+          "skill_pct": -31.952211994580537,
+          "alignment_pp": 73.09840706370372,
+          "rms_ratio_pct": 97.76322632167572,
+          "target_rms_mm": 99.7744916694275
+        }
+      },
+      "S17": {
+        "teacher": {
+          "skill_pct": 100.0,
+          "alignment_pp": 204.1038314840677,
+          "rms_ratio_pct": 100.0,
+          "target_rms_mm": 111.38151268103903
+        },
+        "true": {
+          "skill_pct": -73.46616585890678,
+          "alignment_pp": 59.92065568683976,
+          "rms_ratio_pct": 112.04770963612685,
+          "target_rms_mm": 99.40543456242766
+        }
+      },
+      "S23": {
+        "teacher": {
+          "skill_pct": 100.0,
+          "alignment_pp": 207.36055131720045,
+          "rms_ratio_pct": 100.0,
+          "target_rms_mm": 130.94559342909494
+        },
+        "true": {
+          "skill_pct": -158.2972262526561,
+          "alignment_pp": 44.012033076464924,
+          "rms_ratio_pct": 140.43298739658837,
+          "target_rms_mm": 93.24418418822025
+        }
+      },
+      "S25": {
+        "teacher": {
+          "skill_pct": 100.0,
+          "alignment_pp": 200.12845870566244,
+          "rms_ratio_pct": 100.0,
+          "target_rms_mm": 101.2204915946302
+        },
+        "true": {
+          "skill_pct": -44.83850859896394,
+          "alignment_pp": 68.61872332998806,
+          "rms_ratio_pct": 105.33545952053211,
+          "target_rms_mm": 96.09346373516334
+        }
+      },
+      "S26": {
+        "teacher": {
+          "skill_pct": 100.0,
+          "alignment_pp": 204.4855759018561,
+          "rms_ratio_pct": 100.0,
+          "target_rms_mm": 107.01962160855346
+        },
+        "true": {
+          "skill_pct": -149.64178277536573,
+          "alignment_pp": 41.2876423764641,
+          "rms_ratio_pct": 134.92333458440493,
+          "target_rms_mm": 79.3188383152541
+        }
+      },
+      "S30": {
+        "teacher": {
+          "skill_pct": 100.0,
+          "alignment_pp": 209.26226442662718,
+          "rms_ratio_pct": 100.0,
+          "target_rms_mm": 73.49395384014613
+        },
+        "true": {
+          "skill_pct": -58.70101989746996,
+          "alignment_pp": 0.44265769995207477,
+          "rms_ratio_pct": 77.45624973547339,
+          "target_rms_mm": 94.88447231971702
+        }
+      }
+    }
+  }
+}

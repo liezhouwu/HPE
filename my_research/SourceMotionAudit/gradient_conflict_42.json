@@ -1,0 +1,944 @@
+{
+  "seed": 42,
+  "device": "cuda",
+  "torch": "2.13.0+cu130",
+  "epochs": 8,
+  "batch": 128,
+  "train_frames": [
+    0,
+    9,
+    19,
+    28,
+    38,
+    47,
+    57,
+    66,
+    76,
+    85,
+    95,
+    105,
+    114,
+    124,
+    133,
+    143,
+    152,
+    162,
+    171,
+    181,
+    190,
+    200,
+    210,
+    219,
+    229,
+    238,
+    248,
+    257,
+    267,
+    276,
+    286,
+    296
+  ],
+  "eval_frames": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90,
+    96,
+    102,
+    108,
+    114,
+    120,
+    126,
+    132,
+    138,
+    144,
+    150,
+    156,
+    162,
+    168,
+    174,
+    180,
+    186,
+    192,
+    198,
+    204,
+    210,
+    216,
+    222,
+    228,
+    234,
+    240,
+    246,
+    252,
+    258,
+    264,
+    270,
+    276,
+    282,
+    288,
+    294
+  ],
+  "folds": {
+    "E01": {
+      "groups": {
+        "fit": [
+          "S11",
+          "S12",
+          "S13",
+          "S14",
+          "S15",
+          "S16",
+          "S18",
+          "S19",
+          "S20",
+          "S21",
+          "S22",
+          "S24",
+          "S27",
+          "S28",
+          "S29"
+        ],
+        "select": [
+          "S17",
+          "S23",
+          "S25",
+          "S26",
+          "S30"
+        ],
+        "held": [
+          "S08"
+        ]
+      },
+      "steps_per_epoch": 81,
+      "arms": {
+        "ordinary": {
+          "parameters": 352630,
+          "selected_epoch": 1,
+          "history": [
+            {
+              "epoch": 1,
+              "select_mm": 210.39846539497375,
+              "train_mm": 284.5281660556793,
+              "cosine": -0.08687571436166763,
+              "position_l2": 0.22023355960845947,
+              "shape_l2": 0.059709660708904266,
+              "conflict_fraction": 0.5925925970077515,
+              "shape_ascending_fraction": 0.2222222238779068
+            },
+            {
+              "epoch": 2,
+              "select_mm": 215.22696316242218,
+              "train_mm": 223.8781303167343,
+              "cosine": 0.16270506381988525,
+              "position_l2": 0.12017549574375153,
+              "shape_l2": 0.007972544059157372,
+              "conflict_fraction": 0.25925925374031067,
+              "shape_ascending_fraction": 0.12345679104328156
+            },
+            {
+              "epoch": 3,
+              "select_mm": 218.4290587902069,
+              "train_mm": 214.27901089191437,
+              "cosine": 0.14185293018817902,
+              "position_l2": 0.17967188358306885,
+              "shape_l2": 0.012158327735960484,
+              "conflict_fraction": 0.3086419701576233,
+              "shape_ascending_fraction": 0.2222222238779068
+            },
+            {
+              "epoch": 4,
+              "select_mm": 212.15416491031647,
+              "train_mm": 207.29057490825653,
+              "cosine": 0.051014333963394165,
+              "position_l2": 0.17501306533813477,
+              "shape_l2": 0.014322075992822647,
+              "conflict_fraction": 0.4691358208656311,
+              "shape_ascending_fraction": 0.3827160596847534
+            },
+            {
+              "epoch": 5,
+              "select_mm": 215.08803963661194,
+              "train_mm": 201.812744140625,
+              "cosine": 0.06979484111070633,
+              "position_l2": 0.2139638215303421,
+              "shape_l2": 0.015847818925976753,
+              "conflict_fraction": 0.3827160596847534,
+              "shape_ascending_fraction": 0.3086419701576233
+            },
+            {
+              "epoch": 6,
+              "select_mm": 215.97343683242798,
+              "train_mm": 197.48540222644806,
+              "cosine": 0.046433672308921814,
+              "position_l2": 0.21088892221450806,
+              "shape_l2": 0.018788278102874756,
+              "conflict_fraction": 0.4197530746459961,
+              "shape_ascending_fraction": 0.32098764181137085
+            },
+            {
+              "epoch": 7,
+              "select_mm": 217.6874428987503,
+              "train_mm": 189.47570025920868,
+              "cosine": 0.07747894525527954,
+              "position_l2": 0.19653433561325073,
+              "shape_l2": 0.021220827475190163,
+              "conflict_fraction": 0.395061731338501,
+              "shape_ascending_fraction": 0.2716049551963806
+            },
+            {
+              "epoch": 8,
+              "select_mm": 215.8636599779129,
+              "train_mm": 186.6683065891266,
+              "cosine": 0.09224964678287506,
+              "position_l2": 0.19718913733959198,
+              "shape_l2": 0.023928306996822357,
+              "conflict_fraction": 0.40740740299224854,
+              "shape_ascending_fraction": 0.29629629850387573
+            }
+          ],
+          "select": {
+            "mpjpe_mm": 210.39844076560018,
+            "pa_mpjpe_mm": 102.63495531843654,
+            "centroid_mm": 167.7652189709711,
+            "centered_mpjpe_mm": 116.14085972176746,
+            "constant_pose_mpjpe_mm": 210.18553806251768,
+            "articulation_skill_pct": -0.26841446345439446,
+            "articulation_alignment_pct": -0.0037732189689758727
+          },
+          "held": {
+            "mpjpe_mm": 207.23908373981965,
+            "pa_mpjpe_mm": 104.21786044455753,
+            "centroid_mm": 170.23442979708855,
+            "centered_mpjpe_mm": 118.37188414424891,
+            "constant_pose_mpjpe_mm": 206.90880425007953,
+            "articulation_skill_pct": -0.07877134306492699,
+            "articulation_alignment_pct": 0.33920405126244857
+          },
+          "held_by_subject": {
+            "S08": {
+              "mpjpe_mm": 207.23908373981965,
+              "pa_mpjpe_mm": 104.21786044455753,
+              "centroid_mm": 170.23442979708855,
+              "centered_mpjpe_mm": 118.37188414424891,
+              "constant_pose_mpjpe_mm": 206.90880425007953,
+              "articulation_skill_pct": -0.07877134306492699,
+              "articulation_alignment_pct": 0.33920405126244857
+            }
+          }
+        },
+        "protect_shape": {
+          "parameters": 352630,
+          "selected_epoch": 1,
+          "history": [
+            {
+              "epoch": 1,
+              "select_mm": 210.28681099414825,
+              "train_mm": 284.5427393913269,
+              "cosine": -0.08497282862663269,
+              "position_l2": 0.22029761970043182,
+              "shape_l2": 0.059657879173755646,
+              "conflict_fraction": 0.5802469253540039,
+              "shape_ascending_fraction": 0.20987653732299805
+            },
+            {
+              "epoch": 2,
+              "select_mm": 214.15376663208008,
+              "train_mm": 224.03854131698608,
+              "cosine": 0.15926992893218994,
+              "position_l2": 0.11374150216579437,
+              "shape_l2": 0.00761654507368803,
+              "conflict_fraction": 0.29629629850387573,
+              "shape_ascending_fraction": 0.17283950746059418
+            },
+            {
+              "epoch": 3,
+              "select_mm": 220.53946554660797,
+              "train_mm": 214.75568413734436,
+              "cosine": 0.1701081395149231,
+              "position_l2": 0.17965386807918549,
+              "shape_l2": 0.011428083293139935,
+              "conflict_fraction": 0.32098764181137085,
+              "shape_ascending_fraction": 0.23456791043281555
+            },
+            {
+              "epoch": 4,
+              "select_mm": 212.8264307975769,
+              "train_mm": 207.6423168182373,
+              "cosine": 0.09073595702648163,
+              "position_l2": 0.17179961502552032,
+              "shape_l2": 0.014001808129251003,
+              "conflict_fraction": 0.43209877610206604,
+              "shape_ascending_fraction": 0.3333333432674408
+            },
+            {
+              "epoch": 5,
+              "select_mm": 216.62674844264984,
+              "train_mm": 202.8208076953888,
+              "cosine": 0.08138823509216309,
+              "position_l2": 0.21313168108463287,
+              "shape_l2": 0.015001173131167889,
+              "conflict_fraction": 0.4197530746459961,
+              "shape_ascending_fraction": 0.3333333432674408
+            },
+            {
+              "epoch": 6,
+              "select_mm": 215.73854982852936,
+              "train_mm": 198.10354709625244,
+              "cosine": 0.1053648591041565,
+              "position_l2": 0.21186906099319458,
+              "shape_l2": 0.017406383529305458,
+              "conflict_fraction": 0.34567901492118835,
+              "shape_ascending_fraction": 0.2716049551963806
+            },
+            {
+              "epoch": 7,
+              "select_mm": 216.92706644535065,
+              "train_mm": 190.05970656871796,
+              "cosine": 0.03529847040772438,
+              "position_l2": 0.19320182502269745,
+              "shape_l2": 0.0193330105394125,
+              "conflict_fraction": 0.4938271641731262,
+              "shape_ascending_fraction": 0.3333333432674408
+            },
+            {
+              "epoch": 8,
+              "select_mm": 218.37347745895386,
+              "train_mm": 187.0753914117813,
+              "cosine": 0.10585608333349228,
+              "position_l2": 0.1912018060684204,
+              "shape_l2": 0.02246810309588909,
+              "conflict_fraction": 0.37037038803100586,
+              "shape_ascending_fraction": 0.2839506268501282
+            }
+          ],
+          "select": {
+            "mpjpe_mm": 210.28681802749443,
+            "pa_mpjpe_mm": 102.6175731674333,
+            "centroid_mm": 167.6710943438204,
+            "centered_mpjpe_mm": 116.12998786587968,
+            "constant_pose_mpjpe_mm": 210.088192980266,
+            "articulation_skill_pct": -0.25454196899256304,
+            "articulation_alignment_pct": -0.002777773072023733
+          },
+          "held": {
+            "mpjpe_mm": 207.15198761483094,
+            "pa_mpjpe_mm": 104.20803476341251,
+            "centroid_mm": 170.1824113556822,
+            "centered_mpjpe_mm": 118.35155646904158,
+            "constant_pose_mpjpe_mm": 206.84087991427347,
+            "articulation_skill_pct": -0.07006423188226181,
+            "articulation_alignment_pct": 0.33199328677200957
+          },
+          "held_by_subject": {
+            "S08": {
+              "mpjpe_mm": 207.15198761483094,
+              "pa_mpjpe_mm": 104.20803476341251,
+              "centroid_mm": 170.1824113556822,
+              "centered_mpjpe_mm": 118.35155646904158,
+              "constant_pose_mpjpe_mm": 206.84087991427347,
+              "articulation_skill_pct": -0.07006423188226181,
+              "articulation_alignment_pct": 0.33199328677200957
+            }
+          }
+        }
+      }
+    },
+    "E02": {
+      "groups": {
+        "fit": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06",
+          "S07",
+          "S09",
+          "S10",
+          "S21",
+          "S22",
+          "S24",
+          "S27",
+          "S28",
+          "S29"
+        ],
+        "select": [
+          "S08",
+          "S23",
+          "S25",
+          "S26",
+          "S30"
+        ],
+        "held": [
+          "S17"
+        ]
+      },
+      "steps_per_epoch": 81,
+      "arms": {
+        "ordinary": {
+          "parameters": 352630,
+          "selected_epoch": 2,
+          "history": [
+            {
+              "epoch": 1,
+              "select_mm": 223.02116453647614,
+              "train_mm": 284.91178154945374,
+              "cosine": 0.030141295865178108,
+              "position_l2": 0.22878515720367432,
+              "shape_l2": 0.061679523438215256,
+              "conflict_fraction": 0.4444444477558136,
+              "shape_ascending_fraction": 0.06172839552164078
+            },
+            {
+              "epoch": 2,
+              "select_mm": 214.65155482292175,
+              "train_mm": 214.6526575088501,
+              "cosine": 0.07693247497081757,
+              "position_l2": 0.07914838194847107,
+              "shape_l2": 0.010712661780416965,
+              "conflict_fraction": 0.37037038803100586,
+              "shape_ascending_fraction": 0.20987653732299805
+            },
+            {
+              "epoch": 3,
+              "select_mm": 231.71058297157288,
+              "train_mm": 206.1978280544281,
+              "cosine": 0.06202042102813721,
+              "position_l2": 0.14618857204914093,
+              "shape_l2": 0.016364648938179016,
+              "conflict_fraction": 0.3827160596847534,
+              "shape_ascending_fraction": 0.25925925374031067
+            },
+            {
+              "epoch": 4,
+              "select_mm": 219.91868317127228,
+              "train_mm": 200.29953122138977,
+              "cosine": 0.062336526811122894,
+              "position_l2": 0.14991511404514313,
+              "shape_l2": 0.018415458500385284,
+              "conflict_fraction": 0.43209877610206604,
+              "shape_ascending_fraction": 0.3086419701576233
+            },
+            {
+              "epoch": 5,
+              "select_mm": 218.57044100761414,
+              "train_mm": 196.73766195774078,
+              "cosine": 0.14770683646202087,
+              "position_l2": 0.1717497557401657,
+              "shape_l2": 0.020172107964754105,
+              "conflict_fraction": 0.32098764181137085,
+              "shape_ascending_fraction": 0.23456791043281555
+            },
+            {
+              "epoch": 6,
+              "select_mm": 218.11464428901672,
+              "train_mm": 193.28813254833221,
+              "cosine": 0.148123100399971,
+              "position_l2": 0.18466229736804962,
+              "shape_l2": 0.02369244024157524,
+              "conflict_fraction": 0.37037038803100586,
+              "shape_ascending_fraction": 0.20987653732299805
+            },
+            {
+              "epoch": 7,
+              "select_mm": 216.840460896492,
+              "train_mm": 189.4666701555252,
+              "cosine": 0.1257648766040802,
+              "position_l2": 0.18949592113494873,
+              "shape_l2": 0.022749267518520355,
+              "conflict_fraction": 0.37037038803100586,
+              "shape_ascending_fraction": 0.20987653732299805
+            },
+            {
+              "epoch": 8,
+              "select_mm": 216.04807674884796,
+              "train_mm": 187.31574714183807,
+              "cosine": 0.14316047728061676,
+              "position_l2": 0.1956947296857834,
+              "shape_l2": 0.02245236001908779,
+              "conflict_fraction": 0.3086419701576233,
+              "shape_ascending_fraction": 0.14814814925193787
+            }
+          ],
+          "select": {
+            "mpjpe_mm": 214.65154672587946,
+            "pa_mpjpe_mm": 102.78278509499486,
+            "centroid_mm": 175.12930654320763,
+            "centered_mpjpe_mm": 116.71582915405378,
+            "constant_pose_mpjpe_mm": 208.62798486885453,
+            "articulation_skill_pct": -0.790552733958246,
+            "articulation_alignment_pct": 0.2684728730367474
+          },
+          "held": {
+            "mpjpe_mm": 223.74739512878335,
+            "pa_mpjpe_mm": 106.4745833805702,
+            "centroid_mm": 184.8908081275513,
+            "centered_mpjpe_mm": 120.30416517296808,
+            "constant_pose_mpjpe_mm": 219.91916927582713,
+            "articulation_skill_pct": -0.8901609334464149,
+            "articulation_alignment_pct": -0.11338682428095229
+          },
+          "held_by_subject": {
+            "S17": {
+              "mpjpe_mm": 223.74739512878335,
+              "pa_mpjpe_mm": 106.4745833805702,
+              "centroid_mm": 184.8908081275513,
+              "centered_mpjpe_mm": 120.30416517296808,
+              "constant_pose_mpjpe_mm": 219.91916927582713,
+              "articulation_skill_pct": -0.8901609334464149,
+              "articulation_alignment_pct": -0.11338682428095229
+            }
+          }
+        },
+        "protect_shape": {
+          "parameters": 352630,
+          "selected_epoch": 2,
+          "history": [
+            {
+              "epoch": 1,
+              "select_mm": 222.7834314107895,
+              "train_mm": 284.9554717540741,
+              "cosine": 0.03518795594573021,
+              "position_l2": 0.22883792221546173,
+              "shape_l2": 0.06161177158355713,
+              "conflict_fraction": 0.4444444477558136,
+              "shape_ascending_fraction": 0.06172839552164078
+            },
+            {
+              "epoch": 2,
+              "select_mm": 213.23882043361664,
+              "train_mm": 214.86595273017883,
+              "cosine": 0.07017409056425095,
+              "position_l2": 0.08098848164081573,
+              "shape_l2": 0.011028720997273922,
+              "conflict_fraction": 0.40740740299224854,
+              "shape_ascending_fraction": 0.20987653732299805
+            },
+            {
+              "epoch": 3,
+              "select_mm": 234.61855947971344,
+              "train_mm": 206.41736686229706,
+              "cosine": 0.04682398959994316,
+              "position_l2": 0.14621463418006897,
+              "shape_l2": 0.014376635663211346,
+              "conflict_fraction": 0.4197530746459961,
+              "shape_ascending_fraction": 0.23456791043281555
+            },
+            {
+              "epoch": 4,
+              "select_mm": 220.5365002155304,
+              "train_mm": 200.4210650920868,
+              "cosine": 0.05622652545571327,
+              "position_l2": 0.15086053311824799,
+              "shape_l2": 0.015857668593525887,
+              "conflict_fraction": 0.4444444477558136,
+              "shape_ascending_fraction": 0.3333333432674408
+            },
+            {
+              "epoch": 5,
+              "select_mm": 218.0618792772293,
+              "train_mm": 196.91675901412964,
+              "cosine": 0.13206887245178223,
+              "position_l2": 0.17135466635227203,
+              "shape_l2": 0.020225754007697105,
+              "conflict_fraction": 0.34567901492118835,
+              "shape_ascending_fraction": 0.23456791043281555
+            },
+            {
+              "epoch": 6,
+              "select_mm": 218.7575250864029,
+              "train_mm": 193.40184330940247,
+              "cosine": 0.16153021156787872,
+              "position_l2": 0.18306082487106323,
+              "shape_l2": 0.02333366870880127,
+              "conflict_fraction": 0.3086419701576233,
+              "shape_ascending_fraction": 0.17283950746059418
+            },
+            {
+              "epoch": 7,
+              "select_mm": 217.75364875793457,
+              "train_mm": 189.18712437152863,
+              "cosine": 0.16541780531406403,
+              "position_l2": 0.20091909170150757,
+              "shape_l2": 0.023388788104057312,
+              "conflict_fraction": 0.3086419701576233,
+              "shape_ascending_fraction": 0.23456791043281555
+            },
+            {
+              "epoch": 8,
+              "select_mm": 214.69084918498993,
+              "train_mm": 187.29281425476074,
+              "cosine": 0.1496306210756302,
+              "position_l2": 0.1997700184583664,
+              "shape_l2": 0.023026851937174797,
+              "conflict_fraction": 0.25925925374031067,
+              "shape_ascending_fraction": 0.16049382090568542
+            }
+          ],
+          "select": {
+            "mpjpe_mm": 213.23881539933,
+            "pa_mpjpe_mm": 102.71158063603237,
+            "centroid_mm": 173.32169641694026,
+            "centered_mpjpe_mm": 116.70070978858328,
+            "constant_pose_mpjpe_mm": 207.46803527349496,
+            "articulation_skill_pct": -0.7000127472626756,
+            "articulation_alignment_pct": 0.2778220268465575
+          },
+          "held": {
+            "mpjpe_mm": 222.4771449577453,
+            "pa_mpjpe_mm": 106.28920323570429,
+            "centroid_mm": 183.3837377338773,
+            "centered_mpjpe_mm": 120.1584211981159,
+            "constant_pose_mpjpe_mm": 218.81897272782578,
+            "articulation_skill_pct": -0.7902699119412808,
+            "articulation_alignment_pct": -0.09354005846437852
+          },
+          "held_by_subject": {
+            "S17": {
+              "mpjpe_mm": 222.4771449577453,
+              "pa_mpjpe_mm": 106.28920323570429,
+              "centroid_mm": 183.3837377338773,
+              "centered_mpjpe_mm": 120.1584211981159,
+              "constant_pose_mpjpe_mm": 218.81897272782578,
+              "articulation_skill_pct": -0.7902699119412808,
+              "articulation_alignment_pct": -0.09354005846437852
+            }
+          }
+        }
+      }
+    },
+    "E03": {
+      "groups": {
+        "fit": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06",
+          "S07",
+          "S09",
+          "S10",
+          "S11",
+          "S12",
+          "S13",
+          "S14",
+          "S15",
+          "S16",
+          "S18",
+          "S19",
+          "S20"
+        ],
+        "select": [
+          "S08",
+          "S17"
+        ],
+        "held": [
+          "S23",
+          "S25",
+          "S26",
+          "S30"
+        ]
+      },
+      "steps_per_epoch": 121,
+      "arms": {
+        "ordinary": {
+          "parameters": 352630,
+          "selected_epoch": 8,
+          "history": [
+            {
+              "epoch": 1,
+              "select_mm": 203.12052965164185,
+              "train_mm": 244.52154338359833,
+              "cosine": 0.08739279210567474,
+              "position_l2": 0.16622775793075562,
+              "shape_l2": 0.044269710779190063,
+              "conflict_fraction": 0.3471074104309082,
+              "shape_ascending_fraction": 0.07438015937805176
+            },
+            {
+              "epoch": 2,
+              "select_mm": 212.5687599182129,
+              "train_mm": 201.8144279718399,
+              "cosine": 0.038423363119363785,
+              "position_l2": 0.10793831199407578,
+              "shape_l2": 0.011132840067148209,
+              "conflict_fraction": 0.41322311758995056,
+              "shape_ascending_fraction": 0.28925618529319763
+            },
+            {
+              "epoch": 3,
+              "select_mm": 197.25194573402405,
+              "train_mm": 197.9600191116333,
+              "cosine": 0.017103806138038635,
+              "position_l2": 0.1767994612455368,
+              "shape_l2": 0.017856774851679802,
+              "conflict_fraction": 0.4710743725299835,
+              "shape_ascending_fraction": 0.3884297311306
+            },
+            {
+              "epoch": 4,
+              "select_mm": 198.96936416625977,
+              "train_mm": 190.06621837615967,
+              "cosine": 0.02020866796374321,
+              "position_l2": 0.20274339616298676,
+              "shape_l2": 0.018298732116818428,
+              "conflict_fraction": 0.4710743725299835,
+              "shape_ascending_fraction": 0.3884297311306
+            },
+            {
+              "epoch": 5,
+              "select_mm": 197.1791684627533,
+              "train_mm": 183.98049473762512,
+              "cosine": 0.03252101317048073,
+              "position_l2": 0.20290854573249817,
+              "shape_l2": 0.024825092405080795,
+              "conflict_fraction": 0.4958677589893341,
+              "shape_ascending_fraction": 0.35537189245224
+            },
+            {
+              "epoch": 6,
+              "select_mm": 199.65359568595886,
+              "train_mm": 177.63280868530273,
+              "cosine": 0.15521249175071716,
+              "position_l2": 0.18344925343990326,
+              "shape_l2": 0.029424287378787994,
+              "conflict_fraction": 0.3388429582118988,
+              "shape_ascending_fraction": 0.1983470916748047
+            },
+            {
+              "epoch": 7,
+              "select_mm": 200.86589455604553,
+              "train_mm": 172.62724041938782,
+              "cosine": 0.1073324978351593,
+              "position_l2": 0.1776641607284546,
+              "shape_l2": 0.033867646008729935,
+              "conflict_fraction": 0.3801652789115906,
+              "shape_ascending_fraction": 0.1900826394557953
+            },
+            {
+              "epoch": 8,
+              "select_mm": 196.58233225345612,
+              "train_mm": 168.66686940193176,
+              "cosine": 0.12329024821519852,
+              "position_l2": 0.17229238152503967,
+              "shape_l2": 0.038721129298210144,
+              "conflict_fraction": 0.3223140239715576,
+              "shape_ascending_fraction": 0.11570247262716293
+            }
+          ],
+          "select": {
+            "mpjpe_mm": 196.58233254423217,
+            "pa_mpjpe_mm": 104.99502384805052,
+            "centroid_mm": 153.55733144419577,
+            "centered_mpjpe_mm": 118.83601501233608,
+            "constant_pose_mpjpe_mm": 190.17014251444036,
+            "articulation_skill_pct": -4.229601032405848,
+            "articulation_alignment_pct": 2.100600950408978
+          },
+          "held": {
+            "mpjpe_mm": 254.24904508367436,
+            "pa_mpjpe_mm": 102.82447562366873,
+            "centroid_mm": 215.86526580790127,
+            "centered_mpjpe_mm": 119.47236227003079,
+            "constant_pose_mpjpe_mm": 248.97190517018478,
+            "articulation_skill_pct": -5.635115858996666,
+            "articulation_alignment_pct": -0.04584757573690655
+          },
+          "held_by_subject": {
+            "S23": {
+              "mpjpe_mm": 231.42391116715515,
+              "pa_mpjpe_mm": 103.30840849983396,
+              "centroid_mm": 190.09869575488915,
+              "centered_mpjpe_mm": 119.21093547275869,
+              "constant_pose_mpjpe_mm": 227.78421290884194,
+              "articulation_skill_pct": -2.4636918327687707,
+              "articulation_alignment_pct": 0.5799129012534174
+            },
+            "S25": {
+              "mpjpe_mm": 278.0167093419964,
+              "pa_mpjpe_mm": 102.10931305944511,
+              "centroid_mm": 243.73235435009266,
+              "centered_mpjpe_mm": 117.08665423908269,
+              "constant_pose_mpjpe_mm": 272.10538400247015,
+              "articulation_skill_pct": -6.182086167497776,
+              "articulation_alignment_pct": 0.019557000097015057
+            },
+            "S26": {
+              "mpjpe_mm": 253.7691577177838,
+              "pa_mpjpe_mm": 101.02986329567484,
+              "centroid_mm": 218.86294339069318,
+              "centered_mpjpe_mm": 118.0065675088507,
+              "constant_pose_mpjpe_mm": 248.95226282047668,
+              "articulation_skill_pct": -7.176349703668996,
+              "articulation_alignment_pct": 0.22289175604432446
+            },
+            "S30": {
+              "mpjpe_mm": 253.78640210776214,
+              "pa_mpjpe_mm": 104.85031763972094,
+              "centroid_mm": 210.76706973593016,
+              "centered_mpjpe_mm": 123.58529185943105,
+              "constant_pose_mpjpe_mm": 247.04576094895046,
+              "articulation_skill_pct": -6.8248095579442145,
+              "articulation_alignment_pct": -0.9271090228573138
+            }
+          }
+        },
+        "protect_shape": {
+          "parameters": 352630,
+          "selected_epoch": 4,
+          "history": [
+            {
+              "epoch": 1,
+              "select_mm": 203.41673493385315,
+              "train_mm": 244.49987709522247,
+              "cosine": 0.09336986392736435,
+              "position_l2": 0.16738495230674744,
+              "shape_l2": 0.04414258897304535,
+              "conflict_fraction": 0.3388429582118988,
+              "shape_ascending_fraction": 0.07438015937805176
+            },
+            {
+              "epoch": 2,
+              "select_mm": 212.62167394161224,
+              "train_mm": 201.90629363059998,
+              "cosine": 0.02462954819202423,
+              "position_l2": 0.10438039898872375,
+              "shape_l2": 0.010581622831523418,
+              "conflict_fraction": 0.42148759961128235,
+              "shape_ascending_fraction": 0.3305785059928894
+            },
+            {
+              "epoch": 3,
+              "select_mm": 197.2402036190033,
+              "train_mm": 198.32450151443481,
+              "cosine": -0.027757225558161736,
+              "position_l2": 0.16426168382167816,
+              "shape_l2": 0.015501554124057293,
+              "conflict_fraction": 0.5123966932296753,
+              "shape_ascending_fraction": 0.40495866537094116
+            },
+            {
+              "epoch": 4,
+              "select_mm": 196.1873173713684,
+              "train_mm": 190.81531465053558,
+              "cosine": 0.028599277138710022,
+              "position_l2": 0.1983797550201416,
+              "shape_l2": 0.016437305137515068,
+              "conflict_fraction": 0.45454543828964233,
+              "shape_ascending_fraction": 0.40495866537094116
+            },
+            {
+              "epoch": 5,
+              "select_mm": 196.25221192836761,
+              "train_mm": 184.8982870578766,
+              "cosine": 0.029570365324616432,
+              "position_l2": 0.205974280834198,
+              "shape_l2": 0.020999282598495483,
+              "conflict_fraction": 0.46280989050865173,
+              "shape_ascending_fraction": 0.3884297311306
+            },
+            {
+              "epoch": 6,
+              "select_mm": 200.842022895813,
+              "train_mm": 178.35669219493866,
+              "cosine": 0.1236344501376152,
+              "position_l2": 0.184668630361557,
+              "shape_l2": 0.026478411629796028,
+              "conflict_fraction": 0.3884297311306,
+              "shape_ascending_fraction": 0.26446279883384705
+            },
+            {
+              "epoch": 7,
+              "select_mm": 204.52959835529327,
+              "train_mm": 173.57750236988068,
+              "cosine": 0.08001909404993057,
+              "position_l2": 0.18193157017230988,
+              "shape_l2": 0.028577348217368126,
+              "conflict_fraction": 0.42148759961128235,
+              "shape_ascending_fraction": 0.27272725105285645
+            },
+            {
+              "epoch": 8,
+              "select_mm": 196.44413888454437,
+              "train_mm": 170.0577735900879,
+              "cosine": 0.10924988240003586,
+              "position_l2": 0.15876752138137817,
+              "shape_l2": 0.03638821467757225,
+              "conflict_fraction": 0.3636363446712494,
+              "shape_ascending_fraction": 0.12396693974733353
+            }
+          ],
+          "select": {
+            "mpjpe_mm": 196.18730532581355,
+            "pa_mpjpe_mm": 105.27860660835174,
+            "centroid_mm": 154.89520642424222,
+            "centered_mpjpe_mm": 119.23613374877728,
+            "constant_pose_mpjpe_mm": 192.0416201412815,
+            "articulation_skill_pct": -1.2612009793300663,
+            "articulation_alignment_pct": 1.2822637545998687
+          },
+          "held": {
+            "mpjpe_mm": 240.29274764917503,
+            "pa_mpjpe_mm": 102.38654122943674,
+            "centroid_mm": 201.5353220425322,
+            "centered_mpjpe_mm": 117.99311090979975,
+            "constant_pose_mpjpe_mm": 234.25736672174736,
+            "articulation_skill_pct": -2.2084812928509305,
+            "articulation_alignment_pct": -0.11802838670355498
+          },
+          "held_by_subject": {
+            "S23": {
+              "mpjpe_mm": 198.33646820323776,
+              "pa_mpjpe_mm": 102.41625613992822,
+              "centroid_mm": 152.9408174056045,
+              "centered_mpjpe_mm": 117.8617916876979,
+              "constant_pose_mpjpe_mm": 194.155053690942,
+              "articulation_skill_pct": -1.131457173743678,
+              "articulation_alignment_pct": 0.030073401930904065
+            },
+            "S25": {
+              "mpjpe_mm": 270.1878210728948,
+              "pa_mpjpe_mm": 102.59702929885458,
+              "centroid_mm": 235.58315596108557,
+              "centered_mpjpe_mm": 116.53684891622844,
+              "constant_pose_mpjpe_mm": 264.8106898546371,
+              "articulation_skill_pct": -1.9875285915156005,
+              "articulation_alignment_pct": 0.8461830984747283
+            },
+            "S26": {
+              "mpjpe_mm": 233.27424072135923,
+              "pa_mpjpe_mm": 100.98932939450609,
+              "centroid_mm": 196.26736218417483,
+              "centered_mpjpe_mm": 117.02048153740644,
+              "constant_pose_mpjpe_mm": 228.51573534043322,
+              "articulation_skill_pct": -2.9715998452695684,
+              "articulation_alignment_pct": -0.32319540315271456
+            },
+            "S30": {
+              "mpjpe_mm": 259.3724605992083,
+              "pa_mpjpe_mm": 103.54355008445805,
+              "centroid_mm": 221.3499526192638,
+              "centered_mpjpe_mm": 120.55332149786622,
+              "constant_pose_mpjpe_mm": 249.54798800097703,
+              "articulation_skill_pct": -2.848618364157686,
+              "articulation_alignment_pct": -1.112252660632986
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="440" viewBox="0 0 820 440">
+<rect width="820" height="440" fill="white"/>
+<text x="64" y="30" font-family="sans-serif" font-size="19">Part A: count of clip-optimal lags</text>
+<path stroke="#dddddd" d="M64 316.0h676"/>
+<text x="60" y="320.0" text-anchor="end" font-size="12">-2.96</text>
+<path stroke="#dddddd" d="M64 250.0h676"/>
+<text x="60" y="254.0" text-anchor="end" font-size="12">7.77</text>
+<path stroke="#dddddd" d="M64 184.0h676"/>
+<text x="60" y="188.0" text-anchor="end" font-size="12">18.50</text>
+<path stroke="#dddddd" d="M64 118.0h676"/>
+<text x="60" y="122.0" text-anchor="end" font-size="12">29.23</text>
+<path stroke="#dddddd" d="M64 52.0h676"/>
+<text x="60" y="56.0" text-anchor="end" font-size="12">39.96</text>
+<text x="64.0" y="339" text-anchor="middle" font-size="12">-6</text>
+<text x="148.5" y="339" text-anchor="middle" font-size="12">-5</text>
+<text x="233.0" y="339" text-anchor="middle" font-size="12">-4</text>
+<text x="317.5" y="339" text-anchor="middle" font-size="12">-3</text>
+<text x="402.0" y="339" text-anchor="middle" font-size="12">-2</text>
+<text x="486.5" y="339" text-anchor="middle" font-size="12">-1</text>
+<text x="571.0" y="339" text-anchor="middle" font-size="12">0</text>
+<text x="655.5" y="339" text-anchor="middle" font-size="12">2</text>
+<text x="740.0" y="339" text-anchor="middle" font-size="12">4</text>
+<polyline points="64.0,242.4 148.5,236.3 233.0,230.1 317.5,242.4 402.0,273.2 486.5,273.2 571.0,94.8 655.5,285.5 740.0,248.6" fill="none" stroke="#157167" stroke-width="2"/>
+<text x="66" y="375" fill="#157167" font-size="13" font-family="sans-serif">E01 / legacy_db</text>
+<polyline points="64.0,254.7 148.5,236.3 233.0,230.1 317.5,254.7 402.0,230.1 486.5,260.9 571.0,94.8 655.5,285.5 740.0,279.3" fill="none" stroke="#b75735" stroke-width="2"/>
+<text x="311" y="375" fill="#b75735" font-size="13" font-family="sans-serif">E02 / legacy_db</text>
+<polyline points="64.0,279.3 148.5,211.7 233.0,211.7 317.5,254.7 402.0,267.0 486.5,273.2 571.0,76.4 655.5,279.3 740.0,273.2" fill="none" stroke="#4057a1" stroke-width="2"/>
+<text x="556" y="375" fill="#4057a1" font-size="13" font-family="sans-serif">E03 / legacy_db</text>
+<polyline points="64.0,267.0 148.5,236.3 233.0,217.8 317.5,211.7 402.0,260.9 486.5,285.5 571.0,101.0 655.5,297.8 740.0,248.6" fill="none" stroke="#8247a5" stroke-width="2"/>
+<text x="66" y="399" fill="#8247a5" font-size="13" font-family="sans-serif">E01 / linear_amp</text>
+<polyline points="64.0,260.9 148.5,217.8 233.0,242.4 317.5,211.7 402.0,279.3 486.5,285.5 571.0,70.2 655.5,279.3 740.0,279.3" fill="none" stroke="#9a7000" stroke-width="2"/>
+<text x="311" y="399" fill="#9a7000" font-size="13" font-family="sans-serif">E02 / linear_amp</text>
+<polyline points="64.0,260.9 148.5,224.0 233.0,217.8 317.5,260.9 402.0,260.9 486.5,273.2 571.0,82.5 655.5,267.0 740.0,279.3" fill="none" stroke="#414141" stroke-width="2"/>
+<text x="556" y="399" fill="#414141" font-size="13" font-family="sans-serif">E03 / linear_amp</text>
+</svg>

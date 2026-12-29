@@ -1,0 +1,254 @@
+{
+  "protocol": "P3 E01-E03 leave-one-room; all 297 frames x 27 actions; perfect true root-relative pose",
+  "data_root": "D:\\OUC\\summer_vocation\\dataset\\my_dataset",
+  "rooms": {
+    "E01": {
+      "fit_rooms": [
+        "E02",
+        "E03"
+      ],
+      "fit_frames": 160380,
+      "held_frames": 80190,
+      "scores": {
+        "fold_source_mean_root": {
+          "mpjpe_mm": 176.48258303282776,
+          "root_mae_mm": 176.48258303282776,
+          "root_prior_mm": [
+            -3.3153473411890313,
+            20.727828840971654,
+            3137.568584165158
+          ],
+          "frames": 80190,
+          "recordings": 270
+        },
+        "fold_source_median_root": {
+          "mpjpe_mm": 180.63089900153727,
+          "root_mae_mm": 180.63089900153727,
+          "root_prior_mm": [
+            -1.0352302342653275,
+            4.669282119721174,
+            3161.3316535949707
+          ],
+          "frames": 80190,
+          "recordings": 270
+        },
+        "fixed_origin": {
+          "mpjpe_mm": 3131.468749231755,
+          "root_mae_mm": 3131.468749231755,
+          "root_prior_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frames": 80190,
+          "recordings": 270
+        },
+        "fixed_pooled_mean_root_all_E01_E03": {
+          "mpjpe_mm": 159.95165390640335,
+          "root_mae_mm": 159.95165390640335,
+          "root_prior_mm": [
+            -35.21914798697078,
+            20.636585000798483,
+            3134.000397846428
+          ],
+          "frames": 80190,
+          "recordings": 270
+        },
+        "fixed_pooled_median_root_all_E01_E03": {
+          "mpjpe_mm": 153.61715626110077,
+          "root_mae_mm": 153.61715626110077,
+          "root_prior_mm": [
+            -53.71009185910225,
+            3.661002148874104,
+            3149.463415145874
+          ],
+          "frames": 80190,
+          "recordings": 270
+        },
+        "held_room_root_mean_mm": [
+          -0.09902674927853428,
+          0.020454097320452128,
+          3.1268640252089677
+        ],
+        "held_room_root_median_mm": [
+          -0.11041746288537979,
+          0.001951372716575861,
+          3.1251332759857178
+        ]
+      }
+    },
+    "E02": {
+      "fit_rooms": [
+        "E01",
+        "E03"
+      ],
+      "fit_frames": 160380,
+      "held_frames": 80190,
+      "scores": {
+        "fold_source_mean_root": {
+          "mpjpe_mm": 165.80862958288301,
+          "root_mae_mm": 165.80862958288301,
+          "root_prior_mm": [
+            -36.18679479174971,
+            27.612060397997872,
+            3132.1962352033297
+          ],
+          "frames": 80190,
+          "recordings": 270
+        },
+        "fold_source_median_root": {
+          "mpjpe_mm": 163.73051052999926,
+          "root_mae_mm": 163.73051052999926,
+          "root_prior_mm": [
+            -63.9595091342926,
+            11.644922196865082,
+            3142.8951025009155
+          ],
+          "frames": 80190,
+          "recordings": 270
+        },
+        "fixed_origin": {
+          "mpjpe_mm": 3141.5019529221872,
+          "root_mae_mm": 3141.5019529221872,
+          "root_prior_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frames": 80190,
+          "recordings": 270
+        },
+        "fixed_pooled_mean_root_all_E01_E03": {
+          "mpjpe_mm": 164.22227672983564,
+          "root_mae_mm": 164.22227672983564,
+          "root_prior_mm": [
+            -35.21914798697078,
+            20.636585000798483,
+            3134.000397846428
+          ],
+          "frames": 80190,
+          "recordings": 270
+        },
+        "fixed_pooled_median_root_all_E01_E03": {
+          "mpjpe_mm": 161.43438627475723,
+          "root_mae_mm": 161.43438627475723,
+          "root_prior_mm": [
+            -53.71009185910225,
+            3.661002148874104,
+            3149.463415145874
+          ],
+          "frames": 80190,
+          "recordings": 270
+        },
+        "held_room_root_mean_mm": [
+          -0.03328385437741292,
+          0.006685634206399689,
+          3.137608723132624
+        ],
+        "held_room_root_median_mm": [
+          -0.039912790060043335,
+          -0.005011756904423237,
+          3.1569175720214844
+        ]
+      }
+    },
+    "E03": {
+      "fit_rooms": [
+        "E01",
+        "E02"
+      ],
+      "fit_frames": 160380,
+      "held_frames": 80190,
+      "scores": {
+        "fold_source_mean_root": {
+          "mpjpe_mm": 206.4929265703866,
+          "root_mae_mm": 206.4929265703866,
+          "root_prior_mm": [
+            -66.1553018279736,
+            13.56986576342591,
+            3132.236374170796
+          ],
+          "frames": 80190,
+          "recordings": 270
+        },
+        "fold_source_median_root": {
+          "mpjpe_mm": 214.83891913368961,
+          "root_mae_mm": 214.83891913368961,
+          "root_prior_mm": [
+            -81.6303938627243,
+            -2.1429758053272963,
+            3141.2720680236816
+          ],
+          "frames": 80190,
+          "recordings": 270
+        },
+        "fixed_origin": {
+          "mpjpe_mm": 3142.286193353232,
+          "root_mae_mm": 3142.286193353232,
+          "root_prior_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frames": 80190,
+          "recordings": 270
+        },
+        "fixed_pooled_mean_root_all_E01_E03": {
+          "mpjpe_mm": 194.3104540790857,
+          "root_mae_mm": 194.3104540790857,
+          "root_prior_mm": [
+            -35.21914798697078,
+            20.636585000798483,
+            3134.000397846428
+          ],
+          "frames": 80190,
+          "recordings": 270
+        },
+        "fixed_pooled_median_root_all_E01_E03": {
+          "mpjpe_mm": 201.98597444068923,
+          "root_mae_mm": 201.98597444068923,
+          "root_prior_mm": [
+            -53.71009185910225,
+            3.661002148874104,
+            3149.463415145874
+          ],
+          "frames": 80190,
+          "recordings": 270
+        },
+        "held_room_root_mean_mm": [
+          0.02665315969503486,
+          0.034770023475543615,
+          3.1375284451976917
+        ],
+        "held_room_root_median_mm": [
+          0.04064581170678139,
+          0.020051906816661358,
+          3.1646642684936523
+        ]
+      }
+    }
+  },
+  "global_fixed_priors": {
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pooled_source_mean_all_E01_E03": [
+      -0.03521914798697078,
+      0.020636585000798482,
+      3.1340003978464277
+    ],
+    "pooled_source_median_all_E01_E03": [
+      -0.05371009185910225,
+      0.003661002148874104,
+      3.149463415145874
+    ]
+  },
+  "equal_weight_fold_means_mm": {
+    "fold_source_mean_root": 182.92804639536578,
+    "fixed_origin": 3138.4189651690576,
+    "fixed_pooled_mean_root_all_E01_E03": 172.82812823844156
+  },
+  "interpretation": "For each frame, relative pose is exact and only the root prior is wrong; absolute MPJPE equals mean Euclidean root-prior error. Fold source means use only the two non-held rooms. Pooled fixed mean uses all three source rooms and is a descriptive global prior, not a strict leave-room training-only estimate."
+}

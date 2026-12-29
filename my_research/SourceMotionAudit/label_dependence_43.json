@@ -1,0 +1,1643 @@
+{
+  "seed": 43,
+  "device": "cuda",
+  "torch": "2.13.0+cu130",
+  "epochs": 8,
+  "batch": 128,
+  "train_frames": [
+    0,
+    9,
+    19,
+    28,
+    38,
+    47,
+    57,
+    66,
+    76,
+    85,
+    95,
+    105,
+    114,
+    124,
+    133,
+    143,
+    152,
+    162,
+    171,
+    181,
+    190,
+    200,
+    210,
+    219,
+    229,
+    238,
+    248,
+    257,
+    267,
+    276,
+    286,
+    296
+  ],
+  "eval_frames": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90,
+    96,
+    102,
+    108,
+    114,
+    120,
+    126,
+    132,
+    138,
+    144,
+    150,
+    156,
+    162,
+    168,
+    174,
+    180,
+    186,
+    192,
+    198,
+    204,
+    210,
+    216,
+    222,
+    228,
+    234,
+    240,
+    246,
+    252,
+    258,
+    264,
+    270,
+    276,
+    282,
+    288,
+    294
+  ],
+  "folds": {
+    "E01": {
+      "groups": {
+        "fit": [
+          "S12",
+          "S13",
+          "S15",
+          "S16",
+          "S17",
+          "S18",
+          "S19",
+          "S20",
+          "S21",
+          "S22",
+          "S23",
+          "S24",
+          "S25",
+          "S27",
+          "S29",
+          "S30"
+        ],
+        "select": [
+          "S11",
+          "S14",
+          "S26",
+          "S28"
+        ],
+        "held": [
+          "S02",
+          "S06"
+        ]
+      },
+      "steps_per_epoch": 108,
+      "shuffled_fixed_fraction": 0.03313078731298447,
+      "arms": {
+        "aligned": {
+          "parameters": 352630,
+          "selected_epoch": 8,
+          "history": [
+            {
+              "epoch": 1,
+              "train_mm": 260.44870305944374,
+              "select_mm": 228.89506816864014
+            },
+            {
+              "epoch": 2,
+              "train_mm": 218.01992698952003,
+              "select_mm": 230.29416799545288
+            },
+            {
+              "epoch": 3,
+              "train_mm": 206.93413416544595,
+              "select_mm": 228.57506573200226
+            },
+            {
+              "epoch": 4,
+              "train_mm": 200.1787998058178,
+              "select_mm": 229.05075550079346
+            },
+            {
+              "epoch": 5,
+              "train_mm": 192.4817473800094,
+              "select_mm": 228.90989482402802
+            },
+            {
+              "epoch": 6,
+              "train_mm": 186.26165390014648,
+              "select_mm": 231.46411776542664
+            },
+            {
+              "epoch": 7,
+              "train_mm": 179.72700684158892,
+              "select_mm": 227.64872014522552
+            },
+            {
+              "epoch": 8,
+              "train_mm": 174.02786678738065,
+              "select_mm": 225.75849294662476
+            }
+          ],
+          "held": {
+            "mpjpe_mm": 237.43571226559453,
+            "pa_mpjpe_mm": 108.7524406277304,
+            "centroid_mm": 197.4610104965507,
+            "centered_mpjpe_mm": 123.2227549022283,
+            "constant_pose_mpjpe_mm": 232.03962726592158,
+            "articulation_skill_pct": -9.327161519549247,
+            "articulation_alignment_pct": 0.42548978959292827,
+            "centroid_clip_bias_mse_mm2": 38553.344998224275,
+            "centroid_dynamic_mse_mm2": 11292.511568607664,
+            "shape_clip_bias_mse_mm2": 19326.181013907546,
+            "shape_dynamic_mse_mm2": 9366.237947940648,
+            "root_error_mm": 185.7834598738109,
+            "centroid_dynamic_skill_pct": -27.492161365436818
+          },
+          "held_by_subject": {
+            "S02": {
+              "mpjpe_mm": 233.74669622080657,
+              "pa_mpjpe_mm": 108.37412747544738,
+              "centroid_mm": 197.15734881847723,
+              "centered_mpjpe_mm": 121.36068127684165,
+              "constant_pose_mpjpe_mm": 227.89443198216952,
+              "articulation_skill_pct": -13.096290590168643,
+              "articulation_alignment_pct": 0.283416281303232,
+              "centroid_clip_bias_mse_mm2": 38727.499734801706,
+              "centroid_dynamic_mse_mm2": 8974.8393339425,
+              "shape_clip_bias_mse_mm2": 19362.64174518192,
+              "shape_dynamic_mse_mm2": 8798.817271435222,
+              "root_error_mm": 176.7499173768763,
+              "centroid_dynamic_skill_pct": -39.30519427517418
+            },
+            "S06": {
+              "mpjpe_mm": 241.1247283103825,
+              "pa_mpjpe_mm": 109.13075378001338,
+              "centroid_mm": 197.76467217462425,
+              "centered_mpjpe_mm": 125.0848285276149,
+              "constant_pose_mpjpe_mm": 236.1848225496736,
+              "articulation_skill_pct": -6.192423518313153,
+              "articulation_alignment_pct": 0.5436505681335763,
+              "centroid_clip_bias_mse_mm2": 38379.190261646865,
+              "centroid_dynamic_mse_mm2": 13610.18380327283,
+              "shape_clip_bias_mse_mm2": 19289.720282633174,
+              "shape_dynamic_mse_mm2": 9933.658624446072,
+              "root_error_mm": 194.81700237074554,
+              "centroid_dynamic_skill_pct": -20.740513043029708
+            }
+          }
+        },
+        "shuffle_all": {
+          "parameters": 352630,
+          "selected_epoch": 8,
+          "history": [
+            {
+              "epoch": 1,
+              "train_mm": 260.2906580324526,
+              "select_mm": 228.60682010650635
+            },
+            {
+              "epoch": 2,
+              "train_mm": 218.95941981562862,
+              "select_mm": 232.2796732187271
+            },
+            {
+              "epoch": 3,
+              "train_mm": 208.28732737788448,
+              "select_mm": 229.1952222585678
+            },
+            {
+              "epoch": 4,
+              "train_mm": 202.12390687730579,
+              "select_mm": 231.19285702705383
+            },
+            {
+              "epoch": 5,
+              "train_mm": 194.77641140973125,
+              "select_mm": 231.8224459886551
+            },
+            {
+              "epoch": 6,
+              "train_mm": 189.19233039573388,
+              "select_mm": 228.43001782894135
+            },
+            {
+              "epoch": 7,
+              "train_mm": 183.29272446808992,
+              "select_mm": 227.98338532447815
+            },
+            {
+              "epoch": 8,
+              "train_mm": 177.5737515202275,
+              "select_mm": 222.3629653453827
+            }
+          ],
+          "held": {
+            "mpjpe_mm": 232.0549703810451,
+            "pa_mpjpe_mm": 108.96382258121642,
+            "centroid_mm": 193.18236962924578,
+            "centered_mpjpe_mm": 123.34942465800724,
+            "constant_pose_mpjpe_mm": 226.68324975647926,
+            "articulation_skill_pct": -7.272530770073825,
+            "articulation_alignment_pct": 0.02329978451895887,
+            "centroid_clip_bias_mse_mm2": 37017.837982621815,
+            "centroid_dynamic_mse_mm2": 11271.68567332119,
+            "shape_clip_bias_mse_mm2": 19532.63584018033,
+            "shape_dynamic_mse_mm2": 9190.214348431924,
+            "root_error_mm": 176.87743496823234,
+            "centroid_dynamic_skill_pct": -27.257037550303952
+          },
+          "held_by_subject": {
+            "S02": {
+              "mpjpe_mm": 224.12562500964793,
+              "pa_mpjpe_mm": 108.3705975370757,
+              "centroid_mm": 188.05916631990578,
+              "centered_mpjpe_mm": 121.44739123267814,
+              "constant_pose_mpjpe_mm": 218.36689729319332,
+              "articulation_skill_pct": -8.767628840696572,
+              "articulation_alignment_pct": -0.0025007467244727555,
+              "centroid_clip_bias_mse_mm2": 35560.14208895514,
+              "centroid_dynamic_mse_mm2": 8875.005710890124,
+              "shape_clip_bias_mse_mm2": 19716.31527151947,
+              "shape_dynamic_mse_mm2": 8462.050224835313,
+              "root_error_mm": 166.43012232098576,
+              "centroid_dynamic_skill_pct": -37.75560193852825
+            },
+            "S06": {
+              "mpjpe_mm": 239.9843157524423,
+              "pa_mpjpe_mm": 109.55704762535717,
+              "centroid_mm": 198.3055729385857,
+              "centered_mpjpe_mm": 125.25145808333635,
+              "constant_pose_mpjpe_mm": 234.99960221976514,
+              "articulation_skill_pct": -6.02907620809311,
+              "articulation_alignment_pct": 0.044757767046358504,
+              "centroid_clip_bias_mse_mm2": 38475.53387628849,
+              "centroid_dynamic_mse_mm2": 13668.365635752261,
+              "shape_clip_bias_mse_mm2": 19348.95640884119,
+              "shape_dynamic_mse_mm2": 9918.378472028537,
+              "root_error_mm": 187.3247476154789,
+              "centroid_dynamic_skill_pct": -21.256663625923444
+            }
+          }
+        },
+        "shuffle_shape": {
+          "parameters": 352630,
+          "selected_epoch": 2,
+          "history": [
+            {
+              "epoch": 1,
+              "train_mm": 263.83108562893335,
+              "select_mm": 229.98681664466858
+            },
+            {
+              "epoch": 2,
+              "train_mm": 221.44734417950664,
+              "select_mm": 222.21048176288605
+            },
+            {
+              "epoch": 3,
+              "train_mm": 212.0687520062482,
+              "select_mm": 223.44231605529785
+            },
+            {
+              "epoch": 4,
+              "train_mm": 206.56371999669958,
+              "select_mm": 230.6113839149475
+            },
+            {
+              "epoch": 5,
+              "train_mm": 199.17435116238065,
+              "select_mm": 228.36458683013916
+            },
+            {
+              "epoch": 6,
+              "train_mm": 192.7710285893193,
+              "select_mm": 230.36760091781616
+            },
+            {
+              "epoch": 7,
+              "train_mm": 187.09726686830874,
+              "select_mm": 223.5717922449112
+            },
+            {
+              "epoch": 8,
+              "train_mm": 180.99836066917138,
+              "select_mm": 224.25352036952972
+            }
+          ],
+          "held": {
+            "mpjpe_mm": 238.83061319677233,
+            "pa_mpjpe_mm": 107.38292350900427,
+            "centroid_mm": 201.51269601750477,
+            "centered_mpjpe_mm": 121.53785221150815,
+            "constant_pose_mpjpe_mm": 236.77798516148528,
+            "articulation_skill_pct": -0.6659455628023179,
+            "articulation_alignment_pct": -0.1793065680679032,
+            "centroid_clip_bias_mse_mm2": 41580.058436735395,
+            "centroid_dynamic_mse_mm2": 9947.481109621109,
+            "shape_clip_bias_mse_mm2": 19275.4218575272,
+            "shape_dynamic_mse_mm2": 8624.217315173315,
+            "root_error_mm": 185.3126894552966,
+            "centroid_dynamic_skill_pct": -12.306802530361939
+          },
+          "held_by_subject": {
+            "S02": {
+              "mpjpe_mm": 238.19018827370778,
+              "pa_mpjpe_mm": 104.68896867677266,
+              "centroid_mm": 204.061330977817,
+              "centered_mpjpe_mm": 117.45102028449237,
+              "constant_pose_mpjpe_mm": 234.95126742780673,
+              "articulation_skill_pct": -0.9039592788276527,
+              "articulation_alignment_pct": -0.30646192859733373,
+              "centroid_clip_bias_mse_mm2": 42436.02316357324,
+              "centroid_dynamic_mse_mm2": 8148.475388125738,
+              "shape_clip_bias_mse_mm2": 18310.639947124015,
+              "shape_dynamic_mse_mm2": 7850.261887686737,
+              "root_error_mm": 183.4559308110979,
+              "centroid_dynamic_skill_pct": -26.478581370959155
+            },
+            "S06": {
+              "mpjpe_mm": 239.47103811983703,
+              "pa_mpjpe_mm": 110.07687834123587,
+              "centroid_mm": 198.96406105719248,
+              "centered_mpjpe_mm": 125.62468413852396,
+              "constant_pose_mpjpe_mm": 238.6047028951637,
+              "articulation_skill_pct": -0.4679925008453647,
+              "articulation_alignment_pct": -0.07355302839219185,
+              "centroid_clip_bias_mse_mm2": 40724.09370989755,
+              "centroid_dynamic_mse_mm2": 11746.48683111648,
+              "shape_clip_bias_mse_mm2": 20240.20376793039,
+              "shape_dynamic_mse_mm2": 9398.172742659892,
+              "root_error_mm": 187.16944809949536,
+              "centroid_dynamic_skill_pct": -4.2070310689811485
+            }
+          }
+        },
+        "shuffle_centroid": {
+          "parameters": 352630,
+          "selected_epoch": 8,
+          "history": [
+            {
+              "epoch": 1,
+              "train_mm": 263.705571492513,
+              "select_mm": 228.27814519405365
+            },
+            {
+              "epoch": 2,
+              "train_mm": 222.7285349810565,
+              "select_mm": 232.75472223758698
+            },
+            {
+              "epoch": 3,
+              "train_mm": 212.83462312486438,
+              "select_mm": 228.93871366977692
+            },
+            {
+              "epoch": 4,
+              "train_mm": 207.15354990076136,
+              "select_mm": 223.71093928813934
+            },
+            {
+              "epoch": 5,
+              "train_mm": 200.53822905929,
+              "select_mm": 235.62368750572205
+            },
+            {
+              "epoch": 6,
+              "train_mm": 194.87709469265408,
+              "select_mm": 230.7138442993164
+            },
+            {
+              "epoch": 7,
+              "train_mm": 189.1071708114059,
+              "select_mm": 232.30184614658356
+            },
+            {
+              "epoch": 8,
+              "train_mm": 184.10320635195131,
+              "select_mm": 222.489133477211
+            }
+          ],
+          "held": {
+            "mpjpe_mm": 231.55953811372393,
+            "pa_mpjpe_mm": 108.74607940515257,
+            "centroid_mm": 191.56113914858983,
+            "centered_mpjpe_mm": 123.54488232431059,
+            "constant_pose_mpjpe_mm": 225.746552949032,
+            "articulation_skill_pct": -7.647886528619016,
+            "articulation_alignment_pct": -0.12326774469854326,
+            "centroid_clip_bias_mse_mm2": 35904.76573618632,
+            "centroid_dynamic_mse_mm2": 11416.862001495914,
+            "shape_clip_bias_mse_mm2": 18875.1794820409,
+            "shape_dynamic_mse_mm2": 9222.37169433572,
+            "root_error_mm": 179.29689159020617,
+            "centroid_dynamic_skill_pct": -28.8960745125991
+          },
+          "held_by_subject": {
+            "S02": {
+              "mpjpe_mm": 224.61828001746068,
+              "pa_mpjpe_mm": 108.5991313759429,
+              "centroid_mm": 186.52005785179102,
+              "centered_mpjpe_mm": 122.25391395535785,
+              "constant_pose_mpjpe_mm": 218.29747393479792,
+              "articulation_skill_pct": -10.129937019677431,
+              "articulation_alignment_pct": -0.4105864324510118,
+              "centroid_clip_bias_mse_mm2": 34610.4779969515,
+              "centroid_dynamic_mse_mm2": 9093.804148212086,
+              "shape_clip_bias_mse_mm2": 18943.681835789634,
+              "shape_dynamic_mse_mm2": 8568.036908144593,
+              "root_error_mm": 168.72891959523798,
+              "centroid_dynamic_skill_pct": -41.151736140392714
+            },
+            "S06": {
+              "mpjpe_mm": 238.50079620998707,
+              "pa_mpjpe_mm": 108.89302743436222,
+              "centroid_mm": 196.6022204453886,
+              "centered_mpjpe_mm": 124.83585069326331,
+              "constant_pose_mpjpe_mm": 233.1956319632661,
+              "articulation_skill_pct": -5.5835958530999426,
+              "articulation_alignment_pct": 0.11569165204480526,
+              "centroid_clip_bias_mse_mm2": 37199.053475421126,
+              "centroid_dynamic_mse_mm2": 13739.919854779744,
+              "shape_clip_bias_mse_mm2": 18806.67712829217,
+              "shape_dynamic_mse_mm2": 9876.706480526846,
+              "root_error_mm": 189.86486358517436,
+              "centroid_dynamic_skill_pct": -21.891445142517952
+            }
+          }
+        },
+        "clip_mean": {
+          "parameters": 352630,
+          "selected_epoch": 6,
+          "history": [
+            {
+              "epoch": 1,
+              "train_mm": 238.78904625221534,
+              "select_mm": 229.19586300849915
+            },
+            {
+              "epoch": 2,
+              "train_mm": 195.6220202975803,
+              "select_mm": 224.9377965927124
+            },
+            {
+              "epoch": 3,
+              "train_mm": 184.50041170473452,
+              "select_mm": 228.89544069766998
+            },
+            {
+              "epoch": 4,
+              "train_mm": 178.85714990121346,
+              "select_mm": 230.60984909534454
+            },
+            {
+              "epoch": 5,
+              "train_mm": 170.15665548819084,
+              "select_mm": 231.74618184566498
+            },
+            {
+              "epoch": 6,
+              "train_mm": 163.31013926753292,
+              "select_mm": 223.70387613773346
+            },
+            {
+              "epoch": 7,
+              "train_mm": 156.5304685522009,
+              "select_mm": 226.7616093158722
+            },
+            {
+              "epoch": 8,
+              "train_mm": 150.34414220739293,
+              "select_mm": 223.9978462457657
+            }
+          ],
+          "held": {
+            "mpjpe_mm": 242.31792616067816,
+            "pa_mpjpe_mm": 106.78709352012739,
+            "centroid_mm": 203.86544882439466,
+            "centered_mpjpe_mm": 121.61607794317499,
+            "constant_pose_mpjpe_mm": 238.5648401805043,
+            "articulation_skill_pct": -5.614421379389759,
+            "articulation_alignment_pct": -0.7218722639716907,
+            "centroid_clip_bias_mse_mm2": 41952.17838981714,
+            "centroid_dynamic_mse_mm2": 10659.316920889989,
+            "shape_clip_bias_mse_mm2": 18634.848461880156,
+            "shape_dynamic_mse_mm2": 9048.16138665184,
+            "root_error_mm": 207.13563198670667,
+            "centroid_dynamic_skill_pct": -20.343410291586352
+          },
+          "held_by_subject": {
+            "S02": {
+              "mpjpe_mm": 237.44502942185193,
+              "pa_mpjpe_mm": 105.15290173494395,
+              "centroid_mm": 202.48401843961094,
+              "centered_mpjpe_mm": 118.66377584632883,
+              "constant_pose_mpjpe_mm": 232.941077426015,
+              "articulation_skill_pct": -6.5146194820429635,
+              "articulation_alignment_pct": -0.936885904247685,
+              "centroid_clip_bias_mse_mm2": 41299.58061959043,
+              "centroid_dynamic_mse_mm2": 8670.493710258623,
+              "shape_clip_bias_mse_mm2": 18405.484709843477,
+              "shape_dynamic_mse_mm2": 8286.767573616782,
+              "root_error_mm": 203.0354484903157,
+              "centroid_dynamic_skill_pct": -34.58121820646196
+            },
+            "S06": {
+              "mpjpe_mm": 247.19082289950433,
+              "pa_mpjpe_mm": 108.4212853053108,
+              "centroid_mm": 205.24687920917847,
+              "centered_mpjpe_mm": 124.56838004002115,
+              "constant_pose_mpjpe_mm": 244.18860293499355,
+              "articulation_skill_pct": -4.865737758278347,
+              "articulation_alignment_pct": -0.5430480803661717,
+              "centroid_clip_bias_mse_mm2": 42604.77616004386,
+              "centroid_dynamic_mse_mm2": 12648.14013152136,
+              "shape_clip_bias_mse_mm2": 18864.21221391684,
+              "shape_dynamic_mse_mm2": 9809.555199686896,
+              "root_error_mm": 211.23581548309764,
+              "centroid_dynamic_skill_pct": -12.205900419419136
+            }
+          }
+        }
+      },
+      "source_mean": {
+        "mpjpe_mm": 217.05595814799952,
+        "pa_mpjpe_mm": 104.31401351598768,
+        "centroid_mm": 178.2586795670869,
+        "centered_mpjpe_mm": 118.39071442202429,
+        "constant_pose_mpjpe_mm": 217.05595814799952,
+        "articulation_skill_pct": 2.0248513298935475e-14,
+        "articulation_alignment_pct": 0.0,
+        "centroid_clip_bias_mse_mm2": 32697.890508012028,
+        "centroid_dynamic_mse_mm2": 8857.416367928225,
+        "shape_clip_bias_mse_mm2": 17616.182325726113,
+        "shape_dynamic_mse_mm2": 8567.164662247113,
+        "root_error_mm": 168.63323850261838,
+        "centroid_dynamic_skill_pct": 0.0
+      }
+    },
+    "E02": {
+      "groups": {
+        "fit": [
+          "S01",
+          "S03",
+          "S04",
+          "S05",
+          "S07",
+          "S08",
+          "S09",
+          "S10",
+          "S21",
+          "S22",
+          "S23",
+          "S24",
+          "S25",
+          "S27",
+          "S29",
+          "S30"
+        ],
+        "select": [
+          "S02",
+          "S06",
+          "S26",
+          "S28"
+        ],
+        "held": [
+          "S11",
+          "S14"
+        ]
+      },
+      "steps_per_epoch": 108,
+      "shuffled_fixed_fraction": 0.03313078731298447,
+      "arms": {
+        "aligned": {
+          "parameters": 352630,
+          "selected_epoch": 8,
+          "history": [
+            {
+              "epoch": 1,
+              "train_mm": 258.0123654118291,
+              "select_mm": 219.63192522525787
+            },
+            {
+              "epoch": 2,
+              "train_mm": 208.36109585232205,
+              "select_mm": 218.36750209331512
+            },
+            {
+              "epoch": 3,
+              "train_mm": 202.53522307784468,
+              "select_mm": 219.88770365715027
+            },
+            {
+              "epoch": 4,
+              "train_mm": 196.06943483705874,
+              "select_mm": 217.4353450536728
+            },
+            {
+              "epoch": 5,
+              "train_mm": 189.05749144377532,
+              "select_mm": 217.26171672344208
+            },
+            {
+              "epoch": 6,
+              "train_mm": 183.7172861452456,
+              "select_mm": 209.64252948760986
+            },
+            {
+              "epoch": 7,
+              "train_mm": 179.1457423457393,
+              "select_mm": 215.11758863925934
+            },
+            {
+              "epoch": 8,
+              "train_mm": 174.4591748272931,
+              "select_mm": 209.57529544830322
+            }
+          ],
+          "held": {
+            "mpjpe_mm": 231.83825550194598,
+            "pa_mpjpe_mm": 100.84620123605525,
+            "centroid_mm": 196.85916865784844,
+            "centered_mpjpe_mm": 115.25367268901051,
+            "constant_pose_mpjpe_mm": 224.44466610681505,
+            "articulation_skill_pct": -4.889699984385575,
+            "articulation_alignment_pct": 0.8870862391263461,
+            "centroid_clip_bias_mse_mm2": 40678.62761752523,
+            "centroid_dynamic_mse_mm2": 11876.082251556989,
+            "shape_clip_bias_mse_mm2": 15471.74489287082,
+            "shape_dynamic_mse_mm2": 9102.40092961155,
+            "root_error_mm": 189.7946889427325,
+            "centroid_dynamic_skill_pct": -38.94160055864142
+          },
+          "held_by_subject": {
+            "S11": {
+              "mpjpe_mm": 255.51632372579724,
+              "pa_mpjpe_mm": 99.83114649764136,
+              "centroid_mm": 222.3174077324464,
+              "centered_mpjpe_mm": 112.75213794042101,
+              "constant_pose_mpjpe_mm": 249.76233403715764,
+              "articulation_skill_pct": -5.286344003832878,
+              "articulation_alignment_pct": -0.38121138442321306,
+              "centroid_clip_bias_mse_mm2": 54865.26193771586,
+              "centroid_dynamic_mse_mm2": 12912.08587859148,
+              "shape_clip_bias_mse_mm2": 14114.28456902841,
+              "shape_dynamic_mse_mm2": 9064.497368659628,
+              "root_error_mm": 223.26863354622202,
+              "centroid_dynamic_skill_pct": -32.17006465644854
+            },
+            "S14": {
+              "mpjpe_mm": 208.16018727809467,
+              "pa_mpjpe_mm": 101.86125597446917,
+              "centroid_mm": 171.40092958325047,
+              "centered_mpjpe_mm": 117.75520743760003,
+              "constant_pose_mpjpe_mm": 199.12699817647248,
+              "articulation_skill_pct": -4.499286101779885,
+              "articulation_alignment_pct": 2.1354625544923356,
+              "centroid_clip_bias_mse_mm2": 26491.993297334604,
+              "centroid_dynamic_mse_mm2": 10840.078624522495,
+              "shape_clip_bias_mse_mm2": 16829.20521671323,
+              "shape_dynamic_mse_mm2": 9140.304490563472,
+              "root_error_mm": 156.3207443392429,
+              "centroid_dynamic_skill_pct": -47.97179271843388
+            }
+          }
+        },
+        "shuffle_all": {
+          "parameters": 352630,
+          "selected_epoch": 6,
+          "history": [
+            {
+              "epoch": 1,
+              "train_mm": 259.98112007423686,
+              "select_mm": 221.87969088554382
+            },
+            {
+              "epoch": 2,
+              "train_mm": 209.08498764038086,
+              "select_mm": 215.3303325176239
+            },
+            {
+              "epoch": 3,
+              "train_mm": 202.82683549103913,
+              "select_mm": 221.18574380874634
+            },
+            {
+              "epoch": 4,
+              "train_mm": 196.62560356987848,
+              "select_mm": 221.97946906089783
+            },
+            {
+              "epoch": 5,
+              "train_mm": 191.1793108339663,
+              "select_mm": 216.4405733346939
+            },
+            {
+              "epoch": 6,
+              "train_mm": 186.80519527859158,
+              "select_mm": 211.94031834602356
+            },
+            {
+              "epoch": 7,
+              "train_mm": 183.03650396841545,
+              "select_mm": 213.79682421684265
+            },
+            {
+              "epoch": 8,
+              "train_mm": 178.7636544969347,
+              "select_mm": 212.5585526227951
+            }
+          ],
+          "held": {
+            "mpjpe_mm": 230.27057376837845,
+            "pa_mpjpe_mm": 98.40886631336308,
+            "centroid_mm": 196.36192533952496,
+            "centered_mpjpe_mm": 114.3060868940367,
+            "constant_pose_mpjpe_mm": 223.71593006984887,
+            "articulation_skill_pct": -2.0322740027003934,
+            "articulation_alignment_pct": 0.6447162529955823,
+            "centroid_clip_bias_mse_mm2": 39093.87112350232,
+            "centroid_dynamic_mse_mm2": 11723.739827676394,
+            "shape_clip_bias_mse_mm2": 16099.221260845707,
+            "shape_dynamic_mse_mm2": 8854.431520643278,
+            "root_error_mm": 188.82127299399025,
+            "centroid_dynamic_skill_pct": -37.15930402695666
+          },
+          "held_by_subject": {
+            "S11": {
+              "mpjpe_mm": 248.8490761707732,
+              "pa_mpjpe_mm": 98.1913371536351,
+              "centroid_mm": 214.5837913403473,
+              "centered_mpjpe_mm": 112.98522893536243,
+              "constant_pose_mpjpe_mm": 243.5202447857922,
+              "articulation_skill_pct": -1.852874501258521,
+              "articulation_alignment_pct": 0.3172878768822706,
+              "centroid_clip_bias_mse_mm2": 49523.0360766337,
+              "centroid_dynamic_mse_mm2": 13092.185931470827,
+              "shape_clip_bias_mse_mm2": 15166.227976726119,
+              "shape_dynamic_mse_mm2": 8768.897064879253,
+              "root_error_mm": 217.86777319843287,
+              "centroid_dynamic_skill_pct": -34.0135960469236
+            },
+            "S14": {
+              "mpjpe_mm": 211.6920713659837,
+              "pa_mpjpe_mm": 98.6263954730911,
+              "centroid_mm": 178.14005933870257,
+              "centered_mpjpe_mm": 115.62694485271099,
+              "constant_pose_mpjpe_mm": 203.91161535390552,
+              "articulation_skill_pct": -2.208855653907575,
+              "articulation_alignment_pct": 0.9670016709675754,
+              "centroid_clip_bias_mse_mm2": 28664.706170370955,
+              "centroid_dynamic_mse_mm2": 10355.293723881967,
+              "shape_clip_bias_mse_mm2": 17032.214544965293,
+              "shape_dynamic_mse_mm2": 8939.965976407308,
+              "root_error_mm": 159.77477278954757,
+              "centroid_dynamic_skill_pct": -41.354267761711824
+            }
+          }
+        },
+        "shuffle_shape": {
+          "parameters": 352630,
+          "selected_epoch": 7,
+          "history": [
+            {
+              "epoch": 1,
+              "train_mm": 262.0673179626465,
+              "select_mm": 221.50838375091553
+            },
+            {
+              "epoch": 2,
+              "train_mm": 213.21921878390842,
+              "select_mm": 216.26447141170502
+            },
+            {
+              "epoch": 3,
+              "train_mm": 207.74203759652596,
+              "select_mm": 216.64313971996307
+            },
+            {
+              "epoch": 4,
+              "train_mm": 202.65044106377496,
+              "select_mm": 216.18247032165527
+            },
+            {
+              "epoch": 5,
+              "train_mm": 194.9233125757288,
+              "select_mm": 215.43118357658386
+            },
+            {
+              "epoch": 6,
+              "train_mm": 189.7674313297978,
+              "select_mm": 216.4962887763977
+            },
+            {
+              "epoch": 7,
+              "train_mm": 185.7073571946886,
+              "select_mm": 214.07528221607208
+            },
+            {
+              "epoch": 8,
+              "train_mm": 181.3392815766511,
+              "select_mm": 214.45129811763763
+            }
+          ],
+          "held": {
+            "mpjpe_mm": 244.66029562320645,
+            "pa_mpjpe_mm": 99.49865748827692,
+            "centroid_mm": 212.48343251032662,
+            "centered_mpjpe_mm": 115.52200118200045,
+            "constant_pose_mpjpe_mm": 236.80890812002664,
+            "articulation_skill_pct": -2.455684784555905,
+            "articulation_alignment_pct": 1.0705927283595993,
+            "centroid_clip_bias_mse_mm2": 45082.27181227789,
+            "centroid_dynamic_mse_mm2": 12502.619381703287,
+            "shape_clip_bias_mse_mm2": 15440.997614150752,
+            "shape_dynamic_mse_mm2": 8891.175402024795,
+            "root_error_mm": 209.78026608168554,
+            "centroid_dynamic_skill_pct": -46.27163329401858
+          },
+          "held_by_subject": {
+            "S11": {
+              "mpjpe_mm": 263.00261706033666,
+              "pa_mpjpe_mm": 99.35005982117086,
+              "centroid_mm": 230.32503635671623,
+              "centered_mpjpe_mm": 115.0476545463264,
+              "constant_pose_mpjpe_mm": 258.04499954908493,
+              "articulation_skill_pct": -2.3714889655775413,
+              "articulation_alignment_pct": 0.40577904483207433,
+              "centroid_clip_bias_mse_mm2": 57443.584566554535,
+              "centroid_dynamic_mse_mm2": 13156.316947109803,
+              "shape_clip_bias_mse_mm2": 14774.924141977946,
+              "shape_dynamic_mse_mm2": 8813.546534776291,
+              "root_error_mm": 242.491474154788,
+              "centroid_dynamic_skill_pct": -34.67005082604962
+            },
+            "S14": {
+              "mpjpe_mm": 226.31797418607633,
+              "pa_mpjpe_mm": 99.647255155383,
+              "centroid_mm": 194.64182866393693,
+              "centered_mpjpe_mm": 115.99634781767453,
+              "constant_pose_mpjpe_mm": 215.57281669096835,
+              "articulation_skill_pct": -2.538558129355916,
+              "articulation_alignment_pct": 1.7249641008488323,
+              "centroid_clip_bias_mse_mm2": 32720.959058001237,
+              "centroid_dynamic_mse_mm2": 11848.92181629677,
+              "shape_clip_bias_mse_mm2": 16107.07108632356,
+              "shape_dynamic_mse_mm2": 8968.8042692733,
+              "root_error_mm": 177.06905800858308,
+              "centroid_dynamic_skill_pct": -61.74294151074273
+            }
+          }
+        },
+        "shuffle_centroid": {
+          "parameters": 352630,
+          "selected_epoch": 7,
+          "history": [
+            {
+              "epoch": 1,
+              "train_mm": 263.583571822555,
+              "select_mm": 222.3317176103592
+            },
+            {
+              "epoch": 2,
+              "train_mm": 213.72763315836588,
+              "select_mm": 216.7067527770996
+            },
+            {
+              "epoch": 3,
+              "train_mm": 207.8294047602901,
+              "select_mm": 220.53122520446777
+            },
+            {
+              "epoch": 4,
+              "train_mm": 202.13037066989475,
+              "select_mm": 221.5111404657364
+            },
+            {
+              "epoch": 5,
+              "train_mm": 197.11745226824726,
+              "select_mm": 215.53300321102142
+            },
+            {
+              "epoch": 6,
+              "train_mm": 192.5375020062482,
+              "select_mm": 213.82121741771698
+            },
+            {
+              "epoch": 7,
+              "train_mm": 188.66323541711878,
+              "select_mm": 212.17206120491028
+            },
+            {
+              "epoch": 8,
+              "train_mm": 184.9403557954011,
+              "select_mm": 214.77027237415314
+            }
+          ],
+          "held": {
+            "mpjpe_mm": 237.02223951197146,
+            "pa_mpjpe_mm": 99.58668615671408,
+            "centroid_mm": 202.24646177041393,
+            "centered_mpjpe_mm": 116.94009951380816,
+            "constant_pose_mpjpe_mm": 230.55833205801844,
+            "articulation_skill_pct": -4.019107796559443,
+            "articulation_alignment_pct": 0.5580509070142379,
+            "centroid_clip_bias_mse_mm2": 41866.34643837295,
+            "centroid_dynamic_mse_mm2": 11725.327693292902,
+            "shape_clip_bias_mse_mm2": 15860.540846064343,
+            "shape_dynamic_mse_mm2": 9026.850335597448,
+            "root_error_mm": 195.50079934958114,
+            "centroid_dynamic_skill_pct": -37.177880909935126
+          },
+          "held_by_subject": {
+            "S11": {
+              "mpjpe_mm": 252.24778397736597,
+              "pa_mpjpe_mm": 98.69352857695394,
+              "centroid_mm": 218.2002904663515,
+              "centered_mpjpe_mm": 113.18483276520135,
+              "constant_pose_mpjpe_mm": 247.67668164662814,
+              "articulation_skill_pct": -4.126537952129276,
+              "articulation_alignment_pct": 0.11804483864381846,
+              "centroid_clip_bias_mse_mm2": 52885.747555454414,
+              "centroid_dynamic_mse_mm2": 12752.259074481008,
+              "shape_clip_bias_mse_mm2": 14506.071974292532,
+              "shape_dynamic_mse_mm2": 8964.645303291682,
+              "root_error_mm": 223.4531996665116,
+              "centroid_dynamic_skill_pct": -30.534053307721432
+            },
+            "S14": {
+              "mpjpe_mm": 221.79669504657696,
+              "pa_mpjpe_mm": 100.47984373647422,
+              "centroid_mm": 186.2926330744764,
+              "centered_mpjpe_mm": 120.69536626241498,
+              "constant_pose_mpjpe_mm": 213.43998246940868,
+              "articulation_skill_pct": -3.9133650597764773,
+              "articulation_alignment_pct": 0.9911457454588959,
+              "centroid_clip_bias_mse_mm2": 30846.9453212915,
+              "centroid_dynamic_mse_mm2": 10698.396312104798,
+              "shape_clip_bias_mse_mm2": 17215.009717836154,
+              "shape_dynamic_mse_mm2": 9089.055367903215,
+              "root_error_mm": 167.5483990326507,
+              "centroid_dynamic_skill_pct": -46.0377674690678
+            }
+          }
+        },
+        "clip_mean": {
+          "parameters": 352630,
+          "selected_epoch": 7,
+          "history": [
+            {
+              "epoch": 1,
+              "train_mm": 237.46633529663086,
+              "select_mm": 219.19511258602142
+            },
+            {
+              "epoch": 2,
+              "train_mm": 185.92242841367369,
+              "select_mm": 215.3961956501007
+            },
+            {
+              "epoch": 3,
+              "train_mm": 179.20942659731264,
+              "select_mm": 219.10199522972107
+            },
+            {
+              "epoch": 4,
+              "train_mm": 172.84059524536133,
+              "select_mm": 214.71624076366425
+            },
+            {
+              "epoch": 5,
+              "train_mm": 167.4199457521792,
+              "select_mm": 218.74725818634033
+            },
+            {
+              "epoch": 6,
+              "train_mm": 161.70335699010778,
+              "select_mm": 213.59562873840332
+            },
+            {
+              "epoch": 7,
+              "train_mm": 156.82208096539532,
+              "select_mm": 211.94608509540558
+            },
+            {
+              "epoch": 8,
+              "train_mm": 151.31341086493597,
+              "select_mm": 213.0657434463501
+            }
+          ],
+          "held": {
+            "mpjpe_mm": 239.69483088870405,
+            "pa_mpjpe_mm": 100.9701736841859,
+            "centroid_mm": 204.34497611859797,
+            "centered_mpjpe_mm": 117.12121466309576,
+            "constant_pose_mpjpe_mm": 230.95122316863396,
+            "articulation_skill_pct": -5.769397654703693,
+            "articulation_alignment_pct": 1.0283861403470274,
+            "centroid_clip_bias_mse_mm2": 42195.99049666681,
+            "centroid_dynamic_mse_mm2": 12496.338828032724,
+            "shape_clip_bias_mse_mm2": 15648.901703075691,
+            "shape_dynamic_mse_mm2": 9178.741703713036,
+            "root_error_mm": 198.69441636814364,
+            "centroid_dynamic_skill_pct": -46.19815534389171
+          },
+          "held_by_subject": {
+            "S11": {
+              "mpjpe_mm": 260.7509784746754,
+              "pa_mpjpe_mm": 99.89362766494634,
+              "centroid_mm": 227.11852078010065,
+              "centered_mpjpe_mm": 114.61693082744345,
+              "constant_pose_mpjpe_mm": 254.67745478919235,
+              "articulation_skill_pct": -5.965616681075949,
+              "articulation_alignment_pct": 0.5155513025822943,
+              "centroid_clip_bias_mse_mm2": 56097.240268669775,
+              "centroid_dynamic_mse_mm2": 13434.554974831288,
+              "shape_clip_bias_mse_mm2": 14509.79215480945,
+              "shape_dynamic_mse_mm2": 9122.9785083908,
+              "root_error_mm": 237.4901165281155,
+              "centroid_dynamic_skill_pct": -37.518137375319306
+            },
+            "S14": {
+              "mpjpe_mm": 218.63868330273272,
+              "pa_mpjpe_mm": 102.04671970342548,
+              "centroid_mm": 181.57143145709534,
+              "centered_mpjpe_mm": 119.62549849874809,
+              "constant_pose_mpjpe_mm": 207.22499154807562,
+              "articulation_skill_pct": -5.576260664931707,
+              "articulation_alignment_pct": 1.5331658176662455,
+              "centroid_clip_bias_mse_mm2": 28294.740724663854,
+              "centroid_dynamic_mse_mm2": 11558.122681234161,
+              "shape_clip_bias_mse_mm2": 16788.01125134193,
+              "shape_dynamic_mse_mm2": 9234.504899035273,
+              "root_error_mm": 159.89871620817178,
+              "centroid_dynamic_skill_pct": -57.77340671061304
+            }
+          }
+        }
+      },
+      "source_mean": {
+        "mpjpe_mm": 214.36044998442466,
+        "pa_mpjpe_mm": 99.63302294000195,
+        "centroid_mm": 178.25881691513393,
+        "centered_mpjpe_mm": 114.54956525622309,
+        "constant_pose_mpjpe_mm": 214.36044998442466,
+        "articulation_skill_pct": -1.9989739669579994e-14,
+        "articulation_alignment_pct": 0.0,
+        "centroid_clip_bias_mse_mm2": 34852.434522349045,
+        "centroid_dynamic_mse_mm2": 8547.535226171944,
+        "shape_clip_bias_mse_mm2": 14793.186457402833,
+        "shape_dynamic_mse_mm2": 8678.06937284269,
+        "root_error_mm": 170.78779940516299,
+        "centroid_dynamic_skill_pct": 0.0
+      }
+    },
+    "E03": {
+      "groups": {
+        "fit": [
+          "S01",
+          "S03",
+          "S04",
+          "S05",
+          "S07",
+          "S08",
+          "S09",
+          "S10",
+          "S12",
+          "S13",
+          "S15",
+          "S16",
+          "S17",
+          "S18",
+          "S19",
+          "S20"
+        ],
+        "select": [
+          "S02",
+          "S06",
+          "S11",
+          "S14"
+        ],
+        "held": [
+          "S26",
+          "S28"
+        ]
+      },
+      "steps_per_epoch": 108,
+      "shuffled_fixed_fraction": 0.03313078731298447,
+      "arms": {
+        "aligned": {
+          "parameters": 352630,
+          "selected_epoch": 8,
+          "history": [
+            {
+              "epoch": 1,
+              "train_mm": 247.09581445764613,
+              "select_mm": 213.272824883461
+            },
+            {
+              "epoch": 2,
+              "train_mm": 204.45124308268228,
+              "select_mm": 206.25630021095276
+            },
+            {
+              "epoch": 3,
+              "train_mm": 200.39129257202148,
+              "select_mm": 211.62381768226624
+            },
+            {
+              "epoch": 4,
+              "train_mm": 192.40750206841363,
+              "select_mm": 212.3461365699768
+            },
+            {
+              "epoch": 5,
+              "train_mm": 188.32913151493779,
+              "select_mm": 213.2643610239029
+            },
+            {
+              "epoch": 6,
+              "train_mm": 181.7988289727105,
+              "select_mm": 211.10132336616516
+            },
+            {
+              "epoch": 7,
+              "train_mm": 177.8512707463017,
+              "select_mm": 207.80085027217865
+            },
+            {
+              "epoch": 8,
+              "train_mm": 172.41110625090423,
+              "select_mm": 205.66904544830322
+            }
+          ],
+          "held": {
+            "mpjpe_mm": 264.41746144579685,
+            "pa_mpjpe_mm": 103.52844854402373,
+            "centroid_mm": 230.6023593870755,
+            "centered_mpjpe_mm": 118.13028767473166,
+            "constant_pose_mpjpe_mm": 258.6385860509085,
+            "articulation_skill_pct": -7.369053437661977,
+            "articulation_alignment_pct": -0.8320520991230752,
+            "centroid_clip_bias_mse_mm2": 59125.5610265086,
+            "centroid_dynamic_mse_mm2": 11641.110407170077,
+            "shape_clip_bias_mse_mm2": 18013.3140435184,
+            "shape_dynamic_mse_mm2": 8739.496076042677,
+            "root_error_mm": 228.84492886222912,
+            "centroid_dynamic_skill_pct": -38.49551395182387
+          },
+          "held_by_subject": {
+            "S26": {
+              "mpjpe_mm": 235.5259661447911,
+              "pa_mpjpe_mm": 101.74776648510822,
+              "centroid_mm": 199.86364205110502,
+              "centered_mpjpe_mm": 116.05177362484378,
+              "constant_pose_mpjpe_mm": 228.38871475355134,
+              "articulation_skill_pct": -7.728598819295481,
+              "articulation_alignment_pct": -0.6013545145948626,
+              "centroid_clip_bias_mse_mm2": 44574.99943827322,
+              "centroid_dynamic_mse_mm2": 9694.046629636432,
+              "shape_clip_bias_mse_mm2": 17193.971786154292,
+              "shape_dynamic_mse_mm2": 7971.615750661011,
+              "root_error_mm": 200.11864050638326,
+              "centroid_dynamic_skill_pct": -54.08218660341617
+            },
+            "S28": {
+              "mpjpe_mm": 293.30895674680266,
+              "pa_mpjpe_mm": 105.30913060293929,
+              "centroid_mm": 261.34107672304594,
+              "centered_mpjpe_mm": 120.20880172461953,
+              "constant_pose_mpjpe_mm": 288.8884573482656,
+              "articulation_skill_pct": -7.069431320932871,
+              "articulation_alignment_pct": -1.024300705645479,
+              "centroid_clip_bias_mse_mm2": 73676.122614744,
+              "centroid_dynamic_mse_mm2": 13588.17418470372,
+              "shape_clip_bias_mse_mm2": 18832.656300882514,
+              "shape_dynamic_mse_mm2": 9507.37640142434,
+              "root_error_mm": 257.571217218075,
+              "centroid_dynamic_skill_pct": -29.173326643820552
+            }
+          }
+        },
+        "shuffle_all": {
+          "parameters": 352630,
+          "selected_epoch": 7,
+          "history": [
+            {
+              "epoch": 1,
+              "train_mm": 248.47624037000867,
+              "select_mm": 211.68583631515503
+            },
+            {
+              "epoch": 2,
+              "train_mm": 204.9907578362359,
+              "select_mm": 206.49199187755585
+            },
+            {
+              "epoch": 3,
+              "train_mm": 200.83098941379123,
+              "select_mm": 212.92611956596375
+            },
+            {
+              "epoch": 4,
+              "train_mm": 193.93781379417138,
+              "select_mm": 212.52307295799255
+            },
+            {
+              "epoch": 5,
+              "train_mm": 190.35727889449507,
+              "select_mm": 211.24081313610077
+            },
+            {
+              "epoch": 6,
+              "train_mm": 184.7460181624801,
+              "select_mm": 213.70261907577515
+            },
+            {
+              "epoch": 7,
+              "train_mm": 180.89702394273547,
+              "select_mm": 206.40549063682556
+            },
+            {
+              "epoch": 8,
+              "train_mm": 176.47372351752387,
+              "select_mm": 209.21796560287476
+            }
+          ],
+          "held": {
+            "mpjpe_mm": 272.71105859578245,
+            "pa_mpjpe_mm": 103.2674752904622,
+            "centroid_mm": 239.4100885763423,
+            "centered_mpjpe_mm": 118.19045207564618,
+            "constant_pose_mpjpe_mm": 268.8395057972461,
+            "articulation_skill_pct": -3.052188673673417,
+            "articulation_alignment_pct": -0.026161632134440685,
+            "centroid_clip_bias_mse_mm2": 62863.29469317116,
+            "centroid_dynamic_mse_mm2": 10671.684178846408,
+            "shape_clip_bias_mse_mm2": 18016.10006973083,
+            "shape_dynamic_mse_mm2": 8388.117150199867,
+            "root_error_mm": 234.63372309682327,
+            "centroid_dynamic_skill_pct": -26.962148230339977
+          },
+          "held_by_subject": {
+            "S26": {
+              "mpjpe_mm": 233.77812197107596,
+              "pa_mpjpe_mm": 100.31115991843306,
+              "centroid_mm": 197.48475264257618,
+              "centered_mpjpe_mm": 116.18744539808382,
+              "constant_pose_mpjpe_mm": 229.00951074340594,
+              "articulation_skill_pct": -3.284793428783157,
+              "articulation_alignment_pct": 0.05296409497887888,
+              "centroid_clip_bias_mse_mm2": 43270.93784060401,
+              "centroid_dynamic_mse_mm2": 8703.903300698383,
+              "shape_clip_bias_mse_mm2": 17118.64896433522,
+              "shape_dynamic_mse_mm2": 7642.786549946152,
+              "root_error_mm": 193.83241833958925,
+              "centroid_dynamic_skill_pct": -38.3443368692147
+            },
+            "S28": {
+              "mpjpe_mm": 311.6439952204889,
+              "pa_mpjpe_mm": 106.22379066249135,
+              "centroid_mm": 281.3354245101084,
+              "centered_mpjpe_mm": 120.19345875320852,
+              "constant_pose_mpjpe_mm": 308.66950085108624,
+              "articulation_skill_pct": -2.8583507532123438,
+              "articulation_alignment_pct": -0.09209995051220848,
+              "centroid_clip_bias_mse_mm2": 82455.65154573828,
+              "centroid_dynamic_mse_mm2": 12639.465056994432,
+              "shape_clip_bias_mse_mm2": 18913.55117512643,
+              "shape_dynamic_mse_mm2": 9133.44775045358,
+              "root_error_mm": 275.4350278540573,
+              "centroid_dynamic_skill_pct": -20.15460842768826
+            }
+          }
+        },
+        "shuffle_shape": {
+          "parameters": 352630,
+          "selected_epoch": 2,
+          "history": [
+            {
+              "epoch": 1,
+              "train_mm": 251.11221384119105,
+              "select_mm": 212.813138961792
+            },
+            {
+              "epoch": 2,
+              "train_mm": 209.0181244744195,
+              "select_mm": 204.65777814388275
+            },
+            {
+              "epoch": 3,
+              "train_mm": 205.5461671617296,
+              "select_mm": 208.79952609539032
+            },
+            {
+              "epoch": 4,
+              "train_mm": 198.16227312441225,
+              "select_mm": 209.76722240447998
+            },
+            {
+              "epoch": 5,
+              "train_mm": 193.9809763873065,
+              "select_mm": 215.21760523319244
+            },
+            {
+              "epoch": 6,
+              "train_mm": 188.1294780307346,
+              "select_mm": 209.27615463733673
+            },
+            {
+              "epoch": 7,
+              "train_mm": 184.92243025037976,
+              "select_mm": 208.50379765033722
+            },
+            {
+              "epoch": 8,
+              "train_mm": 179.47458337854457,
+              "select_mm": 209.76434648036957
+            }
+          ],
+          "held": {
+            "mpjpe_mm": 267.9401632723349,
+            "pa_mpjpe_mm": 102.82442404988333,
+            "centroid_mm": 232.66854308219524,
+            "centered_mpjpe_mm": 118.22934678318437,
+            "constant_pose_mpjpe_mm": 267.0385905412822,
+            "articulation_skill_pct": -0.5686080324544369,
+            "articulation_alignment_pct": -0.17338395595905196,
+            "centroid_clip_bias_mse_mm2": 62337.821047156234,
+            "centroid_dynamic_mse_mm2": 9052.1144216197,
+            "shape_clip_bias_mse_mm2": 18002.043442439368,
+            "shape_dynamic_mse_mm2": 8185.961663367054,
+            "root_error_mm": 232.47862846711735,
+            "centroid_dynamic_skill_pct": -7.69395661781227
+          },
+          "held_by_subject": {
+            "S26": {
+              "mpjpe_mm": 213.530171842185,
+              "pa_mpjpe_mm": 101.18921896276488,
+              "centroid_mm": 171.7908718496076,
+              "centered_mpjpe_mm": 117.28829384088242,
+              "constant_pose_mpjpe_mm": 212.38887123200118,
+              "articulation_skill_pct": -0.7722681945578095,
+              "articulation_alignment_pct": -0.3361970614126811,
+              "centroid_clip_bias_mse_mm2": 35252.95842888515,
+              "centroid_dynamic_mse_mm2": 6900.141285671359,
+              "shape_clip_bias_mse_mm2": 17124.77513585932,
+              "shape_dynamic_mse_mm2": 7456.866692539666,
+              "root_error_mm": 170.7599597555813,
+              "centroid_dynamic_skill_pct": -9.674411294700391
+            },
+            "S28": {
+              "mpjpe_mm": 322.3501547024849,
+              "pa_mpjpe_mm": 104.45962913700181,
+              "centroid_mm": 293.54621431478284,
+              "centered_mpjpe_mm": 119.1703997254863,
+              "constant_pose_mpjpe_mm": 321.6883098505632,
+              "articulation_skill_pct": -0.39889068388064974,
+              "articulation_alignment_pct": -0.037705930933078814,
+              "centroid_clip_bias_mse_mm2": 89422.68366542734,
+              "centroid_dynamic_mse_mm2": 11204.087557568046,
+              "shape_clip_bias_mse_mm2": 18879.31174901942,
+              "shape_dynamic_mse_mm2": 8915.056634194445,
+              "root_error_mm": 294.1972971786534,
+              "centroid_dynamic_skill_pct": -6.50947229164176
+            }
+          }
+        },
+        "shuffle_centroid": {
+          "parameters": 352630,
+          "selected_epoch": 7,
+          "history": [
+            {
+              "epoch": 1,
+              "train_mm": 252.16499964396158,
+              "select_mm": 212.79799938201904
+            },
+            {
+              "epoch": 2,
+              "train_mm": 210.14512026751484,
+              "select_mm": 207.7968865633011
+            },
+            {
+              "epoch": 3,
+              "train_mm": 205.23641727588796,
+              "select_mm": 219.10841763019562
+            },
+            {
+              "epoch": 4,
+              "train_mm": 199.8342408074273,
+              "select_mm": 214.45240080356598
+            },
+            {
+              "epoch": 5,
+              "train_mm": 195.3963703579373,
+              "select_mm": 213.17364275455475
+            },
+            {
+              "epoch": 6,
+              "train_mm": 190.4855834113227,
+              "select_mm": 217.33295917510986
+            },
+            {
+              "epoch": 7,
+              "train_mm": 187.02651836253978,
+              "select_mm": 206.50629699230194
+            },
+            {
+              "epoch": 8,
+              "train_mm": 182.8502549065484,
+              "select_mm": 207.72328972816467
+            }
+          ],
+          "held": {
+            "mpjpe_mm": 276.27361348040546,
+            "pa_mpjpe_mm": 103.75674051534784,
+            "centroid_mm": 242.16310885621652,
+            "centered_mpjpe_mm": 118.04746179808556,
+            "constant_pose_mpjpe_mm": 272.4553392175544,
+            "articulation_skill_pct": -3.2346760012172004,
+            "articulation_alignment_pct": -0.08288158656984429,
+            "centroid_clip_bias_mse_mm2": 64088.259412563384,
+            "centroid_dynamic_mse_mm2": 10698.31884140493,
+            "shape_clip_bias_mse_mm2": 18210.923305270637,
+            "shape_dynamic_mse_mm2": 8402.971032505186,
+            "root_error_mm": 240.06769455819745,
+            "centroid_dynamic_skill_pct": -27.279023610003385
+          },
+          "held_by_subject": {
+            "S26": {
+              "mpjpe_mm": 236.51247106703104,
+              "pa_mpjpe_mm": 100.43220620036594,
+              "centroid_mm": 200.26250605002923,
+              "centered_mpjpe_mm": 114.59019293391935,
+              "constant_pose_mpjpe_mm": 231.75018359715799,
+              "articulation_skill_pct": -3.5157995466915315,
+              "articulation_alignment_pct": -0.11723137476837253,
+              "centroid_clip_bias_mse_mm2": 44030.9895567686,
+              "centroid_dynamic_mse_mm2": 8777.66167611409,
+              "shape_clip_bias_mse_mm2": 16881.029417969814,
+              "shape_dynamic_mse_mm2": 7659.8803581660695,
+              "root_error_mm": 197.46103346437778,
+              "centroid_dynamic_skill_pct": -39.51669060327079
+            },
+            "S28": {
+              "mpjpe_mm": 316.0347558937799,
+              "pa_mpjpe_mm": 107.08127483032976,
+              "centroid_mm": 284.0637116624039,
+              "centered_mpjpe_mm": 121.50473066225177,
+              "constant_pose_mpjpe_mm": 313.1604948379507,
+              "articulation_skill_pct": -3.000405625180904,
+              "articulation_alignment_pct": -0.05425667084301997,
+              "centroid_clip_bias_mse_mm2": 84145.52926835815,
+              "centroid_dynamic_mse_mm2": 12618.97600669576,
+              "shape_clip_bias_mse_mm2": 19540.817192571456,
+              "shape_dynamic_mse_mm2": 9146.0617068443,
+              "root_error_mm": 282.67435565201714,
+              "centroid_dynamic_skill_pct": -19.95983326872459
+            }
+          }
+        },
+        "clip_mean": {
+          "parameters": 352630,
+          "selected_epoch": 2,
+          "history": [
+            {
+              "epoch": 1,
+              "train_mm": 226.0926917747215,
+              "select_mm": 215.66325426101685
+            },
+            {
+              "epoch": 2,
+              "train_mm": 181.44395616319446,
+              "select_mm": 206.80661499500275
+            },
+            {
+              "epoch": 3,
+              "train_mm": 176.7138021963614,
+              "select_mm": 212.46013045310974
+            },
+            {
+              "epoch": 4,
+              "train_mm": 169.3895834463614,
+              "select_mm": 213.82500231266022
+            },
+            {
+              "epoch": 5,
+              "train_mm": 165.36933404427987,
+              "select_mm": 214.34083580970764
+            },
+            {
+              "epoch": 6,
+              "train_mm": 159.50884642424407,
+              "select_mm": 212.0261937379837
+            },
+            {
+              "epoch": 7,
+              "train_mm": 154.37625955652308,
+              "select_mm": 209.755077958107
+            },
+            {
+              "epoch": 8,
+              "train_mm": 149.04253571121782,
+              "select_mm": 207.57214725017548
+            }
+          ],
+          "held": {
+            "mpjpe_mm": 274.39226189578073,
+            "pa_mpjpe_mm": 102.0725822407792,
+            "centroid_mm": 240.24275104793884,
+            "centered_mpjpe_mm": 117.13635989123684,
+            "constant_pose_mpjpe_mm": 273.4388463276972,
+            "articulation_skill_pct": -0.48626939507701755,
+            "articulation_alignment_pct": -0.06837472172166038,
+            "centroid_clip_bias_mse_mm2": 65686.4028903153,
+            "centroid_dynamic_mse_mm2": 9120.868833469498,
+            "shape_clip_bias_mse_mm2": 17106.088193171872,
+            "shape_dynamic_mse_mm2": 8179.259562759596,
+            "root_error_mm": 240.76320327597608,
+            "centroid_dynamic_skill_pct": -8.511935081424138
+          },
+          "held_by_subject": {
+            "S26": {
+              "mpjpe_mm": 219.55594534948384,
+              "pa_mpjpe_mm": 100.70977290787401,
+              "centroid_mm": 180.01717164958856,
+              "centered_mpjpe_mm": 115.57789645755408,
+              "constant_pose_mpjpe_mm": 218.33872586238343,
+              "articulation_skill_pct": -0.7392906438627566,
+              "articulation_alignment_pct": -0.2736881170814895,
+              "centroid_clip_bias_mse_mm2": 37584.58698414498,
+              "centroid_dynamic_mse_mm2": 6947.820370056417,
+              "shape_clip_bias_mse_mm2": 16345.475967469654,
+              "shape_dynamic_mse_mm2": 7454.426445795346,
+              "root_error_mm": 182.0385927903389,
+              "centroid_dynamic_skill_pct": -10.432247300444274
+            },
+            "S28": {
+              "mpjpe_mm": 329.22857844207766,
+              "pa_mpjpe_mm": 103.43539157368438,
+              "centroid_mm": 300.46833044628914,
+              "centered_mpjpe_mm": 118.69482332491962,
+              "constant_pose_mpjpe_mm": 328.53896679301107,
+              "articulation_skill_pct": -0.27541767506827436,
+              "articulation_alignment_pct": 0.10272032567144418,
+              "centroid_clip_bias_mse_mm2": 93788.21879648561,
+              "centroid_dynamic_mse_mm2": 11293.917296882579,
+              "shape_clip_bias_mse_mm2": 17866.700418874087,
+              "shape_dynamic_mse_mm2": 8904.092679723846,
+              "root_error_mm": 299.48781376161327,
+              "centroid_dynamic_skill_pct": -7.363421181395302
+            }
+          }
+        }
+      },
+      "source_mean": {
+        "mpjpe_mm": 274.7079375154233,
+        "pa_mpjpe_mm": 101.30219630253964,
+        "centroid_mm": 241.55115450321182,
+        "centered_mpjpe_mm": 116.56595501494336,
+        "constant_pose_mpjpe_mm": 274.7079375154233,
+        "articulation_skill_pct": 0.0,
+        "articulation_alignment_pct": 0.0,
+        "centroid_clip_bias_mse_mm2": 67416.82907491452,
+        "centroid_dynamic_mse_mm2": 8405.40612111052,
+        "shape_clip_bias_mse_mm2": 16512.796686078113,
+        "shape_dynamic_mse_mm2": 8139.678795917477,
+        "root_error_mm": 238.99107948671215,
+        "centroid_dynamic_skill_pct": 0.0
+      }
+    }
+  }
+}

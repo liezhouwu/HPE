@@ -1,0 +1,685 @@
+{
+  "protocol": {
+    "seed": 42,
+    "rooms": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "train_frames": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42,
+      48,
+      54,
+      60,
+      66,
+      72,
+      78,
+      84,
+      90,
+      96,
+      102,
+      108,
+      114,
+      120,
+      126,
+      132,
+      138,
+      144,
+      151,
+      157,
+      163,
+      169,
+      175,
+      181,
+      187,
+      193,
+      199,
+      205,
+      211,
+      217,
+      223,
+      229,
+      235,
+      241,
+      247,
+      253,
+      259,
+      265,
+      271,
+      277,
+      283,
+      289,
+      296
+    ],
+    "eval_frames": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42,
+      48,
+      54,
+      60,
+      66,
+      72,
+      78,
+      84,
+      90,
+      96,
+      102,
+      108,
+      114,
+      120,
+      126,
+      132,
+      138,
+      144,
+      151,
+      157,
+      163,
+      169,
+      175,
+      181,
+      187,
+      193,
+      199,
+      205,
+      211,
+      217,
+      223,
+      229,
+      235,
+      241,
+      247,
+      253,
+      259,
+      265,
+      271,
+      277,
+      283,
+      289,
+      296
+    ],
+    "frames_per_recording": 50,
+    "epochs": 6,
+    "batch": 128,
+    "learning_rate": 0.001,
+    "target": "root_relative_pose",
+    "recording_mean": false,
+    "arms": [
+      "constant_relative",
+      "amp",
+      "conjugate_csi"
+    ],
+    "reverse_packets": "test_only_packet_axis_reverse"
+  },
+  "folds": {
+    "E01": {
+      "subjects": {
+        "fit": [
+          "S11",
+          "S12",
+          "S13",
+          "S14",
+          "S15",
+          "S16",
+          "S18",
+          "S19",
+          "S20",
+          "S21",
+          "S22",
+          "S24",
+          "S27",
+          "S28",
+          "S29"
+        ],
+        "select": [
+          "S17",
+          "S23",
+          "S25",
+          "S26",
+          "S30"
+        ],
+        "held": [
+          "S08"
+        ]
+      },
+      "arms": {
+        "constant_relative": {
+          "select": {
+            "relative_mpjpe_mm": 118.09974757884564,
+            "pa_mpjpe_mm": 101.68348199635712,
+            "root_mm": 0.0,
+            "shape_mpjpe_mm": 114.49728017806187,
+            "recording_dynamic_recovery_pct": 0.0
+          },
+          "held": {
+            "relative_mpjpe_mm": 120.39426695357407,
+            "pa_mpjpe_mm": 103.8517537041885,
+            "root_mm": 0.0,
+            "shape_mpjpe_mm": 118.62627047856871,
+            "recording_dynamic_recovery_pct": 0.0
+          }
+        },
+        "amp_only": {
+          "fit": {
+            "best_epoch": 2,
+            "history": [
+              {
+                "epoch": 1,
+                "train_relative_mpjpe_mm": 116.46087265676923,
+                "select_relative_mpjpe_mm": 116.94855372552855
+              },
+              {
+                "epoch": 2,
+                "train_relative_mpjpe_mm": 114.62609868137926,
+                "select_relative_mpjpe_mm": 116.74670032180622
+              },
+              {
+                "epoch": 3,
+                "train_relative_mpjpe_mm": 114.51670771690063,
+                "select_relative_mpjpe_mm": 117.93384534250148
+              },
+              {
+                "epoch": 4,
+                "train_relative_mpjpe_mm": 114.34365945686528,
+                "select_relative_mpjpe_mm": 117.58554471274974
+              },
+              {
+                "epoch": 5,
+                "train_relative_mpjpe_mm": 113.4952111163257,
+                "select_relative_mpjpe_mm": 117.87467486382874
+              },
+              {
+                "epoch": 6,
+                "train_relative_mpjpe_mm": 112.78574479582869,
+                "select_relative_mpjpe_mm": 118.33467209048497
+              }
+            ],
+            "parameters": 33030,
+            "input_channels": 3
+          },
+          "select": {
+            "relative_mpjpe_mm": 116.74670032180622,
+            "pa_mpjpe_mm": 102.17806123526755,
+            "root_mm": 6.440660865326909,
+            "shape_mpjpe_mm": 115.76301109606483,
+            "recording_dynamic_recovery_pct": -0.4863909750606786
+          },
+          "held": {
+            "relative_mpjpe_mm": 117.0651822064897,
+            "pa_mpjpe_mm": 103.48868823786648,
+            "root_mm": 6.450955367255221,
+            "shape_mpjpe_mm": 117.38045194857156,
+            "recording_dynamic_recovery_pct": -0.48442963843645787
+          },
+          "held_packet_reverse": {
+            "relative_mpjpe_mm": 117.07448626147341,
+            "pa_mpjpe_mm": 103.49031201378939,
+            "root_mm": 6.463653331189393,
+            "shape_mpjpe_mm": 117.38298503063363,
+            "recording_dynamic_recovery_pct": -0.5067376373334217
+          }
+        },
+        "conjugate_csi": {
+          "fit": {
+            "best_epoch": 2,
+            "history": [
+              {
+                "epoch": 1,
+                "train_relative_mpjpe_mm": 116.01286487594064,
+                "select_relative_mpjpe_mm": 117.58241720203627
+              },
+              {
+                "epoch": 2,
+                "train_relative_mpjpe_mm": 112.36175189047684,
+                "select_relative_mpjpe_mm": 117.08562592936632
+              },
+              {
+                "epoch": 3,
+                "train_relative_mpjpe_mm": 110.88401577502121,
+                "select_relative_mpjpe_mm": 118.0073556587192
+              },
+              {
+                "epoch": 4,
+                "train_relative_mpjpe_mm": 109.93300776864275,
+                "select_relative_mpjpe_mm": 117.88043156479523
+              },
+              {
+                "epoch": 5,
+                "train_relative_mpjpe_mm": 109.23672277471165,
+                "select_relative_mpjpe_mm": 118.30336644587797
+              },
+              {
+                "epoch": 6,
+                "train_relative_mpjpe_mm": 108.56921441613892,
+                "select_relative_mpjpe_mm": 118.51542465333792
+              }
+            ],
+            "parameters": 34542,
+            "input_channels": 6
+          },
+          "select": {
+            "relative_mpjpe_mm": 117.08562592936632,
+            "pa_mpjpe_mm": 102.34314433619645,
+            "root_mm": 10.537615938566319,
+            "shape_mpjpe_mm": 115.93490541689337,
+            "recording_dynamic_recovery_pct": -4.1994318566854885
+          },
+          "held": {
+            "relative_mpjpe_mm": 120.6115368411056,
+            "pa_mpjpe_mm": 103.7486772255234,
+            "root_mm": 11.499463297563645,
+            "shape_mpjpe_mm": 118.6614276699983,
+            "recording_dynamic_recovery_pct": -4.823023822183795
+          },
+          "held_packet_reverse": {
+            "relative_mpjpe_mm": 120.62871431267118,
+            "pa_mpjpe_mm": 103.78003406820989,
+            "root_mm": 11.560722965660977,
+            "shape_mpjpe_mm": 118.66121700994934,
+            "recording_dynamic_recovery_pct": -4.786797824283436
+          }
+        }
+      }
+    },
+    "E02": {
+      "subjects": {
+        "fit": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06",
+          "S07",
+          "S09",
+          "S10",
+          "S21",
+          "S22",
+          "S24",
+          "S27",
+          "S28",
+          "S29"
+        ],
+        "select": [
+          "S08",
+          "S23",
+          "S25",
+          "S26",
+          "S30"
+        ],
+        "held": [
+          "S17"
+        ]
+      },
+      "arms": {
+        "constant_relative": {
+          "select": {
+            "relative_mpjpe_mm": 119.23425892087744,
+            "pa_mpjpe_mm": 102.09974365234736,
+            "root_mm": 0.0,
+            "shape_mpjpe_mm": 115.0436172119194,
+            "recording_dynamic_recovery_pct": 0.0
+          },
+          "held": {
+            "relative_mpjpe_mm": 119.0497433838328,
+            "pa_mpjpe_mm": 102.849833310017,
+            "root_mm": 0.0,
+            "shape_mpjpe_mm": 118.35091534739769,
+            "recording_dynamic_recovery_pct": 0.0
+          }
+        },
+        "amp_only": {
+          "fit": {
+            "best_epoch": 2,
+            "history": [
+              {
+                "epoch": 1,
+                "train_relative_mpjpe_mm": 117.16211356130647,
+                "select_relative_mpjpe_mm": 116.71348855939789
+              },
+              {
+                "epoch": 2,
+                "train_relative_mpjpe_mm": 115.1981144591614,
+                "select_relative_mpjpe_mm": 116.02731692122134
+              },
+              {
+                "epoch": 3,
+                "train_relative_mpjpe_mm": 115.02246590013858,
+                "select_relative_mpjpe_mm": 116.45903367778003
+              },
+              {
+                "epoch": 4,
+                "train_relative_mpjpe_mm": 114.64306053703214,
+                "select_relative_mpjpe_mm": 117.12801063718021
+              },
+              {
+                "epoch": 5,
+                "train_relative_mpjpe_mm": 114.03242842503536,
+                "select_relative_mpjpe_mm": 117.19729348308778
+              },
+              {
+                "epoch": 6,
+                "train_relative_mpjpe_mm": 113.46288205591249,
+                "select_relative_mpjpe_mm": 116.88351081724629
+              }
+            ],
+            "parameters": 33030,
+            "input_channels": 3
+          },
+          "select": {
+            "relative_mpjpe_mm": 116.02731692122134,
+            "pa_mpjpe_mm": 101.07743681741593,
+            "root_mm": 4.335716366286891,
+            "shape_mpjpe_mm": 114.56987600959258,
+            "recording_dynamic_recovery_pct": -0.6508449186789935
+          },
+          "held": {
+            "relative_mpjpe_mm": 118.49723187140039,
+            "pa_mpjpe_mm": 105.7798025435213,
+            "root_mm": 4.797800707152278,
+            "shape_mpjpe_mm": 119.2294690192042,
+            "recording_dynamic_recovery_pct": -0.6109228898215886
+          },
+          "held_packet_reverse": {
+            "relative_mpjpe_mm": 118.49689718140887,
+            "pa_mpjpe_mm": 105.78017741632061,
+            "root_mm": 4.815364354854283,
+            "shape_mpjpe_mm": 119.2311465066657,
+            "recording_dynamic_recovery_pct": -0.6266769631183322
+          }
+        },
+        "conjugate_csi": {
+          "fit": {
+            "best_epoch": 1,
+            "history": [
+              {
+                "epoch": 1,
+                "train_relative_mpjpe_mm": 116.8756097363837,
+                "select_relative_mpjpe_mm": 117.73202928680396
+              },
+              {
+                "epoch": 2,
+                "train_relative_mpjpe_mm": 113.64249920845032,
+                "select_relative_mpjpe_mm": 118.94750971018931
+              },
+              {
+                "epoch": 3,
+                "train_relative_mpjpe_mm": 112.68034507536593,
+                "select_relative_mpjpe_mm": 119.35116266831416
+              },
+              {
+                "epoch": 4,
+                "train_relative_mpjpe_mm": 111.74000114570428,
+                "select_relative_mpjpe_mm": 120.26698617551187
+              },
+              {
+                "epoch": 5,
+                "train_relative_mpjpe_mm": 111.08423440986209,
+                "select_relative_mpjpe_mm": 118.58500581904394
+              },
+              {
+                "epoch": 6,
+                "train_relative_mpjpe_mm": 110.5501900418305,
+                "select_relative_mpjpe_mm": 119.50530589293655
+              }
+            ],
+            "parameters": 34542,
+            "input_channels": 6
+          },
+          "select": {
+            "relative_mpjpe_mm": 117.73202928680396,
+            "pa_mpjpe_mm": 101.4106383795831,
+            "root_mm": 4.0250755371838896,
+            "shape_mpjpe_mm": 115.72931263412414,
+            "recording_dynamic_recovery_pct": -1.9012093541275907
+          },
+          "held": {
+            "relative_mpjpe_mm": 117.13140538164176,
+            "pa_mpjpe_mm": 106.18015432466093,
+            "root_mm": 5.381750046646369,
+            "shape_mpjpe_mm": 119.23128582006794,
+            "recording_dynamic_recovery_pct": -1.726404191241637
+          },
+          "held_packet_reverse": {
+            "relative_mpjpe_mm": 117.16477417949604,
+            "pa_mpjpe_mm": 106.16944401445721,
+            "root_mm": 5.36807021920662,
+            "shape_mpjpe_mm": 119.23491991495366,
+            "recording_dynamic_recovery_pct": -1.6629313551929519
+          }
+        }
+      }
+    },
+    "E03": {
+      "subjects": {
+        "fit": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06",
+          "S07",
+          "S09",
+          "S10",
+          "S11",
+          "S12",
+          "S13",
+          "S14",
+          "S15",
+          "S16",
+          "S18",
+          "S19",
+          "S20"
+        ],
+        "select": [
+          "S08",
+          "S17"
+        ],
+        "held": [
+          "S23",
+          "S25",
+          "S26",
+          "S30"
+        ]
+      },
+      "arms": {
+        "constant_relative": {
+          "select": {
+            "relative_mpjpe_mm": 119.66292278442238,
+            "pa_mpjpe_mm": 103.39196688777267,
+            "root_mm": 0.0,
+            "shape_mpjpe_mm": 118.39379636232812,
+            "recording_dynamic_recovery_pct": 0.0
+          },
+          "held": {
+            "relative_mpjpe_mm": 117.37269714887569,
+            "pa_mpjpe_mm": 101.14142286460086,
+            "root_mm": 0.0,
+            "shape_mpjpe_mm": 113.48084442730065,
+            "recording_dynamic_recovery_pct": 0.0
+          }
+        },
+        "amp_only": {
+          "fit": {
+            "best_epoch": 6,
+            "history": [
+              {
+                "epoch": 1,
+                "train_relative_mpjpe_mm": 117.11668778962068,
+                "select_relative_mpjpe_mm": 117.41314096638203
+              },
+              {
+                "epoch": 2,
+                "train_relative_mpjpe_mm": 115.87175864864278,
+                "select_relative_mpjpe_mm": 116.86975453497588
+              },
+              {
+                "epoch": 3,
+                "train_relative_mpjpe_mm": 115.49490059722108,
+                "select_relative_mpjpe_mm": 118.26913209859569
+              },
+              {
+                "epoch": 4,
+                "train_relative_mpjpe_mm": 114.79978241179705,
+                "select_relative_mpjpe_mm": 117.198565512847
+              },
+              {
+                "epoch": 5,
+                "train_relative_mpjpe_mm": 114.11444381063367,
+                "select_relative_mpjpe_mm": 117.78450476863539
+              },
+              {
+                "epoch": 6,
+                "train_relative_mpjpe_mm": 113.43050240979764,
+                "select_relative_mpjpe_mm": 116.36194743073082
+              }
+            ],
+            "parameters": 33030,
+            "input_channels": 3
+          },
+          "select": {
+            "relative_mpjpe_mm": 116.36194743073082,
+            "pa_mpjpe_mm": 104.6693071774645,
+            "root_mm": 3.655002163423549,
+            "shape_mpjpe_mm": 117.8150556863084,
+            "recording_dynamic_recovery_pct": -4.330800062294331
+          },
+          "held": {
+            "relative_mpjpe_mm": 121.26514161478643,
+            "pa_mpjpe_mm": 101.38250794981155,
+            "root_mm": 3.9133055631918454,
+            "shape_mpjpe_mm": 118.23531952240005,
+            "recording_dynamic_recovery_pct": -5.6773955747067015
+          },
+          "held_packet_reverse": {
+            "relative_mpjpe_mm": 121.17706971725381,
+            "pa_mpjpe_mm": 101.35944925895099,
+            "root_mm": 3.8857801644467034,
+            "shape_mpjpe_mm": 118.17181015873905,
+            "recording_dynamic_recovery_pct": -5.676092981209596
+          }
+        },
+        "conjugate_csi": {
+          "fit": {
+            "best_epoch": 6,
+            "history": [
+              {
+                "epoch": 1,
+                "train_relative_mpjpe_mm": 117.32675778154483,
+                "select_relative_mpjpe_mm": 119.61091256345895
+              },
+              {
+                "epoch": 2,
+                "train_relative_mpjpe_mm": 113.71460233450917,
+                "select_relative_mpjpe_mm": 118.11750724040937
+              },
+              {
+                "epoch": 3,
+                "train_relative_mpjpe_mm": 112.32091875969137,
+                "select_relative_mpjpe_mm": 118.79766005772507
+              },
+              {
+                "epoch": 4,
+                "train_relative_mpjpe_mm": 111.30701604448718,
+                "select_relative_mpjpe_mm": 117.19093865511394
+              },
+              {
+                "epoch": 5,
+                "train_relative_mpjpe_mm": 110.5287231167648,
+                "select_relative_mpjpe_mm": 117.52054705415655
+              },
+              {
+                "epoch": 6,
+                "train_relative_mpjpe_mm": 109.70838945711591,
+                "select_relative_mpjpe_mm": 116.84542306818504
+              }
+            ],
+            "parameters": 34542,
+            "input_channels": 6
+          },
+          "select": {
+            "relative_mpjpe_mm": 116.84542306818504,
+            "pa_mpjpe_mm": 103.35319356965596,
+            "root_mm": 5.2316660322263075,
+            "shape_mpjpe_mm": 117.39950649233872,
+            "recording_dynamic_recovery_pct": -6.206405985061345
+          },
+          "held": {
+            "relative_mpjpe_mm": 117.83672333176028,
+            "pa_mpjpe_mm": 101.99082986679043,
+            "root_mm": 9.36305285261518,
+            "shape_mpjpe_mm": 116.24561252571283,
+            "recording_dynamic_recovery_pct": -8.695245445672743
+          },
+          "held_packet_reverse": {
+            "relative_mpjpe_mm": 117.93274272325553,
+            "pa_mpjpe_mm": 102.06769623073855,
+            "root_mm": 9.429094129188563,
+            "shape_mpjpe_mm": 116.33168049429902,
+            "recording_dynamic_recovery_pct": -8.797936704688807
+          }
+        }
+      }
+    }
+  },
+  "summary": {
+    "constant_relative": {
+      "relative_mpjpe_mm": 118.93890249542751,
+      "pa_mpjpe_mm": 102.61433662626878,
+      "root_mm": 0.0,
+      "shape_mpjpe_mm": 116.81934341775569,
+      "recording_dynamic_recovery_pct": 0.0
+    },
+    "amp_only": {
+      "relative_mpjpe_mm": 118.94251856422551,
+      "pa_mpjpe_mm": 103.55033291039979,
+      "root_mm": 5.0540205458664476,
+      "shape_mpjpe_mm": 118.2817468300586,
+      "recording_dynamic_recovery_pct": -2.2575827009882494
+    },
+    "conjugate_csi": {
+      "relative_mpjpe_mm": 118.52655518483589,
+      "pa_mpjpe_mm": 103.97322047232491,
+      "root_mm": 8.748088732275065,
+      "shape_mpjpe_mm": 118.04610867192635,
+      "recording_dynamic_recovery_pct": -5.081557819699392
+    },
+    "conjugate_csi_packet_reverse": {
+      "relative_mpjpe_mm": 118.57541040514093,
+      "pa_mpjpe_mm": 104.0057247711352,
+      "root_mm": 8.78596243801872,
+      "shape_mpjpe_mm": 118.07593913973402,
+      "recording_dynamic_recovery_pct": -5.082555294721732
+    }
+  },
+  "summary_deltas_vs_constant": {
+    "amp_only": {
+      "relative_mpjpe_mm": 0.0036160687979958084,
+      "pa_mpjpe_mm": 0.9359962841310079,
+      "shape_mpjpe_mm": 1.4624034123029048
+    },
+    "conjugate_csi": {
+      "relative_mpjpe_mm": -0.41234731059162755,
+      "pa_mpjpe_mm": 1.3588838460561306,
+      "shape_mpjpe_mm": 1.2267652541706582
+    }
+  },
+  "summary_deltas_conjugate_vs_amp": {
+    "relative_mpjpe_mm": -0.41596337938962336,
+    "pa_mpjpe_mm": 0.42288756192512267,
+    "shape_mpjpe_mm": -0.23563815813224664
+  }
+}

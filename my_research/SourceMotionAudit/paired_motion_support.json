@@ -1,0 +1,1724 @@
+{
+  "frames": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90,
+    96,
+    102,
+    108,
+    114,
+    120,
+    126,
+    132,
+    138,
+    144,
+    150,
+    156,
+    162,
+    168,
+    174,
+    180,
+    186,
+    192,
+    198,
+    204,
+    210,
+    216,
+    222,
+    228,
+    234,
+    240,
+    246,
+    252,
+    258,
+    264,
+    270,
+    276,
+    282,
+    288,
+    294
+  ],
+  "lags": [
+    1,
+    3,
+    7,
+    17
+  ],
+  "seeds": {
+    "42": {
+      "E01": {
+        "pairs": 955,
+        "independent_endpoints_pct": 13.298429319371726,
+        "same_recording_pct": 9.319371727748692,
+        "same_recording_direction_pct": 9.319371727748692,
+        "by_subject": {
+          "S08": {
+            "pairs": 955,
+            "independent_endpoints_pct": 13.298429319371726,
+            "same_recording_pct": 9.319371727748692,
+            "same_recording_direction_pct": 9.319371727748692
+          }
+        },
+        "by_action": {
+          "A01": {
+            "pairs": 11,
+            "independent_endpoints_pct": 27.27272727272727,
+            "same_recording_pct": 9.090909090909092,
+            "same_recording_direction_pct": 9.090909090909092
+          },
+          "A02": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A03": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A04": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A05": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A06": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A07": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A08": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A09": {
+            "pairs": 96,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A10": {
+            "pairs": 109,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A11": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A12": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A13": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A14": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A15": {
+            "pairs": 149,
+            "independent_endpoints_pct": 31.543624161073826,
+            "same_recording_pct": 20.80536912751678,
+            "same_recording_direction_pct": 20.80536912751678
+          },
+          "A16": {
+            "pairs": 143,
+            "independent_endpoints_pct": 48.95104895104895,
+            "same_recording_pct": 37.76223776223776,
+            "same_recording_direction_pct": 37.76223776223776
+          },
+          "A17": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A18": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A19": {
+            "pairs": 14,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A20": {
+            "pairs": 130,
+            "independent_endpoints_pct": 0.7692307692307693,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A21": {
+            "pairs": 138,
+            "independent_endpoints_pct": 3.6231884057971016,
+            "same_recording_pct": 2.1739130434782608,
+            "same_recording_direction_pct": 2.1739130434782608
+          },
+          "A22": {
+            "pairs": 56,
+            "independent_endpoints_pct": 1.7857142857142856,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A23": {
+            "pairs": 104,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A24": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A25": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A26": {
+            "pairs": 5,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A27": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          }
+        }
+      },
+      "E02": {
+        "pairs": 733,
+        "independent_endpoints_pct": 12.414733969986358,
+        "same_recording_pct": 8.458390177353342,
+        "same_recording_direction_pct": 8.185538881309688,
+        "by_subject": {
+          "S17": {
+            "pairs": 733,
+            "independent_endpoints_pct": 12.414733969986358,
+            "same_recording_pct": 8.458390177353342,
+            "same_recording_direction_pct": 8.185538881309688
+          }
+        },
+        "by_action": {
+          "A01": {
+            "pairs": 63,
+            "independent_endpoints_pct": 25.396825396825395,
+            "same_recording_pct": 14.285714285714285,
+            "same_recording_direction_pct": 14.285714285714285
+          },
+          "A02": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A03": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A04": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A05": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A06": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A07": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A08": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A09": {
+            "pairs": 43,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A10": {
+            "pairs": 64,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A11": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A12": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A13": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A14": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A15": {
+            "pairs": 112,
+            "independent_endpoints_pct": 41.964285714285715,
+            "same_recording_pct": 25.0,
+            "same_recording_direction_pct": 25.0
+          },
+          "A16": {
+            "pairs": 98,
+            "independent_endpoints_pct": 25.510204081632654,
+            "same_recording_pct": 22.448979591836736,
+            "same_recording_direction_pct": 21.428571428571427
+          },
+          "A17": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A18": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A19": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A20": {
+            "pairs": 94,
+            "independent_endpoints_pct": 1.0638297872340425,
+            "same_recording_pct": 1.0638297872340425,
+            "same_recording_direction_pct": 1.0638297872340425
+          },
+          "A21": {
+            "pairs": 127,
+            "independent_endpoints_pct": 1.574803149606299,
+            "same_recording_pct": 1.574803149606299,
+            "same_recording_direction_pct": 0.7874015748031495
+          },
+          "A22": {
+            "pairs": 71,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A23": {
+            "pairs": 61,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A24": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A25": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A26": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A27": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          }
+        }
+      },
+      "E03": {
+        "pairs": 3263,
+        "independent_endpoints_pct": 24.82378179589335,
+        "same_recording_pct": 22.15752375114925,
+        "same_recording_direction_pct": 21.176831136990497,
+        "by_subject": {
+          "S23": {
+            "pairs": 980,
+            "independent_endpoints_pct": 33.9795918367347,
+            "same_recording_pct": 31.734693877551017,
+            "same_recording_direction_pct": 29.489795918367346
+          },
+          "S25": {
+            "pairs": 825,
+            "independent_endpoints_pct": 25.575757575757574,
+            "same_recording_pct": 24.242424242424242,
+            "same_recording_direction_pct": 23.87878787878788
+          },
+          "S26": {
+            "pairs": 560,
+            "independent_endpoints_pct": 17.857142857142858,
+            "same_recording_pct": 15.892857142857142,
+            "same_recording_direction_pct": 15.357142857142858
+          },
+          "S30": {
+            "pairs": 898,
+            "independent_endpoints_pct": 18.485523385300667,
+            "same_recording_pct": 13.697104677060135,
+            "same_recording_direction_pct": 13.251670378619155
+          }
+        },
+        "by_action": {
+          "A01": {
+            "pairs": 139,
+            "independent_endpoints_pct": 41.726618705035975,
+            "same_recording_pct": 37.410071942446045,
+            "same_recording_direction_pct": 27.33812949640288
+          },
+          "A02": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A03": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A04": {
+            "pairs": 7,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A05": {
+            "pairs": 1,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A06": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A07": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A08": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A09": {
+            "pairs": 225,
+            "independent_endpoints_pct": 23.11111111111111,
+            "same_recording_pct": 23.11111111111111,
+            "same_recording_direction_pct": 20.88888888888889
+          },
+          "A10": {
+            "pairs": 324,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A11": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A12": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A13": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A14": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A15": {
+            "pairs": 520,
+            "independent_endpoints_pct": 48.07692307692308,
+            "same_recording_pct": 46.34615384615385,
+            "same_recording_direction_pct": 45.76923076923077
+          },
+          "A16": {
+            "pairs": 504,
+            "independent_endpoints_pct": 73.01587301587301,
+            "same_recording_pct": 63.29365079365079,
+            "same_recording_direction_pct": 62.10317460317461
+          },
+          "A17": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A18": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A19": {
+            "pairs": 66,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A20": {
+            "pairs": 404,
+            "independent_endpoints_pct": 1.9801980198019802,
+            "same_recording_pct": 0.9900990099009901,
+            "same_recording_direction_pct": 0.9900990099009901
+          },
+          "A21": {
+            "pairs": 387,
+            "independent_endpoints_pct": 2.3255813953488373,
+            "same_recording_pct": 0.7751937984496124,
+            "same_recording_direction_pct": 0.7751937984496124
+          },
+          "A22": {
+            "pairs": 314,
+            "independent_endpoints_pct": 13.375796178343949,
+            "same_recording_pct": 12.420382165605096,
+            "same_recording_direction_pct": 11.464968152866243
+          },
+          "A23": {
+            "pairs": 360,
+            "independent_endpoints_pct": 6.388888888888888,
+            "same_recording_pct": 3.6111111111111107,
+            "same_recording_direction_pct": 3.3333333333333335
+          },
+          "A24": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A25": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A26": {
+            "pairs": 12,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A27": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          }
+        }
+      }
+    },
+    "43": {
+      "E01": {
+        "pairs": 1555,
+        "independent_endpoints_pct": 15.241157556270096,
+        "same_recording_pct": 9.196141479099678,
+        "same_recording_direction_pct": 8.617363344051448,
+        "by_subject": {
+          "S02": {
+            "pairs": 674,
+            "independent_endpoints_pct": 27.002967359050444,
+            "same_recording_pct": 17.95252225519288,
+            "same_recording_direction_pct": 17.210682492581604
+          },
+          "S06": {
+            "pairs": 881,
+            "independent_endpoints_pct": 6.242905788876277,
+            "same_recording_pct": 2.4971623155505105,
+            "same_recording_direction_pct": 2.0431328036322363
+          }
+        },
+        "by_action": {
+          "A01": {
+            "pairs": 92,
+            "independent_endpoints_pct": 46.73913043478261,
+            "same_recording_pct": 22.82608695652174,
+            "same_recording_direction_pct": 20.652173913043477
+          },
+          "A02": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A03": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A04": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A05": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A06": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A07": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A08": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A09": {
+            "pairs": 85,
+            "independent_endpoints_pct": 28.235294117647058,
+            "same_recording_pct": 25.882352941176475,
+            "same_recording_direction_pct": 25.882352941176475
+          },
+          "A10": {
+            "pairs": 117,
+            "independent_endpoints_pct": 12.82051282051282,
+            "same_recording_pct": 8.547008547008547,
+            "same_recording_direction_pct": 7.6923076923076925
+          },
+          "A11": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A12": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A13": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A14": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A15": {
+            "pairs": 274,
+            "independent_endpoints_pct": 34.306569343065696,
+            "same_recording_pct": 22.62773722627737,
+            "same_recording_direction_pct": 22.62773722627737
+          },
+          "A16": {
+            "pairs": 247,
+            "independent_endpoints_pct": 9.31174089068826,
+            "same_recording_pct": 4.4534412955465585,
+            "same_recording_direction_pct": 3.643724696356275
+          },
+          "A17": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A18": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A19": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A20": {
+            "pairs": 196,
+            "independent_endpoints_pct": 0.5102040816326531,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A21": {
+            "pairs": 222,
+            "independent_endpoints_pct": 1.3513513513513513,
+            "same_recording_pct": 0.45045045045045046,
+            "same_recording_direction_pct": 0.0
+          },
+          "A22": {
+            "pairs": 157,
+            "independent_endpoints_pct": 3.821656050955414,
+            "same_recording_pct": 1.2738853503184715,
+            "same_recording_direction_pct": 1.2738853503184715
+          },
+          "A23": {
+            "pairs": 158,
+            "independent_endpoints_pct": 16.455696202531644,
+            "same_recording_pct": 8.227848101265822,
+            "same_recording_direction_pct": 6.962025316455696
+          },
+          "A24": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A25": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A26": {
+            "pairs": 7,
+            "independent_endpoints_pct": 28.57142857142857,
+            "same_recording_pct": 14.285714285714285,
+            "same_recording_direction_pct": 0.0
+          },
+          "A27": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          }
+        }
+      },
+      "E02": {
+        "pairs": 1601,
+        "independent_endpoints_pct": 22.79825109306683,
+        "same_recording_pct": 15.302935665209244,
+        "same_recording_direction_pct": 14.178638351030607,
+        "by_subject": {
+          "S11": {
+            "pairs": 871,
+            "independent_endpoints_pct": 17.221584385763492,
+            "same_recording_pct": 11.710677382319174,
+            "same_recording_direction_pct": 10.677382319173363
+          },
+          "S14": {
+            "pairs": 730,
+            "independent_endpoints_pct": 29.45205479452055,
+            "same_recording_pct": 19.589041095890412,
+            "same_recording_direction_pct": 18.356164383561644
+          }
+        },
+        "by_action": {
+          "A01": {
+            "pairs": 78,
+            "independent_endpoints_pct": 53.84615384615385,
+            "same_recording_pct": 23.076923076923077,
+            "same_recording_direction_pct": 19.230769230769234
+          },
+          "A02": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A03": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A04": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A05": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A06": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A07": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A08": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A09": {
+            "pairs": 121,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A10": {
+            "pairs": 114,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A11": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A12": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A13": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A14": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A15": {
+            "pairs": 239,
+            "independent_endpoints_pct": 51.88284518828452,
+            "same_recording_pct": 37.65690376569037,
+            "same_recording_direction_pct": 36.82008368200837
+          },
+          "A16": {
+            "pairs": 234,
+            "independent_endpoints_pct": 55.98290598290598,
+            "same_recording_pct": 44.01709401709402,
+            "same_recording_direction_pct": 42.30769230769231
+          },
+          "A17": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A18": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A19": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A20": {
+            "pairs": 195,
+            "independent_endpoints_pct": 9.743589743589745,
+            "same_recording_pct": 5.641025641025641,
+            "same_recording_direction_pct": 5.641025641025641
+          },
+          "A21": {
+            "pairs": 194,
+            "independent_endpoints_pct": 6.185567010309279,
+            "same_recording_pct": 3.608247422680412,
+            "same_recording_direction_pct": 0.0
+          },
+          "A22": {
+            "pairs": 227,
+            "independent_endpoints_pct": 3.0837004405286343,
+            "same_recording_pct": 3.0837004405286343,
+            "same_recording_direction_pct": 2.643171806167401
+          },
+          "A23": {
+            "pairs": 197,
+            "independent_endpoints_pct": 15.228426395939088,
+            "same_recording_pct": 4.568527918781726,
+            "same_recording_direction_pct": 4.060913705583756
+          },
+          "A24": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A25": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A26": {
+            "pairs": 2,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A27": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          }
+        }
+      },
+      "E03": {
+        "pairs": 1237,
+        "independent_endpoints_pct": 4.527081649151172,
+        "same_recording_pct": 3.2336297493936947,
+        "same_recording_direction_pct": 3.0719482619240095,
+        "by_subject": {
+          "S26": {
+            "pairs": 560,
+            "independent_endpoints_pct": 8.75,
+            "same_recording_pct": 6.607142857142858,
+            "same_recording_direction_pct": 6.428571428571428
+          },
+          "S28": {
+            "pairs": 677,
+            "independent_endpoints_pct": 1.03397341211226,
+            "same_recording_pct": 0.4431314623338257,
+            "same_recording_direction_pct": 0.29542097488921715
+          }
+        },
+        "by_action": {
+          "A01": {
+            "pairs": 52,
+            "independent_endpoints_pct": 13.461538461538462,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A02": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A03": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A04": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A05": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A06": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A07": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A08": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A09": {
+            "pairs": 82,
+            "independent_endpoints_pct": 1.2195121951219512,
+            "same_recording_pct": 1.2195121951219512,
+            "same_recording_direction_pct": 1.2195121951219512
+          },
+          "A10": {
+            "pairs": 134,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A11": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A12": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A13": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A14": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A15": {
+            "pairs": 235,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A16": {
+            "pairs": 213,
+            "independent_endpoints_pct": 16.431924882629108,
+            "same_recording_pct": 16.431924882629108,
+            "same_recording_direction_pct": 16.431924882629108
+          },
+          "A17": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A18": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A19": {
+            "pairs": 14,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A20": {
+            "pairs": 225,
+            "independent_endpoints_pct": 1.7777777777777777,
+            "same_recording_pct": 0.4444444444444444,
+            "same_recording_direction_pct": 0.0
+          },
+          "A21": {
+            "pairs": 167,
+            "independent_endpoints_pct": 4.191616766467066,
+            "same_recording_pct": 1.1976047904191618,
+            "same_recording_direction_pct": 1.1976047904191618
+          },
+          "A22": {
+            "pairs": 56,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A23": {
+            "pairs": 39,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A24": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A25": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A26": {
+            "pairs": 20,
+            "independent_endpoints_pct": 10.0,
+            "same_recording_pct": 5.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A27": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          }
+        }
+      }
+    },
+    "44": {
+      "E01": {
+        "pairs": 2238,
+        "independent_endpoints_pct": 19.973190348525467,
+        "same_recording_pct": 16.04110813226095,
+        "same_recording_direction_pct": 15.370866845397677,
+        "by_subject": {
+          "S01": {
+            "pairs": 697,
+            "independent_endpoints_pct": 4.017216642754662,
+            "same_recording_pct": 2.582496413199426,
+            "same_recording_direction_pct": 2.582496413199426
+          },
+          "S09": {
+            "pairs": 845,
+            "independent_endpoints_pct": 30.17751479289941,
+            "same_recording_pct": 24.497041420118343,
+            "same_recording_direction_pct": 23.668639053254438
+          },
+          "S10": {
+            "pairs": 696,
+            "independent_endpoints_pct": 23.563218390804597,
+            "same_recording_pct": 19.25287356321839,
+            "same_recording_direction_pct": 18.103448275862068
+          }
+        },
+        "by_action": {
+          "A01": {
+            "pairs": 82,
+            "independent_endpoints_pct": 54.87804878048781,
+            "same_recording_pct": 28.04878048780488,
+            "same_recording_direction_pct": 23.170731707317074
+          },
+          "A02": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A03": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A04": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A05": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A06": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A07": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A08": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A09": {
+            "pairs": 106,
+            "independent_endpoints_pct": 1.8867924528301887,
+            "same_recording_pct": 0.9433962264150944,
+            "same_recording_direction_pct": 0.9433962264150944
+          },
+          "A10": {
+            "pairs": 173,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A11": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A12": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A13": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A14": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A15": {
+            "pairs": 384,
+            "independent_endpoints_pct": 53.385416666666664,
+            "same_recording_pct": 46.09375,
+            "same_recording_direction_pct": 45.05208333333333
+          },
+          "A16": {
+            "pairs": 339,
+            "independent_endpoints_pct": 51.03244837758112,
+            "same_recording_pct": 43.067846607669615,
+            "same_recording_direction_pct": 43.067846607669615
+          },
+          "A17": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A18": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A19": {
+            "pairs": 22,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A20": {
+            "pairs": 401,
+            "independent_endpoints_pct": 0.4987531172069825,
+            "same_recording_pct": 0.4987531172069825,
+            "same_recording_direction_pct": 0.24937655860349126
+          },
+          "A21": {
+            "pairs": 338,
+            "independent_endpoints_pct": 3.2544378698224854,
+            "same_recording_pct": 2.6627218934911245,
+            "same_recording_direction_pct": 1.183431952662722
+          },
+          "A22": {
+            "pairs": 158,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A23": {
+            "pairs": 220,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A24": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A25": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A26": {
+            "pairs": 15,
+            "independent_endpoints_pct": 60.0,
+            "same_recording_pct": 6.666666666666667,
+            "same_recording_direction_pct": 0.0
+          },
+          "A27": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          }
+        }
+      },
+      "E02": {
+        "pairs": 1324,
+        "independent_endpoints_pct": 20.090634441087612,
+        "same_recording_pct": 14.652567975830816,
+        "same_recording_direction_pct": 13.36858006042296,
+        "by_subject": {
+          "S14": {
+            "pairs": 730,
+            "independent_endpoints_pct": 25.47945205479452,
+            "same_recording_pct": 17.123287671232877,
+            "same_recording_direction_pct": 16.027397260273972
+          },
+          "S16": {
+            "pairs": 594,
+            "independent_endpoints_pct": 13.468013468013467,
+            "same_recording_pct": 11.616161616161616,
+            "same_recording_direction_pct": 10.1010101010101
+          }
+        },
+        "by_action": {
+          "A01": {
+            "pairs": 90,
+            "independent_endpoints_pct": 52.22222222222223,
+            "same_recording_pct": 45.55555555555556,
+            "same_recording_direction_pct": 43.333333333333336
+          },
+          "A02": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A03": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A04": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A05": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A06": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A07": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A08": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A09": {
+            "pairs": 49,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A10": {
+            "pairs": 28,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A11": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A12": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A13": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A14": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A15": {
+            "pairs": 229,
+            "independent_endpoints_pct": 45.414847161572055,
+            "same_recording_pct": 37.117903930131,
+            "same_recording_direction_pct": 35.37117903930131
+          },
+          "A16": {
+            "pairs": 230,
+            "independent_endpoints_pct": 20.869565217391305,
+            "same_recording_pct": 10.869565217391305,
+            "same_recording_direction_pct": 10.869565217391305
+          },
+          "A17": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A18": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A19": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A20": {
+            "pairs": 221,
+            "independent_endpoints_pct": 9.502262443438914,
+            "same_recording_pct": 7.239819004524888,
+            "same_recording_direction_pct": 5.429864253393665
+          },
+          "A21": {
+            "pairs": 203,
+            "independent_endpoints_pct": 8.374384236453201,
+            "same_recording_pct": 7.389162561576355,
+            "same_recording_direction_pct": 5.41871921182266
+          },
+          "A22": {
+            "pairs": 149,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A23": {
+            "pairs": 97,
+            "independent_endpoints_pct": 25.773195876288657,
+            "same_recording_pct": 9.278350515463918,
+            "same_recording_direction_pct": 8.24742268041237
+          },
+          "A24": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A25": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A26": {
+            "pairs": 28,
+            "independent_endpoints_pct": 14.285714285714285,
+            "same_recording_pct": 10.714285714285714,
+            "same_recording_direction_pct": 3.571428571428571
+          },
+          "A27": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          }
+        }
+      },
+      "E03": {
+        "pairs": 825,
+        "independent_endpoints_pct": 25.575757575757574,
+        "same_recording_pct": 24.242424242424242,
+        "same_recording_direction_pct": 23.87878787878788,
+        "by_subject": {
+          "S25": {
+            "pairs": 825,
+            "independent_endpoints_pct": 25.575757575757574,
+            "same_recording_pct": 24.242424242424242,
+            "same_recording_direction_pct": 23.87878787878788
+          }
+        },
+        "by_action": {
+          "A01": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A02": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A03": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A04": {
+            "pairs": 7,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A05": {
+            "pairs": 1,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A06": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A07": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A08": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A09": {
+            "pairs": 37,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A10": {
+            "pairs": 36,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A11": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A12": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A13": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A14": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A15": {
+            "pairs": 140,
+            "independent_endpoints_pct": 100.0,
+            "same_recording_pct": 97.85714285714285,
+            "same_recording_direction_pct": 96.42857142857143
+          },
+          "A16": {
+            "pairs": 131,
+            "independent_endpoints_pct": 48.854961832061065,
+            "same_recording_pct": 45.038167938931295,
+            "same_recording_direction_pct": 44.274809160305345
+          },
+          "A17": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A18": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A19": {
+            "pairs": 31,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A20": {
+            "pairs": 104,
+            "independent_endpoints_pct": 2.8846153846153846,
+            "same_recording_pct": 2.8846153846153846,
+            "same_recording_direction_pct": 2.8846153846153846
+          },
+          "A21": {
+            "pairs": 96,
+            "independent_endpoints_pct": 0.0,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A22": {
+            "pairs": 110,
+            "independent_endpoints_pct": 2.727272727272727,
+            "same_recording_pct": 0.9090909090909091,
+            "same_recording_direction_pct": 0.9090909090909091
+          },
+          "A23": {
+            "pairs": 132,
+            "independent_endpoints_pct": 0.7575757575757576,
+            "same_recording_pct": 0.0,
+            "same_recording_direction_pct": 0.0
+          },
+          "A24": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A25": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A26": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          },
+          "A27": {
+            "pairs": 0,
+            "independent_endpoints_pct": null,
+            "same_recording_pct": null,
+            "same_recording_direction_pct": null
+          }
+        }
+      }
+    }
+  }
+}

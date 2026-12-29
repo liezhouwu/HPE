@@ -1,0 +1,74 @@
+{
+  "selection": "source validation sampled predictions only",
+  "seeds": {
+    "42": {
+      "source_gain": 0.17460586292786093,
+      "scores": {
+        "original": {
+          "mpjpe_mm": 391.35538601307456,
+          "pa_mpjpe_mm": 112.16334390511555
+        },
+        "constant_centroid": {
+          "mpjpe_mm": 385.67196006733616,
+          "pa_mpjpe_mm": 112.16334390511555
+        },
+        "source_gain": {
+          "mpjpe_mm": 385.8304224104865,
+          "pa_mpjpe_mm": 112.16334390511555
+        },
+        "source_gain_smooth": {
+          "mpjpe_mm": 385.7737263082869,
+          "pa_mpjpe_mm": 112.16334390511554
+        }
+      },
+      "source_archive": "my_method\\SourceMotionAudit\\graph_source_42.npz",
+      "target_archive": "GraphPose-Fi/my_work/results/e04_all_seed_42.npz"
+    },
+    "43": {
+      "source_gain": 0.1743798323638174,
+      "scores": {
+        "original": {
+          "mpjpe_mm": 343.7706978615516,
+          "pa_mpjpe_mm": 111.28292065487368
+        },
+        "constant_centroid": {
+          "mpjpe_mm": 336.4965820642446,
+          "pa_mpjpe_mm": 111.28292065487368
+        },
+        "source_gain": {
+          "mpjpe_mm": 336.7558844283169,
+          "pa_mpjpe_mm": 111.28292065487368
+        },
+        "source_gain_smooth": {
+          "mpjpe_mm": 336.68634485301857,
+          "pa_mpjpe_mm": 111.28292065487368
+        }
+      },
+      "source_archive": "my_method\\SourceMotionAudit\\graph_source_43.npz",
+      "target_archive": "GraphPose-Fi/my_work/results/e04_all_seed_43.npz"
+    },
+    "44": {
+      "source_gain": 0.3502658865490659,
+      "scores": {
+        "original": {
+          "mpjpe_mm": 345.2935624563705,
+          "pa_mpjpe_mm": 109.04518290792618
+        },
+        "constant_centroid": {
+          "mpjpe_mm": 340.1581180422133,
+          "pa_mpjpe_mm": 109.04518290792618
+        },
+        "source_gain": {
+          "mpjpe_mm": 340.8480834909078,
+          "pa_mpjpe_mm": 109.04518290792618
+        },
+        "source_gain_smooth": {
+          "mpjpe_mm": 340.640704168843,
+          "pa_mpjpe_mm": 109.04518290792618
+        }
+      },
+      "source_archive": "my_method\\SourceMotionAudit\\graph_source_44.npz",
+      "target_archive": "GraphPose-Fi/my_work/results/e04_all_seed_44.npz"
+    }
+  }
+}

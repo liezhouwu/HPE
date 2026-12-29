@@ -1,0 +1,28 @@
+{
+  "model": "geo_proto_e2e_x3",
+  "cpu_threads": 1,
+  "input_shapes": [
+    [
+      1,
+      5,
+      24,
+      50
+    ],
+    [
+      1,
+      105
+    ]
+  ],
+  "scope": "One spectrum + pre-extracted TF105 vector; excludes CSI feature extraction and geometric routing",
+  "total_params": 306510,
+  "trainable_params": 306510,
+  "flops_per_clip_counted": 83151174,
+  "macs_per_clip_2flop_equivalent": 41575587.0,
+  "profiler": "torch.utils.flop_counter.FlopCounterMode (counted ops only; unsupported ops excluded)",
+  "cpu_latency": {
+    "median_ms": 6.385999848134816,
+    "p95_ms": 7.423295034095645,
+    "warmup": 20,
+    "timed": 100
+  }
+}

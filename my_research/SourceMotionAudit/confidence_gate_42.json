@@ -1,0 +1,279 @@
+{
+  "best_epoch": 15,
+  "epochs_logged": 30,
+  "reproduction_train_frames_per_clip": 296,
+  "selection_mpjpe_mm": 206.20593383063184,
+  "checkpoint": "GraphPose-Fi\\my_work\\checkpoints\\seed_42\\best.pt",
+  "sha256": "c5c2316089ce6d32f7a301de015477a30aeb8e7cd9b36b8e752194eed8abce1e",
+  "manifest": "GraphPose-Fi\\my_work\\manifests\\source_seed_42.json",
+  "training_log": "GraphPose-Fi\\my_work\\checkpoints\\seed_42\\source_validation.csv",
+  "confidence_gate": {
+    "E01": {
+      "train_subjects": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30"
+      ],
+      "test_subjects": [
+        "S08"
+      ],
+      "clips": 27,
+      "fixed_source_gain": 0.5953310162565973,
+      "gate_mean": 0.6478509902954102,
+      "gate_std": 0.21270906925201416,
+      "gate_source_oracle_corr": 0.08179749001927107,
+      "pooled": {
+        "original": {
+          "mpjpe_mm": 185.20594574635552,
+          "pa_mpjpe_mm": 111.36297961385941
+        },
+        "constant_centroid": {
+          "mpjpe_mm": 179.68090122308016,
+          "pa_mpjpe_mm": 111.3629796138594
+        },
+        "fixed_source_gain": {
+          "mpjpe_mm": 177.82565299325813,
+          "pa_mpjpe_mm": 111.36297961385941
+        },
+        "learned_gate": {
+          "mpjpe_mm": 179.77156648315287,
+          "pa_mpjpe_mm": 111.36297961385941
+        },
+        "oracle_frame_gate_diagnostic": {
+          "mpjpe_mm": 167.7471536361755,
+          "pa_mpjpe_mm": 111.3629796138594
+        }
+      },
+      "by_room": {
+        "E01": {
+          "original": {
+            "mpjpe_mm": 185.20594574635552,
+            "pa_mpjpe_mm": 111.36297961385941
+          },
+          "constant_centroid": {
+            "mpjpe_mm": 179.68090122308016,
+            "pa_mpjpe_mm": 111.3629796138594
+          },
+          "fixed_source_gain": {
+            "mpjpe_mm": 177.82565299325813,
+            "pa_mpjpe_mm": 111.36297961385941
+          },
+          "learned_gate": {
+            "mpjpe_mm": 179.77156648315287,
+            "pa_mpjpe_mm": 111.36297961385941
+          },
+          "oracle_frame_gate_diagnostic": {
+            "mpjpe_mm": 167.7471536361755,
+            "pa_mpjpe_mm": 111.3629796138594
+          }
+        },
+        "E02": null,
+        "E03": null
+      }
+    },
+    "E02": {
+      "train_subjects": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30"
+      ],
+      "test_subjects": [
+        "S17"
+      ],
+      "clips": 27,
+      "fixed_source_gain": 0.5959344765317012,
+      "gate_mean": 0.6366195678710938,
+      "gate_std": 0.21351449191570282,
+      "gate_source_oracle_corr": 0.06554942504253437,
+      "pooled": {
+        "original": {
+          "mpjpe_mm": 207.4406665636221,
+          "pa_mpjpe_mm": 114.6901241390277
+        },
+        "constant_centroid": {
+          "mpjpe_mm": 194.8034586562801,
+          "pa_mpjpe_mm": 114.6901241390277
+        },
+        "fixed_source_gain": {
+          "mpjpe_mm": 196.4468680448137,
+          "pa_mpjpe_mm": 114.6901241390277
+        },
+        "learned_gate": {
+          "mpjpe_mm": 199.07161373804234,
+          "pa_mpjpe_mm": 114.6901241390277
+        },
+        "oracle_frame_gate_diagnostic": {
+          "mpjpe_mm": 183.76011169114238,
+          "pa_mpjpe_mm": 114.6901241390277
+        }
+      },
+      "by_room": {
+        "E01": null,
+        "E02": {
+          "original": {
+            "mpjpe_mm": 207.4406665636221,
+            "pa_mpjpe_mm": 114.6901241390277
+          },
+          "constant_centroid": {
+            "mpjpe_mm": 194.8034586562801,
+            "pa_mpjpe_mm": 114.6901241390277
+          },
+          "fixed_source_gain": {
+            "mpjpe_mm": 196.4468680448137,
+            "pa_mpjpe_mm": 114.6901241390277
+          },
+          "learned_gate": {
+            "mpjpe_mm": 199.07161373804234,
+            "pa_mpjpe_mm": 114.6901241390277
+          },
+          "oracle_frame_gate_diagnostic": {
+            "mpjpe_mm": 183.76011169114238,
+            "pa_mpjpe_mm": 114.6901241390277
+          }
+        },
+        "E03": null
+      }
+    },
+    "E03": {
+      "train_subjects": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S24",
+        "S27",
+        "S28",
+        "S29"
+      ],
+      "test_subjects": [
+        "S23",
+        "S25",
+        "S26",
+        "S30"
+      ],
+      "clips": 108,
+      "fixed_source_gain": 0.6319400131074243,
+      "gate_mean": 0.6372814774513245,
+      "gate_std": 0.2032942920923233,
+      "gate_source_oracle_corr": -0.02372607899129087,
+      "pooled": {
+        "original": {
+          "mpjpe_mm": 210.27288173945183,
+          "pa_mpjpe_mm": 113.31521554944435
+        },
+        "constant_centroid": {
+          "mpjpe_mm": 194.27816366821017,
+          "pa_mpjpe_mm": 113.31521554944437
+        },
+        "fixed_source_gain": {
+          "mpjpe_mm": 199.4973109213564,
+          "pa_mpjpe_mm": 113.31521554944435
+        },
+        "learned_gate": {
+          "mpjpe_mm": 203.39780856422834,
+          "pa_mpjpe_mm": 113.31521554944435
+        },
+        "oracle_frame_gate_diagnostic": {
+          "mpjpe_mm": 184.63414312204807,
+          "pa_mpjpe_mm": 113.31521554944435
+        }
+      },
+      "by_room": {
+        "E01": null,
+        "E02": null,
+        "E03": {
+          "original": {
+            "mpjpe_mm": 210.27288173945183,
+            "pa_mpjpe_mm": 113.31521554944435
+          },
+          "constant_centroid": {
+            "mpjpe_mm": 194.27816366821017,
+            "pa_mpjpe_mm": 113.31521554944437
+          },
+          "fixed_source_gain": {
+            "mpjpe_mm": 199.4973109213564,
+            "pa_mpjpe_mm": 113.31521554944435
+          },
+          "learned_gate": {
+            "mpjpe_mm": 203.39780856422834,
+            "pa_mpjpe_mm": 113.31521554944435
+          },
+          "oracle_frame_gate_diagnostic": {
+            "mpjpe_mm": 184.63414312204807,
+            "pa_mpjpe_mm": 113.31521554944435
+          }
+        }
+      }
+    }
+  }
+}

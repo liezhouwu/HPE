@@ -1,0 +1,28 @@
+{
+  "model": "v1",
+  "cpu_threads": 1,
+  "input_shapes": [
+    [
+      1,
+      5,
+      24,
+      50
+    ],
+    [
+      1,
+      105
+    ]
+  ],
+  "scope": "One spectrum + pre-extracted TF105 vector; excludes CSI feature extraction and geometric routing",
+  "total_params": 126231,
+  "trainable_params": 126231,
+  "flops_per_clip_counted": 38398374,
+  "macs_per_clip_2flop_equivalent": 19199187.0,
+  "profiler": "torch.utils.flop_counter.FlopCounterMode (counted ops only; unsupported ops excluded)",
+  "cpu_latency": {
+    "median_ms": 1.8327499274164438,
+    "p95_ms": 2.734765072818845,
+    "warmup": 20,
+    "timed": 100
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "status": "smoke_only",
+  "eligible_for_target_eval": false,
+  "reason": "No full N=30 evaluation"
+}

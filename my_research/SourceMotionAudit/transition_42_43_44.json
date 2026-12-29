@@ -1,0 +1,1475 @@
+{
+  "window": 11,
+  "offsets": [
+    1,
+    5,
+    9
+  ],
+  "shifts": [
+    5,
+    8,
+    13,
+    19
+  ],
+  "signed_gate_pct": 2.0,
+  "seeds": {
+    "42": {
+      "checkpoint": "HPE-Li++\\my_work\\checkpoints\\full_seed_42\\best.pt",
+      "sha256": "aa8147f1a2ee6529ab286c4f8e2825936bd0e0398a26db65dde0e0c65a5c4b60",
+      "manifest": "HPE-Li++\\my_work\\manifests\\source_full_seed_42.json",
+      "log": "HPE-Li++\\my_work\\checkpoints\\full_seed_42\\training.csv",
+      "epochs_logged": 30,
+      "best_epoch": 25,
+      "selection_mpjpe_mm": 203.25458038398892,
+      "stages": {
+        "cache_input": {
+          "signed": {
+            "alpha": 10.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.052787585735716715,
+              "vs_mismatch_pct": 0.06923985075978557,
+              "mismatch_skill_pct": -0.01645226502406886
+            },
+            "by_room": {
+              "E01": {
+                "clips": 27,
+                "skill_pct": 0.19811746494340185,
+                "vs_mismatch_pct": 0.17372343539444574,
+                "mismatch_skill_pct": 0.024394029548956097
+              },
+              "E02": {
+                "clips": 27,
+                "skill_pct": 0.0660466526490969,
+                "vs_mismatch_pct": 0.10684890203475662,
+                "mismatch_skill_pct": -0.040802249385659725
+              },
+              "E03": {
+                "clips": 108,
+                "skill_pct": 0.011345710118588485,
+                "vs_mismatch_pct": 0.033388633543922554,
+                "mismatch_skill_pct": -0.022042923425334073
+              }
+            },
+            "by_subject": {
+              "S08": {
+                "clips": 27,
+                "skill_pct": 0.19811746494340185,
+                "vs_mismatch_pct": 0.17372343539444574,
+                "mismatch_skill_pct": 0.024394029548956097
+              },
+              "S17": {
+                "clips": 27,
+                "skill_pct": 0.0660466526490969,
+                "vs_mismatch_pct": 0.10684890203475662,
+                "mismatch_skill_pct": -0.040802249385659725
+              },
+              "S23": {
+                "clips": 27,
+                "skill_pct": 0.089177216376573,
+                "vs_mismatch_pct": 0.12541727913245104,
+                "mismatch_skill_pct": -0.03624006275587804
+              },
+              "S25": {
+                "clips": 27,
+                "skill_pct": 0.08832192008839901,
+                "vs_mismatch_pct": 0.11345357090459268,
+                "mismatch_skill_pct": -0.02513165081619367
+              },
+              "S26": {
+                "clips": 27,
+                "skill_pct": 0.055847278466264555,
+                "vs_mismatch_pct": 0.0745429534888645,
+                "mismatch_skill_pct": -0.018695675022599945
+              },
+              "S30": {
+                "clips": 27,
+                "skill_pct": -0.14258358880774255,
+                "vs_mismatch_pct": -0.1352487694022213,
+                "mismatch_skill_pct": -0.007334819405521252
+              }
+            }
+          },
+          "unsigned": {
+            "alpha": 10.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.1969936490578874,
+              "vs_mismatch_pct": 0.21441885888007742,
+              "mismatch_skill_pct": -0.017425209822190015
+            },
+            "by_room": {
+              "E01": {
+                "clips": 27,
+                "skill_pct": 0.13691697122549598,
+                "vs_mismatch_pct": 0.17806323122650292,
+                "mismatch_skill_pct": -0.04114626000100694
+              },
+              "E02": {
+                "clips": 27,
+                "skill_pct": 0.24723772462671278,
+                "vs_mismatch_pct": 0.25943168754548857,
+                "mismatch_skill_pct": -0.012193962918775798
+              },
+              "E03": {
+                "clips": 108,
+                "skill_pct": 0.19952348388578406,
+                "vs_mismatch_pct": 0.21233776898653062,
+                "mismatch_skill_pct": -0.012814285100746572
+              }
+            },
+            "by_subject": {
+              "S08": {
+                "clips": 27,
+                "skill_pct": 0.13691697122549598,
+                "vs_mismatch_pct": 0.17806323122650292,
+                "mismatch_skill_pct": -0.04114626000100694
+              },
+              "S17": {
+                "clips": 27,
+                "skill_pct": 0.24723772462671278,
+                "vs_mismatch_pct": 0.25943168754548857,
+                "mismatch_skill_pct": -0.012193962918775798
+              },
+              "S23": {
+                "clips": 27,
+                "skill_pct": 0.20889660628061152,
+                "vs_mismatch_pct": 0.19834693876732462,
+                "mismatch_skill_pct": 0.010549667513286879
+              },
+              "S25": {
+                "clips": 27,
+                "skill_pct": 0.20571536159217324,
+                "vs_mismatch_pct": 0.22487519845666837,
+                "mismatch_skill_pct": -0.01915983686449515
+              },
+              "S26": {
+                "clips": 27,
+                "skill_pct": 0.11056367100330158,
+                "vs_mismatch_pct": 0.14416882955356616,
+                "mismatch_skill_pct": -0.033605158550264594
+              },
+              "S30": {
+                "clips": 27,
+                "skill_pct": 0.23239157638118246,
+                "vs_mismatch_pct": 0.25174731164860437,
+                "mismatch_skill_pct": -0.019355735267421893
+              }
+            }
+          }
+        },
+        "first_block": {
+          "signed": {
+            "alpha": 10.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.008717491849967717,
+              "vs_mismatch_pct": 0.006806316667092661,
+              "mismatch_skill_pct": 0.001911175182875056
+            },
+            "by_room": {
+              "E01": {
+                "clips": 27,
+                "skill_pct": 0.16489591147688662,
+                "vs_mismatch_pct": 0.09746131883540299,
+                "mismatch_skill_pct": 0.06743459264148362
+              },
+              "E02": {
+                "clips": 27,
+                "skill_pct": 0.09204968528397064,
+                "vs_mismatch_pct": 0.10351033871437505,
+                "mismatch_skill_pct": -0.011460653430404404
+              },
+              "E03": {
+                "clips": 108,
+                "skill_pct": -0.05072128618355659,
+                "vs_mismatch_pct": -0.03812231728677102,
+                "mismatch_skill_pct": -0.012598968896785573
+              }
+            },
+            "by_subject": {
+              "S08": {
+                "clips": 27,
+                "skill_pct": 0.16489591147688662,
+                "vs_mismatch_pct": 0.09746131883540299,
+                "mismatch_skill_pct": 0.06743459264148362
+              },
+              "S17": {
+                "clips": 27,
+                "skill_pct": 0.09204968528397064,
+                "vs_mismatch_pct": 0.10351033871437505,
+                "mismatch_skill_pct": -0.011460653430404404
+              },
+              "S23": {
+                "clips": 27,
+                "skill_pct": -0.04295505452275104,
+                "vs_mismatch_pct": -0.0062815543148238475,
+                "mismatch_skill_pct": -0.036673500207927194
+              },
+              "S25": {
+                "clips": 27,
+                "skill_pct": 0.0337733427420981,
+                "vs_mismatch_pct": 0.008426351953514995,
+                "mismatch_skill_pct": 0.025346990788583112
+              },
+              "S26": {
+                "clips": 27,
+                "skill_pct": -0.014555507623342982,
+                "vs_mismatch_pct": 0.0055882340184603896,
+                "mismatch_skill_pct": -0.02014374164180337
+              },
+              "S30": {
+                "clips": 27,
+                "skill_pct": -0.14053676572258667,
+                "vs_mismatch_pct": -0.12334128520294785,
+                "mismatch_skill_pct": -0.017195480519638828
+              }
+            }
+          },
+          "unsigned": {
+            "alpha": 1.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.5016718034514367,
+              "vs_mismatch_pct": 0.7200119729026936,
+              "mismatch_skill_pct": -0.21834016945125687
+            },
+            "by_room": {
+              "E01": {
+                "clips": 27,
+                "skill_pct": 0.5255157560764875,
+                "vs_mismatch_pct": 0.8601618463979485,
+                "mismatch_skill_pct": -0.334646090321461
+              },
+              "E02": {
+                "clips": 27,
+                "skill_pct": 0.36027631324118126,
+                "vs_mismatch_pct": 0.5849072035860954,
+                "mismatch_skill_pct": -0.2246308903449141
+              },
+              "E03": {
+                "clips": 108,
+                "skill_pct": 0.5307000661085971,
+                "vs_mismatch_pct": 0.7185346793956338,
+                "mismatch_skill_pct": -0.18783461328703668
+              }
+            },
+            "by_subject": {
+              "S08": {
+                "clips": 27,
+                "skill_pct": 0.5255157560764875,
+                "vs_mismatch_pct": 0.8601618463979485,
+                "mismatch_skill_pct": -0.334646090321461
+              },
+              "S17": {
+                "clips": 27,
+                "skill_pct": 0.36027631324118126,
+                "vs_mismatch_pct": 0.5849072035860954,
+                "mismatch_skill_pct": -0.2246308903449141
+              },
+              "S23": {
+                "clips": 27,
+                "skill_pct": 0.24886141953114602,
+                "vs_mismatch_pct": 0.36488033737578646,
+                "mismatch_skill_pct": -0.11601891784464043
+              },
+              "S25": {
+                "clips": 27,
+                "skill_pct": 0.8835268291769953,
+                "vs_mismatch_pct": 1.2428273116868322,
+                "mismatch_skill_pct": -0.35930048250983704
+              },
+              "S26": {
+                "clips": 27,
+                "skill_pct": 0.09672436006789718,
+                "vs_mismatch_pct": 0.20418742046574206,
+                "mismatch_skill_pct": -0.10746306039784488
+              },
+              "S30": {
+                "clips": 27,
+                "skill_pct": 0.7631031891557225,
+                "vs_mismatch_pct": 0.9347287583596465,
+                "mismatch_skill_pct": -0.17162556920392408
+              }
+            }
+          }
+        },
+        "head_input": {
+          "signed": {
+            "alpha": 10.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.000397094317110502,
+              "vs_mismatch_pct": 0.0056080397812203015,
+              "mismatch_skill_pct": -0.0052109454641098
+            },
+            "by_room": {
+              "E01": {
+                "clips": 27,
+                "skill_pct": 0.0836657752727226,
+                "vs_mismatch_pct": 0.07596879549022385,
+                "mismatch_skill_pct": 0.00769697978249875
+              },
+              "E02": {
+                "clips": 27,
+                "skill_pct": 0.051721448737949434,
+                "vs_mismatch_pct": 0.06492974792814919,
+                "mismatch_skill_pct": -0.013208299190199755
+              },
+              "E03": {
+                "clips": 108,
+                "skill_pct": -0.0327808933598635,
+                "vs_mismatch_pct": -0.02586848228048693,
+                "mismatch_skill_pct": -0.006912411079376568
+              }
+            },
+            "by_subject": {
+              "S08": {
+                "clips": 27,
+                "skill_pct": 0.0836657752727226,
+                "vs_mismatch_pct": 0.07596879549022385,
+                "mismatch_skill_pct": 0.00769697978249875
+              },
+              "S17": {
+                "clips": 27,
+                "skill_pct": 0.051721448737949434,
+                "vs_mismatch_pct": 0.06492974792814919,
+                "mismatch_skill_pct": -0.013208299190199755
+              },
+              "S23": {
+                "clips": 27,
+                "skill_pct": 0.016784990356737774,
+                "vs_mismatch_pct": 0.03662024595734574,
+                "mismatch_skill_pct": -0.019835255600607966
+              },
+              "S25": {
+                "clips": 27,
+                "skill_pct": -0.06229378490513951,
+                "vs_mismatch_pct": -0.04951660915739481,
+                "mismatch_skill_pct": -0.012777175747744703
+              },
+              "S26": {
+                "clips": 27,
+                "skill_pct": -0.011595305157465124,
+                "vs_mismatch_pct": 0.013041630959306761,
+                "mismatch_skill_pct": -0.024636936116771885
+              },
+              "S30": {
+                "clips": 27,
+                "skill_pct": -0.06471455022505862,
+                "vs_mismatch_pct": -0.08188973643054033,
+                "mismatch_skill_pct": 0.017175186205481703
+              }
+            }
+          },
+          "unsigned": {
+            "alpha": 1.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.15509805497590437,
+              "vs_mismatch_pct": 0.28025281260721363,
+              "mismatch_skill_pct": -0.1251547576313093
+            },
+            "by_room": {
+              "E01": {
+                "clips": 27,
+                "skill_pct": -0.24509624456890694,
+                "vs_mismatch_pct": -0.09760899437838876,
+                "mismatch_skill_pct": -0.1474872501905182
+              },
+              "E02": {
+                "clips": 27,
+                "skill_pct": -0.315469994134741,
+                "vs_mismatch_pct": -0.2574357066089372,
+                "mismatch_skill_pct": -0.05803428752580376
+              },
+              "E03": {
+                "clips": 108,
+                "skill_pct": 0.3710704327400736,
+                "vs_mismatch_pct": 0.507263446730486,
+                "mismatch_skill_pct": -0.1361930139904123
+              }
+            },
+            "by_subject": {
+              "S08": {
+                "clips": 27,
+                "skill_pct": -0.24509624456890694,
+                "vs_mismatch_pct": -0.09760899437838876,
+                "mismatch_skill_pct": -0.1474872501905182
+              },
+              "S17": {
+                "clips": 27,
+                "skill_pct": -0.315469994134741,
+                "vs_mismatch_pct": -0.2574357066089372,
+                "mismatch_skill_pct": -0.05803428752580376
+              },
+              "S23": {
+                "clips": 27,
+                "skill_pct": 0.3765960295098581,
+                "vs_mismatch_pct": 0.39870213356350587,
+                "mismatch_skill_pct": -0.022106104053647768
+              },
+              "S25": {
+                "clips": 27,
+                "skill_pct": 0.5450339877289658,
+                "vs_mismatch_pct": 0.8510534936948745,
+                "mismatch_skill_pct": -0.30601950596590866
+              },
+              "S26": {
+                "clips": 27,
+                "skill_pct": 0.2983803693464046,
+                "vs_mismatch_pct": 0.4590123042250981,
+                "mismatch_skill_pct": -0.16063193487869348
+              },
+              "S30": {
+                "clips": 27,
+                "skill_pct": 0.27624159495083056,
+                "vs_mismatch_pct": 0.38275328125138697,
+                "mismatch_skill_pct": -0.10651168630055641
+              }
+            }
+          }
+        }
+      },
+      "legacy_unsigned_control": {
+        "alpha": 0.01,
+        "pooled": {
+          "clips": 162,
+          "skill_pct": 17.93753100803998,
+          "vs_mismatch_pct": 20.54056246786122,
+          "mismatch_skill_pct": -2.603031459821243
+        },
+        "by_room": {
+          "E01": {
+            "clips": 27,
+            "skill_pct": 21.955654122052678,
+            "vs_mismatch_pct": 25.42318007022362,
+            "mismatch_skill_pct": -3.467525948170942
+          },
+          "E02": {
+            "clips": 27,
+            "skill_pct": 8.733645995799824,
+            "vs_mismatch_pct": 10.957635836262012,
+            "mismatch_skill_pct": -2.2239898404621883
+          },
+          "E03": {
+            "clips": 108,
+            "skill_pct": 19.213243708877968,
+            "vs_mismatch_pct": 21.694818316058214,
+            "mismatch_skill_pct": -2.4815746071802423
+          }
+        },
+        "by_subject": {
+          "S08": {
+            "clips": 27,
+            "skill_pct": 21.955654122052678,
+            "vs_mismatch_pct": 25.42318007022362,
+            "mismatch_skill_pct": -3.467525948170942
+          },
+          "S17": {
+            "clips": 27,
+            "skill_pct": 8.733645995799824,
+            "vs_mismatch_pct": 10.957635836262012,
+            "mismatch_skill_pct": -2.2239898404621883
+          },
+          "S23": {
+            "clips": 27,
+            "skill_pct": 19.61575687774916,
+            "vs_mismatch_pct": 21.01109239865661,
+            "mismatch_skill_pct": -1.3953355209074523
+          },
+          "S25": {
+            "clips": 27,
+            "skill_pct": 13.390648847659557,
+            "vs_mismatch_pct": 15.605941843668784,
+            "mismatch_skill_pct": -2.2152929960092265
+          },
+          "S26": {
+            "clips": 27,
+            "skill_pct": 7.638664040390269,
+            "vs_mismatch_pct": 10.258937383153814,
+            "mismatch_skill_pct": -2.6202733427635434
+          },
+          "S30": {
+            "clips": 27,
+            "skill_pct": 29.112814367852284,
+            "vs_mismatch_pct": 32.73977137182038,
+            "mismatch_skill_pct": -3.626957003968096
+          }
+        }
+      }
+    },
+    "43": {
+      "checkpoint": "HPE-Li++\\my_work\\checkpoints\\full_seed_43\\best.pt",
+      "sha256": "7f33f4976da1d30d55ff2cc75d21b958db5e89a787dd9f7478c5aacfd26a522d",
+      "manifest": "HPE-Li++\\my_work\\manifests\\source_full_seed_43.json",
+      "log": "HPE-Li++\\my_work\\checkpoints\\full_seed_43\\training.csv",
+      "epochs_logged": 30,
+      "best_epoch": 10,
+      "selection_mpjpe_mm": 224.29592915364236,
+      "stages": {
+        "cache_input": {
+          "signed": {
+            "alpha": 10.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.05309774817355595,
+              "vs_mismatch_pct": 0.05558293308991969,
+              "mismatch_skill_pct": -0.0024851849163637406
+            },
+            "by_room": {
+              "E01": {
+                "clips": 54,
+                "skill_pct": 0.08017488220081058,
+                "vs_mismatch_pct": 0.05143058986259305,
+                "mismatch_skill_pct": 0.02874429233821753
+              },
+              "E02": {
+                "clips": 54,
+                "skill_pct": 0.02641005095527509,
+                "vs_mismatch_pct": 0.05565247378643287,
+                "mismatch_skill_pct": -0.029242422831157786
+              },
+              "E03": {
+                "clips": 54,
+                "skill_pct": 0.06658681125977368,
+                "vs_mismatch_pct": 0.06011681082781558,
+                "mismatch_skill_pct": 0.006470000431958101
+              }
+            },
+            "by_subject": {
+              "S02": {
+                "clips": 27,
+                "skill_pct": 0.06634130650917362,
+                "vs_mismatch_pct": 0.036130958082460085,
+                "mismatch_skill_pct": 0.03021034842671354
+              },
+              "S06": {
+                "clips": 27,
+                "skill_pct": 0.09077575009744672,
+                "vs_mismatch_pct": 0.0631549176129953,
+                "mismatch_skill_pct": 0.027620832484451418
+              },
+              "S11": {
+                "clips": 27,
+                "skill_pct": -0.041215795873810614,
+                "vs_mismatch_pct": -0.0024187794588875463,
+                "mismatch_skill_pct": -0.03879701641492307
+              },
+              "S14": {
+                "clips": 27,
+                "skill_pct": 0.09055221181497952,
+                "vs_mismatch_pct": 0.11073223754006786,
+                "mismatch_skill_pct": -0.020180025725088337
+              },
+              "S26": {
+                "clips": 27,
+                "skill_pct": 0.04465026029383353,
+                "vs_mismatch_pct": 0.04941696879653931,
+                "mismatch_skill_pct": -0.00476670850270578
+              },
+              "S28": {
+                "clips": 27,
+                "skill_pct": 0.07909088198297672,
+                "vs_mismatch_pct": 0.06621583622585532,
+                "mismatch_skill_pct": 0.012875045757121388
+              }
+            }
+          },
+          "unsigned": {
+            "alpha": 1.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.38827977288036336,
+              "vs_mismatch_pct": 0.52056793564377,
+              "mismatch_skill_pct": -0.13228816276340669
+            },
+            "by_room": {
+              "E01": {
+                "clips": 54,
+                "skill_pct": 0.8025033075825302,
+                "vs_mismatch_pct": 1.0487635383847045,
+                "mismatch_skill_pct": -0.24626023080217427
+              },
+              "E02": {
+                "clips": 54,
+                "skill_pct": -0.013869191413326003,
+                "vs_mismatch_pct": 0.012089902188911348,
+                "mismatch_skill_pct": -0.025959093602237353
+              },
+              "E03": {
+                "clips": 54,
+                "skill_pct": 0.5738055718511501,
+                "vs_mismatch_pct": 0.7507296814147226,
+                "mismatch_skill_pct": -0.1769241095635725
+              }
+            },
+            "by_subject": {
+              "S02": {
+                "clips": 27,
+                "skill_pct": 0.15852042012937687,
+                "vs_mismatch_pct": 0.3526354700573394,
+                "mismatch_skill_pct": -0.19411504992796252
+              },
+              "S06": {
+                "clips": 27,
+                "skill_pct": 1.368480985798872,
+                "vs_mismatch_pct": 1.660570087175632,
+                "mismatch_skill_pct": -0.2920891013767601
+              },
+              "S11": {
+                "clips": 27,
+                "skill_pct": -0.6586703552080779,
+                "vs_mismatch_pct": -0.6383551444396937,
+                "mismatch_skill_pct": -0.02031521076838427
+              },
+              "S14": {
+                "clips": 27,
+                "skill_pct": 0.713588295084068,
+                "vs_mismatch_pct": 0.7459147543968283,
+                "mismatch_skill_pct": -0.032326459312760285
+              },
+              "S26": {
+                "clips": 27,
+                "skill_pct": -0.7349450750221831,
+                "vs_mismatch_pct": -0.373392492878253,
+                "mismatch_skill_pct": -0.3615525821439301
+              },
+              "S28": {
+                "clips": 27,
+                "skill_pct": 1.5227218234997515,
+                "vs_mismatch_pct": 1.565780128628286,
+                "mismatch_skill_pct": -0.043058305128534445
+              }
+            }
+          }
+        },
+        "first_block": {
+          "signed": {
+            "alpha": 100.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.005270532624639675,
+              "vs_mismatch_pct": 0.004935061595825215,
+              "mismatch_skill_pct": 0.0003354710288144596
+            },
+            "by_room": {
+              "E01": {
+                "clips": 54,
+                "skill_pct": 0.009243670156205721,
+                "vs_mismatch_pct": 0.004432839424101387,
+                "mismatch_skill_pct": 0.004810830732104334
+              },
+              "E02": {
+                "clips": 54,
+                "skill_pct": 0.002530545148854258,
+                "vs_mismatch_pct": 0.005131738162720564,
+                "mismatch_skill_pct": -0.002601193013866306
+              },
+              "E03": {
+                "clips": 54,
+                "skill_pct": 0.005319841080137321,
+                "vs_mismatch_pct": 0.005174458843823016,
+                "mismatch_skill_pct": 0.000145382236314305
+              }
+            },
+            "by_subject": {
+              "S02": {
+                "clips": 27,
+                "skill_pct": -0.0062658986913221104,
+                "vs_mismatch_pct": -0.00849866711807434,
+                "mismatch_skill_pct": 0.0022327684267522303
+              },
+              "S06": {
+                "clips": 27,
+                "skill_pct": 0.02112887569889015,
+                "vs_mismatch_pct": 0.014342438765070433,
+                "mismatch_skill_pct": 0.006786436933819714
+              },
+              "S11": {
+                "clips": 27,
+                "skill_pct": -0.01143737721849543,
+                "vs_mismatch_pct": -0.00797703466232517,
+                "mismatch_skill_pct": -0.00346034255617026
+              },
+              "S14": {
+                "clips": 27,
+                "skill_pct": 0.01577892229121778,
+                "vs_mismatch_pct": 0.0175652240951669,
+                "mismatch_skill_pct": -0.0017863018039491173
+              },
+              "S26": {
+                "clips": 27,
+                "skill_pct": 0.006587915300498701,
+                "vs_mismatch_pct": 0.005676954135949192,
+                "mismatch_skill_pct": 0.0009109611645495095
+              },
+              "S28": {
+                "clips": 27,
+                "skill_pct": 0.004597025093327464,
+                "vs_mismatch_pct": 0.004888031105901479,
+                "mismatch_skill_pct": -0.00029100601257401476
+              }
+            }
+          },
+          "unsigned": {
+            "alpha": 1.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.5355423632592415,
+              "vs_mismatch_pct": 0.700012294937593,
+              "mismatch_skill_pct": -0.16446993167835142
+            },
+            "by_room": {
+              "E01": {
+                "clips": 54,
+                "skill_pct": 0.8317425564539511,
+                "vs_mismatch_pct": 0.999007187381241,
+                "mismatch_skill_pct": -0.16726463092728983
+              },
+              "E02": {
+                "clips": 54,
+                "skill_pct": 0.2732242478076885,
+                "vs_mismatch_pct": 0.4354934978981676,
+                "mismatch_skill_pct": -0.16226925009047907
+              },
+              "E03": {
+                "clips": 54,
+                "skill_pct": 0.6307458932634497,
+                "vs_mismatch_pct": 0.79570704827806,
+                "mismatch_skill_pct": -0.1649611550146105
+              }
+            },
+            "by_subject": {
+              "S02": {
+                "clips": 27,
+                "skill_pct": 0.6960904132400298,
+                "vs_mismatch_pct": 0.7780472971276875,
+                "mismatch_skill_pct": -0.08195688388765769
+              },
+              "S06": {
+                "clips": 27,
+                "skill_pct": 0.9509632478063914,
+                "vs_mismatch_pct": 1.1932023563852192,
+                "mismatch_skill_pct": -0.2422391085788278
+              },
+              "S11": {
+                "clips": 27,
+                "skill_pct": -0.20348325571977255,
+                "vs_mismatch_pct": -0.020463271021812973,
+                "mismatch_skill_pct": -0.18301998469795958
+              },
+              "S14": {
+                "clips": 27,
+                "skill_pct": 0.8110403402440947,
+                "vs_mismatch_pct": 0.9498988428234237,
+                "mismatch_skill_pct": -0.13885850257932905
+              },
+              "S26": {
+                "clips": 27,
+                "skill_pct": 0.5617351822474228,
+                "vs_mismatch_pct": 0.543311193545879,
+                "mismatch_skill_pct": 0.01842398870154383
+              },
+              "S28": {
+                "clips": 27,
+                "skill_pct": 0.6807824570484461,
+                "vs_mismatch_pct": 0.9787079346396363,
+                "mismatch_skill_pct": -0.2979254775911902
+              }
+            }
+          }
+        },
+        "head_input": {
+          "signed": {
+            "alpha": 100.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.0013920629271358855,
+              "vs_mismatch_pct": 0.0004720624087160689,
+              "mismatch_skill_pct": 0.0009200005184198167
+            },
+            "by_room": {
+              "E01": {
+                "clips": 54,
+                "skill_pct": 0.0044203841223568316,
+                "vs_mismatch_pct": 0.0017329954228974557,
+                "mismatch_skill_pct": 0.002687388699459376
+              },
+              "E02": {
+                "clips": 54,
+                "skill_pct": -5.9063846491210555e-05,
+                "vs_mismatch_pct": 0.0002348274574859257,
+                "mismatch_skill_pct": -0.0002938913039771363
+              },
+              "E03": {
+                "clips": 54,
+                "skill_pct": 0.0003837628658885053,
+                "vs_mismatch_pct": -0.0005500500288799265,
+                "mismatch_skill_pct": 0.0009338128947684319
+              }
+            },
+            "by_subject": {
+              "S02": {
+                "clips": 27,
+                "skill_pct": 0.0004907351413476639,
+                "vs_mismatch_pct": -0.0022437470367677277,
+                "mismatch_skill_pct": 0.0027344821781153917
+              },
+              "S06": {
+                "clips": 27,
+                "skill_pct": 0.007431730621364708,
+                "vs_mismatch_pct": 0.00478043033155142,
+                "mismatch_skill_pct": 0.002651300289813289
+              },
+              "S11": {
+                "clips": 27,
+                "skill_pct": -0.0074710156688738445,
+                "vs_mismatch_pct": -0.005547435304493131,
+                "mismatch_skill_pct": -0.001923580364380714
+              },
+              "S14": {
+                "clips": 27,
+                "skill_pct": 0.006971067802431899,
+                "vs_mismatch_pct": 0.005719222043406171,
+                "mismatch_skill_pct": 0.0012518457590257274
+              },
+              "S26": {
+                "clips": 27,
+                "skill_pct": -0.007731084533721828,
+                "vs_mismatch_pct": -0.006964744405781278,
+                "mismatch_skill_pct": -0.0007663401279405512
+              },
+              "S28": {
+                "clips": 27,
+                "skill_pct": 0.005009313434420251,
+                "vs_mismatch_pct": 0.0031063949738441453,
+                "mismatch_skill_pct": 0.001902918460576106
+              }
+            }
+          },
+          "unsigned": {
+            "alpha": 1.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.034619061500560655,
+              "vs_mismatch_pct": 0.20664850103863808,
+              "mismatch_skill_pct": -0.17202943953807742
+            },
+            "by_room": {
+              "E01": {
+                "clips": 54,
+                "skill_pct": 0.37208166594146586,
+                "vs_mismatch_pct": 0.6624410363395885,
+                "mismatch_skill_pct": -0.29035937039812265
+              },
+              "E02": {
+                "clips": 54,
+                "skill_pct": -0.19749732736497758,
+                "vs_mismatch_pct": -0.14612715308096658,
+                "mismatch_skill_pct": -0.051370174284011
+              },
+              "E03": {
+                "clips": 54,
+                "skill_pct": 0.04405470712918859,
+                "vs_mismatch_pct": 0.27765665355599034,
+                "mismatch_skill_pct": -0.23360194642680177
+              }
+            },
+            "by_subject": {
+              "S02": {
+                "clips": 27,
+                "skill_pct": 0.10821166802988814,
+                "vs_mismatch_pct": 0.3669610237363041,
+                "mismatch_skill_pct": -0.258749355706416
+              },
+              "S06": {
+                "clips": 27,
+                "skill_pct": 0.6039892704425763,
+                "vs_mismatch_pct": 0.922129755948132,
+                "mismatch_skill_pct": -0.3181404855055556
+              },
+              "S11": {
+                "clips": 27,
+                "skill_pct": -0.6142092407398243,
+                "vs_mismatch_pct": -0.6412465686669824,
+                "mismatch_skill_pct": 0.02703732792715809
+              },
+              "S14": {
+                "clips": 27,
+                "skill_pct": 0.2726324089294455,
+                "vs_mismatch_pct": 0.4124610533338457,
+                "mismatch_skill_pct": -0.1398286444044002
+              },
+              "S26": {
+                "clips": 27,
+                "skill_pct": -0.1368372673412555,
+                "vs_mismatch_pct": 0.1143874333317032,
+                "mismatch_skill_pct": -0.2512247006729587
+              },
+              "S28": {
+                "clips": 27,
+                "skill_pct": 0.17521134478045322,
+                "vs_mismatch_pct": 0.3960358244354492,
+                "mismatch_skill_pct": -0.220824479654996
+              }
+            }
+          }
+        }
+      },
+      "legacy_unsigned_control": {
+        "alpha": 0.1,
+        "pooled": {
+          "clips": 162,
+          "skill_pct": 14.708860018875209,
+          "vs_mismatch_pct": 16.472910745168313,
+          "mismatch_skill_pct": -1.7640507262931033
+        },
+        "by_room": {
+          "E01": {
+            "clips": 54,
+            "skill_pct": 14.687558407055871,
+            "vs_mismatch_pct": 16.730020224637894,
+            "mismatch_skill_pct": -2.042461817582022
+          },
+          "E02": {
+            "clips": 54,
+            "skill_pct": 16.94310905265612,
+            "vs_mismatch_pct": 18.63913560233004,
+            "mismatch_skill_pct": -1.6960265496739197
+          },
+          "E03": {
+            "clips": 54,
+            "skill_pct": 11.41498258280879,
+            "vs_mismatch_pct": 13.003614488331548,
+            "mismatch_skill_pct": -1.5886319055227578
+          }
+        },
+        "by_subject": {
+          "S02": {
+            "clips": 27,
+            "skill_pct": 19.847641868077137,
+            "vs_mismatch_pct": 22.154766253641665,
+            "mismatch_skill_pct": -2.307124385564529
+          },
+          "S06": {
+            "clips": 27,
+            "skill_pct": 10.152512346715335,
+            "vs_mismatch_pct": 11.962369993199086,
+            "mismatch_skill_pct": -1.8098576464837501
+          },
+          "S11": {
+            "clips": 27,
+            "skill_pct": 18.675766843765448,
+            "vs_mismatch_pct": 19.97420793359455,
+            "mismatch_skill_pct": -1.2984410898291014
+          },
+          "S14": {
+            "clips": 27,
+            "skill_pct": 14.988343843699662,
+            "vs_mismatch_pct": 17.132921877965373,
+            "mismatch_skill_pct": -2.1445780342657117
+          },
+          "S26": {
+            "clips": 27,
+            "skill_pct": 8.933118889003264,
+            "vs_mismatch_pct": 10.759504474493614,
+            "mismatch_skill_pct": -1.826385585490349
+          },
+          "S28": {
+            "clips": 27,
+            "skill_pct": 13.214470360755712,
+            "vs_mismatch_pct": 14.630717762515665,
+            "mismatch_skill_pct": -1.416247401759954
+          }
+        }
+      }
+    },
+    "44": {
+      "checkpoint": "HPE-Li++\\my_work\\checkpoints\\full_seed_44\\best.pt",
+      "sha256": "4adce2216cc1dbaae8fe8a47b943fb4945206b1182034a0a3a85292ccf93287b",
+      "manifest": "HPE-Li++\\my_work\\manifests\\source_full_seed_44.json",
+      "log": "HPE-Li++\\my_work\\checkpoints\\full_seed_44\\training.csv",
+      "epochs_logged": 30,
+      "best_epoch": 10,
+      "selection_mpjpe_mm": 210.33405434760144,
+      "stages": {
+        "cache_input": {
+          "signed": {
+            "alpha": 10.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.09269289166084724,
+              "vs_mismatch_pct": 0.076897420757195,
+              "mismatch_skill_pct": 0.01579547090365225
+            },
+            "by_room": {
+              "E01": {
+                "clips": 81,
+                "skill_pct": 0.09506757344565371,
+                "vs_mismatch_pct": 0.057092556223351486,
+                "mismatch_skill_pct": 0.03797501722230223
+              },
+              "E02": {
+                "clips": 54,
+                "skill_pct": 0.09696819870189413,
+                "vs_mismatch_pct": 0.10220690325078727,
+                "mismatch_skill_pct": -0.005238704548893133
+              },
+              "E03": {
+                "clips": 27,
+                "skill_pct": 0.07795842134847271,
+                "vs_mismatch_pct": 0.08179826218467796,
+                "mismatch_skill_pct": -0.00383984083620526
+              }
+            },
+            "by_subject": {
+              "S01": {
+                "clips": 27,
+                "skill_pct": 0.1155854487002325,
+                "vs_mismatch_pct": 0.07493946653074407,
+                "mismatch_skill_pct": 0.040645982169488434
+              },
+              "S09": {
+                "clips": 27,
+                "skill_pct": 0.12780992462773264,
+                "vs_mismatch_pct": 0.16223370161234632,
+                "mismatch_skill_pct": -0.03442377698461371
+              },
+              "S10": {
+                "clips": 27,
+                "skill_pct": 0.047358250263907345,
+                "vs_mismatch_pct": -0.05502154794894265,
+                "mismatch_skill_pct": 0.10237979821285
+              },
+              "S14": {
+                "clips": 27,
+                "skill_pct": 0.0835730699552306,
+                "vs_mismatch_pct": 0.08512764173516474,
+                "mismatch_skill_pct": -0.0015545717799341442
+              },
+              "S16": {
+                "clips": 27,
+                "skill_pct": 0.11627853412160583,
+                "vs_mismatch_pct": 0.12682826186741253,
+                "mismatch_skill_pct": -0.010549727745806693
+              },
+              "S25": {
+                "clips": 27,
+                "skill_pct": 0.07795842134847271,
+                "vs_mismatch_pct": 0.08179826218467796,
+                "mismatch_skill_pct": -0.00383984083620526
+              }
+            }
+          },
+          "unsigned": {
+            "alpha": 1.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 1.152182701864488,
+              "vs_mismatch_pct": 1.3423135266926087,
+              "mismatch_skill_pct": -0.19013082482812085
+            },
+            "by_room": {
+              "E01": {
+                "clips": 81,
+                "skill_pct": 1.5203436781079576,
+                "vs_mismatch_pct": 1.8063407682953871,
+                "mismatch_skill_pct": -0.2859970901874296
+              },
+              "E02": {
+                "clips": 54,
+                "skill_pct": 0.906420945769588,
+                "vs_mismatch_pct": 0.9674798231626491,
+                "mismatch_skill_pct": -0.06105887739306109
+              },
+              "E03": {
+                "clips": 27,
+                "skill_pct": 0.6426035884981738,
+                "vs_mismatch_pct": 0.8268914765288029,
+                "mismatch_skill_pct": -0.18428788803062912
+              }
+            },
+            "by_subject": {
+              "S01": {
+                "clips": 27,
+                "skill_pct": 0.8748762699349879,
+                "vs_mismatch_pct": 0.9856207278647864,
+                "mismatch_skill_pct": -0.1107444579297984
+              },
+              "S09": {
+                "clips": 27,
+                "skill_pct": 2.057129930927403,
+                "vs_mismatch_pct": 2.5222391465438503,
+                "mismatch_skill_pct": -0.4651092156164475
+              },
+              "S10": {
+                "clips": 27,
+                "skill_pct": 1.4780715182619508,
+                "vs_mismatch_pct": 1.7151488095283676,
+                "mismatch_skill_pct": -0.23707729126641666
+              },
+              "S14": {
+                "clips": 27,
+                "skill_pct": 0.9409065475548792,
+                "vs_mismatch_pct": 0.9156281064547372,
+                "mismatch_skill_pct": 0.025278441100142057
+              },
+              "S16": {
+                "clips": 27,
+                "skill_pct": 0.85382585984836,
+                "vs_mismatch_pct": 1.0465605221858498,
+                "mismatch_skill_pct": -0.19273466233748987
+              },
+              "S25": {
+                "clips": 27,
+                "skill_pct": 0.6426035884981738,
+                "vs_mismatch_pct": 0.8268914765288029,
+                "mismatch_skill_pct": -0.18428788803062912
+              }
+            }
+          }
+        },
+        "first_block": {
+          "signed": {
+            "alpha": 10.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.03822671784287706,
+              "vs_mismatch_pct": 0.020270263518516768,
+              "mismatch_skill_pct": 0.01795645432436029
+            },
+            "by_room": {
+              "E01": {
+                "clips": 81,
+                "skill_pct": 0.0007545563423090341,
+                "vs_mismatch_pct": -0.03123007801560152,
+                "mismatch_skill_pct": 0.03198463435791055
+              },
+              "E02": {
+                "clips": 54,
+                "skill_pct": 0.09031065388849019,
+                "vs_mismatch_pct": 0.08951660247089759,
+                "mismatch_skill_pct": 0.0007940514175925975
+              },
+              "E03": {
+                "clips": 27,
+                "skill_pct": 0.03937778225715769,
+                "vs_mismatch_pct": 0.02637279967648761,
+                "mismatch_skill_pct": 0.013004982580670078
+              }
+            },
+            "by_subject": {
+              "S01": {
+                "clips": 27,
+                "skill_pct": -0.05910868153923399,
+                "vs_mismatch_pct": -0.06909283391236065,
+                "mismatch_skill_pct": 0.009984152373126661
+              },
+              "S09": {
+                "clips": 27,
+                "skill_pct": 0.031018705526865146,
+                "vs_mismatch_pct": -0.0059022073186212436,
+                "mismatch_skill_pct": 0.03692091284548639
+              },
+              "S10": {
+                "clips": 27,
+                "skill_pct": 0.024078598145698304,
+                "vs_mismatch_pct": -0.022176228150348615,
+                "mismatch_skill_pct": 0.046254826296046915
+              },
+              "S14": {
+                "clips": 27,
+                "skill_pct": 0.1265040344414803,
+                "vs_mismatch_pct": 0.14006584687177154,
+                "mismatch_skill_pct": -0.013561812430291224
+              },
+              "S16": {
+                "clips": 27,
+                "skill_pct": 0.0381344985361886,
+                "vs_mismatch_pct": 0.016645121871295594,
+                "mismatch_skill_pct": 0.02148937666489301
+              },
+              "S25": {
+                "clips": 27,
+                "skill_pct": 0.03937778225715769,
+                "vs_mismatch_pct": 0.02637279967648761,
+                "mismatch_skill_pct": 0.013004982580670078
+              }
+            }
+          },
+          "unsigned": {
+            "alpha": 10.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.22338986049790333,
+              "vs_mismatch_pct": 0.2414475174987616,
+              "mismatch_skill_pct": -0.01805765700085826
+            },
+            "by_room": {
+              "E01": {
+                "clips": 81,
+                "skill_pct": 0.32080573127345047,
+                "vs_mismatch_pct": 0.343697932828267,
+                "mismatch_skill_pct": -0.02289220155481653
+              },
+              "E02": {
+                "clips": 54,
+                "skill_pct": 0.03610181022206846,
+                "vs_mismatch_pct": 0.04856173388689123,
+                "mismatch_skill_pct": -0.01245992366482277
+              },
+              "E03": {
+                "clips": 27,
+                "skill_pct": 0.3268592724634244,
+                "vs_mismatch_pct": 0.34284583535897245,
+                "mismatch_skill_pct": -0.015986562895548055
+              }
+            },
+            "by_subject": {
+              "S01": {
+                "clips": 27,
+                "skill_pct": 0.28331607872520953,
+                "vs_mismatch_pct": 0.26027664581743387,
+                "mismatch_skill_pct": 0.023039432907775645
+              },
+              "S09": {
+                "clips": 27,
+                "skill_pct": 0.34325607698608873,
+                "vs_mismatch_pct": 0.3850412957281878,
+                "mismatch_skill_pct": -0.04178521874209903
+              },
+              "S10": {
+                "clips": 27,
+                "skill_pct": 0.3281431091844417,
+                "vs_mismatch_pct": 0.3696893701409635,
+                "mismatch_skill_pct": -0.04154626095652177
+              },
+              "S14": {
+                "clips": 27,
+                "skill_pct": 0.04643350328236549,
+                "vs_mismatch_pct": 0.04567351017459737,
+                "mismatch_skill_pct": 0.0007599931077681209
+              },
+              "S16": {
+                "clips": 27,
+                "skill_pct": 0.02034461718824988,
+                "vs_mismatch_pct": 0.052966655548201305,
+                "mismatch_skill_pct": -0.03262203835995143
+              },
+              "S25": {
+                "clips": 27,
+                "skill_pct": 0.3268592724634244,
+                "vs_mismatch_pct": 0.34284583535897245,
+                "mismatch_skill_pct": -0.015986562895548055
+              }
+            }
+          }
+        },
+        "head_input": {
+          "signed": {
+            "alpha": 1.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.05193745718346042,
+              "vs_mismatch_pct": 0.21995266022246165,
+              "mismatch_skill_pct": -0.16801520303900125
+            },
+            "by_room": {
+              "E01": {
+                "clips": 81,
+                "skill_pct": -0.04180519942079421,
+                "vs_mismatch_pct": 0.03779744406047504,
+                "mismatch_skill_pct": -0.07960264348126925
+              },
+              "E02": {
+                "clips": 54,
+                "skill_pct": 0.19820267337479375,
+                "vs_mismatch_pct": 0.5246823058856717,
+                "mismatch_skill_pct": -0.3264796325108779
+              },
+              "E03": {
+                "clips": 27,
+                "skill_pct": 0.023913022020608028,
+                "vs_mismatch_pct": 0.12579387609530007,
+                "mismatch_skill_pct": -0.10188085407469205
+              }
+            },
+            "by_subject": {
+              "S01": {
+                "clips": 27,
+                "skill_pct": -0.09929984886951337,
+                "vs_mismatch_pct": 0.11202817947117828,
+                "mismatch_skill_pct": -0.21132802834069164
+              },
+              "S09": {
+                "clips": 27,
+                "skill_pct": 0.11141520307025245,
+                "vs_mismatch_pct": 0.21660806614720482,
+                "mismatch_skill_pct": -0.10519286307695237
+              },
+              "S10": {
+                "clips": 27,
+                "skill_pct": -0.13376670355258374,
+                "vs_mismatch_pct": -0.19040194195063537,
+                "mismatch_skill_pct": 0.05663523839805161
+              },
+              "S14": {
+                "clips": 27,
+                "skill_pct": 0.22148008662026958,
+                "vs_mismatch_pct": 0.5462844412800442,
+                "mismatch_skill_pct": -0.32480435465977453
+              },
+              "S16": {
+                "clips": 27,
+                "skill_pct": 0.16464609725126797,
+                "vs_mismatch_pct": 0.4935408000341971,
+                "mismatch_skill_pct": -0.3288947027829291
+              },
+              "S25": {
+                "clips": 27,
+                "skill_pct": 0.023913022020608028,
+                "vs_mismatch_pct": 0.12579387609530007,
+                "mismatch_skill_pct": -0.10188085407469205
+              }
+            }
+          },
+          "unsigned": {
+            "alpha": 10.0,
+            "pooled": {
+              "clips": 162,
+              "skill_pct": 0.1182403042027728,
+              "vs_mismatch_pct": 0.11870812464037421,
+              "mismatch_skill_pct": -0.0004678204376014086
+            },
+            "by_room": {
+              "E01": {
+                "clips": 81,
+                "skill_pct": 0.1651526926683651,
+                "vs_mismatch_pct": 0.16525016010684135,
+                "mismatch_skill_pct": -9.746743847624416e-05
+              },
+              "E02": {
+                "clips": 54,
+                "skill_pct": 0.07337761958524534,
+                "vs_mismatch_pct": 0.08013864883496649,
+                "mismatch_skill_pct": -0.006761029249721152
+              },
+              "E03": {
+                "clips": 27,
+                "skill_pct": 0.07971309817877624,
+                "vs_mismatch_pct": 0.06890884218323369,
+                "mismatch_skill_pct": 0.010804255995542559
+              }
+            },
+            "by_subject": {
+              "S01": {
+                "clips": 27,
+                "skill_pct": 0.05253600901624768,
+                "vs_mismatch_pct": 0.008912134380716835,
+                "mismatch_skill_pct": 0.043623874635530836
+              },
+              "S09": {
+                "clips": 27,
+                "skill_pct": 0.1725773979044334,
+                "vs_mismatch_pct": 0.17471101545981624,
+                "mismatch_skill_pct": -0.0021336175553828226
+              },
+              "S10": {
+                "clips": 27,
+                "skill_pct": 0.2545369638346547,
+                "vs_mismatch_pct": 0.2902859222255078,
+                "mismatch_skill_pct": -0.035748958390853104
+              },
+              "S14": {
+                "clips": 27,
+                "skill_pct": 0.07331974756314051,
+                "vs_mismatch_pct": 0.08286818577106574,
+                "mismatch_skill_pct": -0.009548438207925223
+              },
+              "S16": {
+                "clips": 27,
+                "skill_pct": 0.07346588204315567,
+                "vs_mismatch_pct": 0.07597574541302006,
+                "mismatch_skill_pct": -0.0025098633698644015
+              },
+              "S25": {
+                "clips": 27,
+                "skill_pct": 0.07971309817877624,
+                "vs_mismatch_pct": 0.06890884218323369,
+                "mismatch_skill_pct": 0.010804255995542559
+              }
+            }
+          }
+        }
+      },
+      "legacy_unsigned_control": {
+        "alpha": 0.01,
+        "pooled": {
+          "clips": 162,
+          "skill_pct": 14.254951799279883,
+          "vs_mismatch_pct": 16.325695118065582,
+          "mismatch_skill_pct": -2.0707433187857003
+        },
+        "by_room": {
+          "E01": {
+            "clips": 81,
+            "skill_pct": 18.158205592708885,
+            "vs_mismatch_pct": 20.48393178926975,
+            "mismatch_skill_pct": -2.325726196560865
+          },
+          "E02": {
+            "clips": 54,
+            "skill_pct": 9.611511168968876,
+            "vs_mismatch_pct": 11.556158861847429,
+            "mismatch_skill_pct": -1.9446476928785508
+          },
+          "E03": {
+            "clips": 27,
+            "skill_pct": 12.824541252682362,
+            "vs_mismatch_pct": 14.456368963899878,
+            "mismatch_skill_pct": -1.631827711217516
+          }
+        },
+        "by_subject": {
+          "S01": {
+            "clips": 27,
+            "skill_pct": 5.4476533339664535,
+            "vs_mismatch_pct": 8.446688188908693,
+            "mismatch_skill_pct": -2.9990348549422396
+          },
+          "S09": {
+            "clips": 27,
+            "skill_pct": 25.60724791223115,
+            "vs_mismatch_pct": 27.3975950516024,
+            "mismatch_skill_pct": -1.7903471393712547
+          },
+          "S10": {
+            "clips": 27,
+            "skill_pct": 20.828291278841977,
+            "vs_mismatch_pct": 23.170553220039384,
+            "mismatch_skill_pct": -2.3422619411974073
+          },
+          "S14": {
+            "clips": 27,
+            "skill_pct": 15.406819559088913,
+            "vs_mismatch_pct": 17.653869758099912,
+            "mismatch_skill_pct": -2.247050199011
+          },
+          "S16": {
+            "clips": 27,
+            "skill_pct": 0.7729023891021226,
+            "vs_mismatch_pct": 2.2563464210481956,
+            "mismatch_skill_pct": -1.483444031946073
+          },
+          "S25": {
+            "clips": 27,
+            "skill_pct": 12.824541252682362,
+            "vs_mismatch_pct": 14.456368963899878,
+            "mismatch_skill_pct": -1.631827711217516
+          }
+        }
+      }
+    }
+  }
+}

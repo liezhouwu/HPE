@@ -1,0 +1,54 @@
+{
+  "status": "completed",
+  "room": "E01",
+  "arm": "geo_softce",
+  "epochs": 80,
+  "smoke": false,
+  "training": {
+    "params": [
+      0.01,
+      0.4,
+      0.0
+    ],
+    "selection": {
+      "inner_rel_mm": 114.3721734909,
+      "gamma0": 1.0,
+      "T": 1.0
+    },
+    "wall_seconds_this_invocation": 196.603316700086,
+    "candidates": [
+      {
+        "inner_rel_mm": 115.0214088514,
+        "gamma0": 0.8,
+        "wd": 0.001,
+        "dropout": 0.2,
+        "lambda_pose": 0.0,
+        "T": 1.0
+      },
+      {
+        "inner_rel_mm": 115.0345536618,
+        "gamma0": 0.8,
+        "wd": 0.01,
+        "dropout": 0.2,
+        "lambda_pose": 0.0,
+        "T": 1.0
+      },
+      {
+        "inner_rel_mm": 114.3721734909,
+        "gamma0": 1.0,
+        "wd": 0.01,
+        "dropout": 0.4,
+        "lambda_pose": 0.0,
+        "T": 1.0
+      },
+      {
+        "inner_rel_mm": 114.3907020533,
+        "gamma0": 1.0,
+        "wd": 0.05,
+        "dropout": 0.4,
+        "lambda_pose": 0.0,
+        "T": 1.0
+      }
+    ]
+  }
+}

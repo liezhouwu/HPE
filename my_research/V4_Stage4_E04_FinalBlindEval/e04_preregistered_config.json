@@ -1,0 +1,135 @@
+{
+  "schema": "stage4-e04-preregistered-v1",
+  "source_rooms": [
+    "E01",
+    "E02",
+    "E03"
+  ],
+  "target_room": "E04",
+  "seed": 42,
+  "frames": [
+    10,
+    15,
+    21,
+    26,
+    32,
+    38,
+    43,
+    49,
+    54,
+    60,
+    66,
+    71,
+    77,
+    82,
+    88,
+    94,
+    99,
+    105,
+    111,
+    116,
+    122,
+    127,
+    133,
+    139,
+    144,
+    150,
+    155,
+    161,
+    167,
+    172,
+    178,
+    183,
+    189,
+    195,
+    200,
+    206,
+    212,
+    217,
+    223,
+    228,
+    234,
+    240,
+    245,
+    251,
+    256,
+    262,
+    268,
+    273,
+    279,
+    285
+  ],
+  "budgets": {
+    "1x27": [
+      1,
+      27,
+      9
+    ],
+    "3x3": [
+      3,
+      3,
+      10
+    ],
+    "6x3": [
+      6,
+      3,
+      10
+    ],
+    "3x9": [
+      3,
+      9,
+      10
+    ],
+    "9x3": [
+      9,
+      3,
+      5
+    ]
+  },
+  "operator": "T0_Raw",
+  "stage3": {
+    "path": "V4_Stage3_SpatialCKM_LockIn/full/frozen_lockin_config.json",
+    "sha256": "6d8a09bdb8c4307e07f1f52f95d608d180477739f311a79f40e1bb306fcef8bb",
+    "status": "no_safe_candidate",
+    "eligible_for_target_eval": false
+  },
+  "waiver": {
+    "authorized": true,
+    "scope": "E04 diagnostic only; report all tail exceedances",
+    "threshold_mm": 10.0
+  },
+  "gpr": {
+    "length": 1.5,
+    "noise": 0.3,
+    "beta": 3.0
+  },
+  "ridge": {
+    "alpha": 100000.0
+  },
+  "nystrom": {
+    "alpha": 10.0,
+    "length": 1.5,
+    "landmarks": 600,
+    "selection": "majority E01/E03"
+  },
+  "f3": {
+    "version": "ckm-packet31-v1",
+    "view": "F3 plus duplicated clip mean",
+    "raw_dim": 168
+  },
+  "eb": {
+    "prior": "mean GT minus frozen ours_v2 OOF pelvis over all 810 source clips",
+    "variance": "sum squares of room-centered subject GT pelvis means divided by 27",
+    "support_noise": "variance / number of distinct support subjects",
+    "epsilon": 1e-12
+  },
+  "sampling": "Stage 3 episodes with absolute zero-based subject index; E04 indices 30..39",
+  "stats": {
+    "subjects": 10,
+    "sign_assignments": 1024,
+    "plus_one": false,
+    "tolerance": 1e-12,
+    "holm_family": "E04_Main"
+  },
+  "seed_shuffle": "Stage 3 [42, absolute zero-based query subject, trial number (0-based), 27, 123]"
+}

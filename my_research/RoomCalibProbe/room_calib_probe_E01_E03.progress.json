@@ -1,0 +1,4648 @@
+{
+  "folds": {
+    "E01": {
+      "subjects": {
+        "fit": [
+          "S11",
+          "S12",
+          "S13",
+          "S14",
+          "S15",
+          "S16",
+          "S17",
+          "S18",
+          "S21",
+          "S22",
+          "S23",
+          "S24",
+          "S25",
+          "S26",
+          "S27",
+          "S28"
+        ],
+        "select": [
+          "S19",
+          "S20",
+          "S29",
+          "S30"
+        ],
+        "held": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06",
+          "S07",
+          "S08",
+          "S09",
+          "S10"
+        ]
+      },
+      "selected_actions": [
+        "A16",
+        "A15",
+        "A26"
+      ],
+      "fit_action_energy": {
+        "A01": 0.07655315101146698,
+        "A04": 0.059855859726667404,
+        "A05": 0.05691053718328476,
+        "A06": 0.11441385746002197,
+        "A09": 0.0818835198879242,
+        "A10": 0.0861576646566391,
+        "A12": 0.10466741025447845,
+        "A15": 0.20945122838020325,
+        "A16": 0.21535733342170715,
+        "A19": 0.14945079386234283,
+        "A20": 0.13792282342910767,
+        "A21": 0.13582748174667358,
+        "A22": 0.1145457923412323,
+        "A23": 0.10788154602050781,
+        "A24": 0.0584033727645874,
+        "A25": 0.054593149572610855,
+        "A26": 0.16135701537132263,
+        "A27": 0.0823424756526947
+      },
+      "training": {
+        "pose_ae_history": [
+          0.24931874871253967,
+          0.11877734959125519,
+          0.10545364767313004,
+          0.09533096849918365,
+          0.08567535132169724,
+          0.07933874428272247,
+          0.07363706827163696,
+          0.06675583124160767,
+          0.061457209289073944,
+          0.05778101831674576,
+          0.054290514439344406,
+          0.05235598608851433,
+          0.050359390676021576,
+          0.04878588020801544,
+          0.04569520801305771,
+          0.044604863971471786,
+          0.04387594014406204,
+          0.04305892437696457,
+          0.04130836948752403,
+          0.041410356760025024,
+          0.041976265609264374,
+          0.0405682772397995,
+          0.03856109827756882,
+          0.036818165332078934,
+          0.03799091652035713,
+          0.036864686757326126,
+          0.035059865564107895,
+          0.03458106145262718,
+          0.03414103761315346,
+          0.03398079797625542,
+          0.03479861095547676,
+          0.03327484428882599,
+          0.03283505514264107,
+          0.03179829195141792,
+          0.031339842826128006,
+          0.03132891282439232,
+          0.03056708164513111,
+          0.030487891286611557,
+          0.029443830251693726,
+          0.02872988022863865,
+          0.029063621535897255,
+          0.02860558032989502,
+          0.028090782463550568,
+          0.02883150428533554,
+          0.0277903713285923,
+          0.027248525992035866,
+          0.02695065177977085,
+          0.026821745559573174,
+          0.026419688016176224,
+          0.02626294270157814,
+          0.02626151032745838,
+          0.025924965739250183,
+          0.025814447551965714,
+          0.025447500869631767,
+          0.025502867996692657,
+          0.025287698954343796,
+          0.02536897361278534,
+          0.02516905963420868,
+          0.024959975853562355,
+          0.02484319917857647,
+          0.024654723703861237,
+          0.02464396506547928,
+          0.024467380717396736,
+          0.024352315813302994,
+          0.024345766752958298,
+          0.024290788918733597,
+          0.02422466315329075,
+          0.024119094014167786,
+          0.024036141112446785,
+          0.024061357602477074,
+          0.02399502880871296,
+          0.023938747122883797,
+          0.023886635899543762,
+          0.02384781651198864,
+          0.0238355603069067,
+          0.023815130814909935,
+          0.02379530295729637,
+          0.023779720067977905,
+          0.023764420300722122,
+          0.02375766821205616
+        ],
+        "fit_ae_recon_mm": 23.190366744995117,
+        "encoder_history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.28781309723854065,
+            "select_relative_mpjpe_mm": 141.80809020996094
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.16419841349124908,
+            "select_relative_mpjpe_mm": 129.08847045898438
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.1520412564277649,
+            "select_relative_mpjpe_mm": 122.03323364257812
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.1459982544183731,
+            "select_relative_mpjpe_mm": 117.55329895019531
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.14293310046195984,
+            "select_relative_mpjpe_mm": 119.59567260742188
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.13965710997581482,
+            "select_relative_mpjpe_mm": 118.7242202758789
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.13857732713222504,
+            "select_relative_mpjpe_mm": 116.67864990234375
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.13605940341949463,
+            "select_relative_mpjpe_mm": 116.31451416015625
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.1336672008037567,
+            "select_relative_mpjpe_mm": 116.4844970703125
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.1332373470067978,
+            "select_relative_mpjpe_mm": 119.23627471923828
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.13195393979549408,
+            "select_relative_mpjpe_mm": 119.12751007080078
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.13144738972187042,
+            "select_relative_mpjpe_mm": 116.09061431884766
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.12902481853961945,
+            "select_relative_mpjpe_mm": 114.90686798095703
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.12730412185192108,
+            "select_relative_mpjpe_mm": 115.2143325805664
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.1268211454153061,
+            "select_relative_mpjpe_mm": 116.30107116699219
+          },
+          {
+            "epoch": 16,
+            "train_loss": 0.12679317593574524,
+            "select_relative_mpjpe_mm": 116.7750015258789
+          },
+          {
+            "epoch": 17,
+            "train_loss": 0.1251288503408432,
+            "select_relative_mpjpe_mm": 117.14266967773438
+          },
+          {
+            "epoch": 18,
+            "train_loss": 0.12362726032733917,
+            "select_relative_mpjpe_mm": 115.5924072265625
+          },
+          {
+            "epoch": 19,
+            "train_loss": 0.12303786724805832,
+            "select_relative_mpjpe_mm": 116.73493957519531
+          },
+          {
+            "epoch": 20,
+            "train_loss": 0.12204646319150925,
+            "select_relative_mpjpe_mm": 115.7466812133789
+          },
+          {
+            "epoch": 21,
+            "train_loss": 0.12052296102046967,
+            "select_relative_mpjpe_mm": 117.715087890625
+          },
+          {
+            "epoch": 22,
+            "train_loss": 0.12064003199338913,
+            "select_relative_mpjpe_mm": 118.04933166503906
+          },
+          {
+            "epoch": 23,
+            "train_loss": 0.11936888843774796,
+            "select_relative_mpjpe_mm": 116.65889739990234
+          },
+          {
+            "epoch": 24,
+            "train_loss": 0.11921633780002594,
+            "select_relative_mpjpe_mm": 117.56646728515625
+          },
+          {
+            "epoch": 25,
+            "train_loss": 0.1180194616317749,
+            "select_relative_mpjpe_mm": 116.87364959716797
+          },
+          {
+            "epoch": 26,
+            "train_loss": 0.11777490377426147,
+            "select_relative_mpjpe_mm": 117.54826354980469
+          },
+          {
+            "epoch": 27,
+            "train_loss": 0.11700118333101273,
+            "select_relative_mpjpe_mm": 118.51472473144531
+          },
+          {
+            "epoch": 28,
+            "train_loss": 0.11649131774902344,
+            "select_relative_mpjpe_mm": 119.13104248046875
+          },
+          {
+            "epoch": 29,
+            "train_loss": 0.11540503054857254,
+            "select_relative_mpjpe_mm": 119.0657730102539
+          },
+          {
+            "epoch": 30,
+            "train_loss": 0.11492452770471573,
+            "select_relative_mpjpe_mm": 118.0333251953125
+          },
+          {
+            "epoch": 31,
+            "train_loss": 0.1147686094045639,
+            "select_relative_mpjpe_mm": 118.13861846923828
+          },
+          {
+            "epoch": 32,
+            "train_loss": 0.11362254619598389,
+            "select_relative_mpjpe_mm": 118.3034896850586
+          },
+          {
+            "epoch": 33,
+            "train_loss": 0.11320360004901886,
+            "select_relative_mpjpe_mm": 118.50628662109375
+          },
+          {
+            "epoch": 34,
+            "train_loss": 0.11190208047628403,
+            "select_relative_mpjpe_mm": 119.0048828125
+          },
+          {
+            "epoch": 35,
+            "train_loss": 0.11182452738285065,
+            "select_relative_mpjpe_mm": 120.08757019042969
+          },
+          {
+            "epoch": 36,
+            "train_loss": 0.1119982972741127,
+            "select_relative_mpjpe_mm": 119.98294067382812
+          },
+          {
+            "epoch": 37,
+            "train_loss": 0.11122163385152817,
+            "select_relative_mpjpe_mm": 119.4545669555664
+          },
+          {
+            "epoch": 38,
+            "train_loss": 0.11033952981233597,
+            "select_relative_mpjpe_mm": 119.80628967285156
+          },
+          {
+            "epoch": 39,
+            "train_loss": 0.11002487689256668,
+            "select_relative_mpjpe_mm": 119.8514175415039
+          },
+          {
+            "epoch": 40,
+            "train_loss": 0.10906219482421875,
+            "select_relative_mpjpe_mm": 119.71796417236328
+          },
+          {
+            "epoch": 41,
+            "train_loss": 0.10904312133789062,
+            "select_relative_mpjpe_mm": 119.46358489990234
+          },
+          {
+            "epoch": 42,
+            "train_loss": 0.1089441180229187,
+            "select_relative_mpjpe_mm": 119.68302917480469
+          },
+          {
+            "epoch": 43,
+            "train_loss": 0.10842905938625336,
+            "select_relative_mpjpe_mm": 120.42992401123047
+          },
+          {
+            "epoch": 44,
+            "train_loss": 0.10773895680904388,
+            "select_relative_mpjpe_mm": 119.84519958496094
+          },
+          {
+            "epoch": 45,
+            "train_loss": 0.10757831484079361,
+            "select_relative_mpjpe_mm": 119.52307891845703
+          },
+          {
+            "epoch": 46,
+            "train_loss": 0.10739041864871979,
+            "select_relative_mpjpe_mm": 119.93104553222656
+          },
+          {
+            "epoch": 47,
+            "train_loss": 0.10681600123643875,
+            "select_relative_mpjpe_mm": 120.15777587890625
+          },
+          {
+            "epoch": 48,
+            "train_loss": 0.10647375881671906,
+            "select_relative_mpjpe_mm": 119.75725555419922
+          },
+          {
+            "epoch": 49,
+            "train_loss": 0.10636105388402939,
+            "select_relative_mpjpe_mm": 119.97499084472656
+          },
+          {
+            "epoch": 50,
+            "train_loss": 0.10623575001955032,
+            "select_relative_mpjpe_mm": 120.20206451416016
+          },
+          {
+            "epoch": 51,
+            "train_loss": 0.10616865009069443,
+            "select_relative_mpjpe_mm": 120.239990234375
+          },
+          {
+            "epoch": 52,
+            "train_loss": 0.10584940016269684,
+            "select_relative_mpjpe_mm": 120.05352783203125
+          },
+          {
+            "epoch": 53,
+            "train_loss": 0.10572048276662827,
+            "select_relative_mpjpe_mm": 120.09874725341797
+          },
+          {
+            "epoch": 54,
+            "train_loss": 0.10519985109567642,
+            "select_relative_mpjpe_mm": 120.062744140625
+          },
+          {
+            "epoch": 55,
+            "train_loss": 0.10551777482032776,
+            "select_relative_mpjpe_mm": 120.02995300292969
+          },
+          {
+            "epoch": 56,
+            "train_loss": 0.10541051626205444,
+            "select_relative_mpjpe_mm": 120.08741760253906
+          },
+          {
+            "epoch": 57,
+            "train_loss": 0.10519082844257355,
+            "select_relative_mpjpe_mm": 120.07601928710938
+          },
+          {
+            "epoch": 58,
+            "train_loss": 0.10534213483333588,
+            "select_relative_mpjpe_mm": 120.10194396972656
+          },
+          {
+            "epoch": 59,
+            "train_loss": 0.10531209409236908,
+            "select_relative_mpjpe_mm": 120.08935546875
+          },
+          {
+            "epoch": 60,
+            "train_loss": 0.10541737079620361,
+            "select_relative_mpjpe_mm": 120.09468078613281
+          }
+        ],
+        "best_epoch": 13
+      },
+      "select_trials": {
+        "room_calib_3clip": {
+          "grid": [
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 40,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 143.57827758789062
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 128.01841735839844
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 151.58062744140625
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 138.12545776367188
+                }
+              ],
+              "select_relative_mpjpe_mm": 140.3256950378418
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 40,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 141.28475952148438
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 126.2750015258789
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 143.201416015625
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 132.17462158203125
+                }
+              ],
+              "select_relative_mpjpe_mm": 135.73394966125488
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 80,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 142.61920166015625
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 134.77914428710938
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 164.35826110839844
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 139.79620361328125
+                }
+              ],
+              "select_relative_mpjpe_mm": 145.38820266723633
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 80,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 140.24851989746094
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 127.09781646728516
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 145.59115600585938
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 135.04638671875
+                }
+              ],
+              "select_relative_mpjpe_mm": 136.99596977233887
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 40,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 147.74557495117188
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 142.24832153320312
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 173.463623046875
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 145.77352905273438
+                }
+              ],
+              "select_relative_mpjpe_mm": 152.3077621459961
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 40,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 140.10853576660156
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 131.12010192871094
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 150.00210571289062
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 139.338623046875
+                }
+              ],
+              "select_relative_mpjpe_mm": 140.14234161376953
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 80,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 142.92164611816406
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 141.95333862304688
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 172.31716918945312
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 142.122802734375
+                }
+              ],
+              "select_relative_mpjpe_mm": 149.82873916625977
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 80,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 137.005126953125
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 128.79205322265625
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 154.2415771484375
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 137.92959594726562
+                }
+              ],
+              "select_relative_mpjpe_mm": 139.4920883178711
+            }
+          ],
+          "selected": {
+            "config": {
+              "lr": 0.003,
+              "steps": 40,
+              "reg": 0.01
+            },
+            "pairs": [
+              {
+                "calibrator": "S19",
+                "test_subject": "S20",
+                "relative_mpjpe_mm": 141.28475952148438
+              },
+              {
+                "calibrator": "S20",
+                "test_subject": "S19",
+                "relative_mpjpe_mm": 126.2750015258789
+              },
+              {
+                "calibrator": "S29",
+                "test_subject": "S30",
+                "relative_mpjpe_mm": 143.201416015625
+              },
+              {
+                "calibrator": "S30",
+                "test_subject": "S29",
+                "relative_mpjpe_mm": 132.17462158203125
+              }
+            ],
+            "select_relative_mpjpe_mm": 135.73394966125488
+          }
+        },
+        "room_calib_27clip": {
+          "grid": [
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 40,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 126.9031753540039
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 111.81163787841797
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 126.67704772949219
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 114.78623962402344
+                }
+              ],
+              "select_relative_mpjpe_mm": 120.04452514648438
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 40,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 126.2401351928711
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 109.13701629638672
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 121.27448272705078
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 113.48411560058594
+                }
+              ],
+              "select_relative_mpjpe_mm": 117.53393745422363
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 80,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 126.84416961669922
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 114.25751495361328
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 128.21376037597656
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 116.40536499023438
+                }
+              ],
+              "select_relative_mpjpe_mm": 121.43020248413086
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 80,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 126.0652847290039
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 111.06688690185547
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 123.64029693603516
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 113.44664001464844
+                }
+              ],
+              "select_relative_mpjpe_mm": 118.55477714538574
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 40,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 126.64794921875
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 113.08174896240234
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 126.07283782958984
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 117.6969223022461
+                }
+              ],
+              "select_relative_mpjpe_mm": 120.87486457824707
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 40,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 125.51847076416016
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 112.43257904052734
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 123.81065368652344
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 114.47459411621094
+                }
+              ],
+              "select_relative_mpjpe_mm": 119.05907440185547
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 80,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 128.5701141357422
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 112.09986114501953
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 131.0889434814453
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 122.19721221923828
+                }
+              ],
+              "select_relative_mpjpe_mm": 123.48903274536133
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 80,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 124.93901062011719
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 111.87760162353516
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 126.6012954711914
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 117.12307739257812
+                }
+              ],
+              "select_relative_mpjpe_mm": 120.13524627685547
+            }
+          ],
+          "selected": {
+            "config": {
+              "lr": 0.003,
+              "steps": 40,
+              "reg": 0.01
+            },
+            "pairs": [
+              {
+                "calibrator": "S19",
+                "test_subject": "S20",
+                "relative_mpjpe_mm": 126.2401351928711
+              },
+              {
+                "calibrator": "S20",
+                "test_subject": "S19",
+                "relative_mpjpe_mm": 109.13701629638672
+              },
+              {
+                "calibrator": "S29",
+                "test_subject": "S30",
+                "relative_mpjpe_mm": 121.27448272705078
+              },
+              {
+                "calibrator": "S30",
+                "test_subject": "S29",
+                "relative_mpjpe_mm": 113.48411560058594
+              }
+            ],
+            "select_relative_mpjpe_mm": 117.53393745422363
+          }
+        },
+        "calib_ridge_27clip": {
+          "grid": [
+            {
+              "config": {
+                "alpha": 10
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 144.35304260253906
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 142.90814208984375
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 170.09609985351562
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 167.8892822265625
+                }
+              ],
+              "select_relative_mpjpe_mm": 156.31164169311523
+            },
+            {
+              "config": {
+                "alpha": 100
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 135.97225952148438
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 127.3926773071289
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 142.87603759765625
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 143.89971923828125
+                }
+              ],
+              "select_relative_mpjpe_mm": 137.5351734161377
+            },
+            {
+              "config": {
+                "alpha": 1000
+              },
+              "pairs": [
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 128.96580505371094
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 115.91460418701172
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 124.67546081542969
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 125.14183044433594
+                }
+              ],
+              "select_relative_mpjpe_mm": 123.67442512512207
+            }
+          ],
+          "selected": {
+            "config": {
+              "alpha": 1000
+            },
+            "pairs": [
+              {
+                "calibrator": "S19",
+                "test_subject": "S20",
+                "relative_mpjpe_mm": 128.96580505371094
+              },
+              {
+                "calibrator": "S20",
+                "test_subject": "S19",
+                "relative_mpjpe_mm": 115.91460418701172
+              },
+              {
+                "calibrator": "S29",
+                "test_subject": "S30",
+                "relative_mpjpe_mm": 124.67546081542969
+              },
+              {
+                "calibrator": "S30",
+                "test_subject": "S29",
+                "relative_mpjpe_mm": 125.14183044433594
+              }
+            ],
+            "select_relative_mpjpe_mm": 123.67442512512207
+          }
+        }
+      },
+      "x_mu": [
+        -6.393264417219394e-14,
+        1.2107845548923763e-14,
+        2.5081943222675027e-14,
+        1.4737162025110252e-14,
+        -1.5090325636204355e-14,
+        -1.3396856052890621e-14,
+        -3.320417942334619e-14,
+        -2.976076009979581e-14,
+        -5.090627355416877e-14,
+        -3.976148498451536e-14,
+        2.5997147075590248e-14,
+        -6.491021844914728e-15,
+        4.4329765756085347e-16,
+        -8.36557182575838e-15,
+        -1.9760570539898922e-14,
+        1.8736236656125352e-14,
+        2.7425554638719693e-14,
+        -1.1976999287363708e-14,
+        1.7777024359402586e-14,
+        3.875200467050484e-14,
+        1.937756595807305e-14,
+        -3.1276844043295546e-14,
+        1.2250612105150528e-14,
+        -6.8772354110612725e-15,
+        1.0981992225322923e-14,
+        3.650248675643886e-15,
+        -2.0403187331926448e-14,
+        1.8440269791827543e-14,
+        1.0661348750172755e-14,
+        4.694503927303931e-14,
+        -2.784439337289563e-15,
+        -1.1574033527102841e-14,
+        2.1615713301855084e-14,
+        1.4630190234201507e-14,
+        -2.935143989836464e-14,
+        -6.9541078861893365e-15,
+        4.517538754644952e-14,
+        -7.730174295540303e-15,
+        -1.0861294265503921e-14,
+        -2.681542156021937e-14,
+        2.4771215962238365e-14,
+        -5.073678226142318e-15,
+        2.2732348365890956e-14,
+        -1.3784107657914026e-14,
+        2.1651158242565888e-14,
+        -1.4412087720612997e-14,
+        -9.726946895508015e-15,
+        1.1250670652675513e-15,
+        -2.039640598615073e-14,
+        -7.301813640487806e-15,
+        -1.2540071850589292e-15,
+        -2.7644552889649924e-15,
+        -2.4845639665115916e-14,
+        -4.472151002386099e-14,
+        -4.798106221148499e-14,
+        6.075942242958704e-15,
+        2.13445729732413e-14,
+        9.406196307959469e-12,
+        5.970664240795287e-11,
+        3.092416600569692e-11,
+        -6.044906242230752e-11,
+        2.8337227009345156e-10,
+        -1.915885922132432e-10,
+        -3.902517198284272e-10,
+        1.1771017494055513e-10,
+        -1.4334444742303276e-10,
+        -1.6353085552367475e-10,
+        -2.5818433502244886e-10,
+        1.1354165524446458e-10,
+        1.0362243701989016e-10,
+        1.0897590468905705e-10,
+        -6.158764609409673e-10,
+        -6.154028675542378e-11,
+        4.5637804646503355e-10,
+        -2.8281410546782126e-10,
+        -1.3827755607209724e-10,
+        1.6779663769561637e-10,
+        2.574274300670698e-11,
+        -9.205197715189684e-11,
+        8.544408236499379e-12,
+        -2.2920024211892098e-10,
+        -2.2544941608027003e-11,
+        9.88435444604363e-11,
+        -1.8484233588189625e-10,
+        -1.0219958213042446e-10,
+        1.480171402112873e-10,
+        2.337489368731127e-10,
+        -2.8240121352496317e-10,
+        -6.66396868242991e-11,
+        -3.9248393424173855e-10,
+        -3.14560544278919e-10,
+        -1.8717165317649886e-10,
+        7.218729780600341e-11,
+        -1.1608790317918505e-10,
+        1.868176169317337e-10,
+        8.066022155750474e-11,
+        -8.924164358881104e-12,
+        1.3248184493885873e-10,
+        -9.428091987673248e-12,
+        -2.544724153619171e-10,
+        -9.509643073002394e-11,
+        -3.282684679639658e-10,
+        -1.48192055848817e-10,
+        -2.2013578460100547e-10,
+        -4.894915583975035e-10,
+        6.181818945627526e-11,
+        3.2640348757162485e-10,
+        -1.7071889735209567e-10,
+        1.1619232659354495e-10,
+        -9.44742686859179e-11,
+        -1.834165319625214e-10,
+        7.204797869420076e-11,
+        2.0062443026325205e-11,
+        1.716378150717901e-10,
+        1.0972598524228161e-10,
+        -1.304508445709729e-10,
+        -1.59455934567454e-10,
+        5.153257820467161e-10,
+        2.071246230084256e-10,
+        -3.308566476345476e-10,
+        9.436883219304804e-11,
+        -5.516860232535059e-11,
+        -8.161232800674156e-11,
+        3.2588992615600887e-10,
+        -3.192140995977866e-11,
+        -1.9037408802158318e-11,
+        1.195847448842713e-10,
+        -5.349209963867452e-11,
+        3.6020100790956633e-10,
+        -7.568343174391146e-11,
+        -1.1479305006556473e-10,
+        -3.179856100654632e-10,
+        9.667726341699989e-11,
+        1.3020351463666202e-10,
+        -2.8119337414089784e-10,
+        9.7437197199568e-11,
+        2.970463597318229e-10,
+        -6.205448481455544e-12,
+        -3.336818321653112e-11,
+        1.4142827187146878e-10,
+        -4.9458236117683185e-11,
+        -1.6058814000796673e-11,
+        -1.0348071011190285e-10,
+        -2.4298396628097407e-10,
+        1.1977237257543294e-10,
+        -7.360237419540283e-11,
+        -1.7452193119479875e-12,
+        8.803386492006737e-11,
+        -1.4576884144190672e-10,
+        2.4113466778885595e-10,
+        -3.27618848716682e-10,
+        9.836454567535569e-11,
+        -2.437895441076421e-10,
+        -3.153083349971553e-11,
+        -9.555622959567245e-11,
+        -1.6024370719236458e-10,
+        -1.451479492153851e-10,
+        -5.189660853832656e-11,
+        -9.073392731595575e-11,
+        3.1498897240522794e-11,
+        1.1035791724900434e-10,
+        1.287374651326445e-10,
+        7.440374011347117e-11,
+        -1.4872032771950927e-10,
+        2.680405619681636e-10,
+        6.862891505088342e-11,
+        -2.944371135793489e-11,
+        -2.685756339548817e-10,
+        -9.681213469781014e-11,
+        -1.862144882736061e-10,
+        -4.782308438144867e-10
+      ],
+      "x_sigma": [
+        0.0002088895271299407,
+        0.0001727322378428653,
+        0.0001453231816412881,
+        0.00014199737051967531,
+        0.0001430751581210643,
+        0.0001501399528933689,
+        0.00016589570441283286,
+        0.00016813637921586633,
+        0.00016358081484213471,
+        0.0001692290388746187,
+        0.00019654989591799676,
+        0.0001986483548535034,
+        0.00020312858396209776,
+        0.00018675299361348152,
+        0.00017643241153564304,
+        0.00017378466145601124,
+        0.00017814325110521168,
+        0.00019865836657118052,
+        0.00022531920694746077,
+        0.00014908809680491686,
+        0.00013300476712174714,
+        0.00012420520943123847,
+        0.00012760685058310628,
+        0.0001388246746500954,
+        0.00013865537766832858,
+        0.0001442913489881903,
+        0.00015182550123427063,
+        0.00015625036030542105,
+        0.00017321849009022117,
+        0.00019900551706086844,
+        0.00021481499425135553,
+        0.0002409318694844842,
+        0.00027347097056917846,
+        0.0002656940196175128,
+        0.0002446365833748132,
+        0.00023371868883259594,
+        0.00023293310368899256,
+        0.00027475180104374886,
+        0.00020013553148601204,
+        0.00016553480236325413,
+        0.00015163268835749477,
+        0.00014194440154824406,
+        0.00014106779417488724,
+        0.00014840628136880696,
+        0.00014594498497899622,
+        0.00014685015776194632,
+        0.0001467993570258841,
+        0.000149291823618114,
+        0.00017032146570272744,
+        0.00018014349916484207,
+        0.00017304872744716704,
+        0.00017442811804357916,
+        0.0001654502411838621,
+        0.00015234436432365328,
+        0.0001645941665628925,
+        0.0001790553069440648,
+        0.00020124764705542475,
+        1.1833199262619019,
+        1.313403606414795,
+        1.3273380994796753,
+        1.2659815549850464,
+        1.2505390644073486,
+        1.2924408912658691,
+        1.3430986404418945,
+        1.2999910116195679,
+        1.2899707555770874,
+        1.253536343574524,
+        1.3030799627304077,
+        1.376556634902954,
+        1.4543380737304688,
+        1.4918646812438965,
+        1.4620511531829834,
+        1.4717625379562378,
+        1.441670536994934,
+        1.4466232061386108,
+        1.3960517644882202,
+        1.0868165493011475,
+        1.1862720251083374,
+        1.1220015287399292,
+        1.029827356338501,
+        1.046735167503357,
+        1.1268049478530884,
+        1.1514616012573242,
+        1.1218706369400024,
+        1.0566325187683105,
+        0.9712162613868713,
+        1.0199589729309082,
+        1.1747989654541016,
+        1.30731201171875,
+        1.326369047164917,
+        1.3191813230514526,
+        1.2826857566833496,
+        1.2615150213241577,
+        1.1857291460037231,
+        0.9829766154289246,
+        0.9660117626190186,
+        1.1473956108093262,
+        1.1507261991500854,
+        1.061123013496399,
+        1.0595380067825317,
+        1.1925076246261597,
+        1.2401437759399414,
+        1.1879384517669678,
+        1.1725103855133057,
+        1.1917997598648071,
+        1.2072776556015015,
+        1.284604549407959,
+        1.4186625480651855,
+        1.5172406435012817,
+        1.5295891761779785,
+        1.5226497650146484,
+        1.487951636314392,
+        1.471625566482544,
+        1.3444855213165283,
+        1.1042001247406006,
+        1.2379790544509888,
+        1.2584213018417358,
+        1.2382169961929321,
+        1.2483313083648682,
+        1.2446539402008057,
+        1.2939561605453491,
+        1.2604566812515259,
+        1.1733816862106323,
+        1.0638740062713623,
+        1.0819283723831177,
+        1.1620591878890991,
+        1.2399680614471436,
+        1.29900324344635,
+        1.3070191144943237,
+        1.3498831987380981,
+        1.432809591293335,
+        1.4110605716705322,
+        1.2631351947784424,
+        1.1234668493270874,
+        1.2361418008804321,
+        1.182144045829773,
+        1.1041958332061768,
+        1.1075890064239502,
+        1.1240335702896118,
+        1.0992006063461304,
+        1.0828580856323242,
+        1.0955537557601929,
+        1.0785399675369263,
+        1.166193962097168,
+        1.2688078880310059,
+        1.3430811166763306,
+        1.3384428024291992,
+        1.2633689641952515,
+        1.2644257545471191,
+        1.297390103340149,
+        1.2763394117355347,
+        1.1463422775268555,
+        0.8458091020584106,
+        0.9697592258453369,
+        0.9255499839782715,
+        0.8705705404281616,
+        0.9096891283988953,
+        0.9789934158325195,
+        1.002707839012146,
+        0.9642693996429443,
+        0.9379291534423828,
+        0.9407269954681396,
+        0.9602396488189697,
+        1.0534199476242065,
+        1.2329787015914917,
+        1.3814672231674194,
+        1.4288078546524048,
+        1.3821603059768677,
+        1.3310731649398804,
+        1.3058620691299438,
+        1.2000136375427246
+      ],
+      "anchor": [
+        [
+          -0.1007479727268219,
+          -0.00021176139125600457,
+          -6.552523700520396e-05
+        ],
+        [
+          -0.11666645854711533,
+          0.3748132884502411,
+          -0.010044432245194912
+        ],
+        [
+          -0.1178857833147049,
+          0.7417587041854858,
+          0.003619458992034197
+        ],
+        [
+          0.1007479727268219,
+          0.0002117612020811066,
+          6.552570994244888e-05
+        ],
+        [
+          0.11230596154928207,
+          0.3739980459213257,
+          -0.008633858524262905
+        ],
+        [
+          0.11715883761644363,
+          0.746105432510376,
+          0.002617764286696911
+        ],
+        [
+          0.0044666980393230915,
+          -0.272778183221817,
+          -0.007800790015608072
+        ],
+        [
+          0.008933396078646183,
+          -0.545556366443634,
+          -0.015601582825183868
+        ],
+        [
+          0.009523250162601471,
+          -0.658476710319519,
+          -0.04040256142616272
+        ],
+        [
+          0.009761896915733814,
+          -0.7174592614173889,
+          -0.0075408159755170345
+        ],
+        [
+          0.14800335466861725,
+          -0.48287320137023926,
+          -0.004030935931950808
+        ],
+        [
+          0.24205799400806427,
+          -0.2755199670791626,
+          0.013550928793847561
+        ],
+        [
+          0.2424720823764801,
+          -0.13582925498485565,
+          -0.01829436421394348
+        ],
+        [
+          -0.13312159478664398,
+          -0.48932772874832153,
+          -0.004562417510896921
+        ],
+        [
+          -0.22112871706485748,
+          -0.28166311979293823,
+          0.0049683935940265656
+        ],
+        [
+          -0.22541925311088562,
+          -0.14550456404685974,
+          -0.02654620260000229
+        ]
+      ],
+      "checkpoint": "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\my_method\\RoomCalibProbe\\checkpoints\\room_calib_probe_E01_E03\\E01.pt"
+    },
+    "E02": {
+      "subjects": {
+        "fit": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06",
+          "S07",
+          "S08",
+          "S21",
+          "S22",
+          "S23",
+          "S24",
+          "S25",
+          "S26",
+          "S27",
+          "S28"
+        ],
+        "select": [
+          "S09",
+          "S10",
+          "S29",
+          "S30"
+        ],
+        "held": [
+          "S11",
+          "S12",
+          "S13",
+          "S14",
+          "S15",
+          "S16",
+          "S17",
+          "S18",
+          "S19",
+          "S20"
+        ]
+      },
+      "selected_actions": [
+        "A16",
+        "A15",
+        "A26"
+      ],
+      "fit_action_energy": {
+        "A01": 0.07855106145143509,
+        "A04": 0.06031502038240433,
+        "A05": 0.05794239044189453,
+        "A06": 0.11154220998287201,
+        "A09": 0.08634243905544281,
+        "A10": 0.09298314154148102,
+        "A12": 0.119044229388237,
+        "A15": 0.21563154458999634,
+        "A16": 0.2215525209903717,
+        "A19": 0.152963787317276,
+        "A20": 0.1427278369665146,
+        "A21": 0.1435510218143463,
+        "A22": 0.11232242733240128,
+        "A23": 0.11609999090433121,
+        "A24": 0.055694084614515305,
+        "A25": 0.052935078740119934,
+        "A26": 0.15331487357616425,
+        "A27": 0.07849416881799698
+      },
+      "training": {
+        "pose_ae_history": [
+          0.25868263840675354,
+          0.12284348160028458,
+          0.108019158244133,
+          0.09828092157840729,
+          0.09136950224637985,
+          0.08248454332351685,
+          0.07727258652448654,
+          0.07232332974672318,
+          0.06631552428007126,
+          0.05883471667766571,
+          0.05670129880309105,
+          0.0530344657599926,
+          0.05058341100811958,
+          0.04866047203540802,
+          0.0467618964612484,
+          0.046308111399412155,
+          0.04412667080760002,
+          0.04303399845957756,
+          0.04111684858798981,
+          0.04199115186929703,
+          0.041422173380851746,
+          0.04079607129096985,
+          0.03839707747101784,
+          0.03826344758272171,
+          0.03697145730257034,
+          0.03700437769293785,
+          0.03565434366464615,
+          0.03504015505313873,
+          0.03511090576648712,
+          0.034161049872636795,
+          0.034024808555841446,
+          0.03312734514474869,
+          0.03269109129905701,
+          0.03201090544462204,
+          0.031497471034526825,
+          0.03174801170825958,
+          0.030460283160209656,
+          0.030963782221078873,
+          0.029907990247011185,
+          0.029107660055160522,
+          0.029043272137641907,
+          0.029001615941524506,
+          0.028473109006881714,
+          0.02817542292177677,
+          0.02780173532664776,
+          0.02734748087823391,
+          0.026917124167084694,
+          0.027066001668572426,
+          0.02662956714630127,
+          0.026535430923104286,
+          0.02609056420624256,
+          0.025863440707325935,
+          0.0256508681923151,
+          0.0255520548671484,
+          0.025448616594076157,
+          0.025234254077076912,
+          0.025353657081723213,
+          0.02485644444823265,
+          0.024790508672595024,
+          0.024605808779597282,
+          0.0244399793446064,
+          0.024421153590083122,
+          0.024346627295017242,
+          0.024353589862585068,
+          0.024201031774282455,
+          0.024097302928566933,
+          0.024089571088552475,
+          0.023960143327713013,
+          0.023897232487797737,
+          0.023819444701075554,
+          0.023785758763551712,
+          0.02375972457230091,
+          0.023715665563941002,
+          0.02365618757903576,
+          0.02362859435379505,
+          0.0236100684851408,
+          0.023586655035614967,
+          0.023566951975226402,
+          0.02355971187353134,
+          0.023553071543574333
+        ],
+        "fit_ae_recon_mm": 22.960620880126953,
+        "encoder_history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.2908584177494049,
+            "select_relative_mpjpe_mm": 135.97886657714844
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.16641683876514435,
+            "select_relative_mpjpe_mm": 119.93025207519531
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.1539827436208725,
+            "select_relative_mpjpe_mm": 116.5738296508789
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.1473192572593689,
+            "select_relative_mpjpe_mm": 117.32095336914062
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.14586982131004333,
+            "select_relative_mpjpe_mm": 113.86104583740234
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.14090529084205627,
+            "select_relative_mpjpe_mm": 113.08756256103516
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.13977952301502228,
+            "select_relative_mpjpe_mm": 111.67434692382812
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.13814935088157654,
+            "select_relative_mpjpe_mm": 113.843505859375
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.13604936003684998,
+            "select_relative_mpjpe_mm": 113.8201904296875
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.1359112560749054,
+            "select_relative_mpjpe_mm": 116.07380676269531
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.1344110667705536,
+            "select_relative_mpjpe_mm": 115.92510986328125
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.1334061622619629,
+            "select_relative_mpjpe_mm": 111.9168930053711
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.13091708719730377,
+            "select_relative_mpjpe_mm": 112.6093978881836
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.12953239679336548,
+            "select_relative_mpjpe_mm": 112.03238677978516
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.12979981303215027,
+            "select_relative_mpjpe_mm": 114.55973815917969
+          },
+          {
+            "epoch": 16,
+            "train_loss": 0.12988071143627167,
+            "select_relative_mpjpe_mm": 114.13343048095703
+          },
+          {
+            "epoch": 17,
+            "train_loss": 0.12631972134113312,
+            "select_relative_mpjpe_mm": 114.22545623779297
+          },
+          {
+            "epoch": 18,
+            "train_loss": 0.12552398443222046,
+            "select_relative_mpjpe_mm": 112.2317886352539
+          },
+          {
+            "epoch": 19,
+            "train_loss": 0.12415875494480133,
+            "select_relative_mpjpe_mm": 112.07515716552734
+          },
+          {
+            "epoch": 20,
+            "train_loss": 0.12355594336986542,
+            "select_relative_mpjpe_mm": 113.82259368896484
+          },
+          {
+            "epoch": 21,
+            "train_loss": 0.12388396263122559,
+            "select_relative_mpjpe_mm": 113.92765808105469
+          },
+          {
+            "epoch": 22,
+            "train_loss": 0.12239404767751694,
+            "select_relative_mpjpe_mm": 112.96449279785156
+          },
+          {
+            "epoch": 23,
+            "train_loss": 0.12077658623456955,
+            "select_relative_mpjpe_mm": 111.42439270019531
+          },
+          {
+            "epoch": 24,
+            "train_loss": 0.1198699027299881,
+            "select_relative_mpjpe_mm": 111.82373046875
+          },
+          {
+            "epoch": 25,
+            "train_loss": 0.11924298852682114,
+            "select_relative_mpjpe_mm": 112.29793548583984
+          },
+          {
+            "epoch": 26,
+            "train_loss": 0.1187596321105957,
+            "select_relative_mpjpe_mm": 112.92415618896484
+          },
+          {
+            "epoch": 27,
+            "train_loss": 0.1174015998840332,
+            "select_relative_mpjpe_mm": 112.93883514404297
+          },
+          {
+            "epoch": 28,
+            "train_loss": 0.11729197949171066,
+            "select_relative_mpjpe_mm": 113.3197021484375
+          },
+          {
+            "epoch": 29,
+            "train_loss": 0.11628445982933044,
+            "select_relative_mpjpe_mm": 113.03455352783203
+          },
+          {
+            "epoch": 30,
+            "train_loss": 0.11533328145742416,
+            "select_relative_mpjpe_mm": 112.32896423339844
+          },
+          {
+            "epoch": 31,
+            "train_loss": 0.1143641397356987,
+            "select_relative_mpjpe_mm": 112.73908233642578
+          },
+          {
+            "epoch": 32,
+            "train_loss": 0.11361726373434067,
+            "select_relative_mpjpe_mm": 112.93524169921875
+          },
+          {
+            "epoch": 33,
+            "train_loss": 0.11339997500181198,
+            "select_relative_mpjpe_mm": 113.34744262695312
+          },
+          {
+            "epoch": 34,
+            "train_loss": 0.1123478040099144,
+            "select_relative_mpjpe_mm": 113.24174499511719
+          },
+          {
+            "epoch": 35,
+            "train_loss": 0.11250372976064682,
+            "select_relative_mpjpe_mm": 113.58565521240234
+          },
+          {
+            "epoch": 36,
+            "train_loss": 0.11124306172132492,
+            "select_relative_mpjpe_mm": 113.15938568115234
+          },
+          {
+            "epoch": 37,
+            "train_loss": 0.11072398722171783,
+            "select_relative_mpjpe_mm": 112.53121185302734
+          },
+          {
+            "epoch": 38,
+            "train_loss": 0.10959399491548538,
+            "select_relative_mpjpe_mm": 112.439697265625
+          },
+          {
+            "epoch": 39,
+            "train_loss": 0.10918974876403809,
+            "select_relative_mpjpe_mm": 114.15862274169922
+          },
+          {
+            "epoch": 40,
+            "train_loss": 0.10863158851861954,
+            "select_relative_mpjpe_mm": 113.2398452758789
+          },
+          {
+            "epoch": 41,
+            "train_loss": 0.10824256390333176,
+            "select_relative_mpjpe_mm": 113.80416870117188
+          },
+          {
+            "epoch": 42,
+            "train_loss": 0.10770221054553986,
+            "select_relative_mpjpe_mm": 113.43840026855469
+          },
+          {
+            "epoch": 43,
+            "train_loss": 0.10710445046424866,
+            "select_relative_mpjpe_mm": 112.68753051757812
+          },
+          {
+            "epoch": 44,
+            "train_loss": 0.10668252408504486,
+            "select_relative_mpjpe_mm": 113.25214385986328
+          },
+          {
+            "epoch": 45,
+            "train_loss": 0.10646161437034607,
+            "select_relative_mpjpe_mm": 113.55835723876953
+          },
+          {
+            "epoch": 46,
+            "train_loss": 0.10604066401720047,
+            "select_relative_mpjpe_mm": 113.17992401123047
+          },
+          {
+            "epoch": 47,
+            "train_loss": 0.10575125366449356,
+            "select_relative_mpjpe_mm": 113.24989318847656
+          },
+          {
+            "epoch": 48,
+            "train_loss": 0.1054990291595459,
+            "select_relative_mpjpe_mm": 112.85674285888672
+          },
+          {
+            "epoch": 49,
+            "train_loss": 0.10505492985248566,
+            "select_relative_mpjpe_mm": 113.51287841796875
+          },
+          {
+            "epoch": 50,
+            "train_loss": 0.1048739030957222,
+            "select_relative_mpjpe_mm": 113.2588882446289
+          },
+          {
+            "epoch": 51,
+            "train_loss": 0.10456700623035431,
+            "select_relative_mpjpe_mm": 113.64204406738281
+          },
+          {
+            "epoch": 52,
+            "train_loss": 0.10454020649194717,
+            "select_relative_mpjpe_mm": 113.1864013671875
+          },
+          {
+            "epoch": 53,
+            "train_loss": 0.10437589883804321,
+            "select_relative_mpjpe_mm": 113.4285659790039
+          },
+          {
+            "epoch": 54,
+            "train_loss": 0.10411164909601212,
+            "select_relative_mpjpe_mm": 113.14472961425781
+          },
+          {
+            "epoch": 55,
+            "train_loss": 0.10420969873666763,
+            "select_relative_mpjpe_mm": 113.14115142822266
+          },
+          {
+            "epoch": 56,
+            "train_loss": 0.10397294908761978,
+            "select_relative_mpjpe_mm": 113.23529815673828
+          },
+          {
+            "epoch": 57,
+            "train_loss": 0.10424888134002686,
+            "select_relative_mpjpe_mm": 113.24765014648438
+          },
+          {
+            "epoch": 58,
+            "train_loss": 0.1040530726313591,
+            "select_relative_mpjpe_mm": 113.23798370361328
+          },
+          {
+            "epoch": 59,
+            "train_loss": 0.10417169332504272,
+            "select_relative_mpjpe_mm": 113.17852783203125
+          },
+          {
+            "epoch": 60,
+            "train_loss": 0.10394629836082458,
+            "select_relative_mpjpe_mm": 113.18722534179688
+          }
+        ],
+        "best_epoch": 23
+      },
+      "select_trials": {
+        "room_calib_3clip": {
+          "grid": [
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 40,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 126.33847045898438
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 121.25050354003906
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 154.5684814453125
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 134.05068969726562
+                }
+              ],
+              "select_relative_mpjpe_mm": 134.0520362854004
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 40,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 123.8229751586914
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 119.76802825927734
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 147.77713012695312
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 129.68153381347656
+                }
+              ],
+              "select_relative_mpjpe_mm": 130.2624168395996
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 80,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 131.22604370117188
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 122.35334777832031
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 154.31016540527344
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 138.56536865234375
+                }
+              ],
+              "select_relative_mpjpe_mm": 136.61373138427734
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 80,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 129.07627868652344
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 118.541748046875
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 141.7533416748047
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 132.0822296142578
+                }
+              ],
+              "select_relative_mpjpe_mm": 130.36339950561523
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 40,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 132.94981384277344
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 123.74374389648438
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 165.78724670410156
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 146.6945037841797
+                }
+              ],
+              "select_relative_mpjpe_mm": 142.29382705688477
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 40,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 127.62886047363281
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 117.51087188720703
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 144.93563842773438
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 132.92178344726562
+                }
+              ],
+              "select_relative_mpjpe_mm": 130.74928855895996
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 80,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 134.86886596679688
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 125.25531768798828
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 173.9790496826172
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 143.79586791992188
+                }
+              ],
+              "select_relative_mpjpe_mm": 144.47477531433105
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 80,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 132.7510986328125
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 117.74308013916016
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 146.29246520996094
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 132.91226196289062
+                }
+              ],
+              "select_relative_mpjpe_mm": 132.42472648620605
+            }
+          ],
+          "selected": {
+            "config": {
+              "lr": 0.003,
+              "steps": 40,
+              "reg": 0.01
+            },
+            "pairs": [
+              {
+                "calibrator": "S09",
+                "test_subject": "S10",
+                "relative_mpjpe_mm": 123.8229751586914
+              },
+              {
+                "calibrator": "S10",
+                "test_subject": "S09",
+                "relative_mpjpe_mm": 119.76802825927734
+              },
+              {
+                "calibrator": "S29",
+                "test_subject": "S30",
+                "relative_mpjpe_mm": 147.77713012695312
+              },
+              {
+                "calibrator": "S30",
+                "test_subject": "S29",
+                "relative_mpjpe_mm": 129.68153381347656
+              }
+            ],
+            "select_relative_mpjpe_mm": 130.2624168395996
+          }
+        },
+        "room_calib_27clip": {
+          "grid": [
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 40,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 111.85983276367188
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 115.69395446777344
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 125.74036407470703
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 120.54176330566406
+                }
+              ],
+              "select_relative_mpjpe_mm": 118.4589786529541
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 40,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 108.83589172363281
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 114.46791076660156
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 120.73641967773438
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 114.5231704711914
+                }
+              ],
+              "select_relative_mpjpe_mm": 114.64084815979004
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 80,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 112.74467468261719
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 118.23695373535156
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 132.71279907226562
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 122.10857391357422
+                }
+              ],
+              "select_relative_mpjpe_mm": 121.45075035095215
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 80,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 110.68132019042969
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 115.15139770507812
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 121.106689453125
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 117.9376449584961
+                }
+              ],
+              "select_relative_mpjpe_mm": 116.21926307678223
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 40,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 112.89401245117188
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 118.37091064453125
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 129.71856689453125
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 122.8082504272461
+                }
+              ],
+              "select_relative_mpjpe_mm": 120.94793510437012
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 40,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 111.88200378417969
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 114.20308685302734
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 123.58712768554688
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 114.9977035522461
+                }
+              ],
+              "select_relative_mpjpe_mm": 116.16748046875
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 80,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 112.66425323486328
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 117.14764404296875
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 138.85812377929688
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 123.24256896972656
+                }
+              ],
+              "select_relative_mpjpe_mm": 122.97814750671387
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 80,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 112.6981201171875
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 114.24517822265625
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 126.5677490234375
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 116.38642120361328
+                }
+              ],
+              "select_relative_mpjpe_mm": 117.47436714172363
+            }
+          ],
+          "selected": {
+            "config": {
+              "lr": 0.003,
+              "steps": 40,
+              "reg": 0.01
+            },
+            "pairs": [
+              {
+                "calibrator": "S09",
+                "test_subject": "S10",
+                "relative_mpjpe_mm": 108.83589172363281
+              },
+              {
+                "calibrator": "S10",
+                "test_subject": "S09",
+                "relative_mpjpe_mm": 114.46791076660156
+              },
+              {
+                "calibrator": "S29",
+                "test_subject": "S30",
+                "relative_mpjpe_mm": 120.73641967773438
+              },
+              {
+                "calibrator": "S30",
+                "test_subject": "S29",
+                "relative_mpjpe_mm": 114.5231704711914
+              }
+            ],
+            "select_relative_mpjpe_mm": 114.64084815979004
+          }
+        },
+        "calib_ridge_27clip": {
+          "grid": [
+            {
+              "config": {
+                "alpha": 10
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 122.59003448486328
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 120.46993255615234
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 170.09609985351562
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 167.8892822265625
+                }
+              ],
+              "select_relative_mpjpe_mm": 145.26133728027344
+            },
+            {
+              "config": {
+                "alpha": 100
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 118.1068115234375
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 115.56564331054688
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 142.87603759765625
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 143.89971923828125
+                }
+              ],
+              "select_relative_mpjpe_mm": 130.11205291748047
+            },
+            {
+              "config": {
+                "alpha": 1000
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 114.9365005493164
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 111.3356704711914
+                },
+                {
+                  "calibrator": "S29",
+                  "test_subject": "S30",
+                  "relative_mpjpe_mm": 124.67546081542969
+                },
+                {
+                  "calibrator": "S30",
+                  "test_subject": "S29",
+                  "relative_mpjpe_mm": 125.14183044433594
+                }
+              ],
+              "select_relative_mpjpe_mm": 119.02236557006836
+            }
+          ],
+          "selected": {
+            "config": {
+              "alpha": 1000
+            },
+            "pairs": [
+              {
+                "calibrator": "S09",
+                "test_subject": "S10",
+                "relative_mpjpe_mm": 114.9365005493164
+              },
+              {
+                "calibrator": "S10",
+                "test_subject": "S09",
+                "relative_mpjpe_mm": 111.3356704711914
+              },
+              {
+                "calibrator": "S29",
+                "test_subject": "S30",
+                "relative_mpjpe_mm": 124.67546081542969
+              },
+              {
+                "calibrator": "S30",
+                "test_subject": "S29",
+                "relative_mpjpe_mm": 125.14183044433594
+              }
+            ],
+            "select_relative_mpjpe_mm": 119.02236557006836
+          }
+        }
+      },
+      "x_mu": [
+        -5.045413753131979e-14,
+        8.730587968883412e-15,
+        3.82043775413142e-14,
+        3.823758123284657e-14,
+        -3.4881101371002365e-14,
+        8.067949859081637e-15,
+        1.5952866062656987e-14,
+        -2.81281176464903e-14,
+        -4.016934828927725e-14,
+        -9.931314769856796e-15,
+        4.533369461615956e-15,
+        4.666226240579614e-14,
+        -4.251056429614708e-14,
+        -4.981122597182662e-14,
+        -5.55553968442906e-14,
+        -6.4229178548566405e-15,
+        4.008766064360228e-16,
+        8.893590142220083e-15,
+        -1.7396496501914487e-14,
+        -1.7034234062900978e-14,
+        -2.661369049943539e-14,
+        2.11152692959583e-14,
+        -2.591527795310633e-15,
+        -1.3638062237148439e-14,
+        -2.9093559023507173e-14,
+        3.7994791096977384e-14,
+        -1.7447771217860052e-15,
+        -2.1186674173411836e-14,
+        1.530607001006771e-14,
+        3.7701653322723405e-14,
+        1.9178027018556566e-14,
+        2.6173446819165863e-14,
+        -4.172168863105126e-14,
+        -8.194042571741701e-15,
+        2.4604145489656032e-14,
+        -2.9443607247421275e-14,
+        2.7456884693372735e-14,
+        3.850257718446097e-14,
+        2.0676277530384812e-14,
+        3.466099816559244e-14,
+        2.393231029611297e-15,
+        2.2952256753723012e-14,
+        4.834125026681067e-15,
+        7.133347257608398e-15,
+        -1.743901247366897e-14,
+        4.346516026330731e-14,
+        -6.155948739991609e-15,
+        -6.932356164807141e-14,
+        -2.6779736062151546e-14,
+        -1.2307274374157105e-14,
+        4.181935152986968e-14,
+        -3.234145603777695e-14,
+        -1.8207637275061833e-14,
+        2.4833633820121534e-15,
+        -3.190511548532837e-14,
+        -5.081046735157073e-14,
+        -1.7026072053421236e-14,
+        -7.786420119781923e-11,
+        -2.996737857863252e-10,
+        -2.357901929261885e-10,
+        -2.1734902072578777e-11,
+        3.085288274862208e-11,
+        2.500153695184082e-10,
+        8.460052103309579e-11,
+        6.17647946676847e-11,
+        1.365266094621731e-10,
+        -7.873326990370799e-11,
+        -3.1987770765518064e-10,
+        -1.9149545837926496e-10,
+        -1.5121529028938596e-11,
+        -8.738248319373199e-11,
+        2.969500340066489e-11,
+        1.7103654603722873e-10,
+        7.922103251178925e-11,
+        -6.312903758770583e-12,
+        -7.356532050195597e-11,
+        7.269489871175594e-11,
+        1.046862076192756e-11,
+        -1.43206002611862e-10,
+        -8.055735939427322e-11,
+        -4.405917297667372e-10,
+        3.1165384162257226e-10,
+        8.707451426559487e-11,
+        -1.532532295511757e-10,
+        7.056929346438423e-11,
+        4.1763155433915955e-11,
+        -1.4662068781312598e-10,
+        -1.9837191611582483e-10,
+        -1.3431515448469877e-11,
+        2.0773878450786043e-10,
+        3.405215692753316e-11,
+        -2.0478636841847475e-10,
+        1.9114783367246702e-10,
+        1.7379062078326513e-10,
+        2.1931580163059294e-10,
+        -1.676897648517084e-10,
+        3.1354929763693917e-10,
+        -4.2349967976917924e-10,
+        1.9119195115990806e-10,
+        2.660076603433481e-10,
+        -2.8749802538641234e-10,
+        9.765092900959615e-11,
+        -1.6867926500019337e-10,
+        -2.945802768383743e-10,
+        -2.1531343374903145e-10,
+        -1.9888359015229895e-10,
+        1.1425746460069774e-10,
+        -1.2254801340372268e-10,
+        -2.3640597812679687e-10,
+        -4.1558856356260776e-10,
+        2.2143838845911645e-11,
+        -5.283027348923497e-10,
+        3.5725287311771936e-11,
+        1.1879541794712623e-10,
+        6.294865323441812e-11,
+        -3.562270201040718e-10,
+        -1.2240754243553198e-10,
+        4.5920353630712896e-10,
+        2.423884148949895e-10,
+        -2.370688090280737e-10,
+        4.014135135399499e-10,
+        3.802024667320936e-11,
+        -3.370480283759747e-10,
+        2.3342114352509213e-10,
+        -7.625607784111921e-11,
+        8.640527876524473e-11,
+        8.920037625204102e-11,
+        2.2575679173297836e-11,
+        2.038319096842045e-10,
+        1.2147446937227357e-10,
+        1.0876242961810334e-10,
+        -8.078401142475045e-11,
+        1.0408543471562837e-10,
+        -2.0168541836618203e-10,
+        2.5403535178214476e-11,
+        2.965626442336111e-12,
+        1.1316472064981653e-11,
+        -4.9332340296137644e-11,
+        -1.48775228248077e-11,
+        2.413547972590635e-10,
+        -7.028002485531815e-11,
+        -2.1096453750590882e-10,
+        2.353484351846902e-10,
+        -5.858577512007912e-11,
+        8.64602694994332e-11,
+        3.560144679060073e-10,
+        -1.003740215943516e-10,
+        -4.178220269768218e-10,
+        -1.5895314231517688e-10,
+        1.0102818581714246e-10,
+        -1.2293337181557007e-10,
+        7.622205644430835e-11,
+        -4.298657541035311e-10,
+        -7.157453796313717e-11,
+        -3.617414007228703e-11,
+        -2.005942356664292e-10,
+        1.7150560138734505e-10,
+        6.874045083149483e-11,
+        -2.088712258707659e-10,
+        1.1003967875788945e-10,
+        2.3771870583111365e-10,
+        2.365910800605775e-10,
+        -3.128021799914116e-11,
+        5.019905498226951e-12,
+        1.0114389187299011e-10,
+        -1.6114291845337192e-10,
+        2.9410565649534703e-10,
+        -2.5267379855087313e-10,
+        6.93317903088797e-11,
+        -1.7823777176406708e-10,
+        -2.6627984539562277e-11
+      ],
+      "x_sigma": [
+        0.0002371628361288458,
+        0.00019289141346234828,
+        0.0001889559207484126,
+        0.0001771417009877041,
+        0.00017534205107949674,
+        0.00016220877296291292,
+        0.0001606519363122061,
+        0.00016239141405094415,
+        0.00016439470346085727,
+        0.0001825500512495637,
+        0.0002112623187713325,
+        0.00020911397587042302,
+        0.00021763505355920643,
+        0.00019929290283471346,
+        0.00018591622938401997,
+        0.0001769274822436273,
+        0.00017418114293832332,
+        0.00018798920791596174,
+        0.00021125769126228988,
+        0.00022379966685548425,
+        0.00021425369777716696,
+        0.00020779031910933554,
+        0.00017202450544573367,
+        0.00016302168660331517,
+        0.00014911334437783808,
+        0.00014240475138649344,
+        0.00015000623534433544,
+        0.00015819823602214456,
+        0.00018592482956591994,
+        0.00021483859745785594,
+        0.0002102219732478261,
+        0.00023265946947503835,
+        0.0002505659940652549,
+        0.00025212677428498864,
+        0.00023100948601495475,
+        0.00022370825172401965,
+        0.0002300761261722073,
+        0.00026338748284615576,
+        0.00026007750420831144,
+        0.00021345446293707937,
+        0.00019436988804955035,
+        0.00018965725030284375,
+        0.00017574445519130677,
+        0.00016745171160437167,
+        0.00016902503557503223,
+        0.00017861025116872042,
+        0.00019303376029711217,
+        0.00019340173457749188,
+        0.00022573774913325906,
+        0.00021678135090041906,
+        0.00020857418712694198,
+        0.00019578127830754966,
+        0.00017379185010213405,
+        0.00016810258966870606,
+        0.0001873636501841247,
+        0.00019801966845989227,
+        0.00022192376491148025,
+        1.113639235496521,
+        1.2767714262008667,
+        1.333154320716858,
+        1.2993428707122803,
+        1.287819266319275,
+        1.2466970682144165,
+        1.193503975868225,
+        1.1851903200149536,
+        1.2060495615005493,
+        1.199668049812317,
+        1.2241089344024658,
+        1.240947961807251,
+        1.2670090198516846,
+        1.2688666582107544,
+        1.233754277229309,
+        1.2362520694732666,
+        1.306795358657837,
+        1.2982980012893677,
+        1.1487724781036377,
+        1.0681146383285522,
+        1.1868094205856323,
+        1.196908712387085,
+        1.161271095275879,
+        1.1621651649475098,
+        1.1858083009719849,
+        1.2162973880767822,
+        1.2136591672897339,
+        1.1916451454162598,
+        1.152829885482788,
+        1.2255566120147705,
+        1.2365696430206299,
+        1.293851375579834,
+        1.3142415285110474,
+        1.326877236366272,
+        1.3422950506210327,
+        1.3247880935668945,
+        1.2354507446289062,
+        1.059346318244934,
+        0.9815606474876404,
+        1.1494733095169067,
+        1.2148224115371704,
+        1.1930723190307617,
+        1.182752013206482,
+        1.1711459159851074,
+        1.1670823097229004,
+        1.1491951942443848,
+        1.1529568433761597,
+        1.1886478662490845,
+        1.2251029014587402,
+        1.2641220092773438,
+        1.3380979299545288,
+        1.4199165105819702,
+        1.4326577186584473,
+        1.3805006742477417,
+        1.3632298707962036,
+        1.3560682535171509,
+        1.2210525274276733,
+        1.169661045074463,
+        1.3551278114318848,
+        1.4159091711044312,
+        1.3715981245040894,
+        1.2900513410568237,
+        1.2052922248840332,
+        1.1896333694458008,
+        1.1931626796722412,
+        1.179010033607483,
+        1.122214674949646,
+        1.1145738363265991,
+        1.1393382549285889,
+        1.1818158626556396,
+        1.2192414999008179,
+        1.2368180751800537,
+        1.244300127029419,
+        1.3074772357940674,
+        1.2999051809310913,
+        1.1526908874511719,
+        1.027604579925537,
+        1.1114842891693115,
+        1.1359543800354004,
+        1.12749445438385,
+        1.1260215044021606,
+        1.1203291416168213,
+        1.1422942876815796,
+        1.1720476150512695,
+        1.2055792808532715,
+        1.20993971824646,
+        1.2644685506820679,
+        1.2906378507614136,
+        1.3115692138671875,
+        1.306118369102478,
+        1.3146355152130127,
+        1.3124464750289917,
+        1.3226693868637085,
+        1.2802362442016602,
+        1.1096259355545044,
+        0.990986704826355,
+        1.1502798795700073,
+        1.2187529802322388,
+        1.2078312635421753,
+        1.1713262796401978,
+        1.1340479850769043,
+        1.1053802967071533,
+        1.106278419494629,
+        1.118822693824768,
+        1.1318811178207397,
+        1.1543307304382324,
+        1.1076596975326538,
+        1.1948765516281128,
+        1.344441533088684,
+        1.424399495124817,
+        1.407435417175293,
+        1.3508692979812622,
+        1.2792549133300781,
+        1.1323498487472534
+      ],
+      "anchor": [
+        [
+          -0.10229227691888809,
+          -0.0002666365180630237,
+          -0.0001538989890832454
+        ],
+        [
+          -0.11597196012735367,
+          0.3760243058204651,
+          -0.012667283415794373
+        ],
+        [
+          -0.11792857199907303,
+          0.7435093522071838,
+          0.0025850434321910143
+        ],
+        [
+          0.10229227691888809,
+          0.00026663648895919323,
+          0.0001538987853564322
+        ],
+        [
+          0.10983183979988098,
+          0.3754311501979828,
+          -0.007809798698872328
+        ],
+        [
+          0.11132824420928955,
+          0.7490397691726685,
+          0.00347385392524302
+        ],
+        [
+          0.0048890686593949795,
+          -0.272271066904068,
+          -0.008829440921545029
+        ],
+        [
+          0.009778136387467384,
+          -0.544542133808136,
+          -0.017658891156315804
+        ],
+        [
+          0.015795715153217316,
+          -0.6521251797676086,
+          -0.04479126259684563
+        ],
+        [
+          0.015509377233684063,
+          -0.712313175201416,
+          -0.012947030365467072
+        ],
+        [
+          0.14771892130374908,
+          -0.48612961173057556,
+          -0.0052155195735394955
+        ],
+        [
+          0.23866255581378937,
+          -0.2741781771183014,
+          0.007346841506659985
+        ],
+        [
+          0.24631692469120026,
+          -0.1455956995487213,
+          -0.030532145872712135
+        ],
+        [
+          -0.13484889268875122,
+          -0.49300533533096313,
+          -0.004484261851757765
+        ],
+        [
+          -0.22668714821338654,
+          -0.2884984016418457,
+          0.0024638657923787832
+        ],
+        [
+          -0.23642629384994507,
+          -0.15780970454216003,
+          -0.03454726189374924
+        ]
+      ],
+      "checkpoint": "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\my_method\\RoomCalibProbe\\checkpoints\\room_calib_probe_E01_E03\\E02.pt"
+    },
+    "E03": {
+      "subjects": {
+        "fit": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06",
+          "S07",
+          "S08",
+          "S11",
+          "S12",
+          "S13",
+          "S14",
+          "S15",
+          "S16",
+          "S17",
+          "S18"
+        ],
+        "select": [
+          "S09",
+          "S10",
+          "S19",
+          "S20"
+        ],
+        "held": [
+          "S21",
+          "S22",
+          "S23",
+          "S24",
+          "S25",
+          "S26",
+          "S27",
+          "S28",
+          "S29",
+          "S30"
+        ]
+      },
+      "selected_actions": [
+        "A15",
+        "A16",
+        "A26"
+      ],
+      "fit_action_energy": {
+        "A01": 0.08129319548606873,
+        "A04": 0.058790311217308044,
+        "A05": 0.0573873370885849,
+        "A06": 0.11632722616195679,
+        "A09": 0.09023715555667877,
+        "A10": 0.09267209470272064,
+        "A12": 0.1170809417963028,
+        "A15": 0.21742376685142517,
+        "A16": 0.20844542980194092,
+        "A19": 0.1527111977338791,
+        "A20": 0.1397586464881897,
+        "A21": 0.14223310351371765,
+        "A22": 0.11088484525680542,
+        "A23": 0.10717374086380005,
+        "A24": 0.05590111017227173,
+        "A25": 0.053210075944662094,
+        "A26": 0.16361597180366516,
+        "A27": 0.08616110682487488
+      },
+      "training": {
+        "pose_ae_history": [
+          0.25244855880737305,
+          0.12152586877346039,
+          0.10814524441957474,
+          0.09786564111709595,
+          0.0896110013127327,
+          0.08154430985450745,
+          0.07715284079313278,
+          0.06837641447782516,
+          0.062332525849342346,
+          0.0583362877368927,
+          0.056046463549137115,
+          0.05293577164411545,
+          0.05017482861876488,
+          0.04788485914468765,
+          0.04598001390695572,
+          0.04716939479112625,
+          0.044225238263607025,
+          0.04470827057957649,
+          0.04305601119995117,
+          0.04234156012535095,
+          0.041157547384500504,
+          0.04038134217262268,
+          0.039629288017749786,
+          0.04015301913022995,
+          0.03843697905540466,
+          0.036863211542367935,
+          0.036536794155836105,
+          0.03648466616868973,
+          0.03571759909391403,
+          0.0362197645008564,
+          0.03391238674521446,
+          0.03302916884422302,
+          0.03330037742853165,
+          0.03264521062374115,
+          0.031700462102890015,
+          0.03188757225871086,
+          0.03236360102891922,
+          0.030735889449715614,
+          0.029709411785006523,
+          0.02912510372698307,
+          0.029107581824064255,
+          0.029164571315050125,
+          0.02881225012242794,
+          0.028524070978164673,
+          0.027982087805867195,
+          0.027792299166321754,
+          0.027257898822426796,
+          0.027532361447811127,
+          0.027194451540708542,
+          0.027164526283740997,
+          0.026486657559871674,
+          0.026586413383483887,
+          0.02610517293214798,
+          0.02625049464404583,
+          0.02606772445142269,
+          0.025987623259425163,
+          0.025864146649837494,
+          0.025484753772616386,
+          0.025330614298582077,
+          0.025179311633110046,
+          0.025121422484517097,
+          0.02507469803094864,
+          0.024978943169116974,
+          0.02493955008685589,
+          0.02492225170135498,
+          0.024744125083088875,
+          0.024661699309945107,
+          0.024602223187685013,
+          0.024540001526474953,
+          0.02451612800359726,
+          0.024492645636200905,
+          0.024486491456627846,
+          0.02436465211212635,
+          0.024336382746696472,
+          0.024304749444127083,
+          0.02428474649786949,
+          0.02426396869122982,
+          0.024251610040664673,
+          0.024243952706456184,
+          0.024236736819148064
+        ],
+        "fit_ae_recon_mm": 23.66596031188965,
+        "encoder_history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.29892656207084656,
+            "select_relative_mpjpe_mm": 141.4241943359375
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.16898450255393982,
+            "select_relative_mpjpe_mm": 124.93519592285156
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.15526267886161804,
+            "select_relative_mpjpe_mm": 119.67578125
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.1473296880722046,
+            "select_relative_mpjpe_mm": 117.68463134765625
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.1440393179655075,
+            "select_relative_mpjpe_mm": 114.63416290283203
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.1407013237476349,
+            "select_relative_mpjpe_mm": 113.54002380371094
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.1381506770849228,
+            "select_relative_mpjpe_mm": 114.22113037109375
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.13650327920913696,
+            "select_relative_mpjpe_mm": 115.59349822998047
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.13456588983535767,
+            "select_relative_mpjpe_mm": 119.18223571777344
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.13302409648895264,
+            "select_relative_mpjpe_mm": 119.78225708007812
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.13216322660446167,
+            "select_relative_mpjpe_mm": 116.65138244628906
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.13088132441043854,
+            "select_relative_mpjpe_mm": 113.38971710205078
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.12947626411914825,
+            "select_relative_mpjpe_mm": 115.43717956542969
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.12816593050956726,
+            "select_relative_mpjpe_mm": 115.28234100341797
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.12735824286937714,
+            "select_relative_mpjpe_mm": 116.60881042480469
+          },
+          {
+            "epoch": 16,
+            "train_loss": 0.1262263059616089,
+            "select_relative_mpjpe_mm": 116.15042877197266
+          },
+          {
+            "epoch": 17,
+            "train_loss": 0.12490595877170563,
+            "select_relative_mpjpe_mm": 117.41572570800781
+          },
+          {
+            "epoch": 18,
+            "train_loss": 0.12406912446022034,
+            "select_relative_mpjpe_mm": 117.28502655029297
+          },
+          {
+            "epoch": 19,
+            "train_loss": 0.12224266678094864,
+            "select_relative_mpjpe_mm": 115.16297912597656
+          },
+          {
+            "epoch": 20,
+            "train_loss": 0.12128739804029465,
+            "select_relative_mpjpe_mm": 114.83792114257812
+          },
+          {
+            "epoch": 21,
+            "train_loss": 0.12232308834791183,
+            "select_relative_mpjpe_mm": 118.98516082763672
+          },
+          {
+            "epoch": 22,
+            "train_loss": 0.12112081050872803,
+            "select_relative_mpjpe_mm": 117.61405944824219
+          },
+          {
+            "epoch": 23,
+            "train_loss": 0.11901117116212845,
+            "select_relative_mpjpe_mm": 115.92371368408203
+          },
+          {
+            "epoch": 24,
+            "train_loss": 0.11805328726768494,
+            "select_relative_mpjpe_mm": 116.48658752441406
+          },
+          {
+            "epoch": 25,
+            "train_loss": 0.11732740700244904,
+            "select_relative_mpjpe_mm": 117.66902160644531
+          },
+          {
+            "epoch": 26,
+            "train_loss": 0.11695187538862228,
+            "select_relative_mpjpe_mm": 116.36811065673828
+          },
+          {
+            "epoch": 27,
+            "train_loss": 0.11558480560779572,
+            "select_relative_mpjpe_mm": 116.3266372680664
+          },
+          {
+            "epoch": 28,
+            "train_loss": 0.11519105732440948,
+            "select_relative_mpjpe_mm": 117.06227111816406
+          },
+          {
+            "epoch": 29,
+            "train_loss": 0.11450808495283127,
+            "select_relative_mpjpe_mm": 115.8467025756836
+          },
+          {
+            "epoch": 30,
+            "train_loss": 0.11380738765001297,
+            "select_relative_mpjpe_mm": 116.91519927978516
+          },
+          {
+            "epoch": 31,
+            "train_loss": 0.11298622936010361,
+            "select_relative_mpjpe_mm": 116.21784210205078
+          },
+          {
+            "epoch": 32,
+            "train_loss": 0.11225154995918274,
+            "select_relative_mpjpe_mm": 117.94417572021484
+          },
+          {
+            "epoch": 33,
+            "train_loss": 0.11199856549501419,
+            "select_relative_mpjpe_mm": 115.95771026611328
+          },
+          {
+            "epoch": 34,
+            "train_loss": 0.11100801080465317,
+            "select_relative_mpjpe_mm": 118.31388854980469
+          },
+          {
+            "epoch": 35,
+            "train_loss": 0.11089976131916046,
+            "select_relative_mpjpe_mm": 121.64189147949219
+          },
+          {
+            "epoch": 36,
+            "train_loss": 0.11032035946846008,
+            "select_relative_mpjpe_mm": 117.57477569580078
+          },
+          {
+            "epoch": 37,
+            "train_loss": 0.10935705900192261,
+            "select_relative_mpjpe_mm": 117.72025299072266
+          },
+          {
+            "epoch": 38,
+            "train_loss": 0.10856577008962631,
+            "select_relative_mpjpe_mm": 117.68000793457031
+          },
+          {
+            "epoch": 39,
+            "train_loss": 0.10833032429218292,
+            "select_relative_mpjpe_mm": 118.53558349609375
+          },
+          {
+            "epoch": 40,
+            "train_loss": 0.10750589519739151,
+            "select_relative_mpjpe_mm": 117.81829071044922
+          },
+          {
+            "epoch": 41,
+            "train_loss": 0.10741281509399414,
+            "select_relative_mpjpe_mm": 118.78274536132812
+          },
+          {
+            "epoch": 42,
+            "train_loss": 0.1074102371931076,
+            "select_relative_mpjpe_mm": 118.82101440429688
+          },
+          {
+            "epoch": 43,
+            "train_loss": 0.10646180808544159,
+            "select_relative_mpjpe_mm": 118.84384155273438
+          },
+          {
+            "epoch": 44,
+            "train_loss": 0.1061079353094101,
+            "select_relative_mpjpe_mm": 118.69474029541016
+          },
+          {
+            "epoch": 45,
+            "train_loss": 0.10583126544952393,
+            "select_relative_mpjpe_mm": 118.58185577392578
+          },
+          {
+            "epoch": 46,
+            "train_loss": 0.10535349696874619,
+            "select_relative_mpjpe_mm": 118.94255828857422
+          },
+          {
+            "epoch": 47,
+            "train_loss": 0.10520637780427933,
+            "select_relative_mpjpe_mm": 118.72018432617188
+          },
+          {
+            "epoch": 48,
+            "train_loss": 0.10496185719966888,
+            "select_relative_mpjpe_mm": 119.01293182373047
+          },
+          {
+            "epoch": 49,
+            "train_loss": 0.10454452037811279,
+            "select_relative_mpjpe_mm": 118.60680389404297
+          },
+          {
+            "epoch": 50,
+            "train_loss": 0.10431909561157227,
+            "select_relative_mpjpe_mm": 118.59830474853516
+          },
+          {
+            "epoch": 51,
+            "train_loss": 0.10396351665258408,
+            "select_relative_mpjpe_mm": 119.38761138916016
+          },
+          {
+            "epoch": 52,
+            "train_loss": 0.1038801297545433,
+            "select_relative_mpjpe_mm": 118.74531555175781
+          },
+          {
+            "epoch": 53,
+            "train_loss": 0.10392220318317413,
+            "select_relative_mpjpe_mm": 118.94060516357422
+          },
+          {
+            "epoch": 54,
+            "train_loss": 0.10364668816328049,
+            "select_relative_mpjpe_mm": 119.00267791748047
+          },
+          {
+            "epoch": 55,
+            "train_loss": 0.10348200052976608,
+            "select_relative_mpjpe_mm": 118.77093505859375
+          },
+          {
+            "epoch": 56,
+            "train_loss": 0.10338855534791946,
+            "select_relative_mpjpe_mm": 118.775146484375
+          },
+          {
+            "epoch": 57,
+            "train_loss": 0.10336905717849731,
+            "select_relative_mpjpe_mm": 118.93680572509766
+          },
+          {
+            "epoch": 58,
+            "train_loss": 0.10354404151439667,
+            "select_relative_mpjpe_mm": 118.8687744140625
+          },
+          {
+            "epoch": 59,
+            "train_loss": 0.10358148068189621,
+            "select_relative_mpjpe_mm": 118.88178253173828
+          },
+          {
+            "epoch": 60,
+            "train_loss": 0.10337215662002563,
+            "select_relative_mpjpe_mm": 118.90513610839844
+          }
+        ],
+        "best_epoch": 12
+      },
+      "select_trials": {
+        "room_calib_3clip": {
+          "grid": [
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 40,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 125.82530212402344
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 126.80552673339844
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 144.97235107421875
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 138.41156005859375
+                }
+              ],
+              "select_relative_mpjpe_mm": 134.0036849975586
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 40,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 125.11761474609375
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 124.3333511352539
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 143.1595458984375
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 132.64559936523438
+                }
+              ],
+              "select_relative_mpjpe_mm": 131.31402778625488
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 80,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 130.49453735351562
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 126.90522003173828
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 142.83096313476562
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 146.80789184570312
+                }
+              ],
+              "select_relative_mpjpe_mm": 136.75965309143066
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 80,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 127.73336791992188
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 122.19496154785156
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 141.8877410888672
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 134.82809448242188
+                }
+              ],
+              "select_relative_mpjpe_mm": 131.66104125976562
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 40,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 134.78912353515625
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 129.63397216796875
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 144.9819793701172
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 156.6254119873047
+                }
+              ],
+              "select_relative_mpjpe_mm": 141.50762176513672
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 40,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 124.73562622070312
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 124.13507843017578
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 140.35549926757812
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 136.38836669921875
+                }
+              ],
+              "select_relative_mpjpe_mm": 131.40364265441895
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 80,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 136.4676971435547
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 135.76849365234375
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 145.29737854003906
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 161.3121337890625
+                }
+              ],
+              "select_relative_mpjpe_mm": 144.71142578125
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 80,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 128.12477111816406
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 121.33452606201172
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 137.18641662597656
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 135.4808807373047
+                }
+              ],
+              "select_relative_mpjpe_mm": 130.53164863586426
+            }
+          ],
+          "selected": {
+            "config": {
+              "lr": 0.01,
+              "steps": 80,
+              "reg": 0.01
+            },
+            "pairs": [
+              {
+                "calibrator": "S09",
+                "test_subject": "S10",
+                "relative_mpjpe_mm": 128.12477111816406
+              },
+              {
+                "calibrator": "S10",
+                "test_subject": "S09",
+                "relative_mpjpe_mm": 121.33452606201172
+              },
+              {
+                "calibrator": "S19",
+                "test_subject": "S20",
+                "relative_mpjpe_mm": 137.18641662597656
+              },
+              {
+                "calibrator": "S20",
+                "test_subject": "S19",
+                "relative_mpjpe_mm": 135.4808807373047
+              }
+            ],
+            "select_relative_mpjpe_mm": 130.53164863586426
+          }
+        },
+        "room_calib_27clip": {
+          "grid": [
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 40,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 112.33372497558594
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 115.51116180419922
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 127.9706802368164
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 115.75550079345703
+                }
+              ],
+              "select_relative_mpjpe_mm": 117.89276695251465
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 40,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 111.52802276611328
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 114.76148986816406
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 128.18817138671875
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 116.71015167236328
+                }
+              ],
+              "select_relative_mpjpe_mm": 117.79695892333984
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 80,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 112.35482788085938
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 113.2952651977539
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 128.19082641601562
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 117.05777740478516
+                }
+              ],
+              "select_relative_mpjpe_mm": 117.72467422485352
+            },
+            {
+              "config": {
+                "lr": 0.003,
+                "steps": 80,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 111.73624420166016
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 115.03009796142578
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 127.83728790283203
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 116.84126281738281
+                }
+              ],
+              "select_relative_mpjpe_mm": 117.8612232208252
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 40,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 112.2429428100586
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 113.07782745361328
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 127.21382141113281
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 116.2073974609375
+                }
+              ],
+              "select_relative_mpjpe_mm": 117.18549728393555
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 40,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 112.3074722290039
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 114.71977996826172
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 128.79454040527344
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 118.45679473876953
+                }
+              ],
+              "select_relative_mpjpe_mm": 118.56964683532715
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 80,
+                "reg": 0.001
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 112.63863372802734
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 112.70173645019531
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 127.68460845947266
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 119.61420440673828
+                }
+              ],
+              "select_relative_mpjpe_mm": 118.1597957611084
+            },
+            {
+              "config": {
+                "lr": 0.01,
+                "steps": 80,
+                "reg": 0.01
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 109.92729949951172
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 113.01573181152344
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 128.15476989746094
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 115.17820739746094
+                }
+              ],
+              "select_relative_mpjpe_mm": 116.56900215148926
+            }
+          ],
+          "selected": {
+            "config": {
+              "lr": 0.01,
+              "steps": 80,
+              "reg": 0.01
+            },
+            "pairs": [
+              {
+                "calibrator": "S09",
+                "test_subject": "S10",
+                "relative_mpjpe_mm": 109.92729949951172
+              },
+              {
+                "calibrator": "S10",
+                "test_subject": "S09",
+                "relative_mpjpe_mm": 113.01573181152344
+              },
+              {
+                "calibrator": "S19",
+                "test_subject": "S20",
+                "relative_mpjpe_mm": 128.15476989746094
+              },
+              {
+                "calibrator": "S20",
+                "test_subject": "S19",
+                "relative_mpjpe_mm": 115.17820739746094
+              }
+            ],
+            "select_relative_mpjpe_mm": 116.56900215148926
+          }
+        },
+        "calib_ridge_27clip": {
+          "grid": [
+            {
+              "config": {
+                "alpha": 10
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 122.59003448486328
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 120.46993255615234
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 144.35304260253906
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 142.90814208984375
+                }
+              ],
+              "select_relative_mpjpe_mm": 132.5802879333496
+            },
+            {
+              "config": {
+                "alpha": 100
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 118.1068115234375
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 115.56564331054688
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 135.97225952148438
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 127.3926773071289
+                }
+              ],
+              "select_relative_mpjpe_mm": 124.25934791564941
+            },
+            {
+              "config": {
+                "alpha": 1000
+              },
+              "pairs": [
+                {
+                  "calibrator": "S09",
+                  "test_subject": "S10",
+                  "relative_mpjpe_mm": 114.9365005493164
+                },
+                {
+                  "calibrator": "S10",
+                  "test_subject": "S09",
+                  "relative_mpjpe_mm": 111.3356704711914
+                },
+                {
+                  "calibrator": "S19",
+                  "test_subject": "S20",
+                  "relative_mpjpe_mm": 128.96580505371094
+                },
+                {
+                  "calibrator": "S20",
+                  "test_subject": "S19",
+                  "relative_mpjpe_mm": 115.91460418701172
+                }
+              ],
+              "select_relative_mpjpe_mm": 117.78814506530762
+            }
+          ],
+          "selected": {
+            "config": {
+              "alpha": 1000
+            },
+            "pairs": [
+              {
+                "calibrator": "S09",
+                "test_subject": "S10",
+                "relative_mpjpe_mm": 114.9365005493164
+              },
+              {
+                "calibrator": "S10",
+                "test_subject": "S09",
+                "relative_mpjpe_mm": 111.3356704711914
+              },
+              {
+                "calibrator": "S19",
+                "test_subject": "S20",
+                "relative_mpjpe_mm": 128.96580505371094
+              },
+              {
+                "calibrator": "S20",
+                "test_subject": "S19",
+                "relative_mpjpe_mm": 115.91460418701172
+              }
+            ],
+            "select_relative_mpjpe_mm": 117.78814506530762
+          }
+        }
+      },
+      "x_mu": [
+        -2.6758277329465806e-14,
+        -2.894561286080795e-14,
+        3.9721877723901747e-14,
+        1.1453759930790414e-14,
+        -2.152448954750169e-14,
+        -6.90163970082109e-15,
+        2.8056558609040362e-14,
+        -3.6766681414885163e-14,
+        -4.936577812112916e-14,
+        2.496352971071477e-14,
+        2.0089813940562563e-14,
+        -6.06074858946733e-15,
+        -4.4843974047375015e-14,
+        -3.2607454876400904e-14,
+        -2.4406071917138297e-14,
+        -1.590709070812147e-14,
+        -4.2515785407233955e-15,
+        -4.246364544713277e-14,
+        -3.452652660301814e-14,
+        -2.4634697968063494e-14,
+        1.7728000421756113e-15,
+        -5.9756827646404755e-15,
+        3.659391718683139e-14,
+        -7.214332077695382e-15,
+        -4.616229612648161e-14,
+        8.398549359493832e-15,
+        6.414290400772382e-15,
+        8.622731875577733e-17,
+        -1.1290145564391116e-15,
+        1.0725330230876556e-14,
+        2.572159878751895e-14,
+        -7.69845274225904e-14,
+        4.355997035515938e-14,
+        1.5458395333104238e-14,
+        -1.4422516390259592e-14,
+        -5.241420565258413e-14,
+        7.799193081181426e-15,
+        -1.1749880955084623e-14,
+        6.894024196998916e-14,
+        2.525255768110867e-14,
+        1.9578783716890993e-14,
+        1.0105373264253977e-14,
+        2.5941110763931692e-14,
+        1.030300299150735e-14,
+        -7.623078837821259e-15,
+        2.868848753933943e-14,
+        -3.8765428448652925e-15,
+        9.052429572137472e-16,
+        -1.9816657673534313e-15,
+        -1.793931248396472e-14,
+        4.537828581863482e-14,
+        -1.3852951954768013e-14,
+        -7.169717158297603e-15,
+        -8.82471026998231e-15,
+        -2.7444795839149522e-14,
+        -1.6407883691592524e-14,
+        8.648657860027293e-15,
+        1.4585128937927294e-10,
+        -2.602980608834571e-10,
+        -1.293577744920782e-10,
+        1.9905807904785355e-11,
+        2.375958596534389e-10,
+        3.4303529461432447e-10,
+        2.8350970876500625e-11,
+        2.6161783850398024e-10,
+        -9.417514684750827e-11,
+        -7.103793941976022e-11,
+        -3.5425154476520504e-10,
+        -1.3262252407386654e-10,
+        1.759602706596919e-11,
+        -1.906750590752182e-10,
+        -2.5992685781517366e-10,
+        -1.35580227600407e-10,
+        3.724222596979132e-10,
+        -3.9042652444365444e-10,
+        5.497996502512592e-11,
+        7.674948176994434e-11,
+        -5.4976596192135574e-11,
+        -1.8057175546482007e-11,
+        1.8146903424387517e-10,
+        -2.312979807683746e-10,
+        1.7562148957317447e-10,
+        1.085840653503034e-10,
+        -5.8034521632777114e-11,
+        1.6234809330217814e-10,
+        -2.351406847012072e-10,
+        -2.0138832268479234e-10,
+        1.0724685722829363e-10,
+        -7.945139685050506e-11,
+        1.671509736178578e-10,
+        -1.6446628781086048e-10,
+        -2.993013892282903e-10,
+        1.2610382182920432e-10,
+        -2.455935455003555e-10,
+        2.5938678982484475e-10,
+        2.1861221166652456e-11,
+        2.907321050571454e-10,
+        -3.6955261073501333e-10,
+        -1.1525756737906789e-10,
+        2.5026514194337324e-10,
+        -2.5197818831479424e-10,
+        4.66318129943577e-11,
+        -9.863907607376987e-11,
+        -6.710386413200098e-11,
+        -2.1411980521968133e-10,
+        -3.7028274890715807e-10,
+        2.76368483653755e-10,
+        -2.7034360861044604e-10,
+        -8.86561934976271e-11,
+        -3.2725572252090274e-10,
+        -2.3170261542748705e-10,
+        -3.228807221589136e-10,
+        -1.215421790989879e-10,
+        5.687897930428676e-10,
+        3.9371655935482863e-10,
+        -1.3802002596374763e-10,
+        -1.0842621245288342e-10,
+        1.5631619609823844e-10,
+        -2.3143574556794277e-10,
+        -8.817845759123699e-11,
+        6.377852673072892e-12,
+        3.9351275016308307e-10,
+        -2.0938697997685551e-10,
+        2.484255856582962e-10,
+        -1.5871440273151904e-10,
+        -7.784946298716733e-11,
+        -9.501642528331189e-11,
+        7.117335193429497e-11,
+        3.526932912389924e-10,
+        1.4030707151668764e-10,
+        -1.0643345232930201e-10,
+        -2.588704806072428e-10,
+        1.6635280652987916e-10,
+        -1.352733619564006e-10,
+        1.719163873759033e-11,
+        8.360883513303108e-11,
+        2.4482149640903117e-10,
+        -1.854675302226383e-10,
+        -1.7878312719155076e-10,
+        4.0524725242185866e-10,
+        -2.5294310049273072e-11,
+        5.27001662795068e-12,
+        1.8594535633464915e-11,
+        -1.0521186005751915e-10,
+        -3.558381020396517e-11,
+        1.6368192912175061e-10,
+        7.652909556066234e-11,
+        -2.0713673831718182e-10,
+        -3.5753786042924673e-10,
+        1.2973183638465002e-10,
+        -1.0930038124579156e-10,
+        -2.16359360982743e-10,
+        -3.893476097083237e-10,
+        -1.3183193425803097e-10,
+        -1.2639112846601908e-11,
+        -8.387995853453845e-11,
+        2.233616208657807e-10,
+        1.400605048607062e-10,
+        -3.446567198306383e-10,
+        3.7583081091696613e-10,
+        3.273290249961036e-10,
+        -3.199504550188692e-10,
+        5.578234055225728e-11,
+        2.5427871613858954e-11,
+        5.921248213969221e-11,
+        -2.242896840476405e-10,
+        1.5898270200320752e-10,
+        -8.775461607379853e-11,
+        -1.1445228792483775e-10,
+        5.903474237234363e-11,
+        -2.1550476680953778e-10
+      ],
+      "x_sigma": [
+        0.00021975742129143327,
+        0.0001888907718239352,
+        0.00018166554218623787,
+        0.00016889649850782007,
+        0.0001712680095806718,
+        0.0001598796807229519,
+        0.00016042856441345066,
+        0.00015350371540989727,
+        0.00014908864977769554,
+        0.00015683354286011308,
+        0.00017763773212209344,
+        0.00018129499221686274,
+        0.00018475438992027193,
+        0.00018084299517795444,
+        0.0001700334541965276,
+        0.00015950584202073514,
+        0.00015872942458372563,
+        0.0001734021061565727,
+        0.00020147988107055426,
+        0.00022768332564737648,
+        0.000214848478208296,
+        0.0002084874577121809,
+        0.00017358388868160546,
+        0.00017173912783619016,
+        0.00015830031770747155,
+        0.0001490324648329988,
+        0.0001485102839069441,
+        0.0001457184844184667,
+        0.0001680010900599882,
+        0.00021144995116628706,
+        0.0002265551156597212,
+        0.00023997174866963178,
+        0.00024350827152375132,
+        0.000230453530093655,
+        0.0002243083727080375,
+        0.0002146534970961511,
+        0.0001964013499673456,
+        0.0002089907939080149,
+        0.00028931154520250857,
+        0.0002303482760908082,
+        0.00020433498139027506,
+        0.00019491204875521362,
+        0.00018433680816087872,
+        0.00018398487009108067,
+        0.0001829943503253162,
+        0.00018987306975759566,
+        0.00020338724425528198,
+        0.0001997473882511258,
+        0.00023670327209401876,
+        0.00023618809063918889,
+        0.0002262268535559997,
+        0.00021734159963671118,
+        0.0001954084145836532,
+        0.00018014534725807607,
+        0.00019952312868554145,
+        0.0002093747170874849,
+        0.00023032234457787126,
+        1.0719362497329712,
+        1.2670645713806152,
+        1.350113868713379,
+        1.3180328607559204,
+        1.277796983718872,
+        1.26615571975708,
+        1.2819801568984985,
+        1.2121727466583252,
+        1.1666008234024048,
+        1.1581348180770874,
+        1.2290129661560059,
+        1.2869733572006226,
+        1.3228455781936646,
+        1.3243352174758911,
+        1.313864827156067,
+        1.3278459310531616,
+        1.2806707620620728,
+        1.2681647539138794,
+        1.2039530277252197,
+        0.9984567761421204,
+        1.112526297569275,
+        1.075524926185608,
+        1.038079857826233,
+        1.0817830562591553,
+        1.1365537643432617,
+        1.117485523223877,
+        1.119610071182251,
+        1.1315374374389648,
+        1.1273702383041382,
+        1.239759087562561,
+        1.2842166423797607,
+        1.3615349531173706,
+        1.3833800554275513,
+        1.3602545261383057,
+        1.2934001684188843,
+        1.270459532737732,
+        1.2245157957077026,
+        1.0472575426101685,
+        1.1591724157333374,
+        1.3657640218734741,
+        1.3784235715866089,
+        1.2682855129241943,
+        1.2268458604812622,
+        1.3202153444290161,
+        1.338582992553711,
+        1.255767583847046,
+        1.2149481773376465,
+        1.2345932722091675,
+        1.2951124906539917,
+        1.3365631103515625,
+        1.4007281064987183,
+        1.4283368587493896,
+        1.4514316320419312,
+        1.4894185066223145,
+        1.4816044569015503,
+        1.4405517578125,
+        1.275115966796875,
+        0.9658122062683105,
+        1.1320812702178955,
+        1.1807236671447754,
+        1.1341602802276611,
+        1.083094835281372,
+        1.0194580554962158,
+        1.0402438640594482,
+        1.0093774795532227,
+        0.9706248641014099,
+        0.9663715362548828,
+        1.0253745317459106,
+        1.0364329814910889,
+        1.0505611896514893,
+        1.0815399885177612,
+        1.0889281034469604,
+        1.1534498929977417,
+        1.2028837203979492,
+        1.0927364826202393,
+        0.9483315348625183,
+        1.0880852937698364,
+        1.214158296585083,
+        1.2060068845748901,
+        1.18657648563385,
+        1.1950623989105225,
+        1.1938896179199219,
+        1.1790071725845337,
+        1.1658949851989746,
+        1.1976795196533203,
+        1.2122529745101929,
+        1.2880409955978394,
+        1.3509303331375122,
+        1.3884000778198242,
+        1.3828661441802979,
+        1.3043493032455444,
+        1.2647228240966797,
+        1.2416473627090454,
+        1.2059650421142578,
+        1.0675715208053589,
+        1.1540147066116333,
+        1.3283823728561401,
+        1.3145993947982788,
+        1.2540597915649414,
+        1.2436102628707886,
+        1.260361671447754,
+        1.2384700775146484,
+        1.1733944416046143,
+        1.1219677925109863,
+        1.0982260704040527,
+        1.1706719398498535,
+        1.2028576135635376,
+        1.3227300643920898,
+        1.411792278289795,
+        1.4308339357376099,
+        1.3841145038604736,
+        1.2861144542694092,
+        1.221143364906311,
+        1.085733413696289
+      ],
+      "anchor": [
+        [
+          -0.10199707001447678,
+          -0.00025755097158253193,
+          -0.00010399504390079528
+        ],
+        [
+          -0.11273854970932007,
+          0.3824767768383026,
+          -0.010574433021247387
+        ],
+        [
+          -0.11365699768066406,
+          0.7600941061973572,
+          0.001717766746878624
+        ],
+        [
+          0.10199707001447678,
+          0.00025755088427104056,
+          0.00010399530583526939
+        ],
+        [
+          0.11274804174900055,
+          0.38255956768989563,
+          -0.006558040622621775
+        ],
+        [
+          0.11618296802043915,
+          0.7620819211006165,
+          0.003167604561895132
+        ],
+        [
+          0.0024823362473398447,
+          -0.27491068840026855,
+          -0.00801400188356638
+        ],
+        [
+          0.004964666441082954,
+          -0.5498213768005371,
+          -0.016028018668293953
+        ],
+        [
+          0.008430469781160355,
+          -0.661223292350769,
+          -0.04158512130379677
+        ],
+        [
+          0.007905053906142712,
+          -0.720195472240448,
+          -0.010364794172346592
+        ],
+        [
+          0.14479346573352814,
+          -0.4897879958152771,
+          -0.004841727204620838
+        ],
+        [
+          0.23611490428447723,
+          -0.2803906500339508,
+          0.006989379413425922
+        ],
+        [
+          0.24107244610786438,
+          -0.1428591012954712,
+          -0.02600198984146118
+        ],
+        [
+          -0.13818880915641785,
+          -0.4931097626686096,
+          -0.004014665260910988
+        ],
+        [
+          -0.22280113399028778,
+          -0.28210628032684326,
+          0.0027897374238818884
+        ],
+        [
+          -0.23069463670253754,
+          -0.14463753998279572,
+          -0.03134867548942566
+        ]
+      ],
+      "checkpoint": "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\my_method\\RoomCalibProbe\\checkpoints\\room_calib_probe_E01_E03\\E03.pt"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "graphposefi",
+  "cpu_threads": 1,
+  "input_shapes": [
+    [
+      1,
+      3,
+      114,
+      10
+    ]
+  ],
+  "scope": "One 50-frame clip, each frame forwarded at batch=1; excludes CSI I/O and preprocessing",
+  "total_params": 22433355,
+  "trainable_params": 22433355,
+  "profiler_error": "AttributeError: 'NoneType' object has no attribute 'next_functions'"
+}

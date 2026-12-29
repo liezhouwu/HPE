@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "stage": "complete",
+  "completed": 810,
+  "total": 810,
+  "elapsed_seconds": 358.27701690001413,
+  "wall_seconds_per_recording": 0.4423173048148323,
+  "projected_extraction_seconds": 358.27701690001413,
+  "mean_worker_io_seconds": 0.7598757417297658,
+  "mean_worker_compute_seconds": 2.6575695309882845
+}

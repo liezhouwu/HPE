@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "mode": "native_abs",
+  "strategy": "A_fit_select",
+  "train_seconds": 0.744094000197947,
+  "best_epoch": 1,
+  "stages": {
+    "pretrain": [
+      {
+        "epoch": 1,
+        "train_loss": 0.7481479644775391,
+        "select_mpjpe_mm": null,
+        "seconds": 0.6067858000751585,
+        "lr": 0.00023999999999999998
+      }
+    ],
+    "pose": [
+      {
+        "epoch": 1,
+        "train_loss": 3.2066760063171387,
+        "select_mpjpe_mm": 3198.8649368286133,
+        "seconds": 0.13730820012278855,
+        "lr": 0.001
+      }
+    ]
+  }
+}

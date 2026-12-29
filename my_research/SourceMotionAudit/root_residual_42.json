@@ -1,0 +1,180 @@
+{
+  "seed": 42,
+  "checkpoint": {
+    "best_epoch": 15,
+    "epochs_logged": 30,
+    "reproduction_train_frames_per_clip": 296,
+    "selection_mpjpe_mm": 206.20593383063184,
+    "checkpoint": "GraphPose-Fi\\my_work\\checkpoints\\seed_42\\best.pt",
+    "sha256": "c5c2316089ce6d32f7a301de015477a30aeb8e7cd9b36b8e752194eed8abce1e",
+    "manifest": "GraphPose-Fi\\my_work\\manifests\\source_seed_42.json",
+    "training_log": "GraphPose-Fi\\my_work\\checkpoints\\seed_42\\source_validation.csv"
+  },
+  "folds": {
+    "E01": {
+      "held_room": "E01",
+      "fit_clips": 648,
+      "test_clips": 27,
+      "fit_subjects": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S24",
+        "S27",
+        "S28",
+        "S29"
+      ],
+      "test_subjects": [
+        "S08"
+      ],
+      "scores": {
+        "original": {
+          "mpjpe_mm": 185.20594574635552,
+          "pa_mpjpe_mm": 111.36297961385941
+        },
+        "constant_centroid": {
+          "mpjpe_mm": 179.68090122308016,
+          "pa_mpjpe_mm": 111.3629796138594
+        },
+        "source_constant_residual": {
+          "mpjpe_mm": 173.55971150168557,
+          "pa_mpjpe_mm": 111.36297961385941
+        },
+        "learned_residual": {
+          "mpjpe_mm": 172.5718726643751,
+          "pa_mpjpe_mm": 111.36297961385941
+        }
+      },
+      "correction_rms_mm": 32.06201934814453,
+      "residual_rms_mm": 27.802877782965105
+    },
+    "E02": {
+      "held_room": "E02",
+      "fit_clips": 648,
+      "test_clips": 27,
+      "fit_subjects": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S24",
+        "S27",
+        "S28",
+        "S29"
+      ],
+      "test_subjects": [
+        "S17"
+      ],
+      "scores": {
+        "original": {
+          "mpjpe_mm": 207.4406665636221,
+          "pa_mpjpe_mm": 114.6901241390277
+        },
+        "constant_centroid": {
+          "mpjpe_mm": 194.8034586562801,
+          "pa_mpjpe_mm": 114.6901241390277
+        },
+        "source_constant_residual": {
+          "mpjpe_mm": 191.52896969511687,
+          "pa_mpjpe_mm": 114.6901241390277
+        },
+        "learned_residual": {
+          "mpjpe_mm": 192.0910751729251,
+          "pa_mpjpe_mm": 114.6901241390277
+        }
+      },
+      "correction_rms_mm": 27.639253616333008,
+      "residual_rms_mm": 27.802877782965105
+    },
+    "E03": {
+      "held_room": "E03",
+      "fit_clips": 648,
+      "test_clips": 108,
+      "fit_subjects": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S24",
+        "S27",
+        "S28",
+        "S29"
+      ],
+      "test_subjects": [
+        "S23",
+        "S25",
+        "S26",
+        "S30"
+      ],
+      "scores": {
+        "original": {
+          "mpjpe_mm": 210.27288173945183,
+          "pa_mpjpe_mm": 113.31521554944435
+        },
+        "constant_centroid": {
+          "mpjpe_mm": 194.27816366821017,
+          "pa_mpjpe_mm": 113.31521554944437
+        },
+        "source_constant_residual": {
+          "mpjpe_mm": 199.08743500953443,
+          "pa_mpjpe_mm": 113.31521554944435
+        },
+        "learned_residual": {
+          "mpjpe_mm": 197.82308674150048,
+          "pa_mpjpe_mm": 113.31521554944435
+        }
+      },
+      "correction_rms_mm": 31.3865909576416,
+      "residual_rms_mm": 27.802877782965105
+    }
+  }
+}

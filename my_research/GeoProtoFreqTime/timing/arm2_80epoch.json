@@ -1,0 +1,10 @@
+{
+  "version": "step20c2-v1",
+  "arm": "geo_proto_e2e",
+  "held": "E01",
+  "recordings": 540,
+  "epochs": 80,
+  "t_one_seconds": 29.533403899986297,
+  "estimated_seconds": 1240.4029637994245,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}

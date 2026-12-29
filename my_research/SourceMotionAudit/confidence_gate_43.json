@@ -1,0 +1,279 @@
+{
+  "best_epoch": 5,
+  "epochs_logged": 30,
+  "reproduction_train_frames_per_clip": 296,
+  "selection_mpjpe_mm": 205.8545937032127,
+  "checkpoint": "GraphPose-Fi\\my_work\\checkpoints\\seed_43\\best.pt",
+  "sha256": "92f78f20254a3b5720032cc0ee75930e932915fc3e36994b46ac2d231668138b",
+  "manifest": "GraphPose-Fi\\my_work\\manifests\\source_seed_43.json",
+  "training_log": "GraphPose-Fi\\my_work\\checkpoints\\seed_43\\source_validation.csv",
+  "confidence_gate": {
+    "E01": {
+      "train_subjects": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30"
+      ],
+      "test_subjects": [
+        "S02",
+        "S06"
+      ],
+      "clips": 54,
+      "fixed_source_gain": 0.43103222571609534,
+      "gate_mean": 0.41976869106292725,
+      "gate_std": 0.18697403371334076,
+      "gate_source_oracle_corr": 0.11684893548898635,
+      "pooled": {
+        "original": {
+          "mpjpe_mm": 194.62306941616765,
+          "pa_mpjpe_mm": 112.24816862945266
+        },
+        "constant_centroid": {
+          "mpjpe_mm": 186.93051099899864,
+          "pa_mpjpe_mm": 112.24816862945266
+        },
+        "fixed_source_gain": {
+          "mpjpe_mm": 186.4899246154532,
+          "pa_mpjpe_mm": 112.24816862945266
+        },
+        "learned_gate": {
+          "mpjpe_mm": 186.39511091976212,
+          "pa_mpjpe_mm": 112.24816862945266
+        },
+        "oracle_frame_gate_diagnostic": {
+          "mpjpe_mm": 178.3970841176709,
+          "pa_mpjpe_mm": 112.24816862945266
+        }
+      },
+      "by_room": {
+        "E01": {
+          "original": {
+            "mpjpe_mm": 194.62306941616765,
+            "pa_mpjpe_mm": 112.24816862945266
+          },
+          "constant_centroid": {
+            "mpjpe_mm": 186.93051099899864,
+            "pa_mpjpe_mm": 112.24816862945266
+          },
+          "fixed_source_gain": {
+            "mpjpe_mm": 186.4899246154532,
+            "pa_mpjpe_mm": 112.24816862945266
+          },
+          "learned_gate": {
+            "mpjpe_mm": 186.39511091976212,
+            "pa_mpjpe_mm": 112.24816862945266
+          },
+          "oracle_frame_gate_diagnostic": {
+            "mpjpe_mm": 178.3970841176709,
+            "pa_mpjpe_mm": 112.24816862945266
+          }
+        },
+        "E02": null,
+        "E03": null
+      }
+    },
+    "E02": {
+      "train_subjects": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S12",
+        "S13",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30"
+      ],
+      "test_subjects": [
+        "S11",
+        "S14"
+      ],
+      "clips": 54,
+      "fixed_source_gain": 0.43020019480067817,
+      "gate_mean": 0.40113013982772827,
+      "gate_std": 0.1839187890291214,
+      "gate_source_oracle_corr": 0.045784951221450716,
+      "pooled": {
+        "original": {
+          "mpjpe_mm": 212.39824276577588,
+          "pa_mpjpe_mm": 106.62606362866799
+        },
+        "constant_centroid": {
+          "mpjpe_mm": 205.3920121670027,
+          "pa_mpjpe_mm": 106.62606362866799
+        },
+        "fixed_source_gain": {
+          "mpjpe_mm": 205.44516023528243,
+          "pa_mpjpe_mm": 106.62606362866799
+        },
+        "learned_gate": {
+          "mpjpe_mm": 205.30257225020782,
+          "pa_mpjpe_mm": 106.62606362866799
+        },
+        "oracle_frame_gate_diagnostic": {
+          "mpjpe_mm": 196.32653439619472,
+          "pa_mpjpe_mm": 106.62606362866799
+        }
+      },
+      "by_room": {
+        "E01": null,
+        "E02": {
+          "original": {
+            "mpjpe_mm": 212.39824276577588,
+            "pa_mpjpe_mm": 106.62606362866799
+          },
+          "constant_centroid": {
+            "mpjpe_mm": 205.3920121670027,
+            "pa_mpjpe_mm": 106.62606362866799
+          },
+          "fixed_source_gain": {
+            "mpjpe_mm": 205.44516023528243,
+            "pa_mpjpe_mm": 106.62606362866799
+          },
+          "learned_gate": {
+            "mpjpe_mm": 205.30257225020782,
+            "pa_mpjpe_mm": 106.62606362866799
+          },
+          "oracle_frame_gate_diagnostic": {
+            "mpjpe_mm": 196.32653439619472,
+            "pa_mpjpe_mm": 106.62606362866799
+          }
+        },
+        "E03": null
+      }
+    },
+    "E03": {
+      "train_subjects": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S27",
+        "S29",
+        "S30"
+      ],
+      "test_subjects": [
+        "S26",
+        "S28"
+      ],
+      "clips": 54,
+      "fixed_source_gain": 0.43160764089293757,
+      "gate_mean": 0.4445766508579254,
+      "gate_std": 0.1991007775068283,
+      "gate_source_oracle_corr": 0.08815140369541637,
+      "pooled": {
+        "original": {
+          "mpjpe_mm": 208.53474765359832,
+          "pa_mpjpe_mm": 112.93145286035735
+        },
+        "constant_centroid": {
+          "mpjpe_mm": 195.16631093266182,
+          "pa_mpjpe_mm": 112.93145286035738
+        },
+        "fixed_source_gain": {
+          "mpjpe_mm": 196.55425136732768,
+          "pa_mpjpe_mm": 112.93145286035735
+        },
+        "learned_gate": {
+          "mpjpe_mm": 196.68729182352666,
+          "pa_mpjpe_mm": 112.93145286035735
+        },
+        "oracle_frame_gate_diagnostic": {
+          "mpjpe_mm": 184.4842631874084,
+          "pa_mpjpe_mm": 112.93145286035735
+        }
+      },
+      "by_room": {
+        "E01": null,
+        "E02": null,
+        "E03": {
+          "original": {
+            "mpjpe_mm": 208.53474765359832,
+            "pa_mpjpe_mm": 112.93145286035735
+          },
+          "constant_centroid": {
+            "mpjpe_mm": 195.16631093266182,
+            "pa_mpjpe_mm": 112.93145286035738
+          },
+          "fixed_source_gain": {
+            "mpjpe_mm": 196.55425136732768,
+            "pa_mpjpe_mm": 112.93145286035735
+          },
+          "learned_gate": {
+            "mpjpe_mm": 196.68729182352666,
+            "pa_mpjpe_mm": 112.93145286035735
+          },
+          "oracle_frame_gate_diagnostic": {
+            "mpjpe_mm": 184.4842631874084,
+            "pa_mpjpe_mm": 112.93145286035735
+          }
+        }
+      }
+    }
+  }
+}

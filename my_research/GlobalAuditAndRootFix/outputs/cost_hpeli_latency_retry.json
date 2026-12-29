@@ -1,0 +1,22 @@
+{
+  "model": "hpeli",
+  "cpu_threads": 1,
+  "input_shapes": [
+    [
+      1,
+      3,
+      114,
+      10
+    ]
+  ],
+  "scope": "One 50-frame clip, each frame forwarded at batch=1; excludes CSI I/O and preprocessing",
+  "total_params": 2057619,
+  "trainable_params": 2057619,
+  "flops_per_clip_counted": 44232723200,
+  "macs_per_clip_2flop_equivalent": 22116361600.0,
+  "profiler": "torch.utils.flop_counter.FlopCounterMode (counted ops only; unsupported ops excluded)",
+  "latency_progress": {
+    "warmup": 20,
+    "timed": 90
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "model": "xfi",
+  "cpu_threads": 1,
+  "input_shapes": [
+    [
+      1,
+      3,
+      114,
+      10
+    ]
+  ],
+  "scope": "One 50-frame clip, each frame forwarded at batch=1; excludes CSI I/O and preprocessing",
+  "total_params": 26825619,
+  "trainable_params": 5549779,
+  "flops_per_clip_counted": 543736780800,
+  "macs_per_clip_2flop_equivalent": 271868390400.0,
+  "profiler": "torch.utils.flop_counter.FlopCounterMode (counted ops only; unsupported ops excluded)"
+}

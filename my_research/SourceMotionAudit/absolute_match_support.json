@@ -1,0 +1,454 @@
+{
+  "frames": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90,
+    96,
+    102,
+    108,
+    114,
+    120,
+    126,
+    132,
+    138,
+    144,
+    150,
+    156,
+    162,
+    168,
+    174,
+    180,
+    186,
+    192,
+    198,
+    204,
+    210,
+    216,
+    222,
+    228,
+    234,
+    240,
+    246,
+    252,
+    258,
+    264,
+    270,
+    276,
+    282,
+    288,
+    294
+  ],
+  "centroid_threshold_mm": 100,
+  "centered_rms_threshold_mm": 50,
+  "seeds": {
+    "42": {
+      "by_room": {
+        "E01": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 97.25925925925925,
+            "shape_pct": 67.03703703703704,
+            "joint_pct": 52.37037037037037
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 97.85185185185186,
+            "shape_pct": 69.11111111111111,
+            "joint_pct": 58.592592592592595
+          }
+        },
+        "E02": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 89.77777777777777,
+            "shape_pct": 58.96296296296296,
+            "joint_pct": 28.296296296296298
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 85.48148148148148,
+            "shape_pct": 69.4074074074074,
+            "joint_pct": 39.111111111111114
+          }
+        },
+        "E03": {
+          "same_room": {
+            "samples": 5400,
+            "position_pct": 80.53703703703704,
+            "shape_pct": 69.22222222222221,
+            "joint_pct": 31.962962962962965
+          },
+          "cross_room": {
+            "samples": 5400,
+            "position_pct": 93.85185185185185,
+            "shape_pct": 77.94444444444444,
+            "joint_pct": 46.90740740740741
+          }
+        }
+      },
+      "by_subject": {
+        "S08": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 97.25925925925925,
+            "shape_pct": 67.03703703703704,
+            "joint_pct": 52.37037037037037
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 97.85185185185186,
+            "shape_pct": 69.11111111111111,
+            "joint_pct": 58.592592592592595
+          }
+        },
+        "S17": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 89.77777777777777,
+            "shape_pct": 58.96296296296296,
+            "joint_pct": 28.296296296296298
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 85.48148148148148,
+            "shape_pct": 69.4074074074074,
+            "joint_pct": 39.111111111111114
+          }
+        },
+        "S23": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 90.07407407407408,
+            "shape_pct": 63.11111111111111,
+            "joint_pct": 34.22222222222222
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 98.37037037037038,
+            "shape_pct": 82.5925925925926,
+            "joint_pct": 53.77777777777778
+          }
+        },
+        "S25": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 66.51851851851852,
+            "shape_pct": 72.81481481481481,
+            "joint_pct": 24.666666666666668
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 86.51851851851852,
+            "shape_pct": 76.29629629629629,
+            "joint_pct": 27.925925925925927
+          }
+        },
+        "S26": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 70.96296296296296,
+            "shape_pct": 63.33333333333333,
+            "joint_pct": 23.25925925925926
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 93.4074074074074,
+            "shape_pct": 76.22222222222223,
+            "joint_pct": 48.37037037037037
+          }
+        },
+        "S30": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 94.5925925925926,
+            "shape_pct": 77.62962962962962,
+            "joint_pct": 45.7037037037037
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 97.11111111111111,
+            "shape_pct": 76.66666666666667,
+            "joint_pct": 57.55555555555556
+          }
+        }
+      }
+    },
+    "43": {
+      "by_room": {
+        "E01": {
+          "same_room": {
+            "samples": 2700,
+            "position_pct": 95.37037037037037,
+            "shape_pct": 76.29629629629629,
+            "joint_pct": 61.370370370370374
+          },
+          "cross_room": {
+            "samples": 2700,
+            "position_pct": 95.4074074074074,
+            "shape_pct": 81.62962962962963,
+            "joint_pct": 55.2962962962963
+          }
+        },
+        "E02": {
+          "same_room": {
+            "samples": 2700,
+            "position_pct": 80.81481481481482,
+            "shape_pct": 74.70370370370371,
+            "joint_pct": 40.370370370370374
+          },
+          "cross_room": {
+            "samples": 2700,
+            "position_pct": 94.22222222222221,
+            "shape_pct": 80.22222222222221,
+            "joint_pct": 59.55555555555555
+          }
+        },
+        "E03": {
+          "same_room": {
+            "samples": 2700,
+            "position_pct": 77.07407407407408,
+            "shape_pct": 68.74074074074073,
+            "joint_pct": 33.25925925925926
+          },
+          "cross_room": {
+            "samples": 2700,
+            "position_pct": 73.14814814814815,
+            "shape_pct": 76.44444444444444,
+            "joint_pct": 25.962962962962965
+          }
+        }
+      },
+      "by_subject": {
+        "S02": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 92.88888888888889,
+            "shape_pct": 82.74074074074073,
+            "joint_pct": 65.18518518518519
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 91.33333333333333,
+            "shape_pct": 88.74074074074075,
+            "joint_pct": 57.111111111111114
+          }
+        },
+        "S06": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 97.85185185185186,
+            "shape_pct": 69.85185185185185,
+            "joint_pct": 57.55555555555556
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 99.48148148148148,
+            "shape_pct": 74.51851851851852,
+            "joint_pct": 53.48148148148149
+          }
+        },
+        "S11": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 63.33333333333333,
+            "shape_pct": 68.37037037037037,
+            "joint_pct": 19.037037037037038
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 94.07407407407408,
+            "shape_pct": 73.85185185185185,
+            "joint_pct": 49.7037037037037
+          }
+        },
+        "S14": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 98.29629629629629,
+            "shape_pct": 81.03703703703704,
+            "joint_pct": 61.7037037037037
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 94.37037037037037,
+            "shape_pct": 86.59259259259258,
+            "joint_pct": 69.4074074074074
+          }
+        },
+        "S26": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 78.5925925925926,
+            "shape_pct": 73.25925925925925,
+            "joint_pct": 38.666666666666664
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 85.55555555555556,
+            "shape_pct": 75.92592592592592,
+            "joint_pct": 28.74074074074074
+          }
+        },
+        "S28": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 75.55555555555556,
+            "shape_pct": 64.22222222222223,
+            "joint_pct": 27.85185185185185
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 60.74074074074074,
+            "shape_pct": 76.96296296296296,
+            "joint_pct": 23.185185185185187
+          }
+        }
+      }
+    },
+    "44": {
+      "by_room": {
+        "E01": {
+          "same_room": {
+            "samples": 4050,
+            "position_pct": 79.72839506172839,
+            "shape_pct": 75.95061728395062,
+            "joint_pct": 47.82716049382716
+          },
+          "cross_room": {
+            "samples": 4050,
+            "position_pct": 88.27160493827161,
+            "shape_pct": 79.67901234567901,
+            "joint_pct": 52.04938271604939
+          }
+        },
+        "E02": {
+          "same_room": {
+            "samples": 2700,
+            "position_pct": 90.07407407407408,
+            "shape_pct": 80.18518518518518,
+            "joint_pct": 47.22222222222222
+          },
+          "cross_room": {
+            "samples": 2700,
+            "position_pct": 96.88888888888889,
+            "shape_pct": 81.14814814814815,
+            "joint_pct": 59.44444444444444
+          }
+        },
+        "E03": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 84.96296296296296,
+            "shape_pct": 73.18518518518519,
+            "joint_pct": 41.25925925925926
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 87.03703703703704,
+            "shape_pct": 74.74074074074075,
+            "joint_pct": 27.85185185185185
+          }
+        }
+      },
+      "by_subject": {
+        "S01": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 56.00000000000001,
+            "shape_pct": 75.85185185185185,
+            "joint_pct": 26.14814814814815
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 76.14814814814815,
+            "shape_pct": 72.96296296296296,
+            "joint_pct": 34.14814814814815
+          }
+        },
+        "S09": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 84.44444444444444,
+            "shape_pct": 74.74074074074075,
+            "joint_pct": 49.7037037037037
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 95.77777777777777,
+            "shape_pct": 80.37037037037037,
+            "joint_pct": 60.81481481481481
+          }
+        },
+        "S10": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 98.74074074074073,
+            "shape_pct": 77.25925925925927,
+            "joint_pct": 67.62962962962963
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 92.88888888888889,
+            "shape_pct": 85.70370370370371,
+            "joint_pct": 61.18518518518519
+          }
+        },
+        "S14": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 98.22222222222223,
+            "shape_pct": 80.07407407407408,
+            "joint_pct": 60.07407407407407
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 97.11111111111111,
+            "shape_pct": 85.4074074074074,
+            "joint_pct": 61.111111111111114
+          }
+        },
+        "S16": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 81.92592592592592,
+            "shape_pct": 80.2962962962963,
+            "joint_pct": 34.37037037037037
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 96.66666666666667,
+            "shape_pct": 76.88888888888889,
+            "joint_pct": 57.77777777777777
+          }
+        },
+        "S25": {
+          "same_room": {
+            "samples": 1350,
+            "position_pct": 84.96296296296296,
+            "shape_pct": 73.18518518518519,
+            "joint_pct": 41.25925925925926
+          },
+          "cross_room": {
+            "samples": 1350,
+            "position_pct": 87.03703703703704,
+            "shape_pct": 74.74074074074075,
+            "joint_pct": 27.85185185185185
+          }
+        }
+      }
+    }
+  }
+}

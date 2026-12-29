@@ -1,0 +1,11 @@
+{
+  "limit_seconds": 480.0,
+  "previously_measured_seconds": 294.93869159999304,
+  "stage_seconds": {
+    "test": 1.8899999998975545,
+    "smoke": 18.781000000191852,
+    "full": 49.734999999869615
+  },
+  "initial_smoke_seconds": 50.00069160014391,
+  "total_seconds": 365.3606916000135
+}

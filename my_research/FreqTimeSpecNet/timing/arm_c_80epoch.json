@@ -1,0 +1,11 @@
+{
+  "protocol_version": "step20c1-v1",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "arm": "freqtime_mix",
+  "held": "E01",
+  "recordings": 540,
+  "epochs": 80,
+  "t_one_seconds": 29.016655299812555,
+  "estimated_seconds": 1828.049283888191,
+  "estimate_formula": "3 arms * 3 folds * (8 half-size inner jobs + 3 refits) * t_one"
+}

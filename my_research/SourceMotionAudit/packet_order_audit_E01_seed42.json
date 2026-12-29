@@ -1,0 +1,352 @@
+{
+  "frames": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90,
+    96,
+    102,
+    108,
+    114,
+    120,
+    126,
+    132,
+    138,
+    144,
+    150,
+    156,
+    162,
+    168,
+    174,
+    180,
+    186,
+    192,
+    198,
+    204,
+    210,
+    216,
+    222,
+    228,
+    234,
+    240,
+    246,
+    252,
+    258,
+    264,
+    270,
+    276,
+    282,
+    288,
+    294
+  ],
+  "room": "E01",
+  "seeds": {
+    "42": {
+      "selection": {
+        "best_epoch": 15,
+        "epochs_logged": 30,
+        "reproduction_train_frames_per_clip": 296,
+        "selection_mpjpe_mm": 206.20593383063184,
+        "checkpoint": "GraphPose-Fi\\my_work\\checkpoints\\seed_42\\best.pt",
+        "sha256": "c5c2316089ce6d32f7a301de015477a30aeb8e7cd9b36b8e752194eed8abce1e",
+        "manifest": "GraphPose-Fi\\my_work\\manifests\\source_seed_42.json",
+        "training_log": "GraphPose-Fi\\my_work\\checkpoints\\seed_42\\source_validation.csv"
+      },
+      "validation_sequences": 27,
+      "baseline": {
+        "mpjpe_mm": 185.20558046667148,
+        "pa_mpjpe_mm": 111.3627027511211,
+        "constant_mpjpe_mm": 194.345947265625,
+        "motion": {
+          "absolute": {
+            "pred_ms": 0.02697012946009636,
+            "truth_ms": 0.055354271084070206,
+            "paired_ms": 0.05086742714047432,
+            "shifted_ms": 0.07108540646731853
+          },
+          "centroid": {
+            "pred_ms": 0.018373705446720123,
+            "truth_ms": 0.02999616041779518,
+            "paired_ms": 0.021761776879429817,
+            "shifted_ms": 0.038534668274223804
+          },
+          "articulation": {
+            "pred_ms": 0.008596425876021385,
+            "truth_ms": 0.025358105078339577,
+            "paired_ms": 0.029105650261044502,
+            "shifted_ms": 0.03255073446780443
+          }
+        }
+      },
+      "controls": [
+        {
+          "name": "identity",
+          "perm": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "scores": {
+            "mpjpe_mm": 185.20643866721693,
+            "pa_mpjpe_mm": 111.36277444551449,
+            "constant_mpjpe_mm": 194.3461456298828,
+            "motion": {
+              "absolute": {
+                "pred_ms": 0.026970291510224342,
+                "truth_ms": 0.055354271084070206,
+                "paired_ms": 0.05086783319711685,
+                "shifted_ms": 0.07108559273183346
+              },
+              "centroid": {
+                "pred_ms": 0.01837373711168766,
+                "truth_ms": 0.02999616041779518,
+                "paired_ms": 0.021761959418654442,
+                "shifted_ms": 0.038534763269126415
+              },
+              "articulation": {
+                "pred_ms": 0.008596553467214108,
+                "truth_ms": 0.025358105078339577,
+                "paired_ms": 0.02910587005317211,
+                "shifted_ms": 0.032550825737416744
+              }
+            }
+          },
+          "prediction_change_mm": 0.02830499579431489,
+          "prediction_component_abs_mm": 0.013548948118113913,
+          "relative_to_motion_mm": 0.28902795747853816
+        },
+        {
+          "name": "reverse",
+          "perm": [
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "scores": {
+            "mpjpe_mm": 191.81258444436224,
+            "pa_mpjpe_mm": 113.91517507160725,
+            "constant_mpjpe_mm": 194.0356903076172,
+            "motion": {
+              "absolute": {
+                "pred_ms": 0.02644040249288082,
+                "truth_ms": 0.055354271084070206,
+                "paired_ms": 0.05437779799103737,
+                "shifted_ms": 0.069869389757514
+              },
+              "centroid": {
+                "pred_ms": 0.018272679299116135,
+                "truth_ms": 0.02999616041779518,
+                "paired_ms": 0.024724004790186882,
+                "shifted_ms": 0.03794202860444784
+              },
+              "articulation": {
+                "pred_ms": 0.008167722262442112,
+                "truth_ms": 0.025358105078339577,
+                "paired_ms": 0.02965378575026989,
+                "shifted_ms": 0.03192735742777586
+              }
+            }
+          },
+          "prediction_change_mm": 48.75380918383598,
+          "prediction_component_abs_mm": 22.46786840260029,
+          "relative_to_motion_mm": 497.83486127853394
+        },
+        {
+          "name": "shift3",
+          "perm": [
+            7,
+            8,
+            9,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scores": {
+            "mpjpe_mm": 189.56108489493883,
+            "pa_mpjpe_mm": 113.09138172019617,
+            "constant_mpjpe_mm": 194.025146484375,
+            "motion": {
+              "absolute": {
+                "pred_ms": 0.025848885998129845,
+                "truth_ms": 0.055354271084070206,
+                "paired_ms": 0.05302298069000244,
+                "shifted_ms": 0.07016411796212196
+              },
+              "centroid": {
+                "pred_ms": 0.017611270770430565,
+                "truth_ms": 0.02999616041779518,
+                "paired_ms": 0.02347257360816002,
+                "shifted_ms": 0.03801115229725838
+              },
+              "articulation": {
+                "pred_ms": 0.00823761336505413,
+                "truth_ms": 0.025358105078339577,
+                "paired_ms": 0.029550407081842422,
+                "shifted_ms": 0.03215296193957329
+              }
+            }
+          },
+          "prediction_change_mm": 44.10173371434212,
+          "prediction_component_abs_mm": 20.727815106511116,
+          "relative_to_motion_mm": 450.33159852027893
+        },
+        {
+          "name": "random",
+          "perm": [
+            5,
+            2,
+            9,
+            8,
+            7,
+            6,
+            0,
+            4,
+            3,
+            1
+          ],
+          "scores": {
+            "mpjpe_mm": 190.1374440597571,
+            "pa_mpjpe_mm": 113.21264312228456,
+            "constant_mpjpe_mm": 194.09144592285156,
+            "motion": {
+              "absolute": {
+                "pred_ms": 0.025941887870430946,
+                "truth_ms": 0.055354271084070206,
+                "paired_ms": 0.053547896444797516,
+                "shifted_ms": 0.07009724713861942
+              },
+              "centroid": {
+                "pred_ms": 0.017661402001976967,
+                "truth_ms": 0.02999616041779518,
+                "paired_ms": 0.023933887481689453,
+                "shifted_ms": 0.038086939603090286
+              },
+              "articulation": {
+                "pred_ms": 0.008280486799776554,
+                "truth_ms": 0.025358105078339577,
+                "paired_ms": 0.029614005237817764,
+                "shifted_ms": 0.03201030567288399
+              }
+            }
+          },
+          "prediction_change_mm": 49.010347574949265,
+          "prediction_component_abs_mm": 22.86936528980732,
+          "relative_to_motion_mm": 500.4544258117676
+        }
+      ],
+      "by_control_subject": {
+        "reverse": {
+          "S08": {
+            "mpjpe_mm": 191.81258444436224,
+            "pa_mpjpe_mm": 113.91517507160725,
+            "constant_mpjpe_mm": 194.0356903076172,
+            "motion": {
+              "absolute": {
+                "pred_ms": 0.02644040249288082,
+                "truth_ms": 0.055354271084070206,
+                "paired_ms": 0.05437779799103737,
+                "shifted_ms": 0.069869389757514
+              },
+              "centroid": {
+                "pred_ms": 0.018272679299116135,
+                "truth_ms": 0.02999616041779518,
+                "paired_ms": 0.024724004790186882,
+                "shifted_ms": 0.03794202860444784
+              },
+              "articulation": {
+                "pred_ms": 0.008167722262442112,
+                "truth_ms": 0.025358105078339577,
+                "paired_ms": 0.02965378575026989,
+                "shifted_ms": 0.03192735742777586
+              }
+            }
+          }
+        },
+        "shift3": {
+          "S08": {
+            "mpjpe_mm": 189.56108489493883,
+            "pa_mpjpe_mm": 113.09138172019617,
+            "constant_mpjpe_mm": 194.025146484375,
+            "motion": {
+              "absolute": {
+                "pred_ms": 0.025848885998129845,
+                "truth_ms": 0.055354271084070206,
+                "paired_ms": 0.05302298069000244,
+                "shifted_ms": 0.07016411796212196
+              },
+              "centroid": {
+                "pred_ms": 0.017611270770430565,
+                "truth_ms": 0.02999616041779518,
+                "paired_ms": 0.02347257360816002,
+                "shifted_ms": 0.03801115229725838
+              },
+              "articulation": {
+                "pred_ms": 0.00823761336505413,
+                "truth_ms": 0.025358105078339577,
+                "paired_ms": 0.029550407081842422,
+                "shifted_ms": 0.03215296193957329
+              }
+            }
+          }
+        },
+        "random": {
+          "S08": {
+            "mpjpe_mm": 190.1374440597571,
+            "pa_mpjpe_mm": 113.21264312228456,
+            "constant_mpjpe_mm": 194.09144592285156,
+            "motion": {
+              "absolute": {
+                "pred_ms": 0.025941887870430946,
+                "truth_ms": 0.055354271084070206,
+                "paired_ms": 0.053547896444797516,
+                "shifted_ms": 0.07009724713861942
+              },
+              "centroid": {
+                "pred_ms": 0.017661402001976967,
+                "truth_ms": 0.02999616041779518,
+                "paired_ms": 0.023933887481689453,
+                "shifted_ms": 0.038086939603090286
+              },
+              "articulation": {
+                "pred_ms": 0.008280486799776554,
+                "truth_ms": 0.025358105078339577,
+                "paired_ms": 0.029614005237817764,
+                "shifted_ms": 0.03201030567288399
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

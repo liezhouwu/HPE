@@ -1,0 +1,1556 @@
+{
+  "seed": 43,
+  "train_frames": [
+    0,
+    9,
+    19,
+    28,
+    38,
+    47,
+    57,
+    66,
+    76,
+    85,
+    95,
+    105,
+    114,
+    124,
+    133,
+    143,
+    152,
+    162,
+    171,
+    181,
+    190,
+    200,
+    210,
+    219,
+    229,
+    238,
+    248,
+    257,
+    267,
+    276,
+    286,
+    296
+  ],
+  "epochs": 6,
+  "device": "cuda",
+  "torch": "2.13.0+cu130",
+  "batch": 128,
+  "eval_frames": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90,
+    96,
+    102,
+    108,
+    114,
+    120,
+    126,
+    132,
+    138,
+    144,
+    150,
+    156,
+    162,
+    168,
+    174,
+    180,
+    186,
+    192,
+    198,
+    204,
+    210,
+    216,
+    222,
+    228,
+    234,
+    240,
+    246,
+    252,
+    258,
+    264,
+    270,
+    276,
+    282,
+    288,
+    294
+  ],
+  "folds": {
+    "E01": {
+      "subjects": {
+        "fit": [
+          "S12",
+          "S13",
+          "S15",
+          "S16",
+          "S17",
+          "S18",
+          "S19",
+          "S20",
+          "S21",
+          "S22",
+          "S23",
+          "S24",
+          "S25",
+          "S27",
+          "S29",
+          "S30"
+        ],
+        "select": [
+          "S11",
+          "S14",
+          "S26",
+          "S28"
+        ],
+        "held": [
+          "S02",
+          "S06"
+        ]
+      },
+      "synthetic_present": {
+        "best_epoch": 6,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mm": 63.3889274597168,
+            "select_mm": 51.647064208984375
+          },
+          {
+            "epoch": 2,
+            "train_mm": 11.22547435760498,
+            "select_mm": 3.817992925643921
+          },
+          {
+            "epoch": 3,
+            "train_mm": 3.6776745319366455,
+            "select_mm": 4.2398271560668945
+          },
+          {
+            "epoch": 4,
+            "train_mm": 3.6352715492248535,
+            "select_mm": 3.63566517829895
+          },
+          {
+            "epoch": 5,
+            "train_mm": 2.96012806892395,
+            "select_mm": 2.787754535675049
+          },
+          {
+            "epoch": 6,
+            "train_mm": 2.462371349334717,
+            "select_mm": 2.5852274894714355
+          }
+        ],
+        "parameters": 33030,
+        "final_train": {
+          "articulation_skill_pct": 99.97749328613281,
+          "mpjpe_mm": 2.569395065307617
+        },
+        "final_select": {
+          "mpjpe_mm": 2.585227493855382,
+          "pa_mpjpe_mm": 0.4179901835708333,
+          "centroid_mm": 2.4439070436717203,
+          "centered_mpjpe_mm": 0.9523110705670502,
+          "constant_pose_mpjpe_mm": 60.02839877174556,
+          "articulation_skill_pct": 99.97682290996339,
+          "articulation_alignment_pct": 236.27139032483055
+        },
+        "selected_fit": {
+          "articulation_skill_pct": 99.97749328613281,
+          "mpjpe_mm": 2.569395065307617
+        },
+        "selected_select": {
+          "mpjpe_mm": 2.585227493855382,
+          "pa_mpjpe_mm": 0.4179901835708333,
+          "centroid_mm": 2.4439070436717203,
+          "centered_mpjpe_mm": 0.9523110705670502,
+          "constant_pose_mpjpe_mm": 60.02839877174556,
+          "articulation_skill_pct": 99.97682290996339,
+          "articulation_alignment_pct": 236.27139032483055
+        },
+        "held": {
+          "mpjpe_mm": 2.428444084416871,
+          "pa_mpjpe_mm": 0.423133119203075,
+          "centroid_mm": 2.2404299374724514,
+          "centered_mpjpe_mm": 0.9917683622627795,
+          "constant_pose_mpjpe_mm": 60.09225234299542,
+          "articulation_skill_pct": 99.97136199706534,
+          "articulation_alignment_pct": 234.9574289293806
+        },
+        "held_by_subject": {
+          "S02": {
+            "mpjpe_mm": 2.452045655214644,
+            "pa_mpjpe_mm": 0.4408659183256687,
+            "centroid_mm": 2.2315590236361453,
+            "centered_mpjpe_mm": 1.083444129969775,
+            "constant_pose_mpjpe_mm": 60.11633377838023,
+            "articulation_skill_pct": 99.96454226091335,
+            "articulation_alignment_pct": 234.04145664937266
+          },
+          "S06": {
+            "mpjpe_mm": 2.4048425136190987,
+            "pa_mpjpe_mm": 0.4054003200804813,
+            "centroid_mm": 2.2493008513087585,
+            "centered_mpjpe_mm": 0.9000925945557843,
+            "constant_pose_mpjpe_mm": 60.06817090761063,
+            "articulation_skill_pct": 99.97819429127067,
+            "articulation_alignment_pct": 235.87508790642607
+          }
+        }
+      },
+      "synthetic_absent": {
+        "best_epoch": 6,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mm": 63.866214752197266,
+            "select_mm": 60.09469985961914
+          },
+          {
+            "epoch": 2,
+            "train_mm": 60.15836715698242,
+            "select_mm": 59.96426773071289
+          },
+          {
+            "epoch": 3,
+            "train_mm": 60.06844711303711,
+            "select_mm": 60.08839416503906
+          },
+          {
+            "epoch": 4,
+            "train_mm": 60.272403717041016,
+            "select_mm": 60.083805084228516
+          },
+          {
+            "epoch": 5,
+            "train_mm": 60.06204605102539,
+            "select_mm": 60.05185317993164
+          },
+          {
+            "epoch": 6,
+            "train_mm": 60.07450485229492,
+            "select_mm": 59.94954299926758
+          }
+        ],
+        "parameters": 33030,
+        "final_train": {
+          "articulation_skill_pct": -9.5367431640625e-05,
+          "mpjpe_mm": 59.98780822753906
+        },
+        "final_select": {
+          "mpjpe_mm": 59.949540451359326,
+          "pa_mpjpe_mm": 30.98135213946616,
+          "centroid_mm": 0.7454901087665325,
+          "centered_mpjpe_mm": 59.91493738674164,
+          "constant_pose_mpjpe_mm": 59.944227517026015,
+          "articulation_skill_pct": 0.00015059107537688808,
+          "articulation_alignment_pct": 0.00037967408589197364
+        },
+        "selected_fit": {
+          "articulation_skill_pct": -9.5367431640625e-05,
+          "mpjpe_mm": 59.98780822753906
+        },
+        "selected_select": {
+          "mpjpe_mm": 59.949540451359326,
+          "pa_mpjpe_mm": 30.98135213946616,
+          "centroid_mm": 0.7454901087665325,
+          "centered_mpjpe_mm": 59.91493738674164,
+          "constant_pose_mpjpe_mm": 59.944227517026015,
+          "articulation_skill_pct": 0.00015059107537688808,
+          "articulation_alignment_pct": 0.00037967408589197364
+        },
+        "held": {
+          "mpjpe_mm": 60.038824962305966,
+          "pa_mpjpe_mm": 30.619575833935208,
+          "centroid_mm": 0.9108359190567903,
+          "centered_mpjpe_mm": 59.990617921883675,
+          "constant_pose_mpjpe_mm": 60.031606852704535,
+          "articulation_skill_pct": 6.275556530534548e-06,
+          "articulation_alignment_pct": 0.00022207603874746732
+        },
+        "held_by_subject": {
+          "S02": {
+            "mpjpe_mm": 60.05732172707744,
+            "pa_mpjpe_mm": 30.507700958816017,
+            "centroid_mm": 0.9331976914602412,
+            "centered_mpjpe_mm": 60.00736505506306,
+            "constant_pose_mpjpe_mm": 60.051087703566836,
+            "articulation_skill_pct": -0.00010756426531348459,
+            "articulation_alignment_pct": 9.101594999182335e-05
+          },
+          "S06": {
+            "mpjpe_mm": 60.02032819753447,
+            "pa_mpjpe_mm": 30.731450709054393,
+            "centroid_mm": 0.8884741466533392,
+            "centered_mpjpe_mm": 59.97387078870429,
+            "constant_pose_mpjpe_mm": 60.01212600184224,
+            "articulation_skill_pct": 0.0001203250061773578,
+            "articulation_alignment_pct": 0.00035337746518820923
+          }
+        }
+      },
+      "frame": {
+        "best_epoch": 5,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mm": 218.79214477539062,
+            "select_mm": 227.5530242919922
+          },
+          {
+            "epoch": 2,
+            "train_mm": 213.71607971191406,
+            "select_mm": 222.89833068847656
+          },
+          {
+            "epoch": 3,
+            "train_mm": 207.2775115966797,
+            "select_mm": 220.53709411621094
+          },
+          {
+            "epoch": 4,
+            "train_mm": 202.52081298828125,
+            "select_mm": 225.80580139160156
+          },
+          {
+            "epoch": 5,
+            "train_mm": 199.60818481445312,
+            "select_mm": 218.83770751953125
+          },
+          {
+            "epoch": 6,
+            "train_mm": 196.14639282226562,
+            "select_mm": 220.4853057861328
+          }
+        ],
+        "parameters": 33030,
+        "final_train": {
+          "articulation_skill_pct": -0.9541511535644531,
+          "mpjpe_mm": 195.46563720703125
+        },
+        "final_select": {
+          "mpjpe_mm": 220.48529209744575,
+          "pa_mpjpe_mm": 99.34770880912332,
+          "centroid_mm": 185.07209498029738,
+          "centered_mpjpe_mm": 114.16867944412797,
+          "constant_pose_mpjpe_mm": 215.951852925924,
+          "articulation_skill_pct": -0.8639918536485867,
+          "articulation_alignment_pct": 0.21359892860935
+        },
+        "selected_fit": {
+          "articulation_skill_pct": -0.6424546241760254,
+          "mpjpe_mm": 196.93838500976562
+        },
+        "selected_select": {
+          "mpjpe_mm": 218.8376852471459,
+          "pa_mpjpe_mm": 99.43931781066392,
+          "centroid_mm": 182.4478809951072,
+          "centered_mpjpe_mm": 114.2814561407954,
+          "constant_pose_mpjpe_mm": 215.27601372799202,
+          "articulation_skill_pct": -0.679911219343928,
+          "articulation_alignment_pct": 0.10577850848038262
+        },
+        "held": {
+          "mpjpe_mm": 232.28736214858606,
+          "pa_mpjpe_mm": 105.39061179132433,
+          "centroid_mm": 195.93102445759035,
+          "centered_mpjpe_mm": 119.71752165868689,
+          "constant_pose_mpjpe_mm": 229.32987510647337,
+          "articulation_skill_pct": -0.7773358173305328,
+          "articulation_alignment_pct": -0.11993378835627069
+        },
+        "held_by_subject": {
+          "S02": {
+            "mpjpe_mm": 230.202854583112,
+            "pa_mpjpe_mm": 101.91483802409164,
+            "centroid_mm": 197.59783405992678,
+            "centered_mpjpe_mm": 114.82862674213119,
+            "constant_pose_mpjpe_mm": 228.02842288358363,
+            "articulation_skill_pct": -0.6636725505647059,
+            "articulation_alignment_pct": -0.13781471995597258
+          },
+          "S06": {
+            "mpjpe_mm": 234.37186971406018,
+            "pa_mpjpe_mm": 108.86638555855701,
+            "centroid_mm": 194.2642148552539,
+            "centered_mpjpe_mm": 124.60641657524255,
+            "constant_pose_mpjpe_mm": 230.6313273293631,
+            "articulation_skill_pct": -0.8718681496014383,
+            "articulation_alignment_pct": -0.10506243883949543
+          }
+        }
+      },
+      "aligned": {
+        "best_epoch": 5,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mm": 218.79502868652344,
+            "select_mm": 227.49632263183594
+          },
+          {
+            "epoch": 2,
+            "train_mm": 213.70767211914062,
+            "select_mm": 222.89939880371094
+          },
+          {
+            "epoch": 3,
+            "train_mm": 207.28866577148438,
+            "select_mm": 220.41258239746094
+          },
+          {
+            "epoch": 4,
+            "train_mm": 202.7954864501953,
+            "select_mm": 226.3566131591797
+          },
+          {
+            "epoch": 5,
+            "train_mm": 200.10792541503906,
+            "select_mm": 219.65280151367188
+          },
+          {
+            "epoch": 6,
+            "train_mm": 196.7550048828125,
+            "select_mm": 220.4768829345703
+          }
+        ],
+        "parameters": 33030,
+        "final_train": {
+          "articulation_skill_pct": 0.03216862678527832,
+          "mpjpe_mm": 196.09967041015625
+        },
+        "final_select": {
+          "mpjpe_mm": 220.4768511600145,
+          "pa_mpjpe_mm": 99.19149156071653,
+          "centroid_mm": 184.8525313042853,
+          "centered_mpjpe_mm": 113.97296475244111,
+          "constant_pose_mpjpe_mm": 216.12984205971176,
+          "articulation_skill_pct": 0.04190871593925823,
+          "articulation_alignment_pct": 0.22009450076724696
+        },
+        "selected_fit": {
+          "articulation_skill_pct": 0.027894973754882812,
+          "mpjpe_mm": 198.08384704589844
+        },
+        "selected_select": {
+          "mpjpe_mm": 219.65280175763257,
+          "pa_mpjpe_mm": 99.28389053932827,
+          "centroid_mm": 183.7252181949732,
+          "centered_mpjpe_mm": 114.07187268389475,
+          "constant_pose_mpjpe_mm": 216.35770697523378,
+          "articulation_skill_pct": 0.0024109464134092528,
+          "articulation_alignment_pct": 0.14829860631900554
+        },
+        "held": {
+          "mpjpe_mm": 234.37718201659501,
+          "pa_mpjpe_mm": 105.21501772027484,
+          "centroid_mm": 198.63782271577196,
+          "centered_mpjpe_mm": 119.07941463551977,
+          "constant_pose_mpjpe_mm": 231.88320701528534,
+          "articulation_skill_pct": -0.08788275491048561,
+          "articulation_alignment_pct": -0.005849268318576473
+        },
+        "held_by_subject": {
+          "S02": {
+            "mpjpe_mm": 231.54609111927007,
+            "pa_mpjpe_mm": 101.55071890957838,
+            "centroid_mm": 199.3610302014483,
+            "centered_mpjpe_mm": 114.1732383557866,
+            "constant_pose_mpjpe_mm": 229.51395236120152,
+            "articulation_skill_pct": -0.029944774044295696,
+            "articulation_alignment_pct": 0.06038457943140446
+          },
+          "S06": {
+            "mpjpe_mm": 237.2082729139199,
+            "pa_mpjpe_mm": 108.8793165309713,
+            "centroid_mm": 197.91461523009565,
+            "centered_mpjpe_mm": 123.98559091525297,
+            "constant_pose_mpjpe_mm": 234.25246166936918,
+            "articulation_skill_pct": -0.13606905655561086,
+            "articulation_alignment_pct": -0.06093513978114964
+          }
+        }
+      },
+      "shift": {
+        "best_epoch": 5,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mm": 218.7971954345703,
+            "select_mm": 227.4713134765625
+          },
+          {
+            "epoch": 2,
+            "train_mm": 213.7012939453125,
+            "select_mm": 222.8768768310547
+          },
+          {
+            "epoch": 3,
+            "train_mm": 207.30638122558594,
+            "select_mm": 220.40135192871094
+          },
+          {
+            "epoch": 4,
+            "train_mm": 202.76791381835938,
+            "select_mm": 226.01954650878906
+          },
+          {
+            "epoch": 5,
+            "train_mm": 200.07345581054688,
+            "select_mm": 219.91563415527344
+          },
+          {
+            "epoch": 6,
+            "train_mm": 196.71505737304688,
+            "select_mm": 220.34573364257812
+          }
+        ],
+        "parameters": 33030,
+        "final_train": {
+          "articulation_skill_pct": -0.06483793258666992,
+          "mpjpe_mm": 196.19833374023438
+        },
+        "final_select": {
+          "mpjpe_mm": 220.34573719745632,
+          "pa_mpjpe_mm": 99.24120040198906,
+          "centroid_mm": 184.69068359106072,
+          "centered_mpjpe_mm": 113.97543949916958,
+          "constant_pose_mpjpe_mm": 216.2255671916567,
+          "articulation_skill_pct": -0.06420766158056246,
+          "articulation_alignment_pct": 0.06554411279906042
+        },
+        "selected_fit": {
+          "articulation_skill_pct": -0.059151649475097656,
+          "mpjpe_mm": 198.0105438232422
+        },
+        "selected_select": {
+          "mpjpe_mm": 219.91560070025977,
+          "pa_mpjpe_mm": 99.2769473340547,
+          "centroid_mm": 184.0507795167675,
+          "centered_mpjpe_mm": 114.07955553957015,
+          "constant_pose_mpjpe_mm": 216.526095743812,
+          "articulation_skill_pct": -0.07705259583504871,
+          "articulation_alignment_pct": 0.02054347544012443
+        },
+        "held": {
+          "mpjpe_mm": 233.74600086982724,
+          "pa_mpjpe_mm": 105.12734569868444,
+          "centroid_mm": 198.04052990207353,
+          "centered_mpjpe_mm": 119.06691487845939,
+          "constant_pose_mpjpe_mm": 231.18239041074764,
+          "articulation_skill_pct": -0.060466440592767685,
+          "articulation_alignment_pct": 0.0033555648291080514
+        },
+        "held_by_subject": {
+          "S02": {
+            "mpjpe_mm": 231.75239538779456,
+            "pa_mpjpe_mm": 101.5875465531982,
+            "centroid_mm": 199.5972934704242,
+            "centered_mpjpe_mm": 114.26266457656553,
+            "constant_pose_mpjpe_mm": 229.71311319878095,
+            "articulation_skill_pct": -0.04794212622462299,
+            "articulation_alignment_pct": 0.06122574025646691
+          },
+          "S06": {
+            "mpjpe_mm": 235.73960635185992,
+            "pa_mpjpe_mm": 108.66714484417069,
+            "centroid_mm": 196.48376633372288,
+            "centered_mpjpe_mm": 123.87116518035324,
+            "constant_pose_mpjpe_mm": 232.65166762271437,
+            "articulation_skill_pct": -0.0708827578516786,
+            "articulation_alignment_pct": -0.04477434387165616
+          }
+        }
+      }
+    },
+    "E02": {
+      "subjects": {
+        "fit": [
+          "S01",
+          "S03",
+          "S04",
+          "S05",
+          "S07",
+          "S08",
+          "S09",
+          "S10",
+          "S21",
+          "S22",
+          "S23",
+          "S24",
+          "S25",
+          "S27",
+          "S29",
+          "S30"
+        ],
+        "select": [
+          "S02",
+          "S06",
+          "S26",
+          "S28"
+        ],
+        "held": [
+          "S11",
+          "S14"
+        ]
+      },
+      "synthetic_present": {
+        "best_epoch": 5,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mm": 62.33154296875,
+            "select_mm": 29.005516052246094
+          },
+          {
+            "epoch": 2,
+            "train_mm": 8.687015533447266,
+            "select_mm": 3.38132643699646
+          },
+          {
+            "epoch": 3,
+            "train_mm": 2.9332621097564697,
+            "select_mm": 3.2204041481018066
+          },
+          {
+            "epoch": 4,
+            "train_mm": 3.1305155754089355,
+            "select_mm": 3.0079288482666016
+          },
+          {
+            "epoch": 5,
+            "train_mm": 2.522136926651001,
+            "select_mm": 2.1269538402557373
+          },
+          {
+            "epoch": 6,
+            "train_mm": 2.5066072940826416,
+            "select_mm": 2.9929840564727783
+          }
+        ],
+        "parameters": 33030,
+        "final_train": {
+          "articulation_skill_pct": 99.948486328125,
+          "mpjpe_mm": 2.991464376449585
+        },
+        "final_select": {
+          "mpjpe_mm": 2.9929842523989763,
+          "pa_mpjpe_mm": 0.4151557007760078,
+          "centroid_mm": 2.747022445441212,
+          "centered_mpjpe_mm": 1.307644946793805,
+          "constant_pose_mpjpe_mm": 60.11028307877934,
+          "articulation_skill_pct": 99.94709981337796,
+          "articulation_alignment_pct": 231.8802539377472
+        },
+        "selected_fit": {
+          "articulation_skill_pct": 99.96336364746094,
+          "mpjpe_mm": 2.1322202682495117
+        },
+        "selected_select": {
+          "mpjpe_mm": 2.126953775673933,
+          "pa_mpjpe_mm": 0.4301003944442176,
+          "centroid_mm": 1.7141817477791306,
+          "centered_mpjpe_mm": 1.2640233383196855,
+          "constant_pose_mpjpe_mm": 60.02193827383972,
+          "articulation_skill_pct": 99.96359300260148,
+          "articulation_alignment_pct": 232.97308900991828
+        },
+        "held": {
+          "mpjpe_mm": 2.154061119885554,
+          "pa_mpjpe_mm": 0.43009671273440364,
+          "centroid_mm": 1.7841237108192094,
+          "centered_mpjpe_mm": 1.2531982694183021,
+          "constant_pose_mpjpe_mm": 60.04638340235297,
+          "articulation_skill_pct": 99.96099607527599,
+          "articulation_alignment_pct": 232.95595897185186
+        },
+        "held_by_subject": {
+          "S11": {
+            "mpjpe_mm": 2.1629718764837502,
+            "pa_mpjpe_mm": 0.4037400761423861,
+            "centroid_mm": 1.8073315467133362,
+            "centered_mpjpe_mm": 1.2474278616611902,
+            "constant_pose_mpjpe_mm": 60.040995209770614,
+            "articulation_skill_pct": 99.96521401361626,
+            "articulation_alignment_pct": 232.73633686900644
+          },
+          "S14": {
+            "mpjpe_mm": 2.145150363287358,
+            "pa_mpjpe_mm": 0.45645334932642134,
+            "centroid_mm": 1.7609158749250822,
+            "centered_mpjpe_mm": 1.2589686771754145,
+            "constant_pose_mpjpe_mm": 60.05177159493534,
+            "articulation_skill_pct": 99.95677559981279,
+            "articulation_alignment_pct": 233.17571317911018
+          }
+        }
+      },
+      "synthetic_absent": {
+        "best_epoch": 2,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mm": 63.93459701538086,
+            "select_mm": 60.030433654785156
+          },
+          {
+            "epoch": 2,
+            "train_mm": 60.122947692871094,
+            "select_mm": 59.96707534790039
+          },
+          {
+            "epoch": 3,
+            "train_mm": 60.272613525390625,
+            "select_mm": 60.26681137084961
+          },
+          {
+            "epoch": 4,
+            "train_mm": 60.22736358642578,
+            "select_mm": 60.1629524230957
+          },
+          {
+            "epoch": 5,
+            "train_mm": 60.203121185302734,
+            "select_mm": 60.04999923706055
+          },
+          {
+            "epoch": 6,
+            "train_mm": 60.09037780761719,
+            "select_mm": 59.98044967651367
+          }
+        ],
+        "parameters": 33030,
+        "final_train": {
+          "articulation_skill_pct": -0.00011920928955078125,
+          "mpjpe_mm": 60.05213928222656
+        },
+        "final_select": {
+          "mpjpe_mm": 59.98044227205451,
+          "pa_mpjpe_mm": 40.510406859344585,
+          "centroid_mm": 0.7457047641938008,
+          "centered_mpjpe_mm": 59.938391395995254,
+          "constant_pose_mpjpe_mm": 59.97639575367979,
+          "articulation_skill_pct": 6.529293040149018e-05,
+          "articulation_alignment_pct": 0.0002797498777678604
+        },
+        "selected_fit": {
+          "articulation_skill_pct": -0.0004291534423828125,
+          "mpjpe_mm": 60.041324615478516
+        },
+        "selected_select": {
+          "mpjpe_mm": 59.96707431107672,
+          "pa_mpjpe_mm": 44.02440858207374,
+          "centroid_mm": 1.0574189328608334,
+          "centered_mpjpe_mm": 59.929546882854964,
+          "constant_pose_mpjpe_mm": 59.941712695054456,
+          "articulation_skill_pct": -0.0014193449501266227,
+          "articulation_alignment_pct": -0.0007495700886061004
+        },
+        "held": {
+          "mpjpe_mm": 59.972370213560836,
+          "pa_mpjpe_mm": 41.56639334245295,
+          "centroid_mm": 0.9759645688639248,
+          "centered_mpjpe_mm": 59.93206838899996,
+          "constant_pose_mpjpe_mm": 59.9548144834156,
+          "articulation_skill_pct": -0.0014163487098765993,
+          "articulation_alignment_pct": -0.0010815135463487738
+        },
+        "held_by_subject": {
+          "S11": {
+            "mpjpe_mm": 59.96821866084933,
+            "pa_mpjpe_mm": 40.70353817881741,
+            "centroid_mm": 0.9794683987612218,
+            "centered_mpjpe_mm": 59.92908150279331,
+            "constant_pose_mpjpe_mm": 59.95367732242591,
+            "articulation_skill_pct": -0.0005476052443516054,
+            "articulation_alignment_pct": -0.00020698399606675842
+          },
+          "S14": {
+            "mpjpe_mm": 59.97652176627232,
+            "pa_mpjpe_mm": 42.429248506088484,
+            "centroid_mm": 0.9724607389666274,
+            "centered_mpjpe_mm": 59.935055275206615,
+            "constant_pose_mpjpe_mm": 59.9559516444053,
+            "articulation_skill_pct": -0.002285614731410489,
+            "articulation_alignment_pct": -0.00195656913299648
+          }
+        }
+      },
+      "frame": {
+        "best_epoch": 6,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mm": 219.21075439453125,
+            "select_mm": 228.9468536376953
+          },
+          {
+            "epoch": 2,
+            "train_mm": 212.05670166015625,
+            "select_mm": 219.8538360595703
+          },
+          {
+            "epoch": 3,
+            "train_mm": 204.2864227294922,
+            "select_mm": 216.39881896972656
+          },
+          {
+            "epoch": 4,
+            "train_mm": 198.35064697265625,
+            "select_mm": 216.53433227539062
+          },
+          {
+            "epoch": 5,
+            "train_mm": 194.4864959716797,
+            "select_mm": 217.95428466796875
+          },
+          {
+            "epoch": 6,
+            "train_mm": 191.8375701904297,
+            "select_mm": 213.17535400390625
+          }
+        ],
+        "parameters": 33030,
+        "final_train": {
+          "articulation_skill_pct": -0.9122252464294434,
+          "mpjpe_mm": 190.61837768554688
+        },
+        "final_select": {
+          "mpjpe_mm": 213.17536695107438,
+          "pa_mpjpe_mm": 103.4836448346211,
+          "centroid_mm": 173.21449891434304,
+          "centered_mpjpe_mm": 118.02427212677763,
+          "constant_pose_mpjpe_mm": 208.39303543418785,
+          "articulation_skill_pct": -1.2657565900322711,
+          "articulation_alignment_pct": -0.12141268752249285
+        },
+        "selected_fit": {
+          "articulation_skill_pct": -0.9122252464294434,
+          "mpjpe_mm": 190.61837768554688
+        },
+        "selected_select": {
+          "mpjpe_mm": 213.17536695107438,
+          "pa_mpjpe_mm": 103.4836448346211,
+          "centroid_mm": 173.21449891434304,
+          "centered_mpjpe_mm": 118.02427212677763,
+          "constant_pose_mpjpe_mm": 208.39303543418785,
+          "articulation_skill_pct": -1.2657565900322711,
+          "articulation_alignment_pct": -0.12141268752249285
+        },
+        "held": {
+          "mpjpe_mm": 218.90306754284427,
+          "pa_mpjpe_mm": 97.69226385575558,
+          "centroid_mm": 186.43076063175297,
+          "centered_mpjpe_mm": 112.81350138086783,
+          "constant_pose_mpjpe_mm": 213.98798068531556,
+          "articulation_skill_pct": -0.9694530468911073,
+          "articulation_alignment_pct": -0.006528117942533643
+        },
+        "held_by_subject": {
+          "S11": {
+            "mpjpe_mm": 239.58797959361164,
+            "pa_mpjpe_mm": 96.96087027371439,
+            "centroid_mm": 206.024815210766,
+            "centered_mpjpe_mm": 112.09190057424388,
+            "constant_pose_mpjpe_mm": 235.616368006752,
+            "articulation_skill_pct": -1.2265736993088752,
+            "articulation_alignment_pct": -0.32966826031648316
+          },
+          "S14": {
+            "mpjpe_mm": 198.2181554920769,
+            "pa_mpjpe_mm": 98.42365743779678,
+            "centroid_mm": 166.8367060527399,
+            "centered_mpjpe_mm": 113.53510218749177,
+            "constant_pose_mpjpe_mm": 192.35959336387916,
+            "articulation_skill_pct": -0.7163710204725467,
+            "articulation_alignment_pct": 0.31153642210966104
+          }
+        }
+      },
+      "aligned": {
+        "best_epoch": 6,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mm": 219.21205139160156,
+            "select_mm": 228.95347595214844
+          },
+          {
+            "epoch": 2,
+            "train_mm": 212.12039184570312,
+            "select_mm": 220.1665496826172
+          },
+          {
+            "epoch": 3,
+            "train_mm": 204.46478271484375,
+            "select_mm": 216.413818359375
+          },
+          {
+            "epoch": 4,
+            "train_mm": 198.83828735351562,
+            "select_mm": 216.16029357910156
+          },
+          {
+            "epoch": 5,
+            "train_mm": 194.94900512695312,
+            "select_mm": 216.04217529296875
+          },
+          {
+            "epoch": 6,
+            "train_mm": 192.1735382080078,
+            "select_mm": 214.78395080566406
+          }
+        ],
+        "parameters": 33030,
+        "final_train": {
+          "articulation_skill_pct": 0.058591365814208984,
+          "mpjpe_mm": 190.2215576171875
+        },
+        "final_select": {
+          "mpjpe_mm": 214.78394386481494,
+          "pa_mpjpe_mm": 103.08344016506615,
+          "centroid_mm": 176.14008247861418,
+          "centered_mpjpe_mm": 117.60532880047852,
+          "constant_pose_mpjpe_mm": 210.1704605823323,
+          "articulation_skill_pct": -0.14937629964873694,
+          "articulation_alignment_pct": -0.02194824237042999
+        },
+        "selected_fit": {
+          "articulation_skill_pct": 0.058591365814208984,
+          "mpjpe_mm": 190.2215576171875
+        },
+        "selected_select": {
+          "mpjpe_mm": 214.78394386481494,
+          "pa_mpjpe_mm": 103.08344016506615,
+          "centroid_mm": 176.14008247861418,
+          "centered_mpjpe_mm": 117.60532880047852,
+          "constant_pose_mpjpe_mm": 210.1704605823323,
+          "articulation_skill_pct": -0.14937629964873694,
+          "articulation_alignment_pct": -0.02194824237042999
+        },
+        "held": {
+          "mpjpe_mm": 220.79680984069637,
+          "pa_mpjpe_mm": 97.2428904683788,
+          "centroid_mm": 189.07815521343258,
+          "centered_mpjpe_mm": 112.19482053984856,
+          "constant_pose_mpjpe_mm": 215.89831683096122,
+          "articulation_skill_pct": -0.02409742091633851,
+          "articulation_alignment_pct": 0.12534066894838108
+        },
+        "held_by_subject": {
+          "S11": {
+            "mpjpe_mm": 241.6438726477488,
+            "pa_mpjpe_mm": 96.90307291214641,
+            "centroid_mm": 209.47926330311543,
+            "centered_mpjpe_mm": 111.15628312726555,
+            "constant_pose_mpjpe_mm": 237.87626965072636,
+            "articulation_skill_pct": -0.0973862631845759,
+            "articulation_alignment_pct": 0.0080432623393658
+          },
+          "S14": {
+            "mpjpe_mm": 199.94974703364397,
+            "pa_mpjpe_mm": 97.58270802461122,
+            "centroid_mm": 168.6770471237498,
+            "centered_mpjpe_mm": 113.23335795243163,
+            "constant_pose_mpjpe_mm": 193.92036401119609,
+            "articulation_skill_pct": 0.04804026441043417,
+            "articulation_alignment_pct": 0.2407956706338567
+          }
+        }
+      },
+      "shift": {
+        "best_epoch": 6,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mm": 219.2177276611328,
+            "select_mm": 229.027587890625
+          },
+          {
+            "epoch": 2,
+            "train_mm": 212.15719604492188,
+            "select_mm": 220.16693115234375
+          },
+          {
+            "epoch": 3,
+            "train_mm": 204.52589416503906,
+            "select_mm": 216.36569213867188
+          },
+          {
+            "epoch": 4,
+            "train_mm": 198.9514923095703,
+            "select_mm": 216.4970703125
+          },
+          {
+            "epoch": 5,
+            "train_mm": 195.10675048828125,
+            "select_mm": 216.03964233398438
+          },
+          {
+            "epoch": 6,
+            "train_mm": 192.2965087890625,
+            "select_mm": 215.405517578125
+          }
+        ],
+        "parameters": 33030,
+        "final_train": {
+          "articulation_skill_pct": -0.015103816986083984,
+          "mpjpe_mm": 190.1094512939453
+        },
+        "final_select": {
+          "mpjpe_mm": 215.40550357062116,
+          "pa_mpjpe_mm": 103.11670262175913,
+          "centroid_mm": 177.02613417518293,
+          "centered_mpjpe_mm": 117.5608081512877,
+          "constant_pose_mpjpe_mm": 210.85473746099808,
+          "articulation_skill_pct": -0.16265729841831988,
+          "articulation_alignment_pct": -0.048268143825027546
+        },
+        "selected_fit": {
+          "articulation_skill_pct": -0.015103816986083984,
+          "mpjpe_mm": 190.1094512939453
+        },
+        "selected_select": {
+          "mpjpe_mm": 215.40550357062116,
+          "pa_mpjpe_mm": 103.11670262175913,
+          "centroid_mm": 177.02613417518293,
+          "centered_mpjpe_mm": 117.5608081512877,
+          "constant_pose_mpjpe_mm": 210.85473746099808,
+          "articulation_skill_pct": -0.16265729841831988,
+          "articulation_alignment_pct": -0.048268143825027546
+        },
+        "held": {
+          "mpjpe_mm": 221.7506008253191,
+          "pa_mpjpe_mm": 97.31319581286247,
+          "centroid_mm": 190.15131387648006,
+          "centered_mpjpe_mm": 112.32535744646128,
+          "constant_pose_mpjpe_mm": 216.77611656960028,
+          "articulation_skill_pct": -0.109010433481482,
+          "articulation_alignment_pct": 0.019283562180510035
+        },
+        "held_by_subject": {
+          "S11": {
+            "mpjpe_mm": 242.89415803672472,
+            "pa_mpjpe_mm": 96.99800955636476,
+            "centroid_mm": 210.98303256392396,
+            "centered_mpjpe_mm": 111.32219780234894,
+            "constant_pose_mpjpe_mm": 239.30822806265337,
+            "articulation_skill_pct": -0.10490801101935598,
+            "articulation_alignment_pct": 0.041872061748148746
+          },
+          "S14": {
+            "mpjpe_mm": 200.60704361391353,
+            "pa_mpjpe_mm": 97.6283820693602,
+            "centroid_mm": 169.3195951890362,
+            "centered_mpjpe_mm": 113.32851709057363,
+            "constant_pose_mpjpe_mm": 194.24400507654718,
+            "articulation_skill_pct": -0.11304841868485693,
+            "articulation_alignment_pct": -0.0029501370209442665
+          }
+        }
+      }
+    },
+    "E03": {
+      "subjects": {
+        "fit": [
+          "S01",
+          "S03",
+          "S04",
+          "S05",
+          "S07",
+          "S08",
+          "S09",
+          "S10",
+          "S12",
+          "S13",
+          "S15",
+          "S16",
+          "S17",
+          "S18",
+          "S19",
+          "S20"
+        ],
+        "select": [
+          "S02",
+          "S06",
+          "S11",
+          "S14"
+        ],
+        "held": [
+          "S26",
+          "S28"
+        ]
+      },
+      "synthetic_present": {
+        "best_epoch": 6,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mm": 63.28663635253906,
+            "select_mm": 45.045997619628906
+          },
+          {
+            "epoch": 2,
+            "train_mm": 10.97388744354248,
+            "select_mm": 6.769115447998047
+          },
+          {
+            "epoch": 3,
+            "train_mm": 4.2467265129089355,
+            "select_mm": 2.699233293533325
+          },
+          {
+            "epoch": 4,
+            "train_mm": 3.1457252502441406,
+            "select_mm": 2.670267105102539
+          },
+          {
+            "epoch": 5,
+            "train_mm": 2.545724391937256,
+            "select_mm": 2.459644317626953
+          },
+          {
+            "epoch": 6,
+            "train_mm": 2.480210542678833,
+            "select_mm": 1.8502470254898071
+          }
+        ],
+        "parameters": 33030,
+        "final_train": {
+          "articulation_skill_pct": 99.97830200195312,
+          "mpjpe_mm": 1.8519648313522339
+        },
+        "final_select": {
+          "mpjpe_mm": 1.850246994165199,
+          "pa_mpjpe_mm": 0.3479248088782152,
+          "centroid_mm": 1.346448792116578,
+          "centered_mpjpe_mm": 1.1513769513330971,
+          "constant_pose_mpjpe_mm": 60.042077428140814,
+          "articulation_skill_pct": 99.97702177554102,
+          "articulation_alignment_pct": 234.9836368998697
+        },
+        "selected_fit": {
+          "articulation_skill_pct": 99.97830200195312,
+          "mpjpe_mm": 1.8519648313522339
+        },
+        "selected_select": {
+          "mpjpe_mm": 1.850246994165199,
+          "pa_mpjpe_mm": 0.3479248088782152,
+          "centroid_mm": 1.346448792116578,
+          "centered_mpjpe_mm": 1.1513769513330971,
+          "constant_pose_mpjpe_mm": 60.042077428140814,
+          "articulation_skill_pct": 99.97702177554102,
+          "articulation_alignment_pct": 234.9836368998697
+        },
+        "held": {
+          "mpjpe_mm": 1.8367995118443898,
+          "pa_mpjpe_mm": 0.36201482275105723,
+          "centroid_mm": 1.335551055360777,
+          "centered_mpjpe_mm": 1.1597443761653876,
+          "constant_pose_mpjpe_mm": 59.914487546103715,
+          "articulation_skill_pct": 99.98155283549673,
+          "articulation_alignment_pct": 235.53487076336927
+        },
+        "held_by_subject": {
+          "S26": {
+            "mpjpe_mm": 1.805810959220373,
+            "pa_mpjpe_mm": 0.36596602119033067,
+            "centroid_mm": 1.368135871095817,
+            "centered_mpjpe_mm": 1.079997100901885,
+            "constant_pose_mpjpe_mm": 59.89322344329104,
+            "articulation_skill_pct": 99.98120207516207,
+            "articulation_alignment_pct": 236.0028529487463
+          },
+          "S28": {
+            "mpjpe_mm": 1.8677880644684073,
+            "pa_mpjpe_mm": 0.3580636243117838,
+            "centroid_mm": 1.3029662396257375,
+            "centered_mpjpe_mm": 1.23949165142889,
+            "constant_pose_mpjpe_mm": 59.93575164891638,
+            "articulation_skill_pct": 99.98190312890986,
+            "articulation_alignment_pct": 235.0675115416906
+          }
+        }
+      },
+      "synthetic_absent": {
+        "best_epoch": 6,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mm": 63.93743896484375,
+            "select_mm": 60.05697250366211
+          },
+          {
+            "epoch": 2,
+            "train_mm": 60.17216491699219,
+            "select_mm": 60.37984848022461
+          },
+          {
+            "epoch": 3,
+            "train_mm": 60.22175216674805,
+            "select_mm": 60.484920501708984
+          },
+          {
+            "epoch": 4,
+            "train_mm": 60.218017578125,
+            "select_mm": 60.08375930786133
+          },
+          {
+            "epoch": 5,
+            "train_mm": 60.156681060791016,
+            "select_mm": 60.1950798034668
+          },
+          {
+            "epoch": 6,
+            "train_mm": 60.18893814086914,
+            "select_mm": 60.04456329345703
+          }
+        ],
+        "parameters": 33030,
+        "final_train": {
+          "articulation_skill_pct": -0.00030994415283203125,
+          "mpjpe_mm": 60.077877044677734
+        },
+        "final_select": {
+          "mpjpe_mm": 60.0445581623437,
+          "pa_mpjpe_mm": 41.32686003956136,
+          "centroid_mm": 1.268965908876353,
+          "centered_mpjpe_mm": 59.94602057052889,
+          "constant_pose_mpjpe_mm": 60.0416281352456,
+          "articulation_skill_pct": 8.326255644606508e-05,
+          "articulation_alignment_pct": 0.0002982198092914382
+        },
+        "selected_fit": {
+          "articulation_skill_pct": -0.00030994415283203125,
+          "mpjpe_mm": 60.077877044677734
+        },
+        "selected_select": {
+          "mpjpe_mm": 60.0445581623437,
+          "pa_mpjpe_mm": 41.32686003956136,
+          "centroid_mm": 1.268965908876353,
+          "centered_mpjpe_mm": 59.94602057052889,
+          "constant_pose_mpjpe_mm": 60.0416281352456,
+          "articulation_skill_pct": 8.326255644606508e-05,
+          "articulation_alignment_pct": 0.0002982198092914382
+        },
+        "held": {
+          "mpjpe_mm": 59.938241202142066,
+          "pa_mpjpe_mm": 42.10750747915179,
+          "centroid_mm": 1.342691428925785,
+          "centered_mpjpe_mm": 59.830917126379006,
+          "constant_pose_mpjpe_mm": 59.93368114767707,
+          "articulation_skill_pct": -0.0004827132753354676,
+          "articulation_alignment_pct": -0.00034227467847433227
+        },
+        "held_by_subject": {
+          "S26": {
+            "mpjpe_mm": 59.90696909503691,
+            "pa_mpjpe_mm": 42.20810785995538,
+            "centroid_mm": 1.329409172831778,
+            "centered_mpjpe_mm": 59.80181323492051,
+            "constant_pose_mpjpe_mm": 59.90117522303728,
+            "articulation_skill_pct": 1.1970272064418504e-05,
+            "articulation_alignment_pct": 0.00024101112390995403
+          },
+          "S28": {
+            "mpjpe_mm": 59.96951330924723,
+            "pa_mpjpe_mm": 42.00690709834819,
+            "centroid_mm": 1.3559736850197917,
+            "centered_mpjpe_mm": 59.86002101783749,
+            "constant_pose_mpjpe_mm": 59.966187072316856,
+            "articulation_skill_pct": -0.0009767383149377174,
+            "articulation_alignment_pct": -0.0009247840284620117
+          }
+        }
+      },
+      "frame": {
+        "best_epoch": 6,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mm": 206.57655334472656,
+            "select_mm": 211.91693115234375
+          },
+          {
+            "epoch": 2,
+            "train_mm": 203.69068908691406,
+            "select_mm": 212.02903747558594
+          },
+          {
+            "epoch": 3,
+            "train_mm": 201.46885681152344,
+            "select_mm": 209.78492736816406
+          },
+          {
+            "epoch": 4,
+            "train_mm": 198.65431213378906,
+            "select_mm": 209.53453063964844
+          },
+          {
+            "epoch": 5,
+            "train_mm": 195.3738555908203,
+            "select_mm": 213.31320190429688
+          },
+          {
+            "epoch": 6,
+            "train_mm": 190.88479614257812,
+            "select_mm": 208.65106201171875
+          }
+        ],
+        "parameters": 33030,
+        "final_train": {
+          "articulation_skill_pct": -0.5100488662719727,
+          "mpjpe_mm": 188.07557678222656
+        },
+        "final_select": {
+          "mpjpe_mm": 208.65105409138945,
+          "pa_mpjpe_mm": 101.56439478715994,
+          "centroid_mm": 169.22285484859526,
+          "centered_mpjpe_mm": 117.08840043582286,
+          "constant_pose_mpjpe_mm": 205.77142090685788,
+          "articulation_skill_pct": -0.6515424106968762,
+          "articulation_alignment_pct": -0.0006027868838025943
+        },
+        "selected_fit": {
+          "articulation_skill_pct": -0.5100488662719727,
+          "mpjpe_mm": 188.07557678222656
+        },
+        "selected_select": {
+          "mpjpe_mm": 208.65105409138945,
+          "pa_mpjpe_mm": 101.56439478715994,
+          "centroid_mm": 169.22285484859526,
+          "centered_mpjpe_mm": 117.08840043582286,
+          "constant_pose_mpjpe_mm": 205.77142090685788,
+          "articulation_skill_pct": -0.6515424106968762,
+          "articulation_alignment_pct": -0.0006027868838025943
+        },
+        "held": {
+          "mpjpe_mm": 265.35418976402167,
+          "pa_mpjpe_mm": 101.63142286780399,
+          "centroid_mm": 230.08827815369622,
+          "centered_mpjpe_mm": 117.0714069481226,
+          "constant_pose_mpjpe_mm": 262.80355321669987,
+          "articulation_skill_pct": -0.5562457374669967,
+          "articulation_alignment_pct": 0.0045623890012669675
+        },
+        "held_by_subject": {
+          "S26": {
+            "mpjpe_mm": 226.34215732942604,
+            "pa_mpjpe_mm": 99.64668012837923,
+            "centroid_mm": 187.17540647206044,
+            "centered_mpjpe_mm": 116.12886114293316,
+            "constant_pose_mpjpe_mm": 222.81322679840096,
+            "articulation_skill_pct": -0.6359190659040205,
+            "articulation_alignment_pct": -0.06323510474756167
+          },
+          "S28": {
+            "mpjpe_mm": 304.3662221986172,
+            "pa_mpjpe_mm": 103.61616560722878,
+            "centroid_mm": 273.00114983533194,
+            "centered_mpjpe_mm": 118.01395275331204,
+            "constant_pose_mpjpe_mm": 302.7938796349988,
+            "articulation_skill_pct": -0.489851083182507,
+            "articulation_alignment_pct": 0.06106048249268226
+          }
+        }
+      },
+      "aligned": {
+        "best_epoch": 6,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mm": 206.58030700683594,
+            "select_mm": 211.92837524414062
+          },
+          {
+            "epoch": 2,
+            "train_mm": 203.710205078125,
+            "select_mm": 211.98629760742188
+          },
+          {
+            "epoch": 3,
+            "train_mm": 201.56199645996094,
+            "select_mm": 209.7975616455078
+          },
+          {
+            "epoch": 4,
+            "train_mm": 198.6668701171875,
+            "select_mm": 209.7153778076172
+          },
+          {
+            "epoch": 5,
+            "train_mm": 195.43504333496094,
+            "select_mm": 213.2780303955078
+          },
+          {
+            "epoch": 6,
+            "train_mm": 191.36386108398438,
+            "select_mm": 209.47679138183594
+          }
+        ],
+        "parameters": 33030,
+        "final_train": {
+          "articulation_skill_pct": 0.03871321678161621,
+          "mpjpe_mm": 187.87661743164062
+        },
+        "final_select": {
+          "mpjpe_mm": 209.47679630596622,
+          "pa_mpjpe_mm": 101.27452622753023,
+          "centroid_mm": 169.8597567557742,
+          "centered_mpjpe_mm": 116.03949606680966,
+          "constant_pose_mpjpe_mm": 206.69844950021283,
+          "articulation_skill_pct": -0.045294937328216725,
+          "articulation_alignment_pct": 0.0730406038709133
+        },
+        "selected_fit": {
+          "articulation_skill_pct": 0.03871321678161621,
+          "mpjpe_mm": 187.87661743164062
+        },
+        "selected_select": {
+          "mpjpe_mm": 209.47679630596622,
+          "pa_mpjpe_mm": 101.27452622753023,
+          "centroid_mm": 169.8597567557742,
+          "centered_mpjpe_mm": 116.03949606680966,
+          "constant_pose_mpjpe_mm": 206.69844950021283,
+          "articulation_skill_pct": -0.045294937328216725,
+          "articulation_alignment_pct": 0.0730406038709133
+        },
+        "held": {
+          "mpjpe_mm": 267.6904049655961,
+          "pa_mpjpe_mm": 101.38432384893329,
+          "centroid_mm": 232.49497793788595,
+          "centered_mpjpe_mm": 116.58647011892829,
+          "constant_pose_mpjpe_mm": 265.37889412801064,
+          "articulation_skill_pct": -0.09814990241982804,
+          "articulation_alignment_pct": -0.04977156385716301
+        },
+        "held_by_subject": {
+          "S26": {
+            "mpjpe_mm": 223.78759661463806,
+            "pa_mpjpe_mm": 99.2473132329558,
+            "centroid_mm": 184.69617012540445,
+            "centered_mpjpe_mm": 114.41270970897905,
+            "constant_pose_mpjpe_mm": 220.5511626322038,
+            "articulation_skill_pct": -0.06985299332296066,
+            "articulation_alignment_pct": -0.06792986665377126
+          },
+          "S28": {
+            "mpjpe_mm": 311.59321331655417,
+            "pa_mpjpe_mm": 103.52133446491078,
+            "centroid_mm": 280.2937857503674,
+            "centered_mpjpe_mm": 118.76023052887756,
+            "constant_pose_mpjpe_mm": 310.2066256238174,
+            "articulation_skill_pct": -0.12173073597686415,
+            "articulation_alignment_pct": -0.03463959610557745
+          }
+        }
+      },
+      "shift": {
+        "best_epoch": 6,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mm": 206.5764923095703,
+            "select_mm": 211.9339141845703
+          },
+          {
+            "epoch": 2,
+            "train_mm": 203.70083618164062,
+            "select_mm": 211.9133758544922
+          },
+          {
+            "epoch": 3,
+            "train_mm": 201.5338134765625,
+            "select_mm": 209.4147491455078
+          },
+          {
+            "epoch": 4,
+            "train_mm": 198.7246551513672,
+            "select_mm": 209.3290252685547
+          },
+          {
+            "epoch": 5,
+            "train_mm": 195.36756896972656,
+            "select_mm": 214.41481018066406
+          },
+          {
+            "epoch": 6,
+            "train_mm": 191.099609375,
+            "select_mm": 209.2808380126953
+          }
+        ],
+        "parameters": 33030,
+        "final_train": {
+          "articulation_skill_pct": -0.01723766326904297,
+          "mpjpe_mm": 187.87677001953125
+        },
+        "final_select": {
+          "mpjpe_mm": 209.2808305224726,
+          "pa_mpjpe_mm": 101.16437048182681,
+          "centroid_mm": 170.00977415877935,
+          "centered_mpjpe_mm": 115.74394105098112,
+          "constant_pose_mpjpe_mm": 206.4767668856318,
+          "articulation_skill_pct": -0.10472633828771213,
+          "articulation_alignment_pct": 0.002090169169936378
+        },
+        "selected_fit": {
+          "articulation_skill_pct": -0.01723766326904297,
+          "mpjpe_mm": 187.87677001953125
+        },
+        "selected_select": {
+          "mpjpe_mm": 209.2808305224726,
+          "pa_mpjpe_mm": 101.16437048182681,
+          "centroid_mm": 170.00977415877935,
+          "centered_mpjpe_mm": 115.74394105098112,
+          "constant_pose_mpjpe_mm": 206.4767668856318,
+          "articulation_skill_pct": -0.10472633828771213,
+          "articulation_alignment_pct": 0.002090169169936378
+        },
+        "held": {
+          "mpjpe_mm": 268.11915352216744,
+          "pa_mpjpe_mm": 101.39472856645068,
+          "centroid_mm": 232.81431351138482,
+          "centered_mpjpe_mm": 116.5631340841832,
+          "constant_pose_mpjpe_mm": 265.6755241251459,
+          "articulation_skill_pct": -0.11671180010309816,
+          "articulation_alignment_pct": -0.049506644896430134
+        },
+        "held_by_subject": {
+          "S26": {
+            "mpjpe_mm": 222.5570881568097,
+            "pa_mpjpe_mm": 99.2045348943989,
+            "centroid_mm": 183.3995268855404,
+            "centered_mpjpe_mm": 114.00556400456381,
+            "constant_pose_mpjpe_mm": 219.09034224673508,
+            "articulation_skill_pct": -0.10459848540065368,
+            "articulation_alignment_pct": -0.03498410003852063
+          },
+          "S28": {
+            "mpjpe_mm": 313.6812188875252,
+            "pa_mpjpe_mm": 103.58492223850246,
+            "centroid_mm": 282.22910013722935,
+            "centered_mpjpe_mm": 119.12070416380256,
+            "constant_pose_mpjpe_mm": 312.2607060035568,
+            "articulation_skill_pct": -0.12680626154565378,
+            "articulation_alignment_pct": -0.061608804603883016
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2414 @@
+{
+  "frames": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90,
+    96,
+    102,
+    108,
+    114,
+    120,
+    126,
+    132,
+    138,
+    144,
+    150,
+    156,
+    162,
+    168,
+    174,
+    180,
+    186,
+    192,
+    198,
+    204,
+    210,
+    216,
+    222,
+    228,
+    234,
+    240,
+    246,
+    252,
+    258,
+    264,
+    270,
+    276,
+    282,
+    288,
+    294
+  ],
+  "shifted_fit_offsets": [
+    7,
+    17,
+    29,
+    41
+  ],
+  "alphas": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "max_rank": 64,
+  "seeds": {
+    "42": {
+      "checkpoint": "HPE-Li++\\my_work\\checkpoints\\full_seed_42\\best.pt",
+      "sha256": "aa8147f1a2ee6529ab286c4f8e2825936bd0e0398a26db65dde0e0c65a5c4b60",
+      "manifest": "HPE-Li++\\my_work\\manifests\\source_full_seed_42.json",
+      "log": "HPE-Li++\\my_work\\checkpoints\\full_seed_42\\training.csv",
+      "epochs_logged": 30,
+      "best_epoch": 25,
+      "selection_mpjpe_mm": 203.25458038398892,
+      "calibration_subjects": [
+        "S01",
+        "S11",
+        "S21"
+      ],
+      "stages": {
+        "head_input": {
+          "alpha": 100.0,
+          "inner_artifact_mse_by_alpha": [
+            0.0068920414679328156,
+            0.006891478556442218,
+            0.006886594153252389,
+            0.006868481833874823,
+            0.006861310332876721,
+            0.00686118793682104
+          ],
+          "pooled": {
+            "clips": 162,
+            "absolute": {
+              "skill_pct": 0.0025245320329073976,
+              "advantage_over_wrong_fit_pct": 0.001916908478636391,
+              "wrong_skill_pct": 0.0006076235542710063,
+              "oracle_10pct_skill_pct": 18.999999999999996
+            },
+            "centroid": {
+              "skill_pct": 0.005592154812255136,
+              "advantage_over_wrong_fit_pct": 0.004335162649296002,
+              "wrong_skill_pct": 0.0012569921629591333,
+              "oracle_10pct_skill_pct": 18.999999999999996
+            },
+            "articulation": {
+              "skill_pct": -0.000489873071274964,
+              "advantage_over_wrong_fit_pct": -0.00045939338100027836,
+              "wrong_skill_pct": -3.0479690274685587e-05,
+              "oracle_10pct_skill_pct": 19.000000000000025
+            },
+            "frozen_anchor_mpjpe_mm": 202.67556762695312,
+            "anchored_mpjpe_mm": 202.6750379653124,
+            "anchored_pa_mpjpe_mm": 101.79655924472958
+          },
+          "by_room": {
+            "E01": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0072405606872076094,
+                "advantage_over_wrong_fit_pct": 0.006371005620530247,
+                "wrong_skill_pct": 0.0008695550666773625,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": 0.013790858700111359,
+                "advantage_over_wrong_fit_pct": 0.011016350760586657,
+                "wrong_skill_pct": 0.002774507939524701,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "articulation": {
+                "skill_pct": 0.0004757364217741252,
+                "advantage_over_wrong_fit_pct": 0.0015735225956434386,
+                "wrong_skill_pct": -0.0010977861738693134,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "frozen_anchor_mpjpe_mm": 201.8749542236328,
+              "anchored_mpjpe_mm": 201.87426752919797,
+              "anchored_pa_mpjpe_mm": 103.3456322479867
+            },
+            "E02": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.003028870876870748,
+                "advantage_over_wrong_fit_pct": 0.00245567782229887,
+                "wrong_skill_pct": 0.0005731930545718779,
+                "oracle_10pct_skill_pct": 19.000000000000025
+              },
+              "centroid": {
+                "skill_pct": 0.004989467618124261,
+                "advantage_over_wrong_fit_pct": 0.004722020792184546,
+                "wrong_skill_pct": 0.00026744682593971475,
+                "oracle_10pct_skill_pct": 18.99999999999999
+              },
+              "articulation": {
+                "skill_pct": 0.0009759749898291358,
+                "advantage_over_wrong_fit_pct": 8.264207069709664e-05,
+                "wrong_skill_pct": 0.0008933329191320391,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "frozen_anchor_mpjpe_mm": 207.6151885986328,
+              "anchored_mpjpe_mm": 207.6140290872401,
+              "anchored_pa_mpjpe_mm": 104.16211144571777
+            },
+            "E03": {
+              "clips": 108,
+              "absolute": {
+                "skill_pct": 0.0010254713419267393,
+                "advantage_over_wrong_fit_pct": 0.0004834042500462159,
+                "wrong_skill_pct": 0.0005420670918805234,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "centroid": {
+                "skill_pct": 0.0033147469315825623,
+                "advantage_over_wrong_fit_pct": 0.002218145555987154,
+                "wrong_skill_pct": 0.0010966013755954085,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "articulation": {
+                "skill_pct": -0.0011525714400001978,
+                "advantage_over_wrong_fit_pct": -0.0011670483197595317,
+                "wrong_skill_pct": 1.4476879759334062e-05,
+                "oracle_10pct_skill_pct": 18.99999999999999
+              },
+              "frozen_anchor_mpjpe_mm": 201.64080810546875,
+              "anchored_mpjpe_mm": 201.64048279385912,
+              "anchored_pa_mpjpe_mm": 100.81790294366827
+            }
+          },
+          "by_subject": {
+            "S08": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0072405606872076094,
+                "advantage_over_wrong_fit_pct": 0.006371005620530247,
+                "wrong_skill_pct": 0.0008695550666773625,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": 0.013790858700111359,
+                "advantage_over_wrong_fit_pct": 0.011016350760586657,
+                "wrong_skill_pct": 0.002774507939524701,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "articulation": {
+                "skill_pct": 0.0004757364217741252,
+                "advantage_over_wrong_fit_pct": 0.0015735225956434386,
+                "wrong_skill_pct": -0.0010977861738693134,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "frozen_anchor_mpjpe_mm": 201.8749542236328,
+              "anchored_mpjpe_mm": 201.87426752919797,
+              "anchored_pa_mpjpe_mm": 103.3456322479867
+            },
+            "S17": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.003028870876870748,
+                "advantage_over_wrong_fit_pct": 0.00245567782229887,
+                "wrong_skill_pct": 0.0005731930545718779,
+                "oracle_10pct_skill_pct": 19.000000000000025
+              },
+              "centroid": {
+                "skill_pct": 0.004989467618124261,
+                "advantage_over_wrong_fit_pct": 0.004722020792184546,
+                "wrong_skill_pct": 0.00026744682593971475,
+                "oracle_10pct_skill_pct": 18.99999999999999
+              },
+              "articulation": {
+                "skill_pct": 0.0009759749898291358,
+                "advantage_over_wrong_fit_pct": 8.264207069709664e-05,
+                "wrong_skill_pct": 0.0008933329191320391,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "frozen_anchor_mpjpe_mm": 207.6151885986328,
+              "anchored_mpjpe_mm": 207.6140290872401,
+              "anchored_pa_mpjpe_mm": 104.16211144571777
+            },
+            "S23": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.006773843579126487,
+                "advantage_over_wrong_fit_pct": 0.005846782735800301,
+                "wrong_skill_pct": 0.0009270608433261857,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "centroid": {
+                "skill_pct": 0.014726405673149756,
+                "advantage_over_wrong_fit_pct": 0.012958141138061973,
+                "wrong_skill_pct": 0.0017682645350877823,
+                "oracle_10pct_skill_pct": 18.99999999999998
+              },
+              "articulation": {
+                "skill_pct": -0.001176602709443646,
+                "advantage_over_wrong_fit_pct": -0.0012626836659631775,
+                "wrong_skill_pct": 8.608095651953143e-05,
+                "oracle_10pct_skill_pct": 18.999999999999975
+              },
+              "frozen_anchor_mpjpe_mm": 164.44276428222656,
+              "anchored_mpjpe_mm": 164.44045293287934,
+              "anchored_pa_mpjpe_mm": 101.50240880656946
+            },
+            "S25": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.00032476211371938366,
+                "advantage_over_wrong_fit_pct": 0.00036403988021597484,
+                "wrong_skill_pct": -3.927776649659118e-05,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "centroid": {
+                "skill_pct": 0.002389179833840264,
+                "advantage_over_wrong_fit_pct": 0.0017617227160092788,
+                "wrong_skill_pct": 0.0006274571178309854,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": -0.0016458852535987175,
+                "advantage_over_wrong_fit_pct": -0.0009701571545495269,
+                "wrong_skill_pct": -0.0006757280990491907,
+                "oracle_10pct_skill_pct": 19.00000000000002
+              },
+              "frozen_anchor_mpjpe_mm": 235.66761779785156,
+              "anchored_mpjpe_mm": 235.66735371924577,
+              "anchored_pa_mpjpe_mm": 101.32072437418402
+            },
+            "S26": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.0004304887730982147,
+                "advantage_over_wrong_fit_pct": -0.0005229562940395397,
+                "wrong_skill_pct": 9.246752094132498e-05,
+                "oracle_10pct_skill_pct": 19.00000000000002
+              },
+              "centroid": {
+                "skill_pct": -0.00039509532584877763,
+                "advantage_over_wrong_fit_pct": -0.0004419784505865688,
+                "wrong_skill_pct": 4.688312473779116e-05,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "articulation": {
+                "skill_pct": -0.00046058140625457414,
+                "advantage_over_wrong_fit_pct": -0.0005918062287394853,
+                "wrong_skill_pct": 0.00013122482248491117,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "frozen_anchor_mpjpe_mm": 216.3160400390625,
+              "anchored_mpjpe_mm": 216.3162897944171,
+              "anchored_pa_mpjpe_mm": 99.2878464420165
+            },
+            "S30": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.002653786204514546,
+                "advantage_over_wrong_fit_pct": -0.003771612109037713,
+                "wrong_skill_pct": 0.0011178259045231671,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "centroid": {
+                "skill_pct": -0.004163972249357376,
+                "advantage_over_wrong_fit_pct": -0.005826667055881007,
+                "wrong_skill_pct": 0.0016626948065236312,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "articulation": {
+                "skill_pct": -0.0011678227998082559,
+                "advantage_over_wrong_fit_pct": -0.001749519231063317,
+                "wrong_skill_pct": 0.0005816964312550611,
+                "oracle_10pct_skill_pct": 19.000000000000025
+              },
+              "frozen_anchor_mpjpe_mm": 190.13685607910156,
+              "anchored_mpjpe_mm": 190.13783472889423,
+              "anchored_pa_mpjpe_mm": 101.16063215190304
+            }
+          }
+        },
+        "before_gate": {
+          "alpha": 100.0,
+          "inner_artifact_mse_by_alpha": [
+            0.006864786686050485,
+            0.006864058869842168,
+            0.006863491052570746,
+            0.006862737488173779,
+            0.0068620980284244855,
+            0.006861499478394302
+          ],
+          "pooled": {
+            "clips": 162,
+            "absolute": {
+              "skill_pct": 0.0005480517617707746,
+              "advantage_over_wrong_fit_pct": 0.0007548723720274701,
+              "wrong_skill_pct": -0.00020682061025669547,
+              "oracle_10pct_skill_pct": 18.999999999999996
+            },
+            "centroid": {
+              "skill_pct": 0.00045548391223272416,
+              "advantage_over_wrong_fit_pct": 0.0006244620521762015,
+              "wrong_skill_pct": -0.0001689781399434773,
+              "oracle_10pct_skill_pct": 18.999999999999996
+            },
+            "articulation": {
+              "skill_pct": 0.0006390137275315678,
+              "advantage_over_wrong_fit_pct": 0.0008830203100490656,
+              "wrong_skill_pct": -0.0002440065825174979,
+              "oracle_10pct_skill_pct": 19.000000000000025
+            },
+            "frozen_anchor_mpjpe_mm": 202.67556762695312,
+            "anchored_mpjpe_mm": 202.67481906600526,
+            "anchored_pa_mpjpe_mm": 101.79604079012562
+          },
+          "by_room": {
+            "E01": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.003915303275642317,
+                "advantage_over_wrong_fit_pct": -0.0025398223116143543,
+                "wrong_skill_pct": -0.001375480964027963,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": -0.005813708285144017,
+                "advantage_over_wrong_fit_pct": -0.005613803023041036,
+                "wrong_skill_pct": -0.0001999052621029817,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "articulation": {
+                "skill_pct": -0.0019547243449164805,
+                "advantage_over_wrong_fit_pct": 0.0006348331417833884,
+                "wrong_skill_pct": -0.002589557486699869,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "frozen_anchor_mpjpe_mm": 201.8749542236328,
+              "anchored_mpjpe_mm": 201.87435242663358,
+              "anchored_pa_mpjpe_mm": 103.34465474599828
+            },
+            "E02": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.00028486178161929925,
+                "advantage_over_wrong_fit_pct": -0.0006805746023288585,
+                "wrong_skill_pct": 0.0003957128207095593,
+                "oracle_10pct_skill_pct": 19.000000000000025
+              },
+              "centroid": {
+                "skill_pct": -0.002591979079879331,
+                "advantage_over_wrong_fit_pct": -0.0013609623630513358,
+                "wrong_skill_pct": -0.0012310167168279953,
+                "oracle_10pct_skill_pct": 18.99999999999999
+              },
+              "articulation": {
+                "skill_pct": 0.0021308678341515537,
+                "advantage_over_wrong_fit_pct": 3.184381916452319e-05,
+                "wrong_skill_pct": 0.0020990240149870304,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "frozen_anchor_mpjpe_mm": 207.6151885986328,
+              "anchored_mpjpe_mm": 207.6128088256854,
+              "anchored_pa_mpjpe_mm": 104.16237022233805
+            },
+            "E03": {
+              "clips": 108,
+              "absolute": {
+                "skill_pct": 0.0020676086685550805,
+                "advantage_over_wrong_fit_pct": 0.00210920432203297,
+                "wrong_skill_pct": -4.15956534778895e-05,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "centroid": {
+                "skill_pct": 0.003240388546266842,
+                "advantage_over_wrong_fit_pct": 0.0030842197248485957,
+                "wrong_skill_pct": 0.0001561688214182464,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "articulation": {
+                "skill_pct": 0.0009518125804979629,
+                "advantage_over_wrong_fit_pct": 0.0011815636002043687,
+                "wrong_skill_pct": -0.00022975101970640582,
+                "oracle_10pct_skill_pct": 18.99999999999999
+              },
+              "frozen_anchor_mpjpe_mm": 201.64080810546875,
+              "anchored_mpjpe_mm": 201.64043828592818,
+              "anchored_pa_mpjpe_mm": 100.81730494310432
+            }
+          },
+          "by_subject": {
+            "S08": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.003915303275642317,
+                "advantage_over_wrong_fit_pct": -0.0025398223116143543,
+                "wrong_skill_pct": -0.001375480964027963,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": -0.005813708285144017,
+                "advantage_over_wrong_fit_pct": -0.005613803023041036,
+                "wrong_skill_pct": -0.0001999052621029817,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "articulation": {
+                "skill_pct": -0.0019547243449164805,
+                "advantage_over_wrong_fit_pct": 0.0006348331417833884,
+                "wrong_skill_pct": -0.002589557486699869,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "frozen_anchor_mpjpe_mm": 201.8749542236328,
+              "anchored_mpjpe_mm": 201.87435242663358,
+              "anchored_pa_mpjpe_mm": 103.34465474599828
+            },
+            "S17": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.00028486178161929925,
+                "advantage_over_wrong_fit_pct": -0.0006805746023288585,
+                "wrong_skill_pct": 0.0003957128207095593,
+                "oracle_10pct_skill_pct": 19.000000000000025
+              },
+              "centroid": {
+                "skill_pct": -0.002591979079879331,
+                "advantage_over_wrong_fit_pct": -0.0013609623630513358,
+                "wrong_skill_pct": -0.0012310167168279953,
+                "oracle_10pct_skill_pct": 18.99999999999999
+              },
+              "articulation": {
+                "skill_pct": 0.0021308678341515537,
+                "advantage_over_wrong_fit_pct": 3.184381916452319e-05,
+                "wrong_skill_pct": 0.0020990240149870304,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "frozen_anchor_mpjpe_mm": 207.6151885986328,
+              "anchored_mpjpe_mm": 207.6128088256854,
+              "anchored_pa_mpjpe_mm": 104.16237022233805
+            },
+            "S23": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.00897496475416051,
+                "advantage_over_wrong_fit_pct": 0.008634960509925453,
+                "wrong_skill_pct": 0.0003400042442350565,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "centroid": {
+                "skill_pct": 0.01462940320073782,
+                "advantage_over_wrong_fit_pct": 0.014097980970114056,
+                "wrong_skill_pct": 0.0005314222306237633,
+                "oracle_10pct_skill_pct": 18.99999999999998
+              },
+              "articulation": {
+                "skill_pct": 0.0033220306896394602,
+                "advantage_over_wrong_fit_pct": 0.003173393504478318,
+                "wrong_skill_pct": 0.00014863718516114205,
+                "oracle_10pct_skill_pct": 18.999999999999975
+              },
+              "frozen_anchor_mpjpe_mm": 164.44276428222656,
+              "anchored_mpjpe_mm": 164.43983474727557,
+              "anchored_pa_mpjpe_mm": 101.50169122848327
+            },
+            "S25": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.005056380767792327,
+                "advantage_over_wrong_fit_pct": 0.004770866526652832,
+                "wrong_skill_pct": 0.00028551424113949537,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "centroid": {
+                "skill_pct": 0.008657829029977776,
+                "advantage_over_wrong_fit_pct": 0.007151776010486302,
+                "wrong_skill_pct": 0.0015060530194914738,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": 0.001618518135959114,
+                "advantage_over_wrong_fit_pct": 0.00249810314136254,
+                "wrong_skill_pct": -0.000879585005403426,
+                "oracle_10pct_skill_pct": 19.00000000000002
+              },
+              "frozen_anchor_mpjpe_mm": 235.66761779785156,
+              "anchored_mpjpe_mm": 235.66721626155174,
+              "anchored_pa_mpjpe_mm": 101.3191276878964
+            },
+            "S26": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.0045299736405717,
+                "advantage_over_wrong_fit_pct": -0.004536854747321839,
+                "wrong_skill_pct": 6.881106750138712e-06,
+                "oracle_10pct_skill_pct": 19.00000000000002
+              },
+              "centroid": {
+                "skill_pct": -0.005195534207935907,
+                "advantage_over_wrong_fit_pct": -0.004362603302577105,
+                "wrong_skill_pct": -0.0008329309053588018,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "articulation": {
+                "skill_pct": -0.00396409290509186,
+                "advantage_over_wrong_fit_pct": -0.0046850088606214075,
+                "wrong_skill_pct": 0.0007209159555295479,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "frozen_anchor_mpjpe_mm": 216.3160400390625,
+              "anchored_mpjpe_mm": 216.31642197333807,
+              "anchored_pa_mpjpe_mm": 99.28845379913504
+            },
+            "S30": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.002686922906827993,
+                "advantage_over_wrong_fit_pct": -0.0019024715726665205,
+                "wrong_skill_pct": -0.0007844513341614723,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "centroid": {
+                "skill_pct": -0.007419484331021326,
+                "advantage_over_wrong_fit_pct": -0.006519956753505677,
+                "wrong_skill_pct": -0.00089952757751565,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "articulation": {
+                "skill_pct": 0.0019697305638582754,
+                "advantage_over_wrong_fit_pct": 0.0026409514209253743,
+                "wrong_skill_pct": -0.0006712208570670988,
+                "oracle_10pct_skill_pct": 19.000000000000025
+              },
+              "frozen_anchor_mpjpe_mm": 190.13685607910156,
+              "anchored_mpjpe_mm": 190.13828016154727,
+              "anchored_pa_mpjpe_mm": 101.15994705690252
+            }
+          }
+        },
+        "after_gate": {
+          "alpha": 100.0,
+          "inner_artifact_mse_by_alpha": [
+            0.00686609154891706,
+            0.006865379538371078,
+            0.006864319625957511,
+            0.006862471361005245,
+            0.006861506145332729,
+            0.006861244406754726
+          ],
+          "pooled": {
+            "clips": 162,
+            "absolute": {
+              "skill_pct": 0.00035975705085319946,
+              "advantage_over_wrong_fit_pct": 0.0003058252789356088,
+              "wrong_skill_pct": 5.393177191759068e-05,
+              "oracle_10pct_skill_pct": 18.999999999999996
+            },
+            "centroid": {
+              "skill_pct": 0.0007198222979508736,
+              "advantage_over_wrong_fit_pct": 0.0007167648985731131,
+              "wrong_skill_pct": 3.05739937776041e-06,
+              "oracle_10pct_skill_pct": 18.999999999999996
+            },
+            "articulation": {
+              "skill_pct": 5.938280839124716e-06,
+              "advantage_over_wrong_fit_pct": -9.798528582544452e-05,
+              "wrong_skill_pct": 0.00010392356666456923,
+              "oracle_10pct_skill_pct": 19.000000000000025
+            },
+            "frozen_anchor_mpjpe_mm": 202.67556762695312,
+            "anchored_mpjpe_mm": 202.67546507193873,
+            "anchored_pa_mpjpe_mm": 101.79640185822034
+          },
+          "by_room": {
+            "E01": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 8.89303691181874e-05,
+                "advantage_over_wrong_fit_pct": 9.3655641641649e-05,
+                "wrong_skill_pct": -4.725272523461596e-06,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": 5.125321050101519e-05,
+                "advantage_over_wrong_fit_pct": -0.00022886036841461568,
+                "wrong_skill_pct": 0.0002801135789156309,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "articulation": {
+                "skill_pct": 0.00012784147764545342,
+                "advantage_over_wrong_fit_pct": 0.000426734247597139,
+                "wrong_skill_pct": -0.00029889276995168556,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "frozen_anchor_mpjpe_mm": 201.8749542236328,
+              "anchored_mpjpe_mm": 201.8749608832479,
+              "anchored_pa_mpjpe_mm": 103.34523450044601
+            },
+            "E02": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0008086627360121423,
+                "advantage_over_wrong_fit_pct": 0.0006282243824541141,
+                "wrong_skill_pct": 0.00018043835355802826,
+                "oracle_10pct_skill_pct": 19.000000000000025
+              },
+              "centroid": {
+                "skill_pct": 0.0021998698117701664,
+                "advantage_over_wrong_fit_pct": 0.0026611782612773506,
+                "wrong_skill_pct": -0.00046130844950718425,
+                "oracle_10pct_skill_pct": 18.99999999999999
+              },
+              "articulation": {
+                "skill_pct": -0.0006480382896202441,
+                "advantage_over_wrong_fit_pct": -0.0015004350039886738,
+                "wrong_skill_pct": 0.0008523967143684296,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "frozen_anchor_mpjpe_mm": 207.6151885986328,
+              "anchored_mpjpe_mm": 207.61488783248203,
+              "anchored_pa_mpjpe_mm": 104.16258672642108
+            },
+            "E03": {
+              "clips": 108,
+              "absolute": {
+                "skill_pct": 0.0003103665640946237,
+                "advantage_over_wrong_fit_pct": 0.0002754330660567323,
+                "wrong_skill_pct": 3.49334980378914e-05,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "centroid": {
+                "skill_pct": 0.00047994520835144874,
+                "advantage_over_wrong_fit_pct": 0.0004217896901869794,
+                "wrong_skill_pct": 5.815551816446937e-05,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "articulation": {
+                "skill_pct": 0.0001490275170336317,
+                "advantage_over_wrong_fit_pct": 0.0001361877125262286,
+                "wrong_skill_pct": 1.2839804507403113e-05,
+                "oracle_10pct_skill_pct": 18.99999999999999
+              },
+              "frozen_anchor_mpjpe_mm": 201.64080810546875,
+              "anchored_mpjpe_mm": 201.64073542897563,
+              "anchored_pa_mpjpe_mm": 100.81764748061374
+            }
+          },
+          "by_subject": {
+            "S08": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 8.89303691181874e-05,
+                "advantage_over_wrong_fit_pct": 9.3655641641649e-05,
+                "wrong_skill_pct": -4.725272523461596e-06,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": 5.125321050101519e-05,
+                "advantage_over_wrong_fit_pct": -0.00022886036841461568,
+                "wrong_skill_pct": 0.0002801135789156309,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "articulation": {
+                "skill_pct": 0.00012784147764545342,
+                "advantage_over_wrong_fit_pct": 0.000426734247597139,
+                "wrong_skill_pct": -0.00029889276995168556,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "frozen_anchor_mpjpe_mm": 201.8749542236328,
+              "anchored_mpjpe_mm": 201.8749608832479,
+              "anchored_pa_mpjpe_mm": 103.34523450044601
+            },
+            "S17": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0008086627360121423,
+                "advantage_over_wrong_fit_pct": 0.0006282243824541141,
+                "wrong_skill_pct": 0.00018043835355802826,
+                "oracle_10pct_skill_pct": 19.000000000000025
+              },
+              "centroid": {
+                "skill_pct": 0.0021998698117701664,
+                "advantage_over_wrong_fit_pct": 0.0026611782612773506,
+                "wrong_skill_pct": -0.00046130844950718425,
+                "oracle_10pct_skill_pct": 18.99999999999999
+              },
+              "articulation": {
+                "skill_pct": -0.0006480382896202441,
+                "advantage_over_wrong_fit_pct": -0.0015004350039886738,
+                "wrong_skill_pct": 0.0008523967143684296,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "frozen_anchor_mpjpe_mm": 207.6151885986328,
+              "anchored_mpjpe_mm": 207.61488783248203,
+              "anchored_pa_mpjpe_mm": 104.16258672642108
+            },
+            "S23": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0008711594894012926,
+                "advantage_over_wrong_fit_pct": 0.0008564680885725938,
+                "wrong_skill_pct": 1.4691400828698839e-05,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "centroid": {
+                "skill_pct": 0.001342764047196889,
+                "advantage_over_wrong_fit_pct": 0.0013794232380122187,
+                "wrong_skill_pct": -3.6659190815329814e-05,
+                "oracle_10pct_skill_pct": 18.99999999999998
+              },
+              "articulation": {
+                "skill_pct": 0.0003996804034713235,
+                "advantage_over_wrong_fit_pct": 0.00033365207302358656,
+                "wrong_skill_pct": 6.602833044773692e-05,
+                "oracle_10pct_skill_pct": 18.999999999999975
+              },
+              "frozen_anchor_mpjpe_mm": 164.44276428222656,
+              "anchored_mpjpe_mm": 164.44247167803925,
+              "anchored_pa_mpjpe_mm": 101.50203828795878
+            },
+            "S25": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.00041429893949057335,
+                "advantage_over_wrong_fit_pct": 0.00011079441127851367,
+                "wrong_skill_pct": 0.00030350452821205966,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "centroid": {
+                "skill_pct": 0.0005520455363908394,
+                "advantage_over_wrong_fit_pct": -0.00018644992063084848,
+                "wrong_skill_pct": 0.0007384954570216879,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": 0.0002828090933688113,
+                "advantage_over_wrong_fit_pct": 0.0003945372577814669,
+                "wrong_skill_pct": -0.00011172816441265563,
+                "oracle_10pct_skill_pct": 19.00000000000002
+              },
+              "frozen_anchor_mpjpe_mm": 235.66761779785156,
+              "anchored_mpjpe_mm": 235.6675431020209,
+              "anchored_pa_mpjpe_mm": 101.32006506975107
+            },
+            "S26": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.0006047728731569669,
+                "advantage_over_wrong_fit_pct": -0.0006535174374950122,
+                "wrong_skill_pct": 4.874456433804529e-05,
+                "oracle_10pct_skill_pct": 19.00000000000002
+              },
+              "centroid": {
+                "skill_pct": -0.00048788457058990405,
+                "advantage_over_wrong_fit_pct": -0.0002984473046397594,
+                "wrong_skill_pct": -0.00018943726595014462,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "articulation": {
+                "skill_pct": -0.0007041550209583453,
+                "advantage_over_wrong_fit_pct": -0.0009554093430435436,
+                "wrong_skill_pct": 0.0002512543220851982,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "frozen_anchor_mpjpe_mm": 216.3160400390625,
+              "anchored_mpjpe_mm": 216.3161108521833,
+              "anchored_pa_mpjpe_mm": 99.28784768323992
+            },
+            "S30": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.00035506333971336093,
+                "advantage_over_wrong_fit_pct": 0.0005908859747291205,
+                "wrong_skill_pct": -0.00023582263501575957,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "centroid": {
+                "skill_pct": 0.0002490848062816218,
+                "advantage_over_wrong_fit_pct": 0.0006241305636686004,
+                "wrong_skill_pct": -0.00037504575738697856,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "articulation": {
+                "skill_pct": 0.00045934202969846846,
+                "advantage_over_wrong_fit_pct": 0.0005581746126309122,
+                "wrong_skill_pct": -9.883258293244372e-05,
+                "oracle_10pct_skill_pct": 19.000000000000025
+              },
+              "frozen_anchor_mpjpe_mm": 190.13685607910156,
+              "anchored_mpjpe_mm": 190.13681608365889,
+              "anchored_pa_mpjpe_mm": 101.16063888150522
+            }
+          }
+        }
+      }
+    },
+    "43": {
+      "checkpoint": "HPE-Li++\\my_work\\checkpoints\\full_seed_43\\best.pt",
+      "sha256": "7f33f4976da1d30d55ff2cc75d21b958db5e89a787dd9f7478c5aacfd26a522d",
+      "manifest": "HPE-Li++\\my_work\\manifests\\source_full_seed_43.json",
+      "log": "HPE-Li++\\my_work\\checkpoints\\full_seed_43\\training.csv",
+      "epochs_logged": 30,
+      "best_epoch": 10,
+      "selection_mpjpe_mm": 224.29592915364236,
+      "calibration_subjects": [
+        "S01",
+        "S12",
+        "S21"
+      ],
+      "stages": {
+        "head_input": {
+          "alpha": 100.0,
+          "inner_artifact_mse_by_alpha": [
+            0.0068187553894148885,
+            0.006817916193443679,
+            0.006810579550038349,
+            0.0067817888546975735,
+            0.006766786516202807,
+            0.006765451275074795
+          ],
+          "pooled": {
+            "clips": 162,
+            "absolute": {
+              "skill_pct": 0.0029652529190800263,
+              "advantage_over_wrong_fit_pct": 0.003392964204922773,
+              "wrong_skill_pct": -0.0004277112858427466,
+              "oracle_10pct_skill_pct": 19.00000000000001
+            },
+            "centroid": {
+              "skill_pct": 0.004979571343546727,
+              "advantage_over_wrong_fit_pct": 0.0060399411188965515,
+              "wrong_skill_pct": -0.0010603697753498239,
+              "oracle_10pct_skill_pct": 19.000000000000004
+            },
+            "articulation": {
+              "skill_pct": 0.0009171750141013354,
+              "advantage_over_wrong_fit_pct": 0.0007016246100399618,
+              "wrong_skill_pct": 0.00021555040406137364,
+              "oracle_10pct_skill_pct": 18.999999999999986
+            },
+            "frozen_anchor_mpjpe_mm": 224.3724822998047,
+            "anchored_mpjpe_mm": 224.3715973747111,
+            "anchored_pa_mpjpe_mm": 101.93716381370065
+          },
+          "by_room": {
+            "E01": {
+              "clips": 54,
+              "absolute": {
+                "skill_pct": 0.0012893707670015228,
+                "advantage_over_wrong_fit_pct": 0.0010918425649285872,
+                "wrong_skill_pct": 0.00019752820207293573,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": 0.0011098145152805305,
+                "advantage_over_wrong_fit_pct": 0.001243749555879678,
+                "wrong_skill_pct": -0.00013393504059914743,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "articulation": {
+                "skill_pct": 0.0014750103042098937,
+                "advantage_over_wrong_fit_pct": 0.0009347890331350607,
+                "wrong_skill_pct": 0.0005402212710748331,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "frozen_anchor_mpjpe_mm": 202.77330017089844,
+              "anchored_mpjpe_mm": 202.7728444933933,
+              "anchored_pa_mpjpe_mm": 104.59808356044734
+            },
+            "E02": {
+              "clips": 54,
+              "absolute": {
+                "skill_pct": 0.003949198407290026,
+                "advantage_over_wrong_fit_pct": 0.007000969043922314,
+                "wrong_skill_pct": -0.003051770636632288,
+                "oracle_10pct_skill_pct": 18.99999999999999
+              },
+              "centroid": {
+                "skill_pct": 0.0067128414452906175,
+                "advantage_over_wrong_fit_pct": 0.012501950442921846,
+                "wrong_skill_pct": -0.005789108997631229,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "articulation": {
+                "skill_pct": 0.0012271256507148387,
+                "advantage_over_wrong_fit_pct": 0.001582732536893473,
+                "wrong_skill_pct": -0.0003556068861786341,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "frozen_anchor_mpjpe_mm": 214.68276977539062,
+              "anchored_mpjpe_mm": 214.68128786937527,
+              "anchored_pa_mpjpe_mm": 99.66499059536974
+            },
+            "E03": {
+              "clips": 54,
+              "absolute": {
+                "skill_pct": 0.0037058044780288665,
+                "advantage_over_wrong_fit_pct": 0.0020600013109462285,
+                "wrong_skill_pct": 0.0016458031670826378,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "centroid": {
+                "skill_pct": 0.007294850336594352,
+                "advantage_over_wrong_fit_pct": 0.004522776273995837,
+                "wrong_skill_pct": 0.0027720740625985143,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "articulation": {
+                "skill_pct": -4.0909440270083183e-07,
+                "advantage_over_wrong_fit_pct": -0.00048317321328528976,
+                "wrong_skill_pct": 0.00048276411888258894,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "frozen_anchor_mpjpe_mm": 255.66131591796875,
+              "anchored_mpjpe_mm": 255.66065976136483,
+              "anchored_pa_mpjpe_mm": 101.54841728528478
+            }
+          },
+          "by_subject": {
+            "S02": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.002724532714804647,
+                "advantage_over_wrong_fit_pct": 0.0020698701254939374,
+                "wrong_skill_pct": 0.0006546625893107094,
+                "oracle_10pct_skill_pct": 19.000000000000025
+              },
+              "centroid": {
+                "skill_pct": 0.002199439143229167,
+                "advantage_over_wrong_fit_pct": 0.00016830280794436533,
+                "wrong_skill_pct": 0.0020311363352848015,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "articulation": {
+                "skill_pct": 0.0031593633521784185,
+                "advantage_over_wrong_fit_pct": 0.0036445603779703558,
+                "wrong_skill_pct": -0.00048519702579193725,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "frozen_anchor_mpjpe_mm": 190.10137939453125,
+              "anchored_mpjpe_mm": 190.10067864864774,
+              "anchored_pa_mpjpe_mm": 102.60077011549194
+            },
+            "S06": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.00029979670635471833,
+                "advantage_over_wrong_fit_pct": 0.00041747218738518083,
+                "wrong_skill_pct": -0.00011767548103046247,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "centroid": {
+                "skill_pct": 0.0004870479194282342,
+                "advantage_over_wrong_fit_pct": 0.0018584128931344243,
+                "wrong_skill_pct": -0.00137136497370619,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": 7.415471979310946e-05,
+                "advantage_over_wrong_fit_pct": -0.0013188942582074705,
+                "wrong_skill_pct": 0.00139304897800058,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "frozen_anchor_mpjpe_mm": 215.44528198242188,
+              "anchored_mpjpe_mm": 215.4450103381389,
+              "anchored_pa_mpjpe_mm": 106.59539700540279
+            },
+            "S11": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0012345062356293169,
+                "advantage_over_wrong_fit_pct": 0.003577539052090043,
+                "wrong_skill_pct": -0.002343032816460726,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "centroid": {
+                "skill_pct": 0.002044026525253531,
+                "advantage_over_wrong_fit_pct": 0.005369228045411862,
+                "wrong_skill_pct": -0.0033252015201583303,
+                "oracle_10pct_skill_pct": 18.999999999999986
+              },
+              "articulation": {
+                "skill_pct": 0.00031592121348593085,
+                "advantage_over_wrong_fit_pct": 0.0015444600856486033,
+                "wrong_skill_pct": -0.0012285388721626725,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "frozen_anchor_mpjpe_mm": 232.05133056640625,
+              "anchored_mpjpe_mm": 232.05125939035065,
+              "anchored_pa_mpjpe_mm": 100.95128107453664
+            },
+            "S14": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.007053402909583924,
+                "advantage_over_wrong_fit_pct": 0.010915603235184092,
+                "wrong_skill_pct": -0.0038622003256001684,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": 0.012938946792035949,
+                "advantage_over_wrong_fit_pct": 0.0220138034113323,
+                "wrong_skill_pct": -0.009074856619296351,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "articulation": {
+                "skill_pct": 0.0021240176868017537,
+                "advantage_over_wrong_fit_pct": 0.0016204038380114574,
+                "wrong_skill_pct": 0.0005036138487902962,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "frozen_anchor_mpjpe_mm": 197.31422424316406,
+              "anchored_mpjpe_mm": 197.3113163483999,
+              "anchored_pa_mpjpe_mm": 98.37870011620292
+            },
+            "S26": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.0015423535280822943,
+                "advantage_over_wrong_fit_pct": -0.0020798503128716616,
+                "wrong_skill_pct": 0.0005374967847893672,
+                "oracle_10pct_skill_pct": 19.00000000000002
+              },
+              "centroid": {
+                "skill_pct": -0.001174162933210778,
+                "advantage_over_wrong_fit_pct": -0.0015040022226833095,
+                "wrong_skill_pct": 0.0003298392894725314,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "articulation": {
+                "skill_pct": -0.0018554008672711805,
+                "advantage_over_wrong_fit_pct": -0.002569454650662582,
+                "wrong_skill_pct": 0.0007140537833914013,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "frozen_anchor_mpjpe_mm": 199.72549438476562,
+              "anchored_mpjpe_mm": 199.72566420262294,
+              "anchored_pa_mpjpe_mm": 100.41190057458668
+            },
+            "S28": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.007409793460656909,
+                "advantage_over_wrong_fit_pct": 0.004981781635870835,
+                "wrong_skill_pct": 0.0024280118247860735,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "centroid": {
+                "skill_pct": 0.012360057631278766,
+                "advantage_over_wrong_fit_pct": 0.008127314539817729,
+                "wrong_skill_pct": 0.004232743091461037,
+                "oracle_10pct_skill_pct": 18.999999999999986
+              },
+              "articulation": {
+                "skill_pct": 0.0015454223635957911,
+                "advantage_over_wrong_fit_pct": 0.0012554002527652573,
+                "wrong_skill_pct": 0.00029002211083053374,
+                "oracle_10pct_skill_pct": 18.99999999999999
+              },
+              "frozen_anchor_mpjpe_mm": 311.5971374511719,
+              "anchored_mpjpe_mm": 311.5956553201067,
+              "anchored_pa_mpjpe_mm": 102.68493399598289
+            }
+          }
+        },
+        "before_gate": {
+          "alpha": 100.0,
+          "inner_artifact_mse_by_alpha": [
+            0.006771892995043261,
+            0.006769883574149153,
+            0.006768217980732095,
+            0.006766657436738764,
+            0.006766066743517906,
+            0.006765464046525548
+          ],
+          "pooled": {
+            "clips": 162,
+            "absolute": {
+              "skill_pct": 0.0002518134051865345,
+              "advantage_over_wrong_fit_pct": 8.678692378299256e-05,
+              "wrong_skill_pct": 0.00016502648140354192,
+              "oracle_10pct_skill_pct": 19.00000000000001
+            },
+            "centroid": {
+              "skill_pct": -0.0003842624628568731,
+              "advantage_over_wrong_fit_pct": -0.0006107603878526918,
+              "wrong_skill_pct": 0.00022649792499581864,
+              "oracle_10pct_skill_pct": 19.000000000000004
+            },
+            "articulation": {
+              "skill_pct": 0.0008985497480184602,
+              "advantage_over_wrong_fit_pct": 0.0007960249564859852,
+              "wrong_skill_pct": 0.00010252479153247504,
+              "oracle_10pct_skill_pct": 18.999999999999986
+            },
+            "frozen_anchor_mpjpe_mm": 224.3724822998047,
+            "anchored_mpjpe_mm": 224.37243403764032,
+            "anchored_pa_mpjpe_mm": 101.93740156995483
+          },
+          "by_room": {
+            "E01": {
+              "clips": 54,
+              "absolute": {
+                "skill_pct": 0.0006610522556593316,
+                "advantage_over_wrong_fit_pct": 0.00046486250311454213,
+                "wrong_skill_pct": 0.00019618975254478944,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": -0.00013665618809877533,
+                "advantage_over_wrong_fit_pct": -0.0005553102200527903,
+                "wrong_skill_pct": 0.000418654031954015,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "articulation": {
+                "skill_pct": 0.0014857867045854408,
+                "advantage_over_wrong_fit_pct": 0.0015195982217783937,
+                "wrong_skill_pct": -3.381151719295299e-05,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "frozen_anchor_mpjpe_mm": 202.77330017089844,
+              "anchored_mpjpe_mm": 202.7726867795851,
+              "anchored_pa_mpjpe_mm": 104.5984431478848
+            },
+            "E02": {
+              "clips": 54,
+              "absolute": {
+                "skill_pct": -0.0006021473278907487,
+                "advantage_over_wrong_fit_pct": -0.0005470845270759088,
+                "wrong_skill_pct": -5.5062800814839906e-05,
+                "oracle_10pct_skill_pct": 18.99999999999999
+              },
+              "centroid": {
+                "skill_pct": 0.0001639318690008742,
+                "advantage_over_wrong_fit_pct": 0.0004782350401247794,
+                "wrong_skill_pct": -0.0003143031711239052,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "articulation": {
+                "skill_pct": -0.0013567032826783726,
+                "advantage_over_wrong_fit_pct": -0.001556981399563174,
+                "wrong_skill_pct": 0.00020027811688480145,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "frozen_anchor_mpjpe_mm": 214.68276977539062,
+              "anchored_mpjpe_mm": 214.6830953853682,
+              "anchored_pa_mpjpe_mm": 99.66523779099283
+            },
+            "E03": {
+              "clips": 54,
+              "absolute": {
+                "skill_pct": 0.0007099056094915299,
+                "advantage_over_wrong_fit_pct": 0.0003485571373228993,
+                "wrong_skill_pct": 0.0003613484721686306,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "centroid": {
+                "skill_pct": -0.0012026479321227948,
+                "advantage_over_wrong_fit_pct": -0.0017766019740969312,
+                "wrong_skill_pct": 0.0005739540419741363,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "articulation": {
+                "skill_pct": 0.002684896226251418,
+                "advantage_over_wrong_fit_pct": 0.002543094028912673,
+                "wrong_skill_pct": 0.00014180219733874485,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "frozen_anchor_mpjpe_mm": 255.66131591796875,
+              "anchored_mpjpe_mm": 255.66151994796763,
+              "anchored_pa_mpjpe_mm": 101.5485237709869
+            }
+          },
+          "by_subject": {
+            "S02": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 3.4876227550069705e-05,
+                "advantage_over_wrong_fit_pct": -0.0005824976712639126,
+                "wrong_skill_pct": 0.0006173738988139823,
+                "oracle_10pct_skill_pct": 19.000000000000025
+              },
+              "centroid": {
+                "skill_pct": 0.00115098568871692,
+                "advantage_over_wrong_fit_pct": 0.0003808392026169851,
+                "wrong_skill_pct": 0.000770146486099935,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "articulation": {
+                "skill_pct": -0.0008893754005155088,
+                "advantage_over_wrong_fit_pct": -0.0013802381304394097,
+                "wrong_skill_pct": 0.000490862729923901,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "frozen_anchor_mpjpe_mm": 190.10137939453125,
+              "anchored_mpjpe_mm": 190.102478853664,
+              "anchored_pa_mpjpe_mm": 102.60133711315562
+            },
+            "S06": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0010928136717128993,
+                "advantage_over_wrong_fit_pct": 0.0011870391622494918,
+                "wrong_skill_pct": -9.422549053659271e-05,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "centroid": {
+                "skill_pct": -0.0008725980231912748,
+                "advantage_over_wrong_fit_pct": -0.0010903592398649267,
+                "wrong_skill_pct": 0.0002177612166736518,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": 0.003461179632383805,
+                "advantage_over_wrong_fit_pct": 0.003931356227485752,
+                "wrong_skill_pct": -0.0004701765951019471,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "frozen_anchor_mpjpe_mm": 215.44528198242188,
+              "anchored_mpjpe_mm": 215.4428947055063,
+              "anchored_pa_mpjpe_mm": 106.59554918261394
+            },
+            "S11": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0008124234117620919,
+                "advantage_over_wrong_fit_pct": 0.0011898571652627509,
+                "wrong_skill_pct": -0.000377433753500659,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "centroid": {
+                "skill_pct": 0.002850798169722199,
+                "advantage_over_wrong_fit_pct": 0.0036864036498849354,
+                "wrong_skill_pct": -0.0008356054801627363,
+                "oracle_10pct_skill_pct": 18.999999999999986
+              },
+              "articulation": {
+                "skill_pct": -0.0015005767024099921,
+                "advantage_over_wrong_fit_pct": -0.0016430430566227612,
+                "wrong_skill_pct": 0.00014246635421276895,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "frozen_anchor_mpjpe_mm": 232.05133056640625,
+              "anchored_mpjpe_mm": 232.0519051440588,
+              "anchored_pa_mpjpe_mm": 100.95179934288693
+            },
+            "S14": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.0022196850011383194,
+                "advantage_over_wrong_fit_pct": -0.0025332479226572065,
+                "wrong_skill_pct": 0.00031356292151888716,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": -0.003419142835709357,
+                "advantage_over_wrong_fit_pct": -0.0038000231638443843,
+                "wrong_skill_pct": 0.000380880328135027,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "articulation": {
+                "skill_pct": -0.0012150897005919665,
+                "advantage_over_wrong_fit_pct": -0.0014722715236620229,
+                "wrong_skill_pct": 0.0002571818230700562,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "frozen_anchor_mpjpe_mm": 197.31422424316406,
+              "anchored_mpjpe_mm": 197.3142856266776,
+              "anchored_pa_mpjpe_mm": 98.37867623909872
+            },
+            "S26": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.007459178741757672,
+                "advantage_over_wrong_fit_pct": 0.011162730305173882,
+                "wrong_skill_pct": -0.003703551563416209,
+                "oracle_10pct_skill_pct": 19.00000000000002
+              },
+              "centroid": {
+                "skill_pct": 0.008277380512415495,
+                "advantage_over_wrong_fit_pct": 0.014928696159642091,
+                "wrong_skill_pct": -0.0066513156472265975,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "articulation": {
+                "skill_pct": 0.006763517606626353,
+                "advantage_over_wrong_fit_pct": 0.007960786512038529,
+                "wrong_skill_pct": -0.0011972689054121758,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "frozen_anchor_mpjpe_mm": 199.72549438476562,
+              "anchored_mpjpe_mm": 199.72543125935846,
+              "anchored_pa_mpjpe_mm": 100.41118565148491
+            },
+            "S28": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.004053524396527921,
+                "advantage_over_wrong_fit_pct": -0.007283754661097743,
+                "wrong_skill_pct": 0.0032302302645698224,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "centroid": {
+                "skill_pct": -0.006872530325897929,
+                "advantage_over_wrong_fit_pct": -0.011767824714163353,
+                "wrong_skill_pct": 0.004895294388265425,
+                "oracle_10pct_skill_pct": 18.999999999999986
+              },
+              "articulation": {
+                "skill_pct": -0.0007139658750140234,
+                "advantage_over_wrong_fit_pct": -0.0019716642533561682,
+                "wrong_skill_pct": 0.001257698378342145,
+                "oracle_10pct_skill_pct": 18.99999999999999
+              },
+              "frozen_anchor_mpjpe_mm": 311.5971374511719,
+              "anchored_mpjpe_mm": 311.5976086365767,
+              "anchored_pa_mpjpe_mm": 102.68586189048887
+            }
+          }
+        },
+        "after_gate": {
+          "alpha": 0.001,
+          "inner_artifact_mse_by_alpha": [
+            0.006765325158064203,
+            0.006765325158064203,
+            0.006765325158064203,
+            0.006765325158064203,
+            0.006765325158064203,
+            0.006765325158064203
+          ],
+          "pooled": {
+            "clips": 162,
+            "absolute": {
+              "skill_pct": 0.0,
+              "advantage_over_wrong_fit_pct": 0.0,
+              "wrong_skill_pct": 0.0,
+              "oracle_10pct_skill_pct": 19.00000000000001
+            },
+            "centroid": {
+              "skill_pct": 0.0,
+              "advantage_over_wrong_fit_pct": 0.0,
+              "wrong_skill_pct": 0.0,
+              "oracle_10pct_skill_pct": 19.000000000000004
+            },
+            "articulation": {
+              "skill_pct": 0.0,
+              "advantage_over_wrong_fit_pct": 0.0,
+              "wrong_skill_pct": 0.0,
+              "oracle_10pct_skill_pct": 18.999999999999986
+            },
+            "frozen_anchor_mpjpe_mm": 224.3724822998047,
+            "anchored_mpjpe_mm": 224.37247432431406,
+            "anchored_pa_mpjpe_mm": 101.93732184699873
+          },
+          "by_room": {
+            "E01": {
+              "clips": 54,
+              "absolute": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "articulation": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "frozen_anchor_mpjpe_mm": 202.77330017089844,
+              "anchored_mpjpe_mm": 202.7733342764307,
+              "anchored_pa_mpjpe_mm": 104.59830386051108
+            },
+            "E02": {
+              "clips": 54,
+              "absolute": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 18.99999999999999
+              },
+              "centroid": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "articulation": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "frozen_anchor_mpjpe_mm": 214.68276977539062,
+              "anchored_mpjpe_mm": 214.68277317446314,
+              "anchored_pa_mpjpe_mm": 99.665328252213
+            },
+            "E03": {
+              "clips": 54,
+              "absolute": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "centroid": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "articulation": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "frozen_anchor_mpjpe_mm": 255.66131591796875,
+              "anchored_mpjpe_mm": 255.66131552204837,
+              "anchored_pa_mpjpe_mm": 101.54833342827207
+            }
+          },
+          "by_subject": {
+            "S02": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.000000000000025
+              },
+              "centroid": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "articulation": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "frozen_anchor_mpjpe_mm": 190.10137939453125,
+              "anchored_mpjpe_mm": 190.10138178983382,
+              "anchored_pa_mpjpe_mm": 102.60131304880709
+            },
+            "S06": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "centroid": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "frozen_anchor_mpjpe_mm": 215.44528198242188,
+              "anchored_mpjpe_mm": 215.4452867630276,
+              "anchored_pa_mpjpe_mm": 106.59529467221512
+            },
+            "S11": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "centroid": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 18.999999999999986
+              },
+              "articulation": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.000000000000014
+              },
+              "frozen_anchor_mpjpe_mm": 232.05133056640625,
+              "anchored_mpjpe_mm": 232.05131948454522,
+              "anchored_pa_mpjpe_mm": 100.95149890730828
+            },
+            "S14": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "articulation": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "frozen_anchor_mpjpe_mm": 197.31422424316406,
+              "anchored_mpjpe_mm": 197.31422686438106,
+              "anchored_pa_mpjpe_mm": 98.37915759711771
+            },
+            "S26": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.00000000000002
+              },
+              "centroid": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "articulation": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "frozen_anchor_mpjpe_mm": 199.72549438476562,
+              "anchored_mpjpe_mm": 199.72550515694886,
+              "anchored_pa_mpjpe_mm": 100.41148777666713
+            },
+            "S28": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "centroid": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 18.999999999999986
+              },
+              "articulation": {
+                "skill_pct": 0.0,
+                "advantage_over_wrong_fit_pct": 0.0,
+                "wrong_skill_pct": 0.0,
+                "oracle_10pct_skill_pct": 18.99999999999999
+              },
+              "frozen_anchor_mpjpe_mm": 311.5971374511719,
+              "anchored_mpjpe_mm": 311.59712588714785,
+              "anchored_pa_mpjpe_mm": 102.68517907987702
+            }
+          }
+        }
+      }
+    },
+    "44": {
+      "checkpoint": "HPE-Li++\\my_work\\checkpoints\\full_seed_44\\best.pt",
+      "sha256": "4adce2216cc1dbaae8fe8a47b943fb4945206b1182034a0a3a85292ccf93287b",
+      "manifest": "HPE-Li++\\my_work\\manifests\\source_full_seed_44.json",
+      "log": "HPE-Li++\\my_work\\checkpoints\\full_seed_44\\training.csv",
+      "epochs_logged": 30,
+      "best_epoch": 10,
+      "selection_mpjpe_mm": 210.33405434760144,
+      "calibration_subjects": [
+        "S02",
+        "S11",
+        "S21"
+      ],
+      "stages": {
+        "head_input": {
+          "alpha": 10.0,
+          "inner_artifact_mse_by_alpha": [
+            0.006477183884117858,
+            0.006476404519620715,
+            0.006469657368605927,
+            0.006445083171451297,
+            0.006436367015904994,
+            0.006436522101214876
+          ],
+          "pooled": {
+            "clips": 162,
+            "absolute": {
+              "skill_pct": 0.0374916052950373,
+              "advantage_over_wrong_fit_pct": 0.044012585960814185,
+              "wrong_skill_pct": -0.006520980665776889,
+              "oracle_10pct_skill_pct": 18.999999999999993
+            },
+            "centroid": {
+              "skill_pct": 0.06775171168486313,
+              "advantage_over_wrong_fit_pct": 0.07596315123511102,
+              "wrong_skill_pct": -0.008211439550247881,
+              "oracle_10pct_skill_pct": 19.00000000000001
+            },
+            "articulation": {
+              "skill_pct": 0.010230249060542063,
+              "advantage_over_wrong_fit_pct": 0.01522829384317452,
+              "wrong_skill_pct": -0.004998044782632457,
+              "oracle_10pct_skill_pct": 18.999999999999996
+            },
+            "frozen_anchor_mpjpe_mm": 210.45335388183594,
+            "anchored_mpjpe_mm": 210.4456165197922,
+            "anchored_pa_mpjpe_mm": 101.45852774022337
+          },
+          "by_room": {
+            "E01": {
+              "clips": 81,
+              "absolute": {
+                "skill_pct": 0.057670551341443235,
+                "advantage_over_wrong_fit_pct": 0.0707915918295533,
+                "wrong_skill_pct": -0.01312104048811006,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "centroid": {
+                "skill_pct": 0.10770364663009051,
+                "advantage_over_wrong_fit_pct": 0.12745036110826946,
+                "wrong_skill_pct": -0.01974671447817894,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": 0.01089929414624862,
+                "advantage_over_wrong_fit_pct": 0.017826612249372827,
+                "wrong_skill_pct": -0.006927318103124206,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "frozen_anchor_mpjpe_mm": 219.66476440429688,
+              "anchored_mpjpe_mm": 219.64922741489468,
+              "anchored_pa_mpjpe_mm": 102.25395292018027
+            },
+            "E02": {
+              "clips": 54,
+              "absolute": {
+                "skill_pct": 0.028330735634511457,
+                "advantage_over_wrong_fit_pct": 0.045613954049584154,
+                "wrong_skill_pct": -0.017283218415072698,
+                "oracle_10pct_skill_pct": 18.999999999999986
+              },
+              "centroid": {
+                "skill_pct": 0.04527019823699214,
+                "advantage_over_wrong_fit_pct": 0.07954253773878348,
+                "wrong_skill_pct": -0.03427233950179134,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "articulation": {
+                "skill_pct": 0.014460790748701616,
+                "advantage_over_wrong_fit_pct": 0.01783340416627938,
+                "wrong_skill_pct": -0.0033726134175777636,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "frozen_anchor_mpjpe_mm": 184.44906616210938,
+              "anchored_mpjpe_mm": 184.43863986915264,
+              "anchored_pa_mpjpe_mm": 100.3928947401016
+            },
+            "E03": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.0012596463459771125,
+                "advantage_over_wrong_fit_pct": -0.03002441981303794,
+                "wrong_skill_pct": 0.028764773467060828,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "centroid": {
+                "skill_pct": -0.0035811499099829974,
+                "advantage_over_wrong_fit_pct": -0.0652783969090394,
+                "wrong_skill_pct": 0.061697246999056404,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": 0.0009564094659080148,
+                "advantage_over_wrong_fit_pct": 0.003628244798419772,
+                "wrong_skill_pct": -0.002671835332511757,
+                "oracle_10pct_skill_pct": 19.00000000000002
+              },
+              "frozen_anchor_mpjpe_mm": 234.82766723632812,
+              "anchored_mpjpe_mm": 234.84873713576368,
+              "anchored_pa_mpjpe_mm": 101.20351820059624
+            }
+          },
+          "by_subject": {
+            "S01": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.09575653336459228,
+                "advantage_over_wrong_fit_pct": 0.1078935802984505,
+                "wrong_skill_pct": -0.012137046933858225,
+                "oracle_10pct_skill_pct": 18.999999999999986
+              },
+              "centroid": {
+                "skill_pct": 0.16892344565812717,
+                "advantage_over_wrong_fit_pct": 0.1872560942889876,
+                "wrong_skill_pct": -0.01833264863086043,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": 0.02236458288303275,
+                "advantage_over_wrong_fit_pct": 0.02828697241641893,
+                "wrong_skill_pct": -0.0059223895333861834,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "frozen_anchor_mpjpe_mm": 253.8985595703125,
+              "anchored_mpjpe_mm": 253.87558591728705,
+              "anchored_pa_mpjpe_mm": 104.91605340654569
+            },
+            "S09": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.032388039036210216,
+                "advantage_over_wrong_fit_pct": 0.06292528663338429,
+                "wrong_skill_pct": -0.030537247597174067,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "centroid": {
+                "skill_pct": 0.07389190494464191,
+                "advantage_over_wrong_fit_pct": 0.13538438929042818,
+                "wrong_skill_pct": -0.061492484345786254,
+                "oracle_10pct_skill_pct": 19.000000000000018
+              },
+              "articulation": {
+                "skill_pct": -0.00040205459018014683,
+                "advantage_over_wrong_fit_pct": 0.005679034791363455,
+                "wrong_skill_pct": -0.006081089381543603,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "frozen_anchor_mpjpe_mm": 204.6807403564453,
+              "anchored_mpjpe_mm": 204.6711442389903,
+              "anchored_pa_mpjpe_mm": 99.93945423614849
+            },
+            "S10": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.040058627549351356,
+                "advantage_over_wrong_fit_pct": 0.03867394781075391,
+                "wrong_skill_pct": 0.0013846797385974423,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "centroid": {
+                "skill_pct": 0.06980397134810211,
+                "advantage_over_wrong_fit_pct": 0.05827415083061405,
+                "wrong_skill_pct": 0.011529820517488056,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "articulation": {
+                "skill_pct": 0.010089600173319958,
+                "advantage_over_wrong_fit_pct": 0.018926352192034684,
+                "wrong_skill_pct": -0.008836752018714726,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "frozen_anchor_mpjpe_mm": 200.4149932861328,
+              "anchored_mpjpe_mm": 200.40095208840674,
+              "anchored_pa_mpjpe_mm": 101.9063511178466
+            },
+            "S14": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.013748254828423349,
+                "advantage_over_wrong_fit_pct": 0.02483930423550638,
+                "wrong_skill_pct": -0.011091049407083033,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": 0.013654129206242534,
+                "advantage_over_wrong_fit_pct": 0.05163090026652415,
+                "wrong_skill_pct": -0.03797677106028161,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "articulation": {
+                "skill_pct": 0.013827088910811563,
+                "advantage_over_wrong_fit_pct": 0.002400239943641514,
+                "wrong_skill_pct": 0.011426848967170049,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "frozen_anchor_mpjpe_mm": 183.1815643310547,
+              "anchored_mpjpe_mm": 183.17525051623758,
+              "anchored_pa_mpjpe_mm": 99.15222954750821
+            },
+            "S16": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.04395572064386622,
+                "advantage_over_wrong_fit_pct": 0.06787378735471092,
+                "wrong_skill_pct": -0.023918066710844694,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": 0.08003268033133368,
+                "advantage_over_wrong_fit_pct": 0.11023192536972837,
+                "wrong_skill_pct": -0.0301992450383947,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "articulation": {
+                "skill_pct": 0.015125601782518898,
+                "advantage_over_wrong_fit_pct": 0.03402420123942099,
+                "wrong_skill_pct": -0.018898599456902088,
+                "oracle_10pct_skill_pct": 18.999999999999982
+              },
+              "frozen_anchor_mpjpe_mm": 185.71656799316406,
+              "anchored_mpjpe_mm": 185.70202922206772,
+              "anchored_pa_mpjpe_mm": 101.63355993269501
+            },
+            "S25": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.0012596463459771125,
+                "advantage_over_wrong_fit_pct": -0.03002441981303794,
+                "wrong_skill_pct": 0.028764773467060828,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "centroid": {
+                "skill_pct": -0.0035811499099829974,
+                "advantage_over_wrong_fit_pct": -0.0652783969090394,
+                "wrong_skill_pct": 0.061697246999056404,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": 0.0009564094659080148,
+                "advantage_over_wrong_fit_pct": 0.003628244798419772,
+                "wrong_skill_pct": -0.002671835332511757,
+                "oracle_10pct_skill_pct": 19.00000000000002
+              },
+              "frozen_anchor_mpjpe_mm": 234.82766723632812,
+              "anchored_mpjpe_mm": 234.84873713576368,
+              "anchored_pa_mpjpe_mm": 101.20351820059624
+            }
+          }
+        },
+        "before_gate": {
+          "alpha": 100.0,
+          "inner_artifact_mse_by_alpha": [
+            0.006449345787621981,
+            0.006445242335907138,
+            0.006441464549141017,
+            0.006438182747676462,
+            0.00643697163974684,
+            0.006436601381877892
+          ],
+          "pooled": {
+            "clips": 162,
+            "absolute": {
+              "skill_pct": 0.008322217364343845,
+              "advantage_over_wrong_fit_pct": 0.009094611540018742,
+              "wrong_skill_pct": -0.0007723941756748974,
+              "oracle_10pct_skill_pct": 18.999999999999993
+            },
+            "centroid": {
+              "skill_pct": 0.01563715301839823,
+              "advantage_over_wrong_fit_pct": 0.017128679462045614,
+              "wrong_skill_pct": -0.0014915264436473838,
+              "oracle_10pct_skill_pct": 19.00000000000001
+            },
+            "articulation": {
+              "skill_pct": 0.0017321854547116284,
+              "advantage_over_wrong_fit_pct": 0.0018567127430320518,
+              "wrong_skill_pct": -0.00012452728832042348,
+              "oracle_10pct_skill_pct": 18.999999999999996
+            },
+            "frozen_anchor_mpjpe_mm": 210.45335388183594,
+            "anchored_mpjpe_mm": 210.4511338363234,
+            "anchored_pa_mpjpe_mm": 101.45997441336586
+          },
+          "by_room": {
+            "E01": {
+              "clips": 81,
+              "absolute": {
+                "skill_pct": 0.01267089360379036,
+                "advantage_over_wrong_fit_pct": 0.014116073195428177,
+                "wrong_skill_pct": -0.0014451795916378164,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "centroid": {
+                "skill_pct": 0.024985581813524622,
+                "advantage_over_wrong_fit_pct": 0.027776235136193164,
+                "wrong_skill_pct": -0.002790653322668543,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": 0.0011590443725352578,
+                "advantage_over_wrong_fit_pct": 0.0013464665226166838,
+                "wrong_skill_pct": -0.00018742215008142612,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "frozen_anchor_mpjpe_mm": 219.66476440429688,
+              "anchored_mpjpe_mm": 219.66182678526906,
+              "anchored_pa_mpjpe_mm": 102.25547939916544
+            },
+            "E02": {
+              "clips": 54,
+              "absolute": {
+                "skill_pct": 0.003913230761199431,
+                "advantage_over_wrong_fit_pct": 0.004542099894614719,
+                "wrong_skill_pct": -0.0006288691334152884,
+                "oracle_10pct_skill_pct": 18.999999999999986
+              },
+              "centroid": {
+                "skill_pct": 0.005782884519173548,
+                "advantage_over_wrong_fit_pct": 0.0065854307536100795,
+                "wrong_skill_pct": -0.0008025462344365309,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "articulation": {
+                "skill_pct": 0.0023823678768923108,
+                "advantage_over_wrong_fit_pct": 0.0028690310928941574,
+                "wrong_skill_pct": -0.0004866632160018464,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "frozen_anchor_mpjpe_mm": 184.44906616210938,
+              "anchored_mpjpe_mm": 184.44617692210363,
+              "anchored_pa_mpjpe_mm": 100.3945127913146
+            },
+            "E03": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.003972462172198565,
+                "advantage_over_wrong_fit_pct": 0.0031867702700441617,
+                "wrong_skill_pct": 0.0007856919021544032,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "centroid": {
+                "skill_pct": 0.00590493556541384,
+                "advantage_over_wrong_fit_pct": 0.005013202331841328,
+                "wrong_skill_pct": 0.0008917332335725119,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": 0.0021277659328254686,
+                "advantage_over_wrong_fit_pct": 0.0014432987336456713,
+                "wrong_skill_pct": 0.0006844671991797972,
+                "oracle_10pct_skill_pct": 19.00000000000002
+              },
+              "frozen_anchor_mpjpe_mm": 234.82766723632812,
+              "anchored_mpjpe_mm": 234.82896881792604,
+              "anchored_pa_mpjpe_mm": 101.20438270006973
+            }
+          },
+          "by_subject": {
+            "S01": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.01124592475146052,
+                "advantage_over_wrong_fit_pct": -0.01328236983171118,
+                "wrong_skill_pct": 0.002036445080250659,
+                "oracle_10pct_skill_pct": 18.999999999999986
+              },
+              "centroid": {
+                "skill_pct": -0.02072606563467541,
+                "advantage_over_wrong_fit_pct": -0.024340004876077116,
+                "wrong_skill_pct": 0.003613939241401703,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": -0.0017366259652848853,
+                "advantage_over_wrong_fit_pct": -0.0021907250133344665,
+                "wrong_skill_pct": 0.00045409904804958093,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "frozen_anchor_mpjpe_mm": 253.8985595703125,
+              "anchored_mpjpe_mm": 253.90290788981133,
+              "anchored_pa_mpjpe_mm": 104.91932686930724
+            },
+            "S09": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.015727063117725933,
+                "advantage_over_wrong_fit_pct": 0.01909791411040369,
+                "wrong_skill_pct": -0.003370850992677755,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "centroid": {
+                "skill_pct": 0.03661626124896092,
+                "advantage_over_wrong_fit_pct": 0.04380253994674594,
+                "wrong_skill_pct": -0.007186278697785026,
+                "oracle_10pct_skill_pct": 19.000000000000018
+              },
+              "articulation": {
+                "skill_pct": -0.0007764299307348468,
+                "advantage_over_wrong_fit_pct": -0.00041995432064422444,
+                "wrong_skill_pct": -0.0003564756100906223,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "frozen_anchor_mpjpe_mm": 204.6807403564453,
+              "anchored_mpjpe_mm": 204.67734735175233,
+              "anchored_pa_mpjpe_mm": 99.93985455809174
+            },
+            "S10": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.03517272032581652,
+                "advantage_over_wrong_fit_pct": 0.03857196781998591,
+                "wrong_skill_pct": -0.0033992474941693953,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "centroid": {
+                "skill_pct": 0.06397122499495642,
+                "advantage_over_wrong_fit_pct": 0.07005310188901957,
+                "wrong_skill_pct": -0.006081876894063155,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "articulation": {
+                "skill_pct": 0.006157652264844422,
+                "advantage_over_wrong_fit_pct": 0.006854097113038515,
+                "wrong_skill_pct": -0.0006964448481940935,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "frozen_anchor_mpjpe_mm": 200.4149932861328,
+              "anchored_mpjpe_mm": 200.40522511424362,
+              "anchored_pa_mpjpe_mm": 101.90725677009729
+            },
+            "S14": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.0004201328366068946,
+                "advantage_over_wrong_fit_pct": -0.000604165904536601,
+                "wrong_skill_pct": 0.00018403306792970643,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": -0.00337738984047876,
+                "advantage_over_wrong_fit_pct": -0.004416324154726146,
+                "wrong_skill_pct": 0.0010389343142473853,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "articulation": {
+                "skill_pct": 0.0020566916109614,
+                "advantage_over_wrong_fit_pct": 0.002588673520485831,
+                "wrong_skill_pct": -0.0005319819095244309,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "frozen_anchor_mpjpe_mm": 183.1815643310547,
+              "anchored_mpjpe_mm": 183.1794053919648,
+              "anchored_pa_mpjpe_mm": 99.15261098927148
+            },
+            "S16": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.008556387310242846,
+                "advantage_over_wrong_fit_pct": 0.01005627317108876,
+                "wrong_skill_pct": -0.0014998858608459159,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": 0.01585478413131811,
+                "advantage_over_wrong_fit_pct": 0.01868207400281321,
+                "wrong_skill_pct": -0.002827289871495102,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "articulation": {
+                "skill_pct": 0.0027240319878551965,
+                "advantage_over_wrong_fit_pct": 0.0031631517604401175,
+                "wrong_skill_pct": -0.0004391197725849207,
+                "oracle_10pct_skill_pct": 18.999999999999982
+              },
+              "frozen_anchor_mpjpe_mm": 185.71656799316406,
+              "anchored_mpjpe_mm": 185.71294845224241,
+              "anchored_pa_mpjpe_mm": 101.63641459335771
+            },
+            "S25": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.003972462172198565,
+                "advantage_over_wrong_fit_pct": 0.0031867702700441617,
+                "wrong_skill_pct": 0.0007856919021544032,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "centroid": {
+                "skill_pct": 0.00590493556541384,
+                "advantage_over_wrong_fit_pct": 0.005013202331841328,
+                "wrong_skill_pct": 0.0008917332335725119,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": 0.0021277659328254686,
+                "advantage_over_wrong_fit_pct": 0.0014432987336456713,
+                "wrong_skill_pct": 0.0006844671991797972,
+                "oracle_10pct_skill_pct": 19.00000000000002
+              },
+              "frozen_anchor_mpjpe_mm": 234.82766723632812,
+              "anchored_mpjpe_mm": 234.82896881792604,
+              "anchored_pa_mpjpe_mm": 101.20438270006973
+            }
+          }
+        },
+        "after_gate": {
+          "alpha": 100.0,
+          "inner_artifact_mse_by_alpha": [
+            0.006448765583696409,
+            0.006447425166342598,
+            0.006445021294321598,
+            0.006440357690527082,
+            0.006437173978701925,
+            0.006436646701309297
+          ],
+          "pooled": {
+            "clips": 162,
+            "absolute": {
+              "skill_pct": 0.0006287230393666071,
+              "advantage_over_wrong_fit_pct": 0.0005343197662713975,
+              "wrong_skill_pct": 9.44032730952096e-05,
+              "oracle_10pct_skill_pct": 18.999999999999993
+            },
+            "centroid": {
+              "skill_pct": 0.0014248897187924485,
+              "advantage_over_wrong_fit_pct": 0.001301063874627384,
+              "wrong_skill_pct": 0.00012382584416506436,
+              "oracle_10pct_skill_pct": 19.00000000000001
+            },
+            "articulation": {
+              "skill_pct": -8.854421641333567e-05,
+              "advantage_over_wrong_fit_pct": -0.00015644066957420165,
+              "wrong_skill_pct": 6.789645316086597e-05,
+              "oracle_10pct_skill_pct": 18.999999999999996
+            },
+            "frozen_anchor_mpjpe_mm": 210.45335388183594,
+            "anchored_mpjpe_mm": 210.45314622619264,
+            "anchored_pa_mpjpe_mm": 101.46034254117164
+          },
+          "by_room": {
+            "E01": {
+              "clips": 81,
+              "absolute": {
+                "skill_pct": -0.0004422247695094918,
+                "advantage_over_wrong_fit_pct": -0.0004134822763569132,
+                "wrong_skill_pct": -2.8742493152578585e-05,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "centroid": {
+                "skill_pct": -0.00026493780501570983,
+                "advantage_over_wrong_fit_pct": -0.00016238965629721512,
+                "wrong_skill_pct": -0.00010254814871849472,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": -0.0006079537568098802,
+                "advantage_over_wrong_fit_pct": -0.0006482052621400315,
+                "wrong_skill_pct": 4.025150533015119e-05,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "frozen_anchor_mpjpe_mm": 219.66476440429688,
+              "anchored_mpjpe_mm": 219.66484266175183,
+              "anchored_pa_mpjpe_mm": 102.25582008829704
+            },
+            "E02": {
+              "clips": 54,
+              "absolute": {
+                "skill_pct": 0.0015981625024156932,
+                "advantage_over_wrong_fit_pct": 0.0013069119926385326,
+                "wrong_skill_pct": 0.0002912505097771607,
+                "oracle_10pct_skill_pct": 18.999999999999986
+              },
+              "centroid": {
+                "skill_pct": 0.0028497765346717045,
+                "advantage_over_wrong_fit_pct": 0.0024195954225523343,
+                "wrong_skill_pct": 0.0004301811121193702,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "articulation": {
+                "skill_pct": 0.0005733473679193306,
+                "advantage_over_wrong_fit_pct": 0.0003958525209924821,
+                "wrong_skill_pct": 0.00017749484692684855,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "frozen_anchor_mpjpe_mm": 184.44906616210938,
+              "anchored_mpjpe_mm": 184.4484855297272,
+              "anchored_pa_mpjpe_mm": 100.39504535390469
+            },
+            "E03": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0018911670448000792,
+                "advantage_over_wrong_fit_pct": 0.0017919035107330195,
+                "wrong_skill_pct": 9.92635340670597e-05,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "centroid": {
+                "skill_pct": 0.0037239645672274358,
+                "advantage_over_wrong_fit_pct": 0.0034670785562364317,
+                "wrong_skill_pct": 0.0002568860109910039,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": 0.00014161918089523485,
+                "advantage_over_wrong_fit_pct": 0.0001928185672322893,
+                "wrong_skill_pct": -5.1199386337054445e-05,
+                "oracle_10pct_skill_pct": 19.00000000000002
+              },
+              "frozen_anchor_mpjpe_mm": 234.82766723632812,
+              "anchored_mpjpe_mm": 234.82737831244606,
+              "anchored_pa_mpjpe_mm": 101.20450427432934
+            }
+          },
+          "by_subject": {
+            "S01": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.0003966302104611132,
+                "advantage_over_wrong_fit_pct": -0.000289511388891387,
+                "wrong_skill_pct": -0.0001071188215697262,
+                "oracle_10pct_skill_pct": 18.999999999999986
+              },
+              "centroid": {
+                "skill_pct": 5.285466204397094e-05,
+                "advantage_over_wrong_fit_pct": 0.0001416479955853471,
+                "wrong_skill_pct": -8.879333354137617e-05,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": -0.0008474975556282787,
+                "advantage_over_wrong_fit_pct": -0.0007219968827349274,
+                "wrong_skill_pct": -0.00012550067289335127,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "frozen_anchor_mpjpe_mm": 253.8985595703125,
+              "anchored_mpjpe_mm": 253.89880063310596,
+              "anchored_pa_mpjpe_mm": 104.91931591988246
+            },
+            "S09": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": -0.001061433782456963,
+                "advantage_over_wrong_fit_pct": -0.0011273935060286072,
+                "wrong_skill_pct": 6.59597235716443e-05,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "centroid": {
+                "skill_pct": -0.0016571973056500443,
+                "advantage_over_wrong_fit_pct": -0.0015363179234978278,
+                "wrong_skill_pct": -0.00012087938215221651,
+                "oracle_10pct_skill_pct": 19.000000000000018
+              },
+              "articulation": {
+                "skill_pct": -0.0005907513223947389,
+                "advantage_over_wrong_fit_pct": -0.0008043231210875626,
+                "wrong_skill_pct": 0.0002135717986928237,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "frozen_anchor_mpjpe_mm": 204.6807403564453,
+              "anchored_mpjpe_mm": 204.68077615961414,
+              "anchored_pa_mpjpe_mm": 99.9397834701057
+            },
+            "S10": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 6.23135972737889e-05,
+                "advantage_over_wrong_fit_pct": 9.289871512286e-05,
+                "wrong_skill_pct": -3.05851178490711e-05,
+                "oracle_10pct_skill_pct": 19.00000000000001
+              },
+              "centroid": {
+                "skill_pct": 0.0004933070120843096,
+                "advantage_over_wrong_fit_pct": 0.0005959453111597711,
+                "wrong_skill_pct": -0.00010263829907546145,
+                "oracle_10pct_skill_pct": 18.999999999999993
+              },
+              "articulation": {
+                "skill_pct": -0.0003719208676289973,
+                "advantage_over_wrong_fit_pct": -0.00041393076745720604,
+                "wrong_skill_pct": 4.200989982820869e-05,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "frozen_anchor_mpjpe_mm": 200.4149932861328,
+              "anchored_mpjpe_mm": 200.4149511925354,
+              "anchored_pa_mpjpe_mm": 101.90836087490295
+            },
+            "S14": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.001976756758719233,
+                "advantage_over_wrong_fit_pct": 0.00179824758169469,
+                "wrong_skill_pct": 0.00017850917702454304,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": 0.003961235461647393,
+                "advantage_over_wrong_fit_pct": 0.003625318747658566,
+                "wrong_skill_pct": 0.0003359167139888262,
+                "oracle_10pct_skill_pct": 19.0
+              },
+              "articulation": {
+                "skill_pct": 0.0003146741732822211,
+                "advantage_over_wrong_fit_pct": 0.00026800028660303694,
+                "wrong_skill_pct": 4.6673886679184176e-05,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "frozen_anchor_mpjpe_mm": 183.1815643310547,
+              "anchored_mpjpe_mm": 183.1807483655362,
+              "anchored_pa_mpjpe_mm": 99.15363051695897
+            },
+            "S16": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0011925024739709899,
+                "advantage_over_wrong_fit_pct": 0.0007804507329850883,
+                "wrong_skill_pct": 0.00041205174098590146,
+                "oracle_10pct_skill_pct": 18.999999999999996
+              },
+              "centroid": {
+                "skill_pct": 0.001627705852572155,
+                "advantage_over_wrong_fit_pct": 0.001093879203406097,
+                "wrong_skill_pct": 0.000533826649166058,
+                "oracle_10pct_skill_pct": 19.000000000000007
+              },
+              "articulation": {
+                "skill_pct": 0.0008447191451322707,
+                "advantage_over_wrong_fit_pct": 0.0005299811774992607,
+                "wrong_skill_pct": 0.00031473796763300995,
+                "oracle_10pct_skill_pct": 18.999999999999982
+              },
+              "frozen_anchor_mpjpe_mm": 185.71656799316406,
+              "anchored_mpjpe_mm": 185.71622269391816,
+              "anchored_pa_mpjpe_mm": 101.63646019085039
+            },
+            "S25": {
+              "clips": 27,
+              "absolute": {
+                "skill_pct": 0.0018911670448000792,
+                "advantage_over_wrong_fit_pct": 0.0017919035107330195,
+                "wrong_skill_pct": 9.92635340670597e-05,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "centroid": {
+                "skill_pct": 0.0037239645672274358,
+                "advantage_over_wrong_fit_pct": 0.0034670785562364317,
+                "wrong_skill_pct": 0.0002568860109910039,
+                "oracle_10pct_skill_pct": 19.000000000000004
+              },
+              "articulation": {
+                "skill_pct": 0.00014161918089523485,
+                "advantage_over_wrong_fit_pct": 0.0001928185672322893,
+                "wrong_skill_pct": -5.1199386337054445e-05,
+                "oracle_10pct_skill_pct": 19.00000000000002
+              },
+              "frozen_anchor_mpjpe_mm": 234.82766723632812,
+              "anchored_mpjpe_mm": 234.82737831244606,
+              "anchored_pa_mpjpe_mm": 101.20450427432934
+            }
+          }
+        }
+      }
+    }
+  }
+}

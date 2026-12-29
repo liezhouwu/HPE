@@ -1,0 +1,16 @@
+Raw recordings 9/81 (4.0s)
+Raw recordings 18/81 (6.3s)
+Raw recordings 27/81 (8.7s)
+Raw recordings 36/81 (11.0s)
+Raw recordings 45/81 (13.2s)
+Raw recordings 54/81 (15.4s)
+Raw recordings 63/81 (17.7s)
+Raw recordings 72/81 (19.9s)
+Raw recordings 81/81 (21.8s)
+Nested outer split 12: within_person_random5
+Nested outer split 24: within_person_block3
+MetaFi++: epoch 1/2, train_loss=4.332753 m^2, val_abs=4460.047, val_root=3437.904, val_rel=1152.241 mm; train=1.41s val=1.45s
+MetaFi++: epoch 2/2, train_loss=4.304539 m^2, val_abs=3486.879, val_root=2810.509, val_rel=1030.834 mm; train=0.63s val=1.41s
+clip_label_shuffle: epoch 1/2, train_loss=4.339733 m^2, val_abs=4457.101, val_root=3432.098, val_rel=1154.106 mm; train=0.57s val=1.41s
+clip_label_shuffle: epoch 2/2, train_loss=4.336308 m^2, val_abs=3495.756, val_root=2838.466, val_rel=1040.715 mm; train=0.55s val=1.40s
+smoke complete in 38.04s

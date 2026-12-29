@@ -1,0 +1,11 @@
+{
+  "mode": "smoke",
+  "stage": "linear probes",
+  "completed": 162,
+  "total": 162,
+  "elapsed_seconds": 69.50051209982485,
+  "wall_seconds_per_recording": 0.42901550678904227,
+  "projected_extraction_seconds": 69.50051209982485,
+  "mean_worker_io_seconds": 0.7082164308636875,
+  "mean_worker_compute_seconds": 2.6731588530949213
+}

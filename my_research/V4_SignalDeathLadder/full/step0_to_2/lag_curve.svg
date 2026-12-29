@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="610" viewBox="0 0 960 610">
+<rect width="960" height="610" fill="white"/>
+<text x="62" y="35" font-family="sans-serif" font-size="15">Root error (mm)</text>
+<path stroke="#e5e7eb" d="M62 55.0h385 M62.0 55v205"/>
+<text text-anchor="end" x="57" y="59.0" font-size="11">102.56</text>
+<text text-anchor="middle" x="62.0" y="277" font-size="11">-8</text>
+<path stroke="#e5e7eb" d="M62 106.25h385 M158.25 55v205"/>
+<text text-anchor="end" x="57" y="110.25" font-size="11">88.72</text>
+<text text-anchor="middle" x="158.25" y="277" font-size="11">-4</text>
+<path stroke="#e5e7eb" d="M62 157.5h385 M254.5 55v205"/>
+<text text-anchor="end" x="57" y="161.5" font-size="11">74.88</text>
+<text text-anchor="middle" x="254.5" y="277" font-size="11">+0</text>
+<path stroke="#e5e7eb" d="M62 208.75h385 M350.75 55v205"/>
+<text text-anchor="end" x="57" y="212.75" font-size="11">61.03</text>
+<text text-anchor="middle" x="350.75" y="277" font-size="11">+4</text>
+<path stroke="#e5e7eb" d="M62 260.0h385 M447.0 55v205"/>
+<text text-anchor="end" x="57" y="264.0" font-size="11">47.19</text>
+<text text-anchor="middle" x="447.0" y="277" font-size="11">+8</text>
+<polyline fill="none" stroke="#116466" stroke-width="2" points="62.0,69.1 110.1,143.7 134.2,189.0 158.2,191.4 182.3,175.2 206.4,128.9 230.4,102.6 254.5,84.6 278.6,79.2 302.6,97.6 350.8,147.3 398.9,147.8 447.0,107.8"/>
+<text x="202" y="295" fill="#116466" font-size="12">E01</text>
+<polyline fill="none" stroke="#ce542b" stroke-width="2" points="62.0,136.9 110.1,193.4 134.2,216.6 158.2,212.5 182.3,212.3 206.4,182.2 230.4,159.0 254.5,142.4 278.6,116.8 302.6,116.5 350.8,114.5 398.9,142.5 447.0,147.9"/>
+<text x="267" y="295" fill="#ce542b" font-size="12">E02</text>
+<polyline fill="none" stroke="#5f38ae" stroke-width="2" points="62.0,136.6 110.1,204.1 134.2,232.8 158.2,245.9 182.3,218.9 206.4,191.7 230.4,155.0 254.5,147.2 278.6,155.4 302.6,151.8 350.8,148.7 398.9,157.5 447.0,163.8"/>
+<text x="332" y="295" fill="#5f38ae" font-size="12">E03</text>
+<text x="542" y="35" font-family="sans-serif" font-size="15">Relative MPJPE (mm)</text>
+<path stroke="#e5e7eb" d="M542 55.0h385 M542.0 55v205"/>
+<text text-anchor="end" x="537" y="59.0" font-size="11">70.46</text>
+<text text-anchor="middle" x="542.0" y="277" font-size="11">-8</text>
+<path stroke="#e5e7eb" d="M542 106.25h385 M638.25 55v205"/>
+<text text-anchor="end" x="537" y="110.25" font-size="11">64.02</text>
+<text text-anchor="middle" x="638.25" y="277" font-size="11">-4</text>
+<path stroke="#e5e7eb" d="M542 157.5h385 M734.5 55v205"/>
+<text text-anchor="end" x="537" y="161.5" font-size="11">57.57</text>
+<text text-anchor="middle" x="734.5" y="277" font-size="11">+0</text>
+<path stroke="#e5e7eb" d="M542 208.75h385 M830.75 55v205"/>
+<text text-anchor="end" x="537" y="212.75" font-size="11">51.13</text>
+<text text-anchor="middle" x="830.75" y="277" font-size="11">+4</text>
+<path stroke="#e5e7eb" d="M542 260.0h385 M927.0 55v205"/>
+<text text-anchor="end" x="537" y="264.0" font-size="11">44.68</text>
+<text text-anchor="middle" x="927.0" y="277" font-size="11">+8</text>
+<polyline fill="none" stroke="#116466" stroke-width="2" points="542.0,111.4 590.1,194.3 614.2,241.9 638.2,245.9 662.3,209.9 686.4,176.3 710.4,142.2 734.5,125.3 758.6,119.3 782.6,130.0 830.8,178.2 878.9,213.7 927.0,161.8"/>
+<text x="682" y="295" fill="#116466" font-size="12">E01</text>
+<polyline fill="none" stroke="#ce542b" stroke-width="2" points="542.0,86.3 590.1,147.5 614.2,184.4 638.2,191.9 662.3,193.9 686.4,161.8 710.4,137.7 734.5,117.6 758.6,83.1 782.6,79.2 830.8,69.1 878.9,95.6 927.0,114.9"/>
+<text x="747" y="295" fill="#ce542b" font-size="12">E02</text>
+<polyline fill="none" stroke="#5f38ae" stroke-width="2" points="542.0,122.7 590.1,198.2 614.2,210.5 638.2,219.1 662.3,203.6 686.4,179.3 710.4,146.1 734.5,160.6 758.6,159.1 782.6,132.4 830.8,127.6 878.9,149.0 927.0,139.8"/>
+<text x="812" y="295" fill="#5f38ae" font-size="12">E03</text>
+<text x="62" y="330" font-family="sans-serif" font-size="15">Amp energy vs Root speed (Spearman)</text>
+<path stroke="#e5e7eb" d="M62 350.0h385 M62.0 350v205"/>
+<text text-anchor="end" x="57" y="354.0" font-size="11">0.11</text>
+<text text-anchor="middle" x="62.0" y="572" font-size="11">-8</text>
+<path stroke="#e5e7eb" d="M62 401.25h385 M158.25 350v205"/>
+<text text-anchor="end" x="57" y="405.25" font-size="11">0.05</text>
+<text text-anchor="middle" x="158.25" y="572" font-size="11">-4</text>
+<path stroke="#e5e7eb" d="M62 452.5h385 M254.5 350v205"/>
+<text text-anchor="end" x="57" y="456.5" font-size="11">-0.00</text>
+<text text-anchor="middle" x="254.5" y="572" font-size="11">+0</text>
+<path stroke="#e5e7eb" d="M62 503.75h385 M350.75 350v205"/>
+<text text-anchor="end" x="57" y="507.75" font-size="11">-0.06</text>
+<text text-anchor="middle" x="350.75" y="572" font-size="11">+4</text>
+<path stroke="#e5e7eb" d="M62 555.0h385 M447.0 350v205"/>
+<text text-anchor="end" x="57" y="559.0" font-size="11">-0.11</text>
+<text text-anchor="middle" x="447.0" y="572" font-size="11">+8</text>
+<polyline fill="none" stroke="#116466" stroke-width="2" points="62.0,424.0 110.1,408.4 134.2,434.4 158.2,405.8 182.3,370.3 206.4,372.0 230.4,383.4 254.5,423.3 278.6,482.6 302.6,426.2 350.8,523.6 398.9,531.5 447.0,540.0"/>
+<text x="202" y="590" fill="#116466" font-size="12">E01</text>
+<polyline fill="none" stroke="#ce542b" stroke-width="2" points="62.0,401.2 110.1,402.8 134.2,520.6 158.2,442.6 182.3,401.9 206.4,397.4 230.4,436.8 254.5,540.9 278.6,432.5 302.6,393.5 350.8,436.8 398.9,493.4 447.0,475.4"/>
+<text x="267" y="590" fill="#ce542b" font-size="12">E02</text>
+<polyline fill="none" stroke="#5f38ae" stroke-width="2" points="62.0,454.5 110.1,447.0 134.2,454.1 158.2,503.6 182.3,457.2 206.4,432.0 230.4,415.7 254.5,477.3 278.6,364.1 302.6,447.4 350.8,390.6 398.9,450.9 447.0,433.0"/>
+<text x="332" y="590" fill="#5f38ae" font-size="12">E03</text>
+<text x="542" y="330" font-family="sans-serif" font-size="15">Cross energy vs relative speed (Spearman)</text>
+<path stroke="#e5e7eb" d="M542 350.0h385 M542.0 350v205"/>
+<text text-anchor="end" x="537" y="354.0" font-size="11">0.09</text>
+<text text-anchor="middle" x="542.0" y="572" font-size="11">-8</text>
+<path stroke="#e5e7eb" d="M542 401.25h385 M638.25 350v205"/>
+<text text-anchor="end" x="537" y="405.25" font-size="11">0.03</text>
+<text text-anchor="middle" x="638.25" y="572" font-size="11">-4</text>
+<path stroke="#e5e7eb" d="M542 452.5h385 M734.5 350v205"/>
+<text text-anchor="end" x="537" y="456.5" font-size="11">-0.03</text>
+<text text-anchor="middle" x="734.5" y="572" font-size="11">+0</text>
+<path stroke="#e5e7eb" d="M542 503.75h385 M830.75 350v205"/>
+<text text-anchor="end" x="537" y="507.75" font-size="11">-0.08</text>
+<text text-anchor="middle" x="830.75" y="572" font-size="11">+4</text>
+<path stroke="#e5e7eb" d="M542 555.0h385 M927.0 350v205"/>
+<text text-anchor="end" x="537" y="559.0" font-size="11">-0.14</text>
+<text text-anchor="middle" x="927.0" y="572" font-size="11">+8</text>
+<polyline fill="none" stroke="#116466" stroke-width="2" points="542.0,422.5 590.1,452.4 614.2,425.0 638.2,495.4 662.3,427.6 686.4,394.4 710.4,387.4 734.5,456.0 758.6,418.9 782.6,525.5 830.8,492.3 878.9,469.9 927.0,421.1"/>
+<text x="682" y="590" fill="#116466" font-size="12">E01</text>
+<polyline fill="none" stroke="#ce542b" stroke-width="2" points="542.0,444.6 590.1,486.2 614.2,500.3 638.2,455.9 662.3,448.7 686.4,464.3 710.4,540.9 734.5,461.2 758.6,438.3 782.6,494.0 830.8,508.9 878.9,405.2 927.0,468.5"/>
+<text x="747" y="590" fill="#ce542b" font-size="12">E02</text>
+<polyline fill="none" stroke="#5f38ae" stroke-width="2" points="542.0,456.4 590.1,444.9 614.2,364.1 638.2,520.9 662.3,435.3 686.4,402.1 710.4,461.6 734.5,371.6 758.6,425.2 782.6,458.6 830.8,402.8 878.9,401.2 927.0,426.1"/>
+<text x="812" y="590" fill="#5f38ae" font-size="12">E03</text>
+</svg>

@@ -1,0 +1,71 @@
+{
+  "status": "completed",
+  "smoke": false,
+  "epochs": 80,
+  "calibration": {
+    "cnn": {
+      "wd": 0.001,
+      "dropout": 0.2,
+      "T": 1.0,
+      "gamma0": 1.0,
+      "inner_rel_mm": 114.6872552155
+    },
+    "tf": {
+      "T": 0.5,
+      "gamma0": 0.8,
+      "inner_rel_mm": 114.423861703
+    },
+    "fusion": {
+      "alpha": 0.5,
+      "gamma0": 1.0,
+      "inner_rel_mm": 114.1462535843,
+      "axis_Tgrid": [
+        {
+          "mse_mm2": 18880.427086180836,
+          "T": 0.5,
+          "gamma0": 0.0
+        },
+        {
+          "mse_mm2": 4227.981315968126,
+          "T": 0.5,
+          "gamma0": 1.0
+        },
+        {
+          "mse_mm2": 14340.201067874077,
+          "T": 0.5,
+          "gamma0": 0.6
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "inner_rel_mm": 114.6872552155,
+        "gamma0": 1.0,
+        "wd": 0.001,
+        "dropout": 0.2,
+        "T": 1.0
+      },
+      {
+        "inner_rel_mm": 114.7217261062,
+        "gamma0": 1.0,
+        "wd": 0.01,
+        "dropout": 0.2,
+        "T": 1.0
+      },
+      {
+        "inner_rel_mm": 114.8310021592,
+        "gamma0": 1.0,
+        "wd": 0.01,
+        "dropout": 0.4,
+        "T": 1.0
+      },
+      {
+        "inner_rel_mm": 114.835539519,
+        "gamma0": 1.0,
+        "wd": 0.05,
+        "dropout": 0.4,
+        "T": 1.0
+      }
+    ]
+  }
+}

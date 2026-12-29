@@ -1,0 +1,37 @@
+{
+  "tag": "hpeli_E04_seed42",
+  "model": "hpeli",
+  "seed": 42,
+  "epochs": 2,
+  "mode": "smoke",
+  "version": "step21-v2-candidate-r5-v1",
+  "device": "cuda",
+  "strategy": "A_fit_select",
+  "modality": "wifi_only",
+  "best_epoch": 2,
+  "stages": {
+    "pose": [
+      {
+        "epoch": 1,
+        "train_loss": 0.9808236360549927,
+        "select_mpjpe_mm": 1536.0891580581665,
+        "seconds": 0.8639583000913262,
+        "lr": 0.001
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.9253671765327454,
+        "select_mpjpe_mm": 1526.0338640213013,
+        "seconds": 0.13808339997194707,
+        "lr": 0.001
+      }
+    ]
+  },
+  "fit_clips": 2,
+  "select_clips": 2,
+  "source_wall_seconds": 2.717893399996683,
+  "train_seconds": 1.0020417000632733,
+  "status": "completed",
+  "inference_wall_seconds": 6.283693500095978,
+  "wall_seconds": 9.00469719991088
+}

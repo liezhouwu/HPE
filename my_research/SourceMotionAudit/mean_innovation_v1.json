@@ -1,0 +1,1940 @@
+{
+  "seed": 43,
+  "frames": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90,
+    96,
+    102,
+    108,
+    114,
+    120,
+    126,
+    132,
+    138,
+    144,
+    150,
+    156,
+    162,
+    168,
+    174,
+    180,
+    186,
+    192,
+    198,
+    204,
+    210,
+    216,
+    222,
+    228,
+    234,
+    240,
+    246,
+    252,
+    258,
+    264,
+    270,
+    276,
+    282,
+    288,
+    294
+  ],
+  "complete": true,
+  "cells": {
+    "E01": {
+      "fit": [
+        "S12",
+        "S13",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S27",
+        "S29",
+        "S30"
+      ],
+      "held": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "seen": [
+        "S11",
+        "S14",
+        "S26",
+        "S28"
+      ],
+      "arms": {
+        "zero": {
+          "held": {
+            "mpjpe_mm": 218.87551672117178,
+            "pa_mpjpe_mm": 103.91131873590133,
+            "articulation_skill_pct": 0.0,
+            "root_error_mm": 172.06626248811443,
+            "centroid_dynamic_skill_pct": 0.0
+          },
+          "seen": {
+            "mpjpe_mm": 230.92508234726847,
+            "pa_mpjpe_mm": 100.42832169341554,
+            "articulation_skill_pct": 0.0,
+            "root_error_mm": 190.34415639385475,
+            "centroid_dynamic_skill_pct": 0.0
+          },
+          "by_subject": {
+            "S01": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S02": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S03": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S04": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S05": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S07": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S08": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S09": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S10": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            }
+          }
+        },
+        "main": {
+          "held": {
+            "mpjpe_mm": 219.20580080258753,
+            "pa_mpjpe_mm": 104.6951290154025,
+            "articulation_skill_pct": -3.4724236964825628,
+            "root_error_mm": 171.2120796852125,
+            "centroid_dynamic_skill_pct": -4.61505371383546
+          },
+          "seen": {
+            "mpjpe_mm": 228.86865664590528,
+            "pa_mpjpe_mm": 100.75147870429636,
+            "articulation_skill_pct": -2.414120168069498,
+            "root_error_mm": 188.4989888550166,
+            "centroid_dynamic_skill_pct": -1.647325757324447
+          },
+          "by_subject": {
+            "S01": {
+              "centroid_dynamic_skill_pct": -4.371968594412334,
+              "articulation_skill_pct": -3.075594680777227
+            },
+            "S02": {
+              "centroid_dynamic_skill_pct": -6.6303524499091715,
+              "articulation_skill_pct": -3.1165895424423606
+            },
+            "S03": {
+              "centroid_dynamic_skill_pct": -5.847846540010404,
+              "articulation_skill_pct": -3.7515424324965574
+            },
+            "S04": {
+              "centroid_dynamic_skill_pct": -3.0147680082131867,
+              "articulation_skill_pct": -2.985708301129786
+            },
+            "S05": {
+              "centroid_dynamic_skill_pct": -2.653336939730644,
+              "articulation_skill_pct": -3.5497443300901876
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -4.375342790690251,
+              "articulation_skill_pct": -3.889901479117319
+            },
+            "S07": {
+              "centroid_dynamic_skill_pct": -5.636666868690221,
+              "articulation_skill_pct": -4.265683326697989
+            },
+            "S08": {
+              "centroid_dynamic_skill_pct": -1.3290939298340465,
+              "articulation_skill_pct": -2.247708341762089
+            },
+            "S09": {
+              "centroid_dynamic_skill_pct": -7.992946579300053,
+              "articulation_skill_pct": -3.932047595392718
+            },
+            "S10": {
+              "centroid_dynamic_skill_pct": -6.979787549974947,
+              "articulation_skill_pct": -4.150605385539863
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -3.3462152695847847,
+              "articulation_skill_pct": -2.869683829309011
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": 3.0312088166103757,
+              "articulation_skill_pct": -1.5613043513076796
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -8.653660107460027,
+              "articulation_skill_pct": -3.6998905860728515
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": 0.8626493791797363,
+              "articulation_skill_pct": -1.7409976016875106
+            }
+          }
+        },
+        "matched_additive": {
+          "held": {
+            "mpjpe_mm": 219.44030642101853,
+            "pa_mpjpe_mm": 104.99506877442275,
+            "articulation_skill_pct": -4.9531782214799085,
+            "root_error_mm": 171.12086280534834,
+            "centroid_dynamic_skill_pct": -6.329833321791689
+          },
+          "seen": {
+            "mpjpe_mm": 228.42781559057116,
+            "pa_mpjpe_mm": 100.97682151065133,
+            "articulation_skill_pct": -3.6839817564469715,
+            "root_error_mm": 188.00834722483216,
+            "centroid_dynamic_skill_pct": -3.256678440613947
+          },
+          "by_subject": {
+            "S01": {
+              "centroid_dynamic_skill_pct": -4.476708600606583,
+              "articulation_skill_pct": -4.507370253533627
+            },
+            "S02": {
+              "centroid_dynamic_skill_pct": -9.012844789953146,
+              "articulation_skill_pct": -4.774465485747026
+            },
+            "S03": {
+              "centroid_dynamic_skill_pct": -6.747845101448946,
+              "articulation_skill_pct": -5.17719926908764
+            },
+            "S04": {
+              "centroid_dynamic_skill_pct": -4.728219587664473,
+              "articulation_skill_pct": -4.317091035271847
+            },
+            "S05": {
+              "centroid_dynamic_skill_pct": -3.0680889973650816,
+              "articulation_skill_pct": -4.558431021797182
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -7.136881058791977,
+              "articulation_skill_pct": -5.5034211545568645
+            },
+            "S07": {
+              "centroid_dynamic_skill_pct": -7.306245931001043,
+              "articulation_skill_pct": -6.100964399740461
+            },
+            "S08": {
+              "centroid_dynamic_skill_pct": -3.098332002440718,
+              "articulation_skill_pct": -3.3915820938726027
+            },
+            "S09": {
+              "centroid_dynamic_skill_pct": -11.083302982373699,
+              "articulation_skill_pct": -5.687508479719261
+            },
+            "S10": {
+              "centroid_dynamic_skill_pct": -10.219067294342832,
+              "articulation_skill_pct": -5.920528742820519
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -5.022298134342584,
+              "articulation_skill_pct": -4.136275562928704
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": 2.8329700232902266,
+              "articulation_skill_pct": -2.75591228351042
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -12.547272964806444,
+              "articulation_skill_pct": -5.4816654346352855
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -0.301258937953075,
+              "articulation_skill_pct": -2.661561333771423
+            }
+          }
+        },
+        "aligned_product": {
+          "held": {
+            "mpjpe_mm": 219.19312895408868,
+            "pa_mpjpe_mm": 104.88512204982835,
+            "articulation_skill_pct": -4.767151508493021,
+            "root_error_mm": 170.98695447275827,
+            "centroid_dynamic_skill_pct": -6.334644069125117
+          },
+          "seen": {
+            "mpjpe_mm": 228.6548402084522,
+            "pa_mpjpe_mm": 100.95283578606237,
+            "articulation_skill_pct": -3.648439806764932,
+            "root_error_mm": 188.26278893038932,
+            "centroid_dynamic_skill_pct": -2.5144874842152998
+          },
+          "by_subject": {
+            "S01": {
+              "centroid_dynamic_skill_pct": -6.253455404954145,
+              "articulation_skill_pct": -4.361391465290421
+            },
+            "S02": {
+              "centroid_dynamic_skill_pct": -9.740666141835309,
+              "articulation_skill_pct": -4.721326982157459
+            },
+            "S03": {
+              "centroid_dynamic_skill_pct": -6.559036707780419,
+              "articulation_skill_pct": -4.802205213108901
+            },
+            "S04": {
+              "centroid_dynamic_skill_pct": -5.047857351634799,
+              "articulation_skill_pct": -4.137880189156995
+            },
+            "S05": {
+              "centroid_dynamic_skill_pct": -3.4526810076494163,
+              "articulation_skill_pct": -5.199759477456034
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -5.283900237576455,
+              "articulation_skill_pct": -4.711200330469434
+            },
+            "S07": {
+              "centroid_dynamic_skill_pct": -7.180067964991821,
+              "articulation_skill_pct": -5.701878343174438
+            },
+            "S08": {
+              "centroid_dynamic_skill_pct": -2.7959639297696848,
+              "articulation_skill_pct": -3.566624460035328
+            },
+            "S09": {
+              "centroid_dynamic_skill_pct": -11.319647704480573,
+              "articulation_skill_pct": -5.307533400530451
+            },
+            "S10": {
+              "centroid_dynamic_skill_pct": -9.88720342386642,
+              "articulation_skill_pct": -5.50734446170138
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -3.4845327032254847,
+              "articulation_skill_pct": -4.290279238125527
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": 2.5335978372209023,
+              "articulation_skill_pct": -2.1523161869454466
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -11.19999182983844,
+              "articulation_skill_pct": -5.363989574434291
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": 0.06554146431663188,
+              "articulation_skill_pct": -3.070241755068359
+            }
+          }
+        },
+        "shift_17": {
+          "held": {
+            "centroid_dynamic_skill_pct": -8.010115658234064,
+            "articulation_skill_pct": -5.965008142872952
+          },
+          "seen": {
+            "centroid_dynamic_skill_pct": -4.560561500558835,
+            "articulation_skill_pct": -4.764176722180147
+          },
+          "by_subject": {
+            "S01": {
+              "centroid_dynamic_skill_pct": -10.280384685576593,
+              "articulation_skill_pct": -5.258473822863907
+            },
+            "S02": {
+              "centroid_dynamic_skill_pct": -12.29902429147196,
+              "articulation_skill_pct": -5.839921756311139
+            },
+            "S03": {
+              "centroid_dynamic_skill_pct": -7.500116432264892,
+              "articulation_skill_pct": -5.896847876663069
+            },
+            "S04": {
+              "centroid_dynamic_skill_pct": -5.378592844341723,
+              "articulation_skill_pct": -5.152867393427285
+            },
+            "S05": {
+              "centroid_dynamic_skill_pct": -3.9716062639784333,
+              "articulation_skill_pct": -5.760806055522871
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -7.211167789194883,
+              "articulation_skill_pct": -6.0964782992265265
+            },
+            "S07": {
+              "centroid_dynamic_skill_pct": -10.080745266952217,
+              "articulation_skill_pct": -7.664304183149762
+            },
+            "S08": {
+              "centroid_dynamic_skill_pct": -4.52085317085229,
+              "articulation_skill_pct": -4.828536695224384
+            },
+            "S09": {
+              "centroid_dynamic_skill_pct": -13.336869863364731,
+              "articulation_skill_pct": -7.236174644953741
+            },
+            "S10": {
+              "centroid_dynamic_skill_pct": -11.021250294705688,
+              "articulation_skill_pct": -6.429536491872367
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -6.8253786504050895,
+              "articulation_skill_pct": -5.498706934694408
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": -1.0767574751070708,
+              "articulation_skill_pct": -3.7720915781985997
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -11.997026525415633,
+              "articulation_skill_pct": -6.2899533669907415
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -0.4357315067392564,
+              "articulation_skill_pct": -3.7577577073251156
+            }
+          }
+        },
+        "shift_29": {
+          "held": {
+            "centroid_dynamic_skill_pct": -7.709676373249752,
+            "articulation_skill_pct": -5.665985134977891
+          },
+          "seen": {
+            "centroid_dynamic_skill_pct": -4.648645608626523,
+            "articulation_skill_pct": -4.3855092953663855
+          },
+          "by_subject": {
+            "S01": {
+              "centroid_dynamic_skill_pct": -9.082684653596873,
+              "articulation_skill_pct": -4.84367471689946
+            },
+            "S02": {
+              "centroid_dynamic_skill_pct": -11.138010207698269,
+              "articulation_skill_pct": -5.7258108673317265
+            },
+            "S03": {
+              "centroid_dynamic_skill_pct": -8.558415670099894,
+              "articulation_skill_pct": -5.534413020817297
+            },
+            "S04": {
+              "centroid_dynamic_skill_pct": -4.108484789991396,
+              "articulation_skill_pct": -4.6727978316314145
+            },
+            "S05": {
+              "centroid_dynamic_skill_pct": -4.4208859253829,
+              "articulation_skill_pct": -4.8733670943428065
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -6.753733332224421,
+              "articulation_skill_pct": -6.112503848521156
+            },
+            "S07": {
+              "centroid_dynamic_skill_pct": -9.543555080431831,
+              "articulation_skill_pct": -7.185740762507509
+            },
+            "S08": {
+              "centroid_dynamic_skill_pct": -3.9314874720972393,
+              "articulation_skill_pct": -4.632943894028219
+            },
+            "S09": {
+              "centroid_dynamic_skill_pct": -13.019409073716858,
+              "articulation_skill_pct": -6.8430485345430725
+            },
+            "S10": {
+              "centroid_dynamic_skill_pct": -11.55996817296787,
+              "articulation_skill_pct": -6.8108123936219345
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -7.102406852973497,
+              "articulation_skill_pct": -5.075149239284138
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": -1.675385090053405,
+              "articulation_skill_pct": -3.63139037158553
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -11.857148195152178,
+              "articulation_skill_pct": -5.795850855428464
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -0.12913698534962048,
+              "articulation_skill_pct": -3.2844051656080397
+            }
+          }
+        },
+        "clip_mean_context": {
+          "held": {
+            "centroid_dynamic_skill_pct": -6.521005546430225,
+            "articulation_skill_pct": -4.683826326546825
+          },
+          "seen": {
+            "centroid_dynamic_skill_pct": -3.420157602092244,
+            "articulation_skill_pct": -3.483802303134098
+          },
+          "by_subject": {
+            "S01": {
+              "centroid_dynamic_skill_pct": -8.155904874294716,
+              "articulation_skill_pct": -4.246554649319578
+            },
+            "S02": {
+              "centroid_dynamic_skill_pct": -9.548271196472612,
+              "articulation_skill_pct": -4.566649046585636
+            },
+            "S03": {
+              "centroid_dynamic_skill_pct": -7.236764802901097,
+              "articulation_skill_pct": -4.587310915301535
+            },
+            "S04": {
+              "centroid_dynamic_skill_pct": -3.7391427769770225,
+              "articulation_skill_pct": -3.957348243998471
+            },
+            "S05": {
+              "centroid_dynamic_skill_pct": -3.4012577520705856,
+              "articulation_skill_pct": -4.431816281465295
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -5.780400148769171,
+              "articulation_skill_pct": -4.861714914316551
+            },
+            "S07": {
+              "centroid_dynamic_skill_pct": -7.790261833932854,
+              "articulation_skill_pct": -6.161975240802731
+            },
+            "S08": {
+              "centroid_dynamic_skill_pct": -2.90019978400915,
+              "articulation_skill_pct": -3.5029452229807356
+            },
+            "S09": {
+              "centroid_dynamic_skill_pct": -11.302685865939566,
+              "articulation_skill_pct": -5.435135687075943
+            },
+            "S10": {
+              "centroid_dynamic_skill_pct": -9.693562171857707,
+              "articulation_skill_pct": -5.557897162940151
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -5.940433439822157,
+              "articulation_skill_pct": -4.441516935125156
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": 0.5407276240015468,
+              "articulation_skill_pct": -2.290319058301149
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -10.218354732755452,
+              "articulation_skill_pct": -4.839448279123415
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": 0.22793258278569484,
+              "articulation_skill_pct": -2.601152120202377
+            }
+          }
+        },
+        "shifted_training": {
+          "held": {
+            "mpjpe_mm": 219.21966923942682,
+            "pa_mpjpe_mm": 105.09591135096612,
+            "articulation_skill_pct": -4.703096143972229,
+            "root_error_mm": 170.66680016694636,
+            "centroid_dynamic_skill_pct": -6.107510746440359
+          },
+          "seen": {
+            "mpjpe_mm": 229.1075814582767,
+            "pa_mpjpe_mm": 100.93491230128845,
+            "articulation_skill_pct": -3.5578268160365805,
+            "root_error_mm": 188.79917538968922,
+            "centroid_dynamic_skill_pct": -2.7384451330899173
+          },
+          "by_subject": {
+            "S01": {
+              "centroid_dynamic_skill_pct": -6.254128081900978,
+              "articulation_skill_pct": -4.269687308545511
+            },
+            "S02": {
+              "centroid_dynamic_skill_pct": -9.26925211802807,
+              "articulation_skill_pct": -4.857555274194536
+            },
+            "S03": {
+              "centroid_dynamic_skill_pct": -6.943106199272409,
+              "articulation_skill_pct": -4.430219923920498
+            },
+            "S04": {
+              "centroid_dynamic_skill_pct": -5.667122439127059,
+              "articulation_skill_pct": -4.4319916544828475
+            },
+            "S05": {
+              "centroid_dynamic_skill_pct": -3.7324132187443126,
+              "articulation_skill_pct": -4.723637511836221
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -4.5951625708637645,
+              "articulation_skill_pct": -4.773524054589795
+            },
+            "S07": {
+              "centroid_dynamic_skill_pct": -6.654372928574093,
+              "articulation_skill_pct": -5.457242542960672
+            },
+            "S08": {
+              "centroid_dynamic_skill_pct": -2.155430859799057,
+              "articulation_skill_pct": -3.517298603627461
+            },
+            "S09": {
+              "centroid_dynamic_skill_pct": -10.018652280559914,
+              "articulation_skill_pct": -5.412180007041245
+            },
+            "S10": {
+              "centroid_dynamic_skill_pct": -9.152889528951679,
+              "articulation_skill_pct": -5.4994236545637065
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -3.7849209233688397,
+              "articulation_skill_pct": -4.044505712206203
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": 1.875945922857003,
+              "articulation_skill_pct": -2.9741646683932643
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -10.682252086731502,
+              "articulation_skill_pct": -4.743242659754765
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -0.22900560740601872,
+              "articulation_skill_pct": -2.6730390377165847
+            }
+          }
+        }
+      },
+      "gate": {
+        "centroid_dynamic_skill_pct": {
+          "gain_pp": -0.22713332268475828,
+          "wins": 1,
+          "passed": false
+        },
+        "articulation_skill_pct": {
+          "gain_pp": -0.0833251819461962,
+          "wins": 2,
+          "passed": false
+        }
+      }
+    },
+    "E02": {
+      "fit": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S27",
+        "S29",
+        "S30"
+      ],
+      "held": [
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20"
+      ],
+      "seen": [
+        "S02",
+        "S06",
+        "S26",
+        "S28"
+      ],
+      "arms": {
+        "zero": {
+          "held": {
+            "mpjpe_mm": 213.61542404203303,
+            "pa_mpjpe_mm": 102.51883158358238,
+            "articulation_skill_pct": 0.0,
+            "root_error_mm": 165.0104194351861,
+            "centroid_dynamic_skill_pct": 0.0
+          },
+          "seen": {
+            "mpjpe_mm": 231.81376946411484,
+            "pa_mpjpe_mm": 102.72341065418992,
+            "articulation_skill_pct": 0.0,
+            "root_error_mm": 189.3215056895891,
+            "centroid_dynamic_skill_pct": 0.0
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S12": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S13": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S15": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S16": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S17": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S18": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S19": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S20": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            }
+          }
+        },
+        "main": {
+          "held": {
+            "mpjpe_mm": 215.53525460759911,
+            "pa_mpjpe_mm": 103.25947619889833,
+            "articulation_skill_pct": -3.1705126896409985,
+            "root_error_mm": 167.30120120391553,
+            "centroid_dynamic_skill_pct": -6.19229592956998
+          },
+          "seen": {
+            "mpjpe_mm": 231.79395845426782,
+            "pa_mpjpe_mm": 103.42245981025009,
+            "articulation_skill_pct": -2.392034999369885,
+            "root_error_mm": 188.73493559478592,
+            "centroid_dynamic_skill_pct": -2.720673211134317
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": -4.506740048258684,
+              "articulation_skill_pct": -2.1326760824105007
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -1.1371564775679577,
+              "articulation_skill_pct": -1.7165332208811668
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -7.697235386151502,
+              "articulation_skill_pct": -3.0571822844392527
+            },
+            "S12": {
+              "centroid_dynamic_skill_pct": -6.945968091271859,
+              "articulation_skill_pct": -3.095522530478778
+            },
+            "S13": {
+              "centroid_dynamic_skill_pct": -4.143858102703546,
+              "articulation_skill_pct": -2.5825202920226387
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": -5.515524226637525,
+              "articulation_skill_pct": -2.6234125608546988
+            },
+            "S15": {
+              "centroid_dynamic_skill_pct": -5.787044979091749,
+              "articulation_skill_pct": -2.792381374048669
+            },
+            "S16": {
+              "centroid_dynamic_skill_pct": -10.545677939958399,
+              "articulation_skill_pct": -3.4633464993694796
+            },
+            "S17": {
+              "centroid_dynamic_skill_pct": -7.979109793855077,
+              "articulation_skill_pct": -3.307349984812058
+            },
+            "S18": {
+              "centroid_dynamic_skill_pct": -5.831702144803663,
+              "articulation_skill_pct": -3.474828644844119
+            },
+            "S19": {
+              "centroid_dynamic_skill_pct": -12.56493231441329,
+              "articulation_skill_pct": -3.8801197925399933
+            },
+            "S20": {
+              "centroid_dynamic_skill_pct": 0.6499127674746585,
+              "articulation_skill_pct": -3.4143743806411164
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -8.830668301651269,
+              "articulation_skill_pct": -4.0495128841427475
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": 0.3306561586824408,
+              "articulation_skill_pct": -1.9496556154941391
+            }
+          }
+        },
+        "matched_additive": {
+          "held": {
+            "mpjpe_mm": 217.0801398526875,
+            "pa_mpjpe_mm": 103.45170098285799,
+            "articulation_skill_pct": -4.731595806392805,
+            "root_error_mm": 168.89572566452316,
+            "centroid_dynamic_skill_pct": -9.357388546652734
+          },
+          "seen": {
+            "mpjpe_mm": 231.57694175782055,
+            "pa_mpjpe_mm": 103.8007109055237,
+            "articulation_skill_pct": -3.8747922884436563,
+            "root_error_mm": 188.18236021371965,
+            "centroid_dynamic_skill_pct": -4.538060264816313
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": -6.789547694200593,
+              "articulation_skill_pct": -3.6763784698517155
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -1.8778114122935063,
+              "articulation_skill_pct": -2.964490646389084
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -9.44264444669598,
+              "articulation_skill_pct": -4.160165957367612
+            },
+            "S12": {
+              "centroid_dynamic_skill_pct": -7.142715291533097,
+              "articulation_skill_pct": -4.2356367917723015
+            },
+            "S13": {
+              "centroid_dynamic_skill_pct": -7.731947126997274,
+              "articulation_skill_pct": -3.8365168394339566
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": -10.692445785744376,
+              "articulation_skill_pct": -4.2588700446909655
+            },
+            "S15": {
+              "centroid_dynamic_skill_pct": -9.886670863460022,
+              "articulation_skill_pct": -5.262115027563263
+            },
+            "S16": {
+              "centroid_dynamic_skill_pct": -15.038681117496822,
+              "articulation_skill_pct": -6.0228825443609635
+            },
+            "S17": {
+              "centroid_dynamic_skill_pct": -11.962015272485061,
+              "articulation_skill_pct": -5.020523376937991
+            },
+            "S18": {
+              "centroid_dynamic_skill_pct": -8.321029744214625,
+              "articulation_skill_pct": -4.43565109746733
+            },
+            "S19": {
+              "centroid_dynamic_skill_pct": -16.274653202337632,
+              "articulation_skill_pct": -4.9792272914494395
+            },
+            "S20": {
+              "centroid_dynamic_skill_pct": -2.2440568966644925,
+              "articulation_skill_pct": -5.0761865115762195
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -12.086266390746925,
+              "articulation_skill_pct": -5.916766684581853
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -1.4953079161489358,
+              "articulation_skill_pct": -3.3059544478570624
+            }
+          }
+        },
+        "aligned_product": {
+          "held": {
+            "mpjpe_mm": 216.25119325695914,
+            "pa_mpjpe_mm": 103.44516027048348,
+            "articulation_skill_pct": -4.4584268245956284,
+            "root_error_mm": 168.08233503148512,
+            "centroid_dynamic_skill_pct": -7.974498228025295
+          },
+          "seen": {
+            "mpjpe_mm": 231.6945861329706,
+            "pa_mpjpe_mm": 103.70471467461303,
+            "articulation_skill_pct": -3.698173828976421,
+            "root_error_mm": 188.28548510912154,
+            "centroid_dynamic_skill_pct": -4.23291966418109
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": -7.136607210399881,
+              "articulation_skill_pct": -3.606803632076816
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -1.5891775940393371,
+              "articulation_skill_pct": -2.6047890318490863
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -8.0229921067559,
+              "articulation_skill_pct": -3.987093000911246
+            },
+            "S12": {
+              "centroid_dynamic_skill_pct": -8.841238181367505,
+              "articulation_skill_pct": -4.095641709822262
+            },
+            "S13": {
+              "centroid_dynamic_skill_pct": -5.680851048648816,
+              "articulation_skill_pct": -3.704390331367957
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": -8.10266561145163,
+              "articulation_skill_pct": -3.903350367345171
+            },
+            "S15": {
+              "centroid_dynamic_skill_pct": -8.363296434715984,
+              "articulation_skill_pct": -4.458046233921764
+            },
+            "S16": {
+              "centroid_dynamic_skill_pct": -12.534810001518437,
+              "articulation_skill_pct": -5.3873527714364045
+            },
+            "S17": {
+              "centroid_dynamic_skill_pct": -9.806133292778906,
+              "articulation_skill_pct": -4.472025383421019
+            },
+            "S18": {
+              "centroid_dynamic_skill_pct": -7.23875519270305,
+              "articulation_skill_pct": -4.924685273758667
+            },
+            "S19": {
+              "centroid_dynamic_skill_pct": -15.882382572602438,
+              "articulation_skill_pct": -4.953815641123693
+            },
+            "S20": {
+              "centroid_dynamic_skill_pct": -0.5642561242170219,
+              "articulation_skill_pct": -4.703860941141369
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -11.434610117731925,
+              "articulation_skill_pct": -5.539937380940296
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -0.9802852002487317,
+              "articulation_skill_pct": -3.395264006033294
+            }
+          }
+        },
+        "shift_17": {
+          "held": {
+            "centroid_dynamic_skill_pct": -8.624926039313706,
+            "articulation_skill_pct": -5.329318705849451
+          },
+          "seen": {
+            "centroid_dynamic_skill_pct": -5.3826210966572585,
+            "articulation_skill_pct": -4.556054571529122
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": -9.629875155495737,
+              "articulation_skill_pct": -4.857260407355279
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -3.630455639250396,
+              "articulation_skill_pct": -3.3614231640984205
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -9.552144669632966,
+              "articulation_skill_pct": -4.961374412878938
+            },
+            "S12": {
+              "centroid_dynamic_skill_pct": -8.587673972554267,
+              "articulation_skill_pct": -4.949808484695084
+            },
+            "S13": {
+              "centroid_dynamic_skill_pct": -6.241116976150551,
+              "articulation_skill_pct": -4.386648976654661
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": -7.703491333680357,
+              "articulation_skill_pct": -4.694407838891568
+            },
+            "S15": {
+              "centroid_dynamic_skill_pct": -8.975307248901032,
+              "articulation_skill_pct": -5.206077851044344
+            },
+            "S16": {
+              "centroid_dynamic_skill_pct": -15.459981556709446,
+              "articulation_skill_pct": -6.356453460297673
+            },
+            "S17": {
+              "centroid_dynamic_skill_pct": -11.218625639704726,
+              "articulation_skill_pct": -5.356793463694842
+            },
+            "S18": {
+              "centroid_dynamic_skill_pct": -6.902136679638993,
+              "articulation_skill_pct": -6.375007868158145
+            },
+            "S19": {
+              "centroid_dynamic_skill_pct": -16.29466213323123,
+              "articulation_skill_pct": -6.081341203347845
+            },
+            "S20": {
+              "centroid_dynamic_skill_pct": -0.9701116548722633,
+              "articulation_skill_pct": -5.067650877955754
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -11.845490980610718,
+              "articulation_skill_pct": -6.762051433516758
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -0.7936059382816385,
+              "articulation_skill_pct": -3.7123185726427144
+            }
+          }
+        },
+        "shift_29": {
+          "held": {
+            "centroid_dynamic_skill_pct": -8.363575868774365,
+            "articulation_skill_pct": -5.304856634117416
+          },
+          "seen": {
+            "centroid_dynamic_skill_pct": -5.605400524377235,
+            "articulation_skill_pct": -4.522468670556101
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": -9.833825364947458,
+              "articulation_skill_pct": -4.452352144955762
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -4.064289303692781,
+              "articulation_skill_pct": -3.780944989841384
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -9.885138225225386,
+              "articulation_skill_pct": -4.8218950989662
+            },
+            "S12": {
+              "centroid_dynamic_skill_pct": -8.543371153688884,
+              "articulation_skill_pct": -5.066290770973092
+            },
+            "S13": {
+              "centroid_dynamic_skill_pct": -5.883893421805952,
+              "articulation_skill_pct": -4.2997501245619185
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": -7.551313785018299,
+              "articulation_skill_pct": -4.419343421689148
+            },
+            "S15": {
+              "centroid_dynamic_skill_pct": -7.9625455640087495,
+              "articulation_skill_pct": -5.350368109374437
+            },
+            "S16": {
+              "centroid_dynamic_skill_pct": -14.207903953239963,
+              "articulation_skill_pct": -6.152981069317964
+            },
+            "S17": {
+              "centroid_dynamic_skill_pct": -11.31356713027789,
+              "articulation_skill_pct": -5.098012090575987
+            },
+            "S18": {
+              "centroid_dynamic_skill_pct": -7.308905256568199,
+              "articulation_skill_pct": -6.153479375608795
+            },
+            "S19": {
+              "centroid_dynamic_skill_pct": -14.865122837895406,
+              "articulation_skill_pct": -6.225399439802004
+            },
+            "S20": {
+              "centroid_dynamic_skill_pct": -1.0293481635686108,
+              "articulation_skill_pct": -5.4931410337516695
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -12.478020112486398,
+              "articulation_skill_pct": -6.6207712640927285
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -0.5566908187983666,
+              "articulation_skill_pct": -3.616480413884493
+            }
+          }
+        },
+        "clip_mean_context": {
+          "held": {
+            "centroid_dynamic_skill_pct": -7.239007689479604,
+            "articulation_skill_pct": -4.327959955064697
+          },
+          "seen": {
+            "centroid_dynamic_skill_pct": -4.18877454738249,
+            "articulation_skill_pct": -3.4779048112937527
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": -6.923105513727967,
+              "articulation_skill_pct": -3.5396759985300674
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -2.867278136033846,
+              "articulation_skill_pct": -2.576555242541878
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -9.211875123763624,
+              "articulation_skill_pct": -3.7573191019574015
+            },
+            "S12": {
+              "centroid_dynamic_skill_pct": -7.308318982890549,
+              "articulation_skill_pct": -3.995926327525079
+            },
+            "S13": {
+              "centroid_dynamic_skill_pct": -4.971729825867688,
+              "articulation_skill_pct": -3.599219977012269
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": -6.051249745249487,
+              "articulation_skill_pct": -3.553821517708289
+            },
+            "S15": {
+              "centroid_dynamic_skill_pct": -7.368352685838775,
+              "articulation_skill_pct": -4.2318659313817175
+            },
+            "S16": {
+              "centroid_dynamic_skill_pct": -12.55687537965362,
+              "articulation_skill_pct": -5.119194115576797
+            },
+            "S17": {
+              "centroid_dynamic_skill_pct": -9.906258315587468,
+              "articulation_skill_pct": -4.390913060648116
+            },
+            "S18": {
+              "centroid_dynamic_skill_pct": -6.141350828110537,
+              "articulation_skill_pct": -5.24257377542694
+            },
+            "S19": {
+              "centroid_dynamic_skill_pct": -13.344248284466254,
+              "articulation_skill_pct": -4.727623037876838
+            },
+            "S20": {
+              "centroid_dynamic_skill_pct": -0.03713508761085116,
+              "articulation_skill_pct": -4.622928740261978
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -10.694011386161439,
+              "articulation_skill_pct": -5.528365394853285
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -0.03951668578225931,
+              "articulation_skill_pct": -2.6646021307966006
+            }
+          }
+        },
+        "shifted_training": {
+          "held": {
+            "mpjpe_mm": 216.16830769366032,
+            "pa_mpjpe_mm": 103.7053488024133,
+            "articulation_skill_pct": -4.599940045479191,
+            "root_error_mm": 167.6327777224768,
+            "centroid_dynamic_skill_pct": -8.093874744591956
+          },
+          "seen": {
+            "mpjpe_mm": 232.65053094062847,
+            "pa_mpjpe_mm": 103.80373211650583,
+            "articulation_skill_pct": -3.7846264397069045,
+            "root_error_mm": 189.38463948049775,
+            "centroid_dynamic_skill_pct": -3.6735817061760434
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": -6.208747573980888,
+              "articulation_skill_pct": -3.869712822074445
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -1.3014929508450068,
+              "articulation_skill_pct": -2.8518076386315983
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -8.13148275206428,
+              "articulation_skill_pct": -3.9932862400869906
+            },
+            "S12": {
+              "centroid_dynamic_skill_pct": -6.88377346935567,
+              "articulation_skill_pct": -3.785279585439927
+            },
+            "S13": {
+              "centroid_dynamic_skill_pct": -7.3447825623897955,
+              "articulation_skill_pct": -4.214658754610645
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": -9.071072355019737,
+              "articulation_skill_pct": -4.471436004221552
+            },
+            "S15": {
+              "centroid_dynamic_skill_pct": -8.969729582498932,
+              "articulation_skill_pct": -4.656931469604619
+            },
+            "S16": {
+              "centroid_dynamic_skill_pct": -12.027073528956333,
+              "articulation_skill_pct": -5.417491845572231
+            },
+            "S17": {
+              "centroid_dynamic_skill_pct": -10.579359346664962,
+              "articulation_skill_pct": -5.160015922903005
+            },
+            "S18": {
+              "centroid_dynamic_skill_pct": -6.762976047509395,
+              "articulation_skill_pct": -4.1522555945709305
+            },
+            "S19": {
+              "centroid_dynamic_skill_pct": -15.363580958397115,
+              "articulation_skill_pct": -5.056780168763719
+            },
+            "S20": {
+              "centroid_dynamic_skill_pct": -0.7946243674961773,
+              "articulation_skill_pct": -5.059091661880855
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -9.408030148924329,
+              "articulation_skill_pct": -5.226508924277629
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -1.2330900640850517,
+              "articulation_skill_pct": -3.4911978585806525
+            }
+          }
+        }
+      },
+      "gate": {
+        "centroid_dynamic_skill_pct": {
+          "gain_pp": -0.7354905385456911,
+          "wins": 2,
+          "passed": false
+        },
+        "articulation_skill_pct": {
+          "gain_pp": -0.130466869530931,
+          "wins": 0,
+          "passed": false
+        }
+      }
+    },
+    "E03": {
+      "fit": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S12",
+        "S13",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20"
+      ],
+      "held": [
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30"
+      ],
+      "seen": [
+        "S02",
+        "S06",
+        "S11",
+        "S14"
+      ],
+      "arms": {
+        "zero": {
+          "held": {
+            "mpjpe_mm": 249.36004688358994,
+            "pa_mpjpe_mm": 102.53298831586062,
+            "articulation_skill_pct": 0.0,
+            "root_error_mm": 208.17165105593307,
+            "centroid_dynamic_skill_pct": -2.220446049250313e-14
+          },
+          "seen": {
+            "mpjpe_mm": 209.2569358424061,
+            "pa_mpjpe_mm": 101.90146534839464,
+            "articulation_skill_pct": 0.0,
+            "root_error_mm": 159.64867491761055,
+            "centroid_dynamic_skill_pct": 0.0
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S21": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S22": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S23": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S24": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S25": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S27": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S29": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            },
+            "S30": {
+              "centroid_dynamic_skill_pct": 0.0,
+              "articulation_skill_pct": 0.0
+            }
+          }
+        },
+        "main": {
+          "held": {
+            "mpjpe_mm": 249.3315709532477,
+            "pa_mpjpe_mm": 103.80513581006592,
+            "articulation_skill_pct": -3.3679362614360233,
+            "root_error_mm": 207.59956520209218,
+            "centroid_dynamic_skill_pct": -6.466376143285357
+          },
+          "seen": {
+            "mpjpe_mm": 206.37984327435393,
+            "pa_mpjpe_mm": 102.24101012593313,
+            "articulation_skill_pct": -2.4988035435939286,
+            "root_error_mm": 156.3168863686819,
+            "centroid_dynamic_skill_pct": -0.5123921616982496
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": -6.547833715128926,
+              "articulation_skill_pct": -3.1837890766720056
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": 0.5125096400083295,
+              "articulation_skill_pct": -2.6820702019685116
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -0.7512625560674779,
+              "articulation_skill_pct": -2.5378546867226515
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": 3.5369291992740526,
+              "articulation_skill_pct": -1.6550974160694398
+            },
+            "S21": {
+              "centroid_dynamic_skill_pct": -2.713391719526137,
+              "articulation_skill_pct": -3.399301039231095
+            },
+            "S22": {
+              "centroid_dynamic_skill_pct": -10.107780072237471,
+              "articulation_skill_pct": -3.7331842862518227
+            },
+            "S23": {
+              "centroid_dynamic_skill_pct": -6.565163817299924,
+              "articulation_skill_pct": -3.948056468457062
+            },
+            "S24": {
+              "centroid_dynamic_skill_pct": -4.023666616126453,
+              "articulation_skill_pct": -3.0601804917008035
+            },
+            "S25": {
+              "centroid_dynamic_skill_pct": -10.41897692479672,
+              "articulation_skill_pct": -3.026850970299555
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -8.907555642036025,
+              "articulation_skill_pct": -4.184307458896308
+            },
+            "S27": {
+              "centroid_dynamic_skill_pct": -4.02705641404304,
+              "articulation_skill_pct": -2.9485416284609434
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -8.320938941745283,
+              "articulation_skill_pct": -3.172653530784064
+            },
+            "S29": {
+              "centroid_dynamic_skill_pct": -7.162919371402032,
+              "articulation_skill_pct": -3.061209356510397
+            },
+            "S30": {
+              "centroid_dynamic_skill_pct": -6.979559805958724,
+              "articulation_skill_pct": -3.3610837412395123
+            }
+          }
+        },
+        "matched_additive": {
+          "held": {
+            "mpjpe_mm": 249.99470492625383,
+            "pa_mpjpe_mm": 104.16852102603625,
+            "articulation_skill_pct": -4.96612678635472,
+            "root_error_mm": 208.27562186351264,
+            "centroid_dynamic_skill_pct": -8.55822268069122
+          },
+          "seen": {
+            "mpjpe_mm": 205.72338235703958,
+            "pa_mpjpe_mm": 102.48733348304032,
+            "articulation_skill_pct": -3.728517446961214,
+            "root_error_mm": 155.4483379694004,
+            "centroid_dynamic_skill_pct": -1.8763055188399713
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": -8.365920509247404,
+              "articulation_skill_pct": -4.5812169077221965
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -0.70285842541018,
+              "articulation_skill_pct": -3.729045838768652
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -1.341123266892419,
+              "articulation_skill_pct": -3.572159374141526
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": 1.3116262211212426,
+              "articulation_skill_pct": -3.1234086236053837
+            },
+            "S21": {
+              "centroid_dynamic_skill_pct": -3.6884261080759373,
+              "articulation_skill_pct": -4.78256229557521
+            },
+            "S22": {
+              "centroid_dynamic_skill_pct": -13.69016684381772,
+              "articulation_skill_pct": -5.626800496193729
+            },
+            "S23": {
+              "centroid_dynamic_skill_pct": -8.241956995667476,
+              "articulation_skill_pct": -5.739001176837366
+            },
+            "S24": {
+              "centroid_dynamic_skill_pct": -5.874952856483029,
+              "articulation_skill_pct": -5.366656406484904
+            },
+            "S25": {
+              "centroid_dynamic_skill_pct": -12.960789168462616,
+              "articulation_skill_pct": -4.293550136945079
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -12.116661673977092,
+              "articulation_skill_pct": -5.89728902258384
+            },
+            "S27": {
+              "centroid_dynamic_skill_pct": -4.891042768718168,
+              "articulation_skill_pct": -5.049347937557647
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -9.986527895326924,
+              "articulation_skill_pct": -4.697315287725834
+            },
+            "S29": {
+              "centroid_dynamic_skill_pct": -10.642496835142623,
+              "articulation_skill_pct": -4.037146200090813
+            },
+            "S30": {
+              "centroid_dynamic_skill_pct": -9.891478186085646,
+              "articulation_skill_pct": -4.541105794694356
+            }
+          }
+        },
+        "aligned_product": {
+          "held": {
+            "mpjpe_mm": 249.2163321808336,
+            "pa_mpjpe_mm": 104.05888355067042,
+            "articulation_skill_pct": -4.592468779887875,
+            "root_error_mm": 207.27876731258112,
+            "centroid_dynamic_skill_pct": -8.167196359701357
+          },
+          "seen": {
+            "mpjpe_mm": 206.12689452580778,
+            "pa_mpjpe_mm": 102.5099521598506,
+            "articulation_skill_pct": -3.5849115318321982,
+            "root_error_mm": 155.70776705438698,
+            "centroid_dynamic_skill_pct": -1.619685506695978
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": -8.808644473580562,
+              "articulation_skill_pct": -4.435415832738854
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": 0.5788632323893372,
+              "articulation_skill_pct": -3.122815867440054
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -1.899155174172673,
+              "articulation_skill_pct": -4.032505891677984
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": 1.6923204476171794,
+              "articulation_skill_pct": -2.882051415312681
+            },
+            "S21": {
+              "centroid_dynamic_skill_pct": -3.83242263726582,
+              "articulation_skill_pct": -4.275090783074487
+            },
+            "S22": {
+              "centroid_dynamic_skill_pct": -13.18615632999862,
+              "articulation_skill_pct": -5.0888158318108
+            },
+            "S23": {
+              "centroid_dynamic_skill_pct": -8.483169706095817,
+              "articulation_skill_pct": -5.335973062420685
+            },
+            "S24": {
+              "centroid_dynamic_skill_pct": -6.53166052942582,
+              "articulation_skill_pct": -4.672094184755671
+            },
+            "S25": {
+              "centroid_dynamic_skill_pct": -13.278628893935696,
+              "articulation_skill_pct": -3.985142338797032
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -12.267254660686543,
+              "articulation_skill_pct": -5.762299893242928
+            },
+            "S27": {
+              "centroid_dynamic_skill_pct": -4.051168418332907,
+              "articulation_skill_pct": -3.9917470766619667
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -10.610336605145964,
+              "articulation_skill_pct": -4.817641804692974
+            },
+            "S29": {
+              "centroid_dynamic_skill_pct": -8.424071855620552,
+              "articulation_skill_pct": -4.342494688651355
+            },
+            "S30": {
+              "centroid_dynamic_skill_pct": -7.557365221068313,
+              "articulation_skill_pct": -4.093866207547481
+            }
+          }
+        },
+        "shift_17": {
+          "held": {
+            "centroid_dynamic_skill_pct": -8.81036336844312,
+            "articulation_skill_pct": -5.3667287184847146
+          },
+          "seen": {
+            "centroid_dynamic_skill_pct": -3.483479292550218,
+            "articulation_skill_pct": -4.337945384145936
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": -10.639631581193875,
+              "articulation_skill_pct": -5.398801764161698
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -1.8041767172425338,
+              "articulation_skill_pct": -3.9116092537163194
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -3.8191473565282186,
+              "articulation_skill_pct": -4.962486518924325
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": 0.6735891908110747,
+              "articulation_skill_pct": -3.235573393158808
+            },
+            "S21": {
+              "centroid_dynamic_skill_pct": -3.804023276268942,
+              "articulation_skill_pct": -5.107636998183729
+            },
+            "S22": {
+              "centroid_dynamic_skill_pct": -15.544087585005517,
+              "articulation_skill_pct": -6.137425107229477
+            },
+            "S23": {
+              "centroid_dynamic_skill_pct": -8.17253787318446,
+              "articulation_skill_pct": -6.042671144428802
+            },
+            "S24": {
+              "centroid_dynamic_skill_pct": -5.919541652097404,
+              "articulation_skill_pct": -5.022839181227279
+            },
+            "S25": {
+              "centroid_dynamic_skill_pct": -14.096070932301519,
+              "articulation_skill_pct": -5.489618155218179
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -12.780219644579805,
+              "articulation_skill_pct": -6.741355625195489
+            },
+            "S27": {
+              "centroid_dynamic_skill_pct": -4.403565461126457,
+              "articulation_skill_pct": -4.8519861062143566
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -11.050317466162518,
+              "articulation_skill_pct": -5.372048905092419
+            },
+            "S29": {
+              "centroid_dynamic_skill_pct": -10.150816667754858,
+              "articulation_skill_pct": -4.712394636576356
+            },
+            "S30": {
+              "centroid_dynamic_skill_pct": -9.576200872677276,
+              "articulation_skill_pct": -4.583881519840216
+            }
+          }
+        },
+        "shift_29": {
+          "held": {
+            "centroid_dynamic_skill_pct": -9.017637267511812,
+            "articulation_skill_pct": -5.276073200540221
+          },
+          "seen": {
+            "centroid_dynamic_skill_pct": -3.530666252679082,
+            "articulation_skill_pct": -4.272785966997228
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": -11.073504858759865,
+              "articulation_skill_pct": -5.350539044593305
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -0.9831359278272167,
+              "articulation_skill_pct": -3.9177886225959524
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -3.8793767353591413,
+              "articulation_skill_pct": -4.6285652392197285
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": -0.3520907574400045,
+              "articulation_skill_pct": -3.343630702767797
+            },
+            "S21": {
+              "centroid_dynamic_skill_pct": -5.146862350988357,
+              "articulation_skill_pct": -4.862600032155995
+            },
+            "S22": {
+              "centroid_dynamic_skill_pct": -14.611013058295953,
+              "articulation_skill_pct": -5.593213677127484
+            },
+            "S23": {
+              "centroid_dynamic_skill_pct": -9.0879887981006,
+              "articulation_skill_pct": -6.004051130853694
+            },
+            "S24": {
+              "centroid_dynamic_skill_pct": -6.206563606857007,
+              "articulation_skill_pct": -5.200724263174195
+            },
+            "S25": {
+              "centroid_dynamic_skill_pct": -13.595864773015908,
+              "articulation_skill_pct": -5.015347278167126
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -12.182367030528486,
+              "articulation_skill_pct": -6.2881007024636615
+            },
+            "S27": {
+              "centroid_dynamic_skill_pct": -5.3023834388497,
+              "articulation_skill_pct": -4.795482423895003
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -11.057001448755098,
+              "articulation_skill_pct": -5.529116968247583
+            },
+            "S29": {
+              "centroid_dynamic_skill_pct": -10.12425190310724,
+              "articulation_skill_pct": -5.033114684233775
+            },
+            "S30": {
+              "centroid_dynamic_skill_pct": -8.76554086520629,
+              "articulation_skill_pct": -4.812536700351933
+            }
+          }
+        },
+        "clip_mean_context": {
+          "held": {
+            "centroid_dynamic_skill_pct": -7.852383675012553,
+            "articulation_skill_pct": -4.49539472240903
+          },
+          "seen": {
+            "centroid_dynamic_skill_pct": -2.1811356459256137,
+            "articulation_skill_pct": -3.458801508125564
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": -8.745304993160241,
+              "articulation_skill_pct": -4.545947604490386
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": -0.5364992627835186,
+              "articulation_skill_pct": -3.1604169682118988
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -2.9688877820067683,
+              "articulation_skill_pct": -3.846323499376436
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": 2.111538481334019,
+              "articulation_skill_pct": -2.429501693908076
+            },
+            "S21": {
+              "centroid_dynamic_skill_pct": -3.575966549010956,
+              "articulation_skill_pct": -4.254589700753186
+            },
+            "S22": {
+              "centroid_dynamic_skill_pct": -13.585030019461719,
+              "articulation_skill_pct": -4.969640553819588
+            },
+            "S23": {
+              "centroid_dynamic_skill_pct": -7.524947980423358,
+              "articulation_skill_pct": -5.317858403866982
+            },
+            "S24": {
+              "centroid_dynamic_skill_pct": -5.219133099829976,
+              "articulation_skill_pct": -4.293621474774856
+            },
+            "S25": {
+              "centroid_dynamic_skill_pct": -13.021890815485326,
+              "articulation_skill_pct": -4.238450808383654
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -11.053486220203013,
+              "articulation_skill_pct": -5.414137215951276
+            },
+            "S27": {
+              "centroid_dynamic_skill_pct": -3.9234376759931022,
+              "articulation_skill_pct": -3.8393287844013413
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -10.267945292396297,
+              "articulation_skill_pct": -4.714364794638626
+            },
+            "S29": {
+              "centroid_dynamic_skill_pct": -9.353276068641247,
+              "articulation_skill_pct": -4.146770727325766
+            },
+            "S30": {
+              "centroid_dynamic_skill_pct": -7.152862227868617,
+              "articulation_skill_pct": -4.102468217160604
+            }
+          }
+        },
+        "shifted_training": {
+          "held": {
+            "mpjpe_mm": 249.22613845237896,
+            "pa_mpjpe_mm": 104.0466170410662,
+            "articulation_skill_pct": -4.676008738307549,
+            "root_error_mm": 207.55729525228733,
+            "centroid_dynamic_skill_pct": -7.816491977482487
+          },
+          "seen": {
+            "mpjpe_mm": 207.55769530335974,
+            "pa_mpjpe_mm": 102.64683661049787,
+            "articulation_skill_pct": -3.791514360796251,
+            "root_error_mm": 157.35495336625974,
+            "centroid_dynamic_skill_pct": -1.3516928899889757
+          },
+          "by_subject": {
+            "S02": {
+              "centroid_dynamic_skill_pct": -7.285996319895949,
+              "articulation_skill_pct": -4.33815895413816
+            },
+            "S06": {
+              "centroid_dynamic_skill_pct": 0.022427872258456993,
+              "articulation_skill_pct": -3.6226633921012663
+            },
+            "S11": {
+              "centroid_dynamic_skill_pct": -1.283949674090623,
+              "articulation_skill_pct": -3.777836682878055
+            },
+            "S14": {
+              "centroid_dynamic_skill_pct": 1.662451002291443,
+              "articulation_skill_pct": -3.499337208537878
+            },
+            "S21": {
+              "centroid_dynamic_skill_pct": -4.085598694415427,
+              "articulation_skill_pct": -4.636996859464437
+            },
+            "S22": {
+              "centroid_dynamic_skill_pct": -10.619094328456779,
+              "articulation_skill_pct": -4.794937692447543
+            },
+            "S23": {
+              "centroid_dynamic_skill_pct": -8.425939610387022,
+              "articulation_skill_pct": -5.529594288797646
+            },
+            "S24": {
+              "centroid_dynamic_skill_pct": -7.628402960625569,
+              "articulation_skill_pct": -5.073643871133671
+            },
+            "S25": {
+              "centroid_dynamic_skill_pct": -12.543990476519017,
+              "articulation_skill_pct": -3.9440697719995477
+            },
+            "S26": {
+              "centroid_dynamic_skill_pct": -10.615612902515759,
+              "articulation_skill_pct": -5.305828802206514
+            },
+            "S27": {
+              "centroid_dynamic_skill_pct": -4.3235599675705005,
+              "articulation_skill_pct": -4.2504575199679095
+            },
+            "S28": {
+              "centroid_dynamic_skill_pct": -9.616794368055427,
+              "articulation_skill_pct": -4.75826011601741
+            },
+            "S29": {
+              "centroid_dynamic_skill_pct": -7.682594486366412,
+              "articulation_skill_pct": -4.413627757824434
+            },
+            "S30": {
+              "centroid_dynamic_skill_pct": -7.669274934924397,
+              "articulation_skill_pct": -4.34016952050118
+            }
+          }
+        }
+      },
+      "gate": {
+        "centroid_dynamic_skill_pct": {
+          "gain_pp": -0.35070438221887024,
+          "wins": 0,
+          "passed": false
+        },
+        "articulation_skill_pct": {
+          "gain_pp": -0.09707405747884579,
+          "wins": 1,
+          "passed": false
+        }
+      }
+    }
+  },
+  "passed": {
+    "centroid_dynamic_skill_pct": false,
+    "articulation_skill_pct": false
+  }
+}
