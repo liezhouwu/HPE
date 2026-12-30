@@ -1,0 +1,287 @@
+{
+  "jobs": [
+    {
+      "arm": "Dyn_amp_m4",
+      "seed": 42,
+      "prediction_file": "Dyn_amp_m4_seed42.npz",
+      "folds": [
+        {
+          "fold": "E01",
+          "fit_s": 6.713911899831146,
+          "oof_s": 4.807845999952406,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        },
+        {
+          "fold": "E02",
+          "fit_s": 4.860073500080034,
+          "oof_s": 4.46906749997288,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        },
+        {
+          "fold": "E03",
+          "fit_s": 4.268130999989808,
+          "oof_s": 4.532646599924192,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        }
+      ]
+    },
+    {
+      "arm": "Dyn_amp_m4",
+      "seed": 43,
+      "prediction_file": "Dyn_amp_m4_seed43.npz",
+      "folds": [
+        {
+          "fold": "E01",
+          "fit_s": 4.443282200023532,
+          "oof_s": 4.32075299997814,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        },
+        {
+          "fold": "E02",
+          "fit_s": 4.043227600166574,
+          "oof_s": 5.006694000214338,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        },
+        {
+          "fold": "E03",
+          "fit_s": 5.112535799853504,
+          "oof_s": 3.740658499998972,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        }
+      ]
+    },
+    {
+      "arm": "Dyn_amp_m4",
+      "seed": 44,
+      "prediction_file": "Dyn_amp_m4_seed44.npz",
+      "folds": [
+        {
+          "fold": "E01",
+          "fit_s": 4.293384499847889,
+          "oof_s": 4.861642999807373,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        },
+        {
+          "fold": "E02",
+          "fit_s": 5.4452262001577765,
+          "oof_s": 5.823753400007263,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        },
+        {
+          "fold": "E03",
+          "fit_s": 4.521750499960035,
+          "oof_s": 5.2836895999498665,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        }
+      ]
+    },
+    {
+      "arm": "Dyn_conj_raw_m4",
+      "seed": 42,
+      "prediction_file": "Dyn_conj_raw_m4_seed42.npz",
+      "folds": [
+        {
+          "fold": "E01",
+          "fit_s": 4.7078249999322,
+          "oof_s": 4.807161900214851,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        },
+        {
+          "fold": "E02",
+          "fit_s": 4.468827100005001,
+          "oof_s": 4.556801399914548,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        },
+        {
+          "fold": "E03",
+          "fit_s": 4.597342999884859,
+          "oof_s": 4.617154299747199,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        }
+      ]
+    },
+    {
+      "arm": "Dyn_conj_raw_m4",
+      "seed": 43,
+      "prediction_file": "Dyn_conj_raw_m4_seed43.npz",
+      "folds": [
+        {
+          "fold": "E01",
+          "fit_s": 4.273572799982503,
+          "oof_s": 4.309009099844843,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        },
+        {
+          "fold": "E02",
+          "fit_s": 4.615555300144479,
+          "oof_s": 4.8159017998259515,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        },
+        {
+          "fold": "E03",
+          "fit_s": 4.52504019998014,
+          "oof_s": 5.0236230997834355,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        }
+      ]
+    },
+    {
+      "arm": "Dyn_conj_raw_m4",
+      "seed": 44,
+      "prediction_file": "Dyn_conj_raw_m4_seed44.npz",
+      "folds": [
+        {
+          "fold": "E01",
+          "fit_s": 4.563601000001654,
+          "oof_s": 4.814216299913824,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        },
+        {
+          "fold": "E02",
+          "fit_s": 4.41443490004167,
+          "oof_s": 4.650329299969599,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        },
+        {
+          "fold": "E03",
+          "fit_s": 4.283837799914181,
+          "oof_s": 4.496116399997845,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 40
+        }
+      ]
+    },
+    {
+      "arm": "Dyn_conj_clutterfree_m4",
+      "seed": 42,
+      "prediction_file": "Dyn_conj_clutterfree_m4_seed42.npz",
+      "folds": [
+        {
+          "fold": "E01",
+          "fit_s": 4.475177299929783,
+          "oof_s": 4.7012483002617955,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 40
+        },
+        {
+          "fold": "E02",
+          "fit_s": 4.586620300076902,
+          "oof_s": 4.37378520029597,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 40
+        },
+        {
+          "fold": "E03",
+          "fit_s": 4.355813100002706,
+          "oof_s": 4.42962529999204,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 40
+        }
+      ]
+    },
+    {
+      "arm": "Dyn_conj_clutterfree_m4",
+      "seed": 43,
+      "prediction_file": "Dyn_conj_clutterfree_m4_seed43.npz",
+      "folds": [
+        {
+          "fold": "E01",
+          "fit_s": 4.194110200041905,
+          "oof_s": 4.519645499996841,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 40
+        },
+        {
+          "fold": "E02",
+          "fit_s": 4.216840700013563,
+          "oof_s": 4.7736723001580685,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 40
+        },
+        {
+          "fold": "E03",
+          "fit_s": 4.539583100005984,
+          "oof_s": 4.505554099800065,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 40
+        }
+      ]
+    },
+    {
+      "arm": "Dyn_conj_clutterfree_m4",
+      "seed": 44,
+      "prediction_file": "Dyn_conj_clutterfree_m4_seed44.npz",
+      "folds": [
+        {
+          "fold": "E01",
+          "fit_s": 4.256935599958524,
+          "oof_s": 4.431736500002444,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 40
+        },
+        {
+          "fold": "E02",
+          "fit_s": 4.285859700059518,
+          "oof_s": 4.685563099803403,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 40
+        },
+        {
+          "fold": "E03",
+          "fit_s": 4.149779399856925,
+          "oof_s": 4.340724500128999,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 40
+        }
+      ]
+    }
+  ],
+  "wall_s": 283.10305979987606,
+  "device": "cuda",
+  "loss": "mean Euclidean joint error in meters",
+  "alpha_fit": "source-room OOF MPJPE"
+}

@@ -1,0 +1,6252 @@
+{
+  "cache": {
+    "path": "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\gemini\\V5_Stage2B_TopoDynDecoder\\cache_s2b_rawmat",
+    "manifest": "PASS",
+    "count": 810,
+    "dtype": "float32",
+    "keys": {
+      "spec_32_conj_m4": [
+        50,
+        18
+      ],
+      "spec_128_conj_m4": [
+        50,
+        18
+      ],
+      "spec_32_amp_m4": [
+        50,
+        18
+      ],
+      "spec_128_amp_m4": [
+        50,
+        18
+      ],
+      "spec_32_conj_0": [
+        50,
+        18
+      ],
+      "spec_128_conj_0": [
+        50,
+        18
+      ],
+      "S_dyn_cir_m4": [
+        50,
+        50
+      ],
+      "S_unit_full_m4": [
+        50,
+        50
+      ],
+      "S_amp_db_m4": [
+        50,
+        50
+      ],
+      "S_dyn_cir_0": [
+        50,
+        50
+      ],
+      "S_unit_full_0": [
+        50,
+        50
+      ],
+      "gt_rel_50": [
+        50,
+        17,
+        3
+      ],
+      "gt_v_50": [
+        50
+      ]
+    },
+    "clip_mapping": [
+      {
+        "clip_index": 0,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A01",
+        "clip_id": "E01_S01_A01"
+      },
+      {
+        "clip_index": 1,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A02",
+        "clip_id": "E01_S01_A02"
+      },
+      {
+        "clip_index": 2,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A03",
+        "clip_id": "E01_S01_A03"
+      },
+      {
+        "clip_index": 3,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A04",
+        "clip_id": "E01_S01_A04"
+      },
+      {
+        "clip_index": 4,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A05",
+        "clip_id": "E01_S01_A05"
+      },
+      {
+        "clip_index": 5,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A06",
+        "clip_id": "E01_S01_A06"
+      },
+      {
+        "clip_index": 6,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A07",
+        "clip_id": "E01_S01_A07"
+      },
+      {
+        "clip_index": 7,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A08",
+        "clip_id": "E01_S01_A08"
+      },
+      {
+        "clip_index": 8,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A09",
+        "clip_id": "E01_S01_A09"
+      },
+      {
+        "clip_index": 9,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A10",
+        "clip_id": "E01_S01_A10"
+      },
+      {
+        "clip_index": 10,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A11",
+        "clip_id": "E01_S01_A11"
+      },
+      {
+        "clip_index": 11,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A12",
+        "clip_id": "E01_S01_A12"
+      },
+      {
+        "clip_index": 12,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A13",
+        "clip_id": "E01_S01_A13"
+      },
+      {
+        "clip_index": 13,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A14",
+        "clip_id": "E01_S01_A14"
+      },
+      {
+        "clip_index": 14,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A15",
+        "clip_id": "E01_S01_A15"
+      },
+      {
+        "clip_index": 15,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A16",
+        "clip_id": "E01_S01_A16"
+      },
+      {
+        "clip_index": 16,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A17",
+        "clip_id": "E01_S01_A17"
+      },
+      {
+        "clip_index": 17,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A18",
+        "clip_id": "E01_S01_A18"
+      },
+      {
+        "clip_index": 18,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A19",
+        "clip_id": "E01_S01_A19"
+      },
+      {
+        "clip_index": 19,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A20",
+        "clip_id": "E01_S01_A20"
+      },
+      {
+        "clip_index": 20,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A21",
+        "clip_id": "E01_S01_A21"
+      },
+      {
+        "clip_index": 21,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A22",
+        "clip_id": "E01_S01_A22"
+      },
+      {
+        "clip_index": 22,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A23",
+        "clip_id": "E01_S01_A23"
+      },
+      {
+        "clip_index": 23,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A24",
+        "clip_id": "E01_S01_A24"
+      },
+      {
+        "clip_index": 24,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A25",
+        "clip_id": "E01_S01_A25"
+      },
+      {
+        "clip_index": 25,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A26",
+        "clip_id": "E01_S01_A26"
+      },
+      {
+        "clip_index": 26,
+        "env": "E01",
+        "subject": "S01",
+        "action": "A27",
+        "clip_id": "E01_S01_A27"
+      },
+      {
+        "clip_index": 27,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A01",
+        "clip_id": "E01_S02_A01"
+      },
+      {
+        "clip_index": 28,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A02",
+        "clip_id": "E01_S02_A02"
+      },
+      {
+        "clip_index": 29,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A03",
+        "clip_id": "E01_S02_A03"
+      },
+      {
+        "clip_index": 30,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A04",
+        "clip_id": "E01_S02_A04"
+      },
+      {
+        "clip_index": 31,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A05",
+        "clip_id": "E01_S02_A05"
+      },
+      {
+        "clip_index": 32,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A06",
+        "clip_id": "E01_S02_A06"
+      },
+      {
+        "clip_index": 33,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A07",
+        "clip_id": "E01_S02_A07"
+      },
+      {
+        "clip_index": 34,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A08",
+        "clip_id": "E01_S02_A08"
+      },
+      {
+        "clip_index": 35,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A09",
+        "clip_id": "E01_S02_A09"
+      },
+      {
+        "clip_index": 36,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A10",
+        "clip_id": "E01_S02_A10"
+      },
+      {
+        "clip_index": 37,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A11",
+        "clip_id": "E01_S02_A11"
+      },
+      {
+        "clip_index": 38,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A12",
+        "clip_id": "E01_S02_A12"
+      },
+      {
+        "clip_index": 39,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A13",
+        "clip_id": "E01_S02_A13"
+      },
+      {
+        "clip_index": 40,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A14",
+        "clip_id": "E01_S02_A14"
+      },
+      {
+        "clip_index": 41,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A15",
+        "clip_id": "E01_S02_A15"
+      },
+      {
+        "clip_index": 42,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A16",
+        "clip_id": "E01_S02_A16"
+      },
+      {
+        "clip_index": 43,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A17",
+        "clip_id": "E01_S02_A17"
+      },
+      {
+        "clip_index": 44,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A18",
+        "clip_id": "E01_S02_A18"
+      },
+      {
+        "clip_index": 45,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A19",
+        "clip_id": "E01_S02_A19"
+      },
+      {
+        "clip_index": 46,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A20",
+        "clip_id": "E01_S02_A20"
+      },
+      {
+        "clip_index": 47,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A21",
+        "clip_id": "E01_S02_A21"
+      },
+      {
+        "clip_index": 48,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A22",
+        "clip_id": "E01_S02_A22"
+      },
+      {
+        "clip_index": 49,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A23",
+        "clip_id": "E01_S02_A23"
+      },
+      {
+        "clip_index": 50,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A24",
+        "clip_id": "E01_S02_A24"
+      },
+      {
+        "clip_index": 51,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A25",
+        "clip_id": "E01_S02_A25"
+      },
+      {
+        "clip_index": 52,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A26",
+        "clip_id": "E01_S02_A26"
+      },
+      {
+        "clip_index": 53,
+        "env": "E01",
+        "subject": "S02",
+        "action": "A27",
+        "clip_id": "E01_S02_A27"
+      },
+      {
+        "clip_index": 54,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A01",
+        "clip_id": "E01_S03_A01"
+      },
+      {
+        "clip_index": 55,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A02",
+        "clip_id": "E01_S03_A02"
+      },
+      {
+        "clip_index": 56,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A03",
+        "clip_id": "E01_S03_A03"
+      },
+      {
+        "clip_index": 57,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A04",
+        "clip_id": "E01_S03_A04"
+      },
+      {
+        "clip_index": 58,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A05",
+        "clip_id": "E01_S03_A05"
+      },
+      {
+        "clip_index": 59,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A06",
+        "clip_id": "E01_S03_A06"
+      },
+      {
+        "clip_index": 60,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A07",
+        "clip_id": "E01_S03_A07"
+      },
+      {
+        "clip_index": 61,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A08",
+        "clip_id": "E01_S03_A08"
+      },
+      {
+        "clip_index": 62,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A09",
+        "clip_id": "E01_S03_A09"
+      },
+      {
+        "clip_index": 63,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A10",
+        "clip_id": "E01_S03_A10"
+      },
+      {
+        "clip_index": 64,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A11",
+        "clip_id": "E01_S03_A11"
+      },
+      {
+        "clip_index": 65,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A12",
+        "clip_id": "E01_S03_A12"
+      },
+      {
+        "clip_index": 66,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A13",
+        "clip_id": "E01_S03_A13"
+      },
+      {
+        "clip_index": 67,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A14",
+        "clip_id": "E01_S03_A14"
+      },
+      {
+        "clip_index": 68,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A15",
+        "clip_id": "E01_S03_A15"
+      },
+      {
+        "clip_index": 69,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A16",
+        "clip_id": "E01_S03_A16"
+      },
+      {
+        "clip_index": 70,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A17",
+        "clip_id": "E01_S03_A17"
+      },
+      {
+        "clip_index": 71,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A18",
+        "clip_id": "E01_S03_A18"
+      },
+      {
+        "clip_index": 72,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A19",
+        "clip_id": "E01_S03_A19"
+      },
+      {
+        "clip_index": 73,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A20",
+        "clip_id": "E01_S03_A20"
+      },
+      {
+        "clip_index": 74,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A21",
+        "clip_id": "E01_S03_A21"
+      },
+      {
+        "clip_index": 75,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A22",
+        "clip_id": "E01_S03_A22"
+      },
+      {
+        "clip_index": 76,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A23",
+        "clip_id": "E01_S03_A23"
+      },
+      {
+        "clip_index": 77,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A24",
+        "clip_id": "E01_S03_A24"
+      },
+      {
+        "clip_index": 78,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A25",
+        "clip_id": "E01_S03_A25"
+      },
+      {
+        "clip_index": 79,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A26",
+        "clip_id": "E01_S03_A26"
+      },
+      {
+        "clip_index": 80,
+        "env": "E01",
+        "subject": "S03",
+        "action": "A27",
+        "clip_id": "E01_S03_A27"
+      },
+      {
+        "clip_index": 81,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A01",
+        "clip_id": "E01_S04_A01"
+      },
+      {
+        "clip_index": 82,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A02",
+        "clip_id": "E01_S04_A02"
+      },
+      {
+        "clip_index": 83,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A03",
+        "clip_id": "E01_S04_A03"
+      },
+      {
+        "clip_index": 84,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A04",
+        "clip_id": "E01_S04_A04"
+      },
+      {
+        "clip_index": 85,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A05",
+        "clip_id": "E01_S04_A05"
+      },
+      {
+        "clip_index": 86,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A06",
+        "clip_id": "E01_S04_A06"
+      },
+      {
+        "clip_index": 87,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A07",
+        "clip_id": "E01_S04_A07"
+      },
+      {
+        "clip_index": 88,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A08",
+        "clip_id": "E01_S04_A08"
+      },
+      {
+        "clip_index": 89,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A09",
+        "clip_id": "E01_S04_A09"
+      },
+      {
+        "clip_index": 90,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A10",
+        "clip_id": "E01_S04_A10"
+      },
+      {
+        "clip_index": 91,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A11",
+        "clip_id": "E01_S04_A11"
+      },
+      {
+        "clip_index": 92,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A12",
+        "clip_id": "E01_S04_A12"
+      },
+      {
+        "clip_index": 93,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A13",
+        "clip_id": "E01_S04_A13"
+      },
+      {
+        "clip_index": 94,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A14",
+        "clip_id": "E01_S04_A14"
+      },
+      {
+        "clip_index": 95,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A15",
+        "clip_id": "E01_S04_A15"
+      },
+      {
+        "clip_index": 96,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A16",
+        "clip_id": "E01_S04_A16"
+      },
+      {
+        "clip_index": 97,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A17",
+        "clip_id": "E01_S04_A17"
+      },
+      {
+        "clip_index": 98,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A18",
+        "clip_id": "E01_S04_A18"
+      },
+      {
+        "clip_index": 99,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A19",
+        "clip_id": "E01_S04_A19"
+      },
+      {
+        "clip_index": 100,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A20",
+        "clip_id": "E01_S04_A20"
+      },
+      {
+        "clip_index": 101,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A21",
+        "clip_id": "E01_S04_A21"
+      },
+      {
+        "clip_index": 102,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A22",
+        "clip_id": "E01_S04_A22"
+      },
+      {
+        "clip_index": 103,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A23",
+        "clip_id": "E01_S04_A23"
+      },
+      {
+        "clip_index": 104,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A24",
+        "clip_id": "E01_S04_A24"
+      },
+      {
+        "clip_index": 105,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A25",
+        "clip_id": "E01_S04_A25"
+      },
+      {
+        "clip_index": 106,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A26",
+        "clip_id": "E01_S04_A26"
+      },
+      {
+        "clip_index": 107,
+        "env": "E01",
+        "subject": "S04",
+        "action": "A27",
+        "clip_id": "E01_S04_A27"
+      },
+      {
+        "clip_index": 108,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A01",
+        "clip_id": "E01_S05_A01"
+      },
+      {
+        "clip_index": 109,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A02",
+        "clip_id": "E01_S05_A02"
+      },
+      {
+        "clip_index": 110,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A03",
+        "clip_id": "E01_S05_A03"
+      },
+      {
+        "clip_index": 111,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A04",
+        "clip_id": "E01_S05_A04"
+      },
+      {
+        "clip_index": 112,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A05",
+        "clip_id": "E01_S05_A05"
+      },
+      {
+        "clip_index": 113,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A06",
+        "clip_id": "E01_S05_A06"
+      },
+      {
+        "clip_index": 114,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A07",
+        "clip_id": "E01_S05_A07"
+      },
+      {
+        "clip_index": 115,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A08",
+        "clip_id": "E01_S05_A08"
+      },
+      {
+        "clip_index": 116,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A09",
+        "clip_id": "E01_S05_A09"
+      },
+      {
+        "clip_index": 117,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A10",
+        "clip_id": "E01_S05_A10"
+      },
+      {
+        "clip_index": 118,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A11",
+        "clip_id": "E01_S05_A11"
+      },
+      {
+        "clip_index": 119,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A12",
+        "clip_id": "E01_S05_A12"
+      },
+      {
+        "clip_index": 120,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A13",
+        "clip_id": "E01_S05_A13"
+      },
+      {
+        "clip_index": 121,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A14",
+        "clip_id": "E01_S05_A14"
+      },
+      {
+        "clip_index": 122,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A15",
+        "clip_id": "E01_S05_A15"
+      },
+      {
+        "clip_index": 123,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A16",
+        "clip_id": "E01_S05_A16"
+      },
+      {
+        "clip_index": 124,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A17",
+        "clip_id": "E01_S05_A17"
+      },
+      {
+        "clip_index": 125,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A18",
+        "clip_id": "E01_S05_A18"
+      },
+      {
+        "clip_index": 126,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A19",
+        "clip_id": "E01_S05_A19"
+      },
+      {
+        "clip_index": 127,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A20",
+        "clip_id": "E01_S05_A20"
+      },
+      {
+        "clip_index": 128,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A21",
+        "clip_id": "E01_S05_A21"
+      },
+      {
+        "clip_index": 129,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A22",
+        "clip_id": "E01_S05_A22"
+      },
+      {
+        "clip_index": 130,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A23",
+        "clip_id": "E01_S05_A23"
+      },
+      {
+        "clip_index": 131,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A24",
+        "clip_id": "E01_S05_A24"
+      },
+      {
+        "clip_index": 132,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A25",
+        "clip_id": "E01_S05_A25"
+      },
+      {
+        "clip_index": 133,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A26",
+        "clip_id": "E01_S05_A26"
+      },
+      {
+        "clip_index": 134,
+        "env": "E01",
+        "subject": "S05",
+        "action": "A27",
+        "clip_id": "E01_S05_A27"
+      },
+      {
+        "clip_index": 135,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A01",
+        "clip_id": "E01_S06_A01"
+      },
+      {
+        "clip_index": 136,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A02",
+        "clip_id": "E01_S06_A02"
+      },
+      {
+        "clip_index": 137,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A03",
+        "clip_id": "E01_S06_A03"
+      },
+      {
+        "clip_index": 138,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A04",
+        "clip_id": "E01_S06_A04"
+      },
+      {
+        "clip_index": 139,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A05",
+        "clip_id": "E01_S06_A05"
+      },
+      {
+        "clip_index": 140,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A06",
+        "clip_id": "E01_S06_A06"
+      },
+      {
+        "clip_index": 141,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A07",
+        "clip_id": "E01_S06_A07"
+      },
+      {
+        "clip_index": 142,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A08",
+        "clip_id": "E01_S06_A08"
+      },
+      {
+        "clip_index": 143,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A09",
+        "clip_id": "E01_S06_A09"
+      },
+      {
+        "clip_index": 144,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A10",
+        "clip_id": "E01_S06_A10"
+      },
+      {
+        "clip_index": 145,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A11",
+        "clip_id": "E01_S06_A11"
+      },
+      {
+        "clip_index": 146,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A12",
+        "clip_id": "E01_S06_A12"
+      },
+      {
+        "clip_index": 147,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A13",
+        "clip_id": "E01_S06_A13"
+      },
+      {
+        "clip_index": 148,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A14",
+        "clip_id": "E01_S06_A14"
+      },
+      {
+        "clip_index": 149,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A15",
+        "clip_id": "E01_S06_A15"
+      },
+      {
+        "clip_index": 150,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A16",
+        "clip_id": "E01_S06_A16"
+      },
+      {
+        "clip_index": 151,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A17",
+        "clip_id": "E01_S06_A17"
+      },
+      {
+        "clip_index": 152,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A18",
+        "clip_id": "E01_S06_A18"
+      },
+      {
+        "clip_index": 153,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A19",
+        "clip_id": "E01_S06_A19"
+      },
+      {
+        "clip_index": 154,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A20",
+        "clip_id": "E01_S06_A20"
+      },
+      {
+        "clip_index": 155,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A21",
+        "clip_id": "E01_S06_A21"
+      },
+      {
+        "clip_index": 156,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A22",
+        "clip_id": "E01_S06_A22"
+      },
+      {
+        "clip_index": 157,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A23",
+        "clip_id": "E01_S06_A23"
+      },
+      {
+        "clip_index": 158,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A24",
+        "clip_id": "E01_S06_A24"
+      },
+      {
+        "clip_index": 159,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A25",
+        "clip_id": "E01_S06_A25"
+      },
+      {
+        "clip_index": 160,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A26",
+        "clip_id": "E01_S06_A26"
+      },
+      {
+        "clip_index": 161,
+        "env": "E01",
+        "subject": "S06",
+        "action": "A27",
+        "clip_id": "E01_S06_A27"
+      },
+      {
+        "clip_index": 162,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A01",
+        "clip_id": "E01_S07_A01"
+      },
+      {
+        "clip_index": 163,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A02",
+        "clip_id": "E01_S07_A02"
+      },
+      {
+        "clip_index": 164,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A03",
+        "clip_id": "E01_S07_A03"
+      },
+      {
+        "clip_index": 165,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A04",
+        "clip_id": "E01_S07_A04"
+      },
+      {
+        "clip_index": 166,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A05",
+        "clip_id": "E01_S07_A05"
+      },
+      {
+        "clip_index": 167,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A06",
+        "clip_id": "E01_S07_A06"
+      },
+      {
+        "clip_index": 168,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A07",
+        "clip_id": "E01_S07_A07"
+      },
+      {
+        "clip_index": 169,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A08",
+        "clip_id": "E01_S07_A08"
+      },
+      {
+        "clip_index": 170,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A09",
+        "clip_id": "E01_S07_A09"
+      },
+      {
+        "clip_index": 171,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A10",
+        "clip_id": "E01_S07_A10"
+      },
+      {
+        "clip_index": 172,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A11",
+        "clip_id": "E01_S07_A11"
+      },
+      {
+        "clip_index": 173,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A12",
+        "clip_id": "E01_S07_A12"
+      },
+      {
+        "clip_index": 174,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A13",
+        "clip_id": "E01_S07_A13"
+      },
+      {
+        "clip_index": 175,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A14",
+        "clip_id": "E01_S07_A14"
+      },
+      {
+        "clip_index": 176,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A15",
+        "clip_id": "E01_S07_A15"
+      },
+      {
+        "clip_index": 177,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A16",
+        "clip_id": "E01_S07_A16"
+      },
+      {
+        "clip_index": 178,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A17",
+        "clip_id": "E01_S07_A17"
+      },
+      {
+        "clip_index": 179,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A18",
+        "clip_id": "E01_S07_A18"
+      },
+      {
+        "clip_index": 180,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A19",
+        "clip_id": "E01_S07_A19"
+      },
+      {
+        "clip_index": 181,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A20",
+        "clip_id": "E01_S07_A20"
+      },
+      {
+        "clip_index": 182,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A21",
+        "clip_id": "E01_S07_A21"
+      },
+      {
+        "clip_index": 183,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A22",
+        "clip_id": "E01_S07_A22"
+      },
+      {
+        "clip_index": 184,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A23",
+        "clip_id": "E01_S07_A23"
+      },
+      {
+        "clip_index": 185,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A24",
+        "clip_id": "E01_S07_A24"
+      },
+      {
+        "clip_index": 186,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A25",
+        "clip_id": "E01_S07_A25"
+      },
+      {
+        "clip_index": 187,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A26",
+        "clip_id": "E01_S07_A26"
+      },
+      {
+        "clip_index": 188,
+        "env": "E01",
+        "subject": "S07",
+        "action": "A27",
+        "clip_id": "E01_S07_A27"
+      },
+      {
+        "clip_index": 189,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A01",
+        "clip_id": "E01_S08_A01"
+      },
+      {
+        "clip_index": 190,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A02",
+        "clip_id": "E01_S08_A02"
+      },
+      {
+        "clip_index": 191,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A03",
+        "clip_id": "E01_S08_A03"
+      },
+      {
+        "clip_index": 192,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A04",
+        "clip_id": "E01_S08_A04"
+      },
+      {
+        "clip_index": 193,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A05",
+        "clip_id": "E01_S08_A05"
+      },
+      {
+        "clip_index": 194,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A06",
+        "clip_id": "E01_S08_A06"
+      },
+      {
+        "clip_index": 195,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A07",
+        "clip_id": "E01_S08_A07"
+      },
+      {
+        "clip_index": 196,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A08",
+        "clip_id": "E01_S08_A08"
+      },
+      {
+        "clip_index": 197,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A09",
+        "clip_id": "E01_S08_A09"
+      },
+      {
+        "clip_index": 198,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A10",
+        "clip_id": "E01_S08_A10"
+      },
+      {
+        "clip_index": 199,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A11",
+        "clip_id": "E01_S08_A11"
+      },
+      {
+        "clip_index": 200,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A12",
+        "clip_id": "E01_S08_A12"
+      },
+      {
+        "clip_index": 201,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A13",
+        "clip_id": "E01_S08_A13"
+      },
+      {
+        "clip_index": 202,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A14",
+        "clip_id": "E01_S08_A14"
+      },
+      {
+        "clip_index": 203,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A15",
+        "clip_id": "E01_S08_A15"
+      },
+      {
+        "clip_index": 204,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A16",
+        "clip_id": "E01_S08_A16"
+      },
+      {
+        "clip_index": 205,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A17",
+        "clip_id": "E01_S08_A17"
+      },
+      {
+        "clip_index": 206,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A18",
+        "clip_id": "E01_S08_A18"
+      },
+      {
+        "clip_index": 207,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A19",
+        "clip_id": "E01_S08_A19"
+      },
+      {
+        "clip_index": 208,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A20",
+        "clip_id": "E01_S08_A20"
+      },
+      {
+        "clip_index": 209,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A21",
+        "clip_id": "E01_S08_A21"
+      },
+      {
+        "clip_index": 210,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A22",
+        "clip_id": "E01_S08_A22"
+      },
+      {
+        "clip_index": 211,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A23",
+        "clip_id": "E01_S08_A23"
+      },
+      {
+        "clip_index": 212,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A24",
+        "clip_id": "E01_S08_A24"
+      },
+      {
+        "clip_index": 213,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A25",
+        "clip_id": "E01_S08_A25"
+      },
+      {
+        "clip_index": 214,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A26",
+        "clip_id": "E01_S08_A26"
+      },
+      {
+        "clip_index": 215,
+        "env": "E01",
+        "subject": "S08",
+        "action": "A27",
+        "clip_id": "E01_S08_A27"
+      },
+      {
+        "clip_index": 216,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A01",
+        "clip_id": "E01_S09_A01"
+      },
+      {
+        "clip_index": 217,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A02",
+        "clip_id": "E01_S09_A02"
+      },
+      {
+        "clip_index": 218,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A03",
+        "clip_id": "E01_S09_A03"
+      },
+      {
+        "clip_index": 219,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A04",
+        "clip_id": "E01_S09_A04"
+      },
+      {
+        "clip_index": 220,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A05",
+        "clip_id": "E01_S09_A05"
+      },
+      {
+        "clip_index": 221,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A06",
+        "clip_id": "E01_S09_A06"
+      },
+      {
+        "clip_index": 222,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A07",
+        "clip_id": "E01_S09_A07"
+      },
+      {
+        "clip_index": 223,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A08",
+        "clip_id": "E01_S09_A08"
+      },
+      {
+        "clip_index": 224,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A09",
+        "clip_id": "E01_S09_A09"
+      },
+      {
+        "clip_index": 225,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A10",
+        "clip_id": "E01_S09_A10"
+      },
+      {
+        "clip_index": 226,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A11",
+        "clip_id": "E01_S09_A11"
+      },
+      {
+        "clip_index": 227,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A12",
+        "clip_id": "E01_S09_A12"
+      },
+      {
+        "clip_index": 228,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A13",
+        "clip_id": "E01_S09_A13"
+      },
+      {
+        "clip_index": 229,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A14",
+        "clip_id": "E01_S09_A14"
+      },
+      {
+        "clip_index": 230,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A15",
+        "clip_id": "E01_S09_A15"
+      },
+      {
+        "clip_index": 231,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A16",
+        "clip_id": "E01_S09_A16"
+      },
+      {
+        "clip_index": 232,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A17",
+        "clip_id": "E01_S09_A17"
+      },
+      {
+        "clip_index": 233,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A18",
+        "clip_id": "E01_S09_A18"
+      },
+      {
+        "clip_index": 234,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A19",
+        "clip_id": "E01_S09_A19"
+      },
+      {
+        "clip_index": 235,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A20",
+        "clip_id": "E01_S09_A20"
+      },
+      {
+        "clip_index": 236,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A21",
+        "clip_id": "E01_S09_A21"
+      },
+      {
+        "clip_index": 237,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A22",
+        "clip_id": "E01_S09_A22"
+      },
+      {
+        "clip_index": 238,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A23",
+        "clip_id": "E01_S09_A23"
+      },
+      {
+        "clip_index": 239,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A24",
+        "clip_id": "E01_S09_A24"
+      },
+      {
+        "clip_index": 240,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A25",
+        "clip_id": "E01_S09_A25"
+      },
+      {
+        "clip_index": 241,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A26",
+        "clip_id": "E01_S09_A26"
+      },
+      {
+        "clip_index": 242,
+        "env": "E01",
+        "subject": "S09",
+        "action": "A27",
+        "clip_id": "E01_S09_A27"
+      },
+      {
+        "clip_index": 243,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A01",
+        "clip_id": "E01_S10_A01"
+      },
+      {
+        "clip_index": 244,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A02",
+        "clip_id": "E01_S10_A02"
+      },
+      {
+        "clip_index": 245,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A03",
+        "clip_id": "E01_S10_A03"
+      },
+      {
+        "clip_index": 246,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A04",
+        "clip_id": "E01_S10_A04"
+      },
+      {
+        "clip_index": 247,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A05",
+        "clip_id": "E01_S10_A05"
+      },
+      {
+        "clip_index": 248,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A06",
+        "clip_id": "E01_S10_A06"
+      },
+      {
+        "clip_index": 249,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A07",
+        "clip_id": "E01_S10_A07"
+      },
+      {
+        "clip_index": 250,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A08",
+        "clip_id": "E01_S10_A08"
+      },
+      {
+        "clip_index": 251,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A09",
+        "clip_id": "E01_S10_A09"
+      },
+      {
+        "clip_index": 252,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A10",
+        "clip_id": "E01_S10_A10"
+      },
+      {
+        "clip_index": 253,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A11",
+        "clip_id": "E01_S10_A11"
+      },
+      {
+        "clip_index": 254,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A12",
+        "clip_id": "E01_S10_A12"
+      },
+      {
+        "clip_index": 255,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A13",
+        "clip_id": "E01_S10_A13"
+      },
+      {
+        "clip_index": 256,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A14",
+        "clip_id": "E01_S10_A14"
+      },
+      {
+        "clip_index": 257,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A15",
+        "clip_id": "E01_S10_A15"
+      },
+      {
+        "clip_index": 258,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A16",
+        "clip_id": "E01_S10_A16"
+      },
+      {
+        "clip_index": 259,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A17",
+        "clip_id": "E01_S10_A17"
+      },
+      {
+        "clip_index": 260,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A18",
+        "clip_id": "E01_S10_A18"
+      },
+      {
+        "clip_index": 261,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A19",
+        "clip_id": "E01_S10_A19"
+      },
+      {
+        "clip_index": 262,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A20",
+        "clip_id": "E01_S10_A20"
+      },
+      {
+        "clip_index": 263,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A21",
+        "clip_id": "E01_S10_A21"
+      },
+      {
+        "clip_index": 264,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A22",
+        "clip_id": "E01_S10_A22"
+      },
+      {
+        "clip_index": 265,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A23",
+        "clip_id": "E01_S10_A23"
+      },
+      {
+        "clip_index": 266,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A24",
+        "clip_id": "E01_S10_A24"
+      },
+      {
+        "clip_index": 267,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A25",
+        "clip_id": "E01_S10_A25"
+      },
+      {
+        "clip_index": 268,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A26",
+        "clip_id": "E01_S10_A26"
+      },
+      {
+        "clip_index": 269,
+        "env": "E01",
+        "subject": "S10",
+        "action": "A27",
+        "clip_id": "E01_S10_A27"
+      },
+      {
+        "clip_index": 270,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A01",
+        "clip_id": "E02_S11_A01"
+      },
+      {
+        "clip_index": 271,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A02",
+        "clip_id": "E02_S11_A02"
+      },
+      {
+        "clip_index": 272,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A03",
+        "clip_id": "E02_S11_A03"
+      },
+      {
+        "clip_index": 273,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A04",
+        "clip_id": "E02_S11_A04"
+      },
+      {
+        "clip_index": 274,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A05",
+        "clip_id": "E02_S11_A05"
+      },
+      {
+        "clip_index": 275,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A06",
+        "clip_id": "E02_S11_A06"
+      },
+      {
+        "clip_index": 276,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A07",
+        "clip_id": "E02_S11_A07"
+      },
+      {
+        "clip_index": 277,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A08",
+        "clip_id": "E02_S11_A08"
+      },
+      {
+        "clip_index": 278,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A09",
+        "clip_id": "E02_S11_A09"
+      },
+      {
+        "clip_index": 279,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A10",
+        "clip_id": "E02_S11_A10"
+      },
+      {
+        "clip_index": 280,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A11",
+        "clip_id": "E02_S11_A11"
+      },
+      {
+        "clip_index": 281,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A12",
+        "clip_id": "E02_S11_A12"
+      },
+      {
+        "clip_index": 282,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A13",
+        "clip_id": "E02_S11_A13"
+      },
+      {
+        "clip_index": 283,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A14",
+        "clip_id": "E02_S11_A14"
+      },
+      {
+        "clip_index": 284,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A15",
+        "clip_id": "E02_S11_A15"
+      },
+      {
+        "clip_index": 285,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A16",
+        "clip_id": "E02_S11_A16"
+      },
+      {
+        "clip_index": 286,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A17",
+        "clip_id": "E02_S11_A17"
+      },
+      {
+        "clip_index": 287,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A18",
+        "clip_id": "E02_S11_A18"
+      },
+      {
+        "clip_index": 288,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A19",
+        "clip_id": "E02_S11_A19"
+      },
+      {
+        "clip_index": 289,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A20",
+        "clip_id": "E02_S11_A20"
+      },
+      {
+        "clip_index": 290,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A21",
+        "clip_id": "E02_S11_A21"
+      },
+      {
+        "clip_index": 291,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A22",
+        "clip_id": "E02_S11_A22"
+      },
+      {
+        "clip_index": 292,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A23",
+        "clip_id": "E02_S11_A23"
+      },
+      {
+        "clip_index": 293,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A24",
+        "clip_id": "E02_S11_A24"
+      },
+      {
+        "clip_index": 294,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A25",
+        "clip_id": "E02_S11_A25"
+      },
+      {
+        "clip_index": 295,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A26",
+        "clip_id": "E02_S11_A26"
+      },
+      {
+        "clip_index": 296,
+        "env": "E02",
+        "subject": "S11",
+        "action": "A27",
+        "clip_id": "E02_S11_A27"
+      },
+      {
+        "clip_index": 297,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A01",
+        "clip_id": "E02_S12_A01"
+      },
+      {
+        "clip_index": 298,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A02",
+        "clip_id": "E02_S12_A02"
+      },
+      {
+        "clip_index": 299,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A03",
+        "clip_id": "E02_S12_A03"
+      },
+      {
+        "clip_index": 300,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A04",
+        "clip_id": "E02_S12_A04"
+      },
+      {
+        "clip_index": 301,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A05",
+        "clip_id": "E02_S12_A05"
+      },
+      {
+        "clip_index": 302,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A06",
+        "clip_id": "E02_S12_A06"
+      },
+      {
+        "clip_index": 303,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A07",
+        "clip_id": "E02_S12_A07"
+      },
+      {
+        "clip_index": 304,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A08",
+        "clip_id": "E02_S12_A08"
+      },
+      {
+        "clip_index": 305,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A09",
+        "clip_id": "E02_S12_A09"
+      },
+      {
+        "clip_index": 306,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A10",
+        "clip_id": "E02_S12_A10"
+      },
+      {
+        "clip_index": 307,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A11",
+        "clip_id": "E02_S12_A11"
+      },
+      {
+        "clip_index": 308,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A12",
+        "clip_id": "E02_S12_A12"
+      },
+      {
+        "clip_index": 309,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A13",
+        "clip_id": "E02_S12_A13"
+      },
+      {
+        "clip_index": 310,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A14",
+        "clip_id": "E02_S12_A14"
+      },
+      {
+        "clip_index": 311,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A15",
+        "clip_id": "E02_S12_A15"
+      },
+      {
+        "clip_index": 312,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A16",
+        "clip_id": "E02_S12_A16"
+      },
+      {
+        "clip_index": 313,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A17",
+        "clip_id": "E02_S12_A17"
+      },
+      {
+        "clip_index": 314,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A18",
+        "clip_id": "E02_S12_A18"
+      },
+      {
+        "clip_index": 315,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A19",
+        "clip_id": "E02_S12_A19"
+      },
+      {
+        "clip_index": 316,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A20",
+        "clip_id": "E02_S12_A20"
+      },
+      {
+        "clip_index": 317,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A21",
+        "clip_id": "E02_S12_A21"
+      },
+      {
+        "clip_index": 318,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A22",
+        "clip_id": "E02_S12_A22"
+      },
+      {
+        "clip_index": 319,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A23",
+        "clip_id": "E02_S12_A23"
+      },
+      {
+        "clip_index": 320,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A24",
+        "clip_id": "E02_S12_A24"
+      },
+      {
+        "clip_index": 321,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A25",
+        "clip_id": "E02_S12_A25"
+      },
+      {
+        "clip_index": 322,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A26",
+        "clip_id": "E02_S12_A26"
+      },
+      {
+        "clip_index": 323,
+        "env": "E02",
+        "subject": "S12",
+        "action": "A27",
+        "clip_id": "E02_S12_A27"
+      },
+      {
+        "clip_index": 324,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A01",
+        "clip_id": "E02_S13_A01"
+      },
+      {
+        "clip_index": 325,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A02",
+        "clip_id": "E02_S13_A02"
+      },
+      {
+        "clip_index": 326,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A03",
+        "clip_id": "E02_S13_A03"
+      },
+      {
+        "clip_index": 327,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A04",
+        "clip_id": "E02_S13_A04"
+      },
+      {
+        "clip_index": 328,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A05",
+        "clip_id": "E02_S13_A05"
+      },
+      {
+        "clip_index": 329,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A06",
+        "clip_id": "E02_S13_A06"
+      },
+      {
+        "clip_index": 330,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A07",
+        "clip_id": "E02_S13_A07"
+      },
+      {
+        "clip_index": 331,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A08",
+        "clip_id": "E02_S13_A08"
+      },
+      {
+        "clip_index": 332,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A09",
+        "clip_id": "E02_S13_A09"
+      },
+      {
+        "clip_index": 333,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A10",
+        "clip_id": "E02_S13_A10"
+      },
+      {
+        "clip_index": 334,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A11",
+        "clip_id": "E02_S13_A11"
+      },
+      {
+        "clip_index": 335,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A12",
+        "clip_id": "E02_S13_A12"
+      },
+      {
+        "clip_index": 336,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A13",
+        "clip_id": "E02_S13_A13"
+      },
+      {
+        "clip_index": 337,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A14",
+        "clip_id": "E02_S13_A14"
+      },
+      {
+        "clip_index": 338,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A15",
+        "clip_id": "E02_S13_A15"
+      },
+      {
+        "clip_index": 339,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A16",
+        "clip_id": "E02_S13_A16"
+      },
+      {
+        "clip_index": 340,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A17",
+        "clip_id": "E02_S13_A17"
+      },
+      {
+        "clip_index": 341,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A18",
+        "clip_id": "E02_S13_A18"
+      },
+      {
+        "clip_index": 342,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A19",
+        "clip_id": "E02_S13_A19"
+      },
+      {
+        "clip_index": 343,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A20",
+        "clip_id": "E02_S13_A20"
+      },
+      {
+        "clip_index": 344,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A21",
+        "clip_id": "E02_S13_A21"
+      },
+      {
+        "clip_index": 345,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A22",
+        "clip_id": "E02_S13_A22"
+      },
+      {
+        "clip_index": 346,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A23",
+        "clip_id": "E02_S13_A23"
+      },
+      {
+        "clip_index": 347,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A24",
+        "clip_id": "E02_S13_A24"
+      },
+      {
+        "clip_index": 348,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A25",
+        "clip_id": "E02_S13_A25"
+      },
+      {
+        "clip_index": 349,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A26",
+        "clip_id": "E02_S13_A26"
+      },
+      {
+        "clip_index": 350,
+        "env": "E02",
+        "subject": "S13",
+        "action": "A27",
+        "clip_id": "E02_S13_A27"
+      },
+      {
+        "clip_index": 351,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A01",
+        "clip_id": "E02_S14_A01"
+      },
+      {
+        "clip_index": 352,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A02",
+        "clip_id": "E02_S14_A02"
+      },
+      {
+        "clip_index": 353,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A03",
+        "clip_id": "E02_S14_A03"
+      },
+      {
+        "clip_index": 354,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A04",
+        "clip_id": "E02_S14_A04"
+      },
+      {
+        "clip_index": 355,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A05",
+        "clip_id": "E02_S14_A05"
+      },
+      {
+        "clip_index": 356,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A06",
+        "clip_id": "E02_S14_A06"
+      },
+      {
+        "clip_index": 357,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A07",
+        "clip_id": "E02_S14_A07"
+      },
+      {
+        "clip_index": 358,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A08",
+        "clip_id": "E02_S14_A08"
+      },
+      {
+        "clip_index": 359,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A09",
+        "clip_id": "E02_S14_A09"
+      },
+      {
+        "clip_index": 360,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A10",
+        "clip_id": "E02_S14_A10"
+      },
+      {
+        "clip_index": 361,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A11",
+        "clip_id": "E02_S14_A11"
+      },
+      {
+        "clip_index": 362,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A12",
+        "clip_id": "E02_S14_A12"
+      },
+      {
+        "clip_index": 363,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A13",
+        "clip_id": "E02_S14_A13"
+      },
+      {
+        "clip_index": 364,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A14",
+        "clip_id": "E02_S14_A14"
+      },
+      {
+        "clip_index": 365,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A15",
+        "clip_id": "E02_S14_A15"
+      },
+      {
+        "clip_index": 366,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A16",
+        "clip_id": "E02_S14_A16"
+      },
+      {
+        "clip_index": 367,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A17",
+        "clip_id": "E02_S14_A17"
+      },
+      {
+        "clip_index": 368,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A18",
+        "clip_id": "E02_S14_A18"
+      },
+      {
+        "clip_index": 369,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A19",
+        "clip_id": "E02_S14_A19"
+      },
+      {
+        "clip_index": 370,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A20",
+        "clip_id": "E02_S14_A20"
+      },
+      {
+        "clip_index": 371,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A21",
+        "clip_id": "E02_S14_A21"
+      },
+      {
+        "clip_index": 372,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A22",
+        "clip_id": "E02_S14_A22"
+      },
+      {
+        "clip_index": 373,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A23",
+        "clip_id": "E02_S14_A23"
+      },
+      {
+        "clip_index": 374,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A24",
+        "clip_id": "E02_S14_A24"
+      },
+      {
+        "clip_index": 375,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A25",
+        "clip_id": "E02_S14_A25"
+      },
+      {
+        "clip_index": 376,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A26",
+        "clip_id": "E02_S14_A26"
+      },
+      {
+        "clip_index": 377,
+        "env": "E02",
+        "subject": "S14",
+        "action": "A27",
+        "clip_id": "E02_S14_A27"
+      },
+      {
+        "clip_index": 378,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A01",
+        "clip_id": "E02_S15_A01"
+      },
+      {
+        "clip_index": 379,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A02",
+        "clip_id": "E02_S15_A02"
+      },
+      {
+        "clip_index": 380,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A03",
+        "clip_id": "E02_S15_A03"
+      },
+      {
+        "clip_index": 381,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A04",
+        "clip_id": "E02_S15_A04"
+      },
+      {
+        "clip_index": 382,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A05",
+        "clip_id": "E02_S15_A05"
+      },
+      {
+        "clip_index": 383,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A06",
+        "clip_id": "E02_S15_A06"
+      },
+      {
+        "clip_index": 384,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A07",
+        "clip_id": "E02_S15_A07"
+      },
+      {
+        "clip_index": 385,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A08",
+        "clip_id": "E02_S15_A08"
+      },
+      {
+        "clip_index": 386,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A09",
+        "clip_id": "E02_S15_A09"
+      },
+      {
+        "clip_index": 387,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A10",
+        "clip_id": "E02_S15_A10"
+      },
+      {
+        "clip_index": 388,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A11",
+        "clip_id": "E02_S15_A11"
+      },
+      {
+        "clip_index": 389,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A12",
+        "clip_id": "E02_S15_A12"
+      },
+      {
+        "clip_index": 390,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A13",
+        "clip_id": "E02_S15_A13"
+      },
+      {
+        "clip_index": 391,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A14",
+        "clip_id": "E02_S15_A14"
+      },
+      {
+        "clip_index": 392,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A15",
+        "clip_id": "E02_S15_A15"
+      },
+      {
+        "clip_index": 393,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A16",
+        "clip_id": "E02_S15_A16"
+      },
+      {
+        "clip_index": 394,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A17",
+        "clip_id": "E02_S15_A17"
+      },
+      {
+        "clip_index": 395,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A18",
+        "clip_id": "E02_S15_A18"
+      },
+      {
+        "clip_index": 396,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A19",
+        "clip_id": "E02_S15_A19"
+      },
+      {
+        "clip_index": 397,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A20",
+        "clip_id": "E02_S15_A20"
+      },
+      {
+        "clip_index": 398,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A21",
+        "clip_id": "E02_S15_A21"
+      },
+      {
+        "clip_index": 399,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A22",
+        "clip_id": "E02_S15_A22"
+      },
+      {
+        "clip_index": 400,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A23",
+        "clip_id": "E02_S15_A23"
+      },
+      {
+        "clip_index": 401,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A24",
+        "clip_id": "E02_S15_A24"
+      },
+      {
+        "clip_index": 402,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A25",
+        "clip_id": "E02_S15_A25"
+      },
+      {
+        "clip_index": 403,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A26",
+        "clip_id": "E02_S15_A26"
+      },
+      {
+        "clip_index": 404,
+        "env": "E02",
+        "subject": "S15",
+        "action": "A27",
+        "clip_id": "E02_S15_A27"
+      },
+      {
+        "clip_index": 405,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A01",
+        "clip_id": "E02_S16_A01"
+      },
+      {
+        "clip_index": 406,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A02",
+        "clip_id": "E02_S16_A02"
+      },
+      {
+        "clip_index": 407,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A03",
+        "clip_id": "E02_S16_A03"
+      },
+      {
+        "clip_index": 408,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A04",
+        "clip_id": "E02_S16_A04"
+      },
+      {
+        "clip_index": 409,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A05",
+        "clip_id": "E02_S16_A05"
+      },
+      {
+        "clip_index": 410,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A06",
+        "clip_id": "E02_S16_A06"
+      },
+      {
+        "clip_index": 411,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A07",
+        "clip_id": "E02_S16_A07"
+      },
+      {
+        "clip_index": 412,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A08",
+        "clip_id": "E02_S16_A08"
+      },
+      {
+        "clip_index": 413,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A09",
+        "clip_id": "E02_S16_A09"
+      },
+      {
+        "clip_index": 414,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A10",
+        "clip_id": "E02_S16_A10"
+      },
+      {
+        "clip_index": 415,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A11",
+        "clip_id": "E02_S16_A11"
+      },
+      {
+        "clip_index": 416,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A12",
+        "clip_id": "E02_S16_A12"
+      },
+      {
+        "clip_index": 417,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A13",
+        "clip_id": "E02_S16_A13"
+      },
+      {
+        "clip_index": 418,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A14",
+        "clip_id": "E02_S16_A14"
+      },
+      {
+        "clip_index": 419,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A15",
+        "clip_id": "E02_S16_A15"
+      },
+      {
+        "clip_index": 420,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A16",
+        "clip_id": "E02_S16_A16"
+      },
+      {
+        "clip_index": 421,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A17",
+        "clip_id": "E02_S16_A17"
+      },
+      {
+        "clip_index": 422,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A18",
+        "clip_id": "E02_S16_A18"
+      },
+      {
+        "clip_index": 423,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A19",
+        "clip_id": "E02_S16_A19"
+      },
+      {
+        "clip_index": 424,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A20",
+        "clip_id": "E02_S16_A20"
+      },
+      {
+        "clip_index": 425,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A21",
+        "clip_id": "E02_S16_A21"
+      },
+      {
+        "clip_index": 426,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A22",
+        "clip_id": "E02_S16_A22"
+      },
+      {
+        "clip_index": 427,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A23",
+        "clip_id": "E02_S16_A23"
+      },
+      {
+        "clip_index": 428,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A24",
+        "clip_id": "E02_S16_A24"
+      },
+      {
+        "clip_index": 429,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A25",
+        "clip_id": "E02_S16_A25"
+      },
+      {
+        "clip_index": 430,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A26",
+        "clip_id": "E02_S16_A26"
+      },
+      {
+        "clip_index": 431,
+        "env": "E02",
+        "subject": "S16",
+        "action": "A27",
+        "clip_id": "E02_S16_A27"
+      },
+      {
+        "clip_index": 432,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A01",
+        "clip_id": "E02_S17_A01"
+      },
+      {
+        "clip_index": 433,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A02",
+        "clip_id": "E02_S17_A02"
+      },
+      {
+        "clip_index": 434,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A03",
+        "clip_id": "E02_S17_A03"
+      },
+      {
+        "clip_index": 435,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A04",
+        "clip_id": "E02_S17_A04"
+      },
+      {
+        "clip_index": 436,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A05",
+        "clip_id": "E02_S17_A05"
+      },
+      {
+        "clip_index": 437,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A06",
+        "clip_id": "E02_S17_A06"
+      },
+      {
+        "clip_index": 438,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A07",
+        "clip_id": "E02_S17_A07"
+      },
+      {
+        "clip_index": 439,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A08",
+        "clip_id": "E02_S17_A08"
+      },
+      {
+        "clip_index": 440,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A09",
+        "clip_id": "E02_S17_A09"
+      },
+      {
+        "clip_index": 441,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A10",
+        "clip_id": "E02_S17_A10"
+      },
+      {
+        "clip_index": 442,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A11",
+        "clip_id": "E02_S17_A11"
+      },
+      {
+        "clip_index": 443,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A12",
+        "clip_id": "E02_S17_A12"
+      },
+      {
+        "clip_index": 444,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A13",
+        "clip_id": "E02_S17_A13"
+      },
+      {
+        "clip_index": 445,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A14",
+        "clip_id": "E02_S17_A14"
+      },
+      {
+        "clip_index": 446,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A15",
+        "clip_id": "E02_S17_A15"
+      },
+      {
+        "clip_index": 447,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A16",
+        "clip_id": "E02_S17_A16"
+      },
+      {
+        "clip_index": 448,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A17",
+        "clip_id": "E02_S17_A17"
+      },
+      {
+        "clip_index": 449,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A18",
+        "clip_id": "E02_S17_A18"
+      },
+      {
+        "clip_index": 450,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A19",
+        "clip_id": "E02_S17_A19"
+      },
+      {
+        "clip_index": 451,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A20",
+        "clip_id": "E02_S17_A20"
+      },
+      {
+        "clip_index": 452,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A21",
+        "clip_id": "E02_S17_A21"
+      },
+      {
+        "clip_index": 453,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A22",
+        "clip_id": "E02_S17_A22"
+      },
+      {
+        "clip_index": 454,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A23",
+        "clip_id": "E02_S17_A23"
+      },
+      {
+        "clip_index": 455,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A24",
+        "clip_id": "E02_S17_A24"
+      },
+      {
+        "clip_index": 456,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A25",
+        "clip_id": "E02_S17_A25"
+      },
+      {
+        "clip_index": 457,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A26",
+        "clip_id": "E02_S17_A26"
+      },
+      {
+        "clip_index": 458,
+        "env": "E02",
+        "subject": "S17",
+        "action": "A27",
+        "clip_id": "E02_S17_A27"
+      },
+      {
+        "clip_index": 459,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A01",
+        "clip_id": "E02_S18_A01"
+      },
+      {
+        "clip_index": 460,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A02",
+        "clip_id": "E02_S18_A02"
+      },
+      {
+        "clip_index": 461,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A03",
+        "clip_id": "E02_S18_A03"
+      },
+      {
+        "clip_index": 462,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A04",
+        "clip_id": "E02_S18_A04"
+      },
+      {
+        "clip_index": 463,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A05",
+        "clip_id": "E02_S18_A05"
+      },
+      {
+        "clip_index": 464,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A06",
+        "clip_id": "E02_S18_A06"
+      },
+      {
+        "clip_index": 465,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A07",
+        "clip_id": "E02_S18_A07"
+      },
+      {
+        "clip_index": 466,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A08",
+        "clip_id": "E02_S18_A08"
+      },
+      {
+        "clip_index": 467,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A09",
+        "clip_id": "E02_S18_A09"
+      },
+      {
+        "clip_index": 468,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A10",
+        "clip_id": "E02_S18_A10"
+      },
+      {
+        "clip_index": 469,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A11",
+        "clip_id": "E02_S18_A11"
+      },
+      {
+        "clip_index": 470,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A12",
+        "clip_id": "E02_S18_A12"
+      },
+      {
+        "clip_index": 471,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A13",
+        "clip_id": "E02_S18_A13"
+      },
+      {
+        "clip_index": 472,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A14",
+        "clip_id": "E02_S18_A14"
+      },
+      {
+        "clip_index": 473,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A15",
+        "clip_id": "E02_S18_A15"
+      },
+      {
+        "clip_index": 474,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A16",
+        "clip_id": "E02_S18_A16"
+      },
+      {
+        "clip_index": 475,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A17",
+        "clip_id": "E02_S18_A17"
+      },
+      {
+        "clip_index": 476,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A18",
+        "clip_id": "E02_S18_A18"
+      },
+      {
+        "clip_index": 477,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A19",
+        "clip_id": "E02_S18_A19"
+      },
+      {
+        "clip_index": 478,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A20",
+        "clip_id": "E02_S18_A20"
+      },
+      {
+        "clip_index": 479,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A21",
+        "clip_id": "E02_S18_A21"
+      },
+      {
+        "clip_index": 480,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A22",
+        "clip_id": "E02_S18_A22"
+      },
+      {
+        "clip_index": 481,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A23",
+        "clip_id": "E02_S18_A23"
+      },
+      {
+        "clip_index": 482,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A24",
+        "clip_id": "E02_S18_A24"
+      },
+      {
+        "clip_index": 483,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A25",
+        "clip_id": "E02_S18_A25"
+      },
+      {
+        "clip_index": 484,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A26",
+        "clip_id": "E02_S18_A26"
+      },
+      {
+        "clip_index": 485,
+        "env": "E02",
+        "subject": "S18",
+        "action": "A27",
+        "clip_id": "E02_S18_A27"
+      },
+      {
+        "clip_index": 486,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A01",
+        "clip_id": "E02_S19_A01"
+      },
+      {
+        "clip_index": 487,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A02",
+        "clip_id": "E02_S19_A02"
+      },
+      {
+        "clip_index": 488,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A03",
+        "clip_id": "E02_S19_A03"
+      },
+      {
+        "clip_index": 489,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A04",
+        "clip_id": "E02_S19_A04"
+      },
+      {
+        "clip_index": 490,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A05",
+        "clip_id": "E02_S19_A05"
+      },
+      {
+        "clip_index": 491,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A06",
+        "clip_id": "E02_S19_A06"
+      },
+      {
+        "clip_index": 492,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A07",
+        "clip_id": "E02_S19_A07"
+      },
+      {
+        "clip_index": 493,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A08",
+        "clip_id": "E02_S19_A08"
+      },
+      {
+        "clip_index": 494,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A09",
+        "clip_id": "E02_S19_A09"
+      },
+      {
+        "clip_index": 495,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A10",
+        "clip_id": "E02_S19_A10"
+      },
+      {
+        "clip_index": 496,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A11",
+        "clip_id": "E02_S19_A11"
+      },
+      {
+        "clip_index": 497,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A12",
+        "clip_id": "E02_S19_A12"
+      },
+      {
+        "clip_index": 498,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A13",
+        "clip_id": "E02_S19_A13"
+      },
+      {
+        "clip_index": 499,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A14",
+        "clip_id": "E02_S19_A14"
+      },
+      {
+        "clip_index": 500,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A15",
+        "clip_id": "E02_S19_A15"
+      },
+      {
+        "clip_index": 501,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A16",
+        "clip_id": "E02_S19_A16"
+      },
+      {
+        "clip_index": 502,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A17",
+        "clip_id": "E02_S19_A17"
+      },
+      {
+        "clip_index": 503,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A18",
+        "clip_id": "E02_S19_A18"
+      },
+      {
+        "clip_index": 504,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A19",
+        "clip_id": "E02_S19_A19"
+      },
+      {
+        "clip_index": 505,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A20",
+        "clip_id": "E02_S19_A20"
+      },
+      {
+        "clip_index": 506,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A21",
+        "clip_id": "E02_S19_A21"
+      },
+      {
+        "clip_index": 507,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A22",
+        "clip_id": "E02_S19_A22"
+      },
+      {
+        "clip_index": 508,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A23",
+        "clip_id": "E02_S19_A23"
+      },
+      {
+        "clip_index": 509,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A24",
+        "clip_id": "E02_S19_A24"
+      },
+      {
+        "clip_index": 510,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A25",
+        "clip_id": "E02_S19_A25"
+      },
+      {
+        "clip_index": 511,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A26",
+        "clip_id": "E02_S19_A26"
+      },
+      {
+        "clip_index": 512,
+        "env": "E02",
+        "subject": "S19",
+        "action": "A27",
+        "clip_id": "E02_S19_A27"
+      },
+      {
+        "clip_index": 513,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A01",
+        "clip_id": "E02_S20_A01"
+      },
+      {
+        "clip_index": 514,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A02",
+        "clip_id": "E02_S20_A02"
+      },
+      {
+        "clip_index": 515,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A03",
+        "clip_id": "E02_S20_A03"
+      },
+      {
+        "clip_index": 516,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A04",
+        "clip_id": "E02_S20_A04"
+      },
+      {
+        "clip_index": 517,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A05",
+        "clip_id": "E02_S20_A05"
+      },
+      {
+        "clip_index": 518,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A06",
+        "clip_id": "E02_S20_A06"
+      },
+      {
+        "clip_index": 519,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A07",
+        "clip_id": "E02_S20_A07"
+      },
+      {
+        "clip_index": 520,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A08",
+        "clip_id": "E02_S20_A08"
+      },
+      {
+        "clip_index": 521,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A09",
+        "clip_id": "E02_S20_A09"
+      },
+      {
+        "clip_index": 522,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A10",
+        "clip_id": "E02_S20_A10"
+      },
+      {
+        "clip_index": 523,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A11",
+        "clip_id": "E02_S20_A11"
+      },
+      {
+        "clip_index": 524,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A12",
+        "clip_id": "E02_S20_A12"
+      },
+      {
+        "clip_index": 525,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A13",
+        "clip_id": "E02_S20_A13"
+      },
+      {
+        "clip_index": 526,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A14",
+        "clip_id": "E02_S20_A14"
+      },
+      {
+        "clip_index": 527,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A15",
+        "clip_id": "E02_S20_A15"
+      },
+      {
+        "clip_index": 528,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A16",
+        "clip_id": "E02_S20_A16"
+      },
+      {
+        "clip_index": 529,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A17",
+        "clip_id": "E02_S20_A17"
+      },
+      {
+        "clip_index": 530,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A18",
+        "clip_id": "E02_S20_A18"
+      },
+      {
+        "clip_index": 531,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A19",
+        "clip_id": "E02_S20_A19"
+      },
+      {
+        "clip_index": 532,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A20",
+        "clip_id": "E02_S20_A20"
+      },
+      {
+        "clip_index": 533,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A21",
+        "clip_id": "E02_S20_A21"
+      },
+      {
+        "clip_index": 534,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A22",
+        "clip_id": "E02_S20_A22"
+      },
+      {
+        "clip_index": 535,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A23",
+        "clip_id": "E02_S20_A23"
+      },
+      {
+        "clip_index": 536,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A24",
+        "clip_id": "E02_S20_A24"
+      },
+      {
+        "clip_index": 537,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A25",
+        "clip_id": "E02_S20_A25"
+      },
+      {
+        "clip_index": 538,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A26",
+        "clip_id": "E02_S20_A26"
+      },
+      {
+        "clip_index": 539,
+        "env": "E02",
+        "subject": "S20",
+        "action": "A27",
+        "clip_id": "E02_S20_A27"
+      },
+      {
+        "clip_index": 540,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A01",
+        "clip_id": "E03_S21_A01"
+      },
+      {
+        "clip_index": 541,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A02",
+        "clip_id": "E03_S21_A02"
+      },
+      {
+        "clip_index": 542,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A03",
+        "clip_id": "E03_S21_A03"
+      },
+      {
+        "clip_index": 543,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A04",
+        "clip_id": "E03_S21_A04"
+      },
+      {
+        "clip_index": 544,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A05",
+        "clip_id": "E03_S21_A05"
+      },
+      {
+        "clip_index": 545,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A06",
+        "clip_id": "E03_S21_A06"
+      },
+      {
+        "clip_index": 546,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A07",
+        "clip_id": "E03_S21_A07"
+      },
+      {
+        "clip_index": 547,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A08",
+        "clip_id": "E03_S21_A08"
+      },
+      {
+        "clip_index": 548,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A09",
+        "clip_id": "E03_S21_A09"
+      },
+      {
+        "clip_index": 549,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A10",
+        "clip_id": "E03_S21_A10"
+      },
+      {
+        "clip_index": 550,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A11",
+        "clip_id": "E03_S21_A11"
+      },
+      {
+        "clip_index": 551,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A12",
+        "clip_id": "E03_S21_A12"
+      },
+      {
+        "clip_index": 552,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A13",
+        "clip_id": "E03_S21_A13"
+      },
+      {
+        "clip_index": 553,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A14",
+        "clip_id": "E03_S21_A14"
+      },
+      {
+        "clip_index": 554,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A15",
+        "clip_id": "E03_S21_A15"
+      },
+      {
+        "clip_index": 555,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A16",
+        "clip_id": "E03_S21_A16"
+      },
+      {
+        "clip_index": 556,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A17",
+        "clip_id": "E03_S21_A17"
+      },
+      {
+        "clip_index": 557,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A18",
+        "clip_id": "E03_S21_A18"
+      },
+      {
+        "clip_index": 558,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A19",
+        "clip_id": "E03_S21_A19"
+      },
+      {
+        "clip_index": 559,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A20",
+        "clip_id": "E03_S21_A20"
+      },
+      {
+        "clip_index": 560,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A21",
+        "clip_id": "E03_S21_A21"
+      },
+      {
+        "clip_index": 561,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A22",
+        "clip_id": "E03_S21_A22"
+      },
+      {
+        "clip_index": 562,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A23",
+        "clip_id": "E03_S21_A23"
+      },
+      {
+        "clip_index": 563,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A24",
+        "clip_id": "E03_S21_A24"
+      },
+      {
+        "clip_index": 564,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A25",
+        "clip_id": "E03_S21_A25"
+      },
+      {
+        "clip_index": 565,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A26",
+        "clip_id": "E03_S21_A26"
+      },
+      {
+        "clip_index": 566,
+        "env": "E03",
+        "subject": "S21",
+        "action": "A27",
+        "clip_id": "E03_S21_A27"
+      },
+      {
+        "clip_index": 567,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A01",
+        "clip_id": "E03_S22_A01"
+      },
+      {
+        "clip_index": 568,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A02",
+        "clip_id": "E03_S22_A02"
+      },
+      {
+        "clip_index": 569,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A03",
+        "clip_id": "E03_S22_A03"
+      },
+      {
+        "clip_index": 570,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A04",
+        "clip_id": "E03_S22_A04"
+      },
+      {
+        "clip_index": 571,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A05",
+        "clip_id": "E03_S22_A05"
+      },
+      {
+        "clip_index": 572,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A06",
+        "clip_id": "E03_S22_A06"
+      },
+      {
+        "clip_index": 573,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A07",
+        "clip_id": "E03_S22_A07"
+      },
+      {
+        "clip_index": 574,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A08",
+        "clip_id": "E03_S22_A08"
+      },
+      {
+        "clip_index": 575,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A09",
+        "clip_id": "E03_S22_A09"
+      },
+      {
+        "clip_index": 576,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A10",
+        "clip_id": "E03_S22_A10"
+      },
+      {
+        "clip_index": 577,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A11",
+        "clip_id": "E03_S22_A11"
+      },
+      {
+        "clip_index": 578,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A12",
+        "clip_id": "E03_S22_A12"
+      },
+      {
+        "clip_index": 579,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A13",
+        "clip_id": "E03_S22_A13"
+      },
+      {
+        "clip_index": 580,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A14",
+        "clip_id": "E03_S22_A14"
+      },
+      {
+        "clip_index": 581,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A15",
+        "clip_id": "E03_S22_A15"
+      },
+      {
+        "clip_index": 582,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A16",
+        "clip_id": "E03_S22_A16"
+      },
+      {
+        "clip_index": 583,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A17",
+        "clip_id": "E03_S22_A17"
+      },
+      {
+        "clip_index": 584,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A18",
+        "clip_id": "E03_S22_A18"
+      },
+      {
+        "clip_index": 585,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A19",
+        "clip_id": "E03_S22_A19"
+      },
+      {
+        "clip_index": 586,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A20",
+        "clip_id": "E03_S22_A20"
+      },
+      {
+        "clip_index": 587,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A21",
+        "clip_id": "E03_S22_A21"
+      },
+      {
+        "clip_index": 588,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A22",
+        "clip_id": "E03_S22_A22"
+      },
+      {
+        "clip_index": 589,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A23",
+        "clip_id": "E03_S22_A23"
+      },
+      {
+        "clip_index": 590,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A24",
+        "clip_id": "E03_S22_A24"
+      },
+      {
+        "clip_index": 591,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A25",
+        "clip_id": "E03_S22_A25"
+      },
+      {
+        "clip_index": 592,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A26",
+        "clip_id": "E03_S22_A26"
+      },
+      {
+        "clip_index": 593,
+        "env": "E03",
+        "subject": "S22",
+        "action": "A27",
+        "clip_id": "E03_S22_A27"
+      },
+      {
+        "clip_index": 594,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A01",
+        "clip_id": "E03_S23_A01"
+      },
+      {
+        "clip_index": 595,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A02",
+        "clip_id": "E03_S23_A02"
+      },
+      {
+        "clip_index": 596,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A03",
+        "clip_id": "E03_S23_A03"
+      },
+      {
+        "clip_index": 597,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A04",
+        "clip_id": "E03_S23_A04"
+      },
+      {
+        "clip_index": 598,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A05",
+        "clip_id": "E03_S23_A05"
+      },
+      {
+        "clip_index": 599,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A06",
+        "clip_id": "E03_S23_A06"
+      },
+      {
+        "clip_index": 600,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A07",
+        "clip_id": "E03_S23_A07"
+      },
+      {
+        "clip_index": 601,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A08",
+        "clip_id": "E03_S23_A08"
+      },
+      {
+        "clip_index": 602,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A09",
+        "clip_id": "E03_S23_A09"
+      },
+      {
+        "clip_index": 603,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A10",
+        "clip_id": "E03_S23_A10"
+      },
+      {
+        "clip_index": 604,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A11",
+        "clip_id": "E03_S23_A11"
+      },
+      {
+        "clip_index": 605,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A12",
+        "clip_id": "E03_S23_A12"
+      },
+      {
+        "clip_index": 606,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A13",
+        "clip_id": "E03_S23_A13"
+      },
+      {
+        "clip_index": 607,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A14",
+        "clip_id": "E03_S23_A14"
+      },
+      {
+        "clip_index": 608,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A15",
+        "clip_id": "E03_S23_A15"
+      },
+      {
+        "clip_index": 609,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A16",
+        "clip_id": "E03_S23_A16"
+      },
+      {
+        "clip_index": 610,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A17",
+        "clip_id": "E03_S23_A17"
+      },
+      {
+        "clip_index": 611,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A18",
+        "clip_id": "E03_S23_A18"
+      },
+      {
+        "clip_index": 612,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A19",
+        "clip_id": "E03_S23_A19"
+      },
+      {
+        "clip_index": 613,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A20",
+        "clip_id": "E03_S23_A20"
+      },
+      {
+        "clip_index": 614,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A21",
+        "clip_id": "E03_S23_A21"
+      },
+      {
+        "clip_index": 615,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A22",
+        "clip_id": "E03_S23_A22"
+      },
+      {
+        "clip_index": 616,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A23",
+        "clip_id": "E03_S23_A23"
+      },
+      {
+        "clip_index": 617,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A24",
+        "clip_id": "E03_S23_A24"
+      },
+      {
+        "clip_index": 618,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A25",
+        "clip_id": "E03_S23_A25"
+      },
+      {
+        "clip_index": 619,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A26",
+        "clip_id": "E03_S23_A26"
+      },
+      {
+        "clip_index": 620,
+        "env": "E03",
+        "subject": "S23",
+        "action": "A27",
+        "clip_id": "E03_S23_A27"
+      },
+      {
+        "clip_index": 621,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A01",
+        "clip_id": "E03_S24_A01"
+      },
+      {
+        "clip_index": 622,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A02",
+        "clip_id": "E03_S24_A02"
+      },
+      {
+        "clip_index": 623,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A03",
+        "clip_id": "E03_S24_A03"
+      },
+      {
+        "clip_index": 624,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A04",
+        "clip_id": "E03_S24_A04"
+      },
+      {
+        "clip_index": 625,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A05",
+        "clip_id": "E03_S24_A05"
+      },
+      {
+        "clip_index": 626,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A06",
+        "clip_id": "E03_S24_A06"
+      },
+      {
+        "clip_index": 627,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A07",
+        "clip_id": "E03_S24_A07"
+      },
+      {
+        "clip_index": 628,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A08",
+        "clip_id": "E03_S24_A08"
+      },
+      {
+        "clip_index": 629,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A09",
+        "clip_id": "E03_S24_A09"
+      },
+      {
+        "clip_index": 630,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A10",
+        "clip_id": "E03_S24_A10"
+      },
+      {
+        "clip_index": 631,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A11",
+        "clip_id": "E03_S24_A11"
+      },
+      {
+        "clip_index": 632,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A12",
+        "clip_id": "E03_S24_A12"
+      },
+      {
+        "clip_index": 633,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A13",
+        "clip_id": "E03_S24_A13"
+      },
+      {
+        "clip_index": 634,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A14",
+        "clip_id": "E03_S24_A14"
+      },
+      {
+        "clip_index": 635,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A15",
+        "clip_id": "E03_S24_A15"
+      },
+      {
+        "clip_index": 636,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A16",
+        "clip_id": "E03_S24_A16"
+      },
+      {
+        "clip_index": 637,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A17",
+        "clip_id": "E03_S24_A17"
+      },
+      {
+        "clip_index": 638,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A18",
+        "clip_id": "E03_S24_A18"
+      },
+      {
+        "clip_index": 639,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A19",
+        "clip_id": "E03_S24_A19"
+      },
+      {
+        "clip_index": 640,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A20",
+        "clip_id": "E03_S24_A20"
+      },
+      {
+        "clip_index": 641,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A21",
+        "clip_id": "E03_S24_A21"
+      },
+      {
+        "clip_index": 642,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A22",
+        "clip_id": "E03_S24_A22"
+      },
+      {
+        "clip_index": 643,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A23",
+        "clip_id": "E03_S24_A23"
+      },
+      {
+        "clip_index": 644,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A24",
+        "clip_id": "E03_S24_A24"
+      },
+      {
+        "clip_index": 645,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A25",
+        "clip_id": "E03_S24_A25"
+      },
+      {
+        "clip_index": 646,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A26",
+        "clip_id": "E03_S24_A26"
+      },
+      {
+        "clip_index": 647,
+        "env": "E03",
+        "subject": "S24",
+        "action": "A27",
+        "clip_id": "E03_S24_A27"
+      },
+      {
+        "clip_index": 648,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A01",
+        "clip_id": "E03_S25_A01"
+      },
+      {
+        "clip_index": 649,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A02",
+        "clip_id": "E03_S25_A02"
+      },
+      {
+        "clip_index": 650,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A03",
+        "clip_id": "E03_S25_A03"
+      },
+      {
+        "clip_index": 651,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A04",
+        "clip_id": "E03_S25_A04"
+      },
+      {
+        "clip_index": 652,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A05",
+        "clip_id": "E03_S25_A05"
+      },
+      {
+        "clip_index": 653,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A06",
+        "clip_id": "E03_S25_A06"
+      },
+      {
+        "clip_index": 654,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A07",
+        "clip_id": "E03_S25_A07"
+      },
+      {
+        "clip_index": 655,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A08",
+        "clip_id": "E03_S25_A08"
+      },
+      {
+        "clip_index": 656,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A09",
+        "clip_id": "E03_S25_A09"
+      },
+      {
+        "clip_index": 657,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A10",
+        "clip_id": "E03_S25_A10"
+      },
+      {
+        "clip_index": 658,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A11",
+        "clip_id": "E03_S25_A11"
+      },
+      {
+        "clip_index": 659,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A12",
+        "clip_id": "E03_S25_A12"
+      },
+      {
+        "clip_index": 660,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A13",
+        "clip_id": "E03_S25_A13"
+      },
+      {
+        "clip_index": 661,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A14",
+        "clip_id": "E03_S25_A14"
+      },
+      {
+        "clip_index": 662,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A15",
+        "clip_id": "E03_S25_A15"
+      },
+      {
+        "clip_index": 663,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A16",
+        "clip_id": "E03_S25_A16"
+      },
+      {
+        "clip_index": 664,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A17",
+        "clip_id": "E03_S25_A17"
+      },
+      {
+        "clip_index": 665,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A18",
+        "clip_id": "E03_S25_A18"
+      },
+      {
+        "clip_index": 666,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A19",
+        "clip_id": "E03_S25_A19"
+      },
+      {
+        "clip_index": 667,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A20",
+        "clip_id": "E03_S25_A20"
+      },
+      {
+        "clip_index": 668,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A21",
+        "clip_id": "E03_S25_A21"
+      },
+      {
+        "clip_index": 669,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A22",
+        "clip_id": "E03_S25_A22"
+      },
+      {
+        "clip_index": 670,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A23",
+        "clip_id": "E03_S25_A23"
+      },
+      {
+        "clip_index": 671,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A24",
+        "clip_id": "E03_S25_A24"
+      },
+      {
+        "clip_index": 672,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A25",
+        "clip_id": "E03_S25_A25"
+      },
+      {
+        "clip_index": 673,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A26",
+        "clip_id": "E03_S25_A26"
+      },
+      {
+        "clip_index": 674,
+        "env": "E03",
+        "subject": "S25",
+        "action": "A27",
+        "clip_id": "E03_S25_A27"
+      },
+      {
+        "clip_index": 675,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A01",
+        "clip_id": "E03_S26_A01"
+      },
+      {
+        "clip_index": 676,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A02",
+        "clip_id": "E03_S26_A02"
+      },
+      {
+        "clip_index": 677,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A03",
+        "clip_id": "E03_S26_A03"
+      },
+      {
+        "clip_index": 678,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A04",
+        "clip_id": "E03_S26_A04"
+      },
+      {
+        "clip_index": 679,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A05",
+        "clip_id": "E03_S26_A05"
+      },
+      {
+        "clip_index": 680,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A06",
+        "clip_id": "E03_S26_A06"
+      },
+      {
+        "clip_index": 681,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A07",
+        "clip_id": "E03_S26_A07"
+      },
+      {
+        "clip_index": 682,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A08",
+        "clip_id": "E03_S26_A08"
+      },
+      {
+        "clip_index": 683,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A09",
+        "clip_id": "E03_S26_A09"
+      },
+      {
+        "clip_index": 684,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A10",
+        "clip_id": "E03_S26_A10"
+      },
+      {
+        "clip_index": 685,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A11",
+        "clip_id": "E03_S26_A11"
+      },
+      {
+        "clip_index": 686,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A12",
+        "clip_id": "E03_S26_A12"
+      },
+      {
+        "clip_index": 687,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A13",
+        "clip_id": "E03_S26_A13"
+      },
+      {
+        "clip_index": 688,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A14",
+        "clip_id": "E03_S26_A14"
+      },
+      {
+        "clip_index": 689,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A15",
+        "clip_id": "E03_S26_A15"
+      },
+      {
+        "clip_index": 690,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A16",
+        "clip_id": "E03_S26_A16"
+      },
+      {
+        "clip_index": 691,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A17",
+        "clip_id": "E03_S26_A17"
+      },
+      {
+        "clip_index": 692,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A18",
+        "clip_id": "E03_S26_A18"
+      },
+      {
+        "clip_index": 693,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A19",
+        "clip_id": "E03_S26_A19"
+      },
+      {
+        "clip_index": 694,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A20",
+        "clip_id": "E03_S26_A20"
+      },
+      {
+        "clip_index": 695,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A21",
+        "clip_id": "E03_S26_A21"
+      },
+      {
+        "clip_index": 696,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A22",
+        "clip_id": "E03_S26_A22"
+      },
+      {
+        "clip_index": 697,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A23",
+        "clip_id": "E03_S26_A23"
+      },
+      {
+        "clip_index": 698,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A24",
+        "clip_id": "E03_S26_A24"
+      },
+      {
+        "clip_index": 699,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A25",
+        "clip_id": "E03_S26_A25"
+      },
+      {
+        "clip_index": 700,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A26",
+        "clip_id": "E03_S26_A26"
+      },
+      {
+        "clip_index": 701,
+        "env": "E03",
+        "subject": "S26",
+        "action": "A27",
+        "clip_id": "E03_S26_A27"
+      },
+      {
+        "clip_index": 702,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A01",
+        "clip_id": "E03_S27_A01"
+      },
+      {
+        "clip_index": 703,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A02",
+        "clip_id": "E03_S27_A02"
+      },
+      {
+        "clip_index": 704,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A03",
+        "clip_id": "E03_S27_A03"
+      },
+      {
+        "clip_index": 705,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A04",
+        "clip_id": "E03_S27_A04"
+      },
+      {
+        "clip_index": 706,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A05",
+        "clip_id": "E03_S27_A05"
+      },
+      {
+        "clip_index": 707,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A06",
+        "clip_id": "E03_S27_A06"
+      },
+      {
+        "clip_index": 708,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A07",
+        "clip_id": "E03_S27_A07"
+      },
+      {
+        "clip_index": 709,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A08",
+        "clip_id": "E03_S27_A08"
+      },
+      {
+        "clip_index": 710,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A09",
+        "clip_id": "E03_S27_A09"
+      },
+      {
+        "clip_index": 711,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A10",
+        "clip_id": "E03_S27_A10"
+      },
+      {
+        "clip_index": 712,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A11",
+        "clip_id": "E03_S27_A11"
+      },
+      {
+        "clip_index": 713,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A12",
+        "clip_id": "E03_S27_A12"
+      },
+      {
+        "clip_index": 714,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A13",
+        "clip_id": "E03_S27_A13"
+      },
+      {
+        "clip_index": 715,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A14",
+        "clip_id": "E03_S27_A14"
+      },
+      {
+        "clip_index": 716,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A15",
+        "clip_id": "E03_S27_A15"
+      },
+      {
+        "clip_index": 717,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A16",
+        "clip_id": "E03_S27_A16"
+      },
+      {
+        "clip_index": 718,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A17",
+        "clip_id": "E03_S27_A17"
+      },
+      {
+        "clip_index": 719,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A18",
+        "clip_id": "E03_S27_A18"
+      },
+      {
+        "clip_index": 720,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A19",
+        "clip_id": "E03_S27_A19"
+      },
+      {
+        "clip_index": 721,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A20",
+        "clip_id": "E03_S27_A20"
+      },
+      {
+        "clip_index": 722,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A21",
+        "clip_id": "E03_S27_A21"
+      },
+      {
+        "clip_index": 723,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A22",
+        "clip_id": "E03_S27_A22"
+      },
+      {
+        "clip_index": 724,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A23",
+        "clip_id": "E03_S27_A23"
+      },
+      {
+        "clip_index": 725,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A24",
+        "clip_id": "E03_S27_A24"
+      },
+      {
+        "clip_index": 726,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A25",
+        "clip_id": "E03_S27_A25"
+      },
+      {
+        "clip_index": 727,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A26",
+        "clip_id": "E03_S27_A26"
+      },
+      {
+        "clip_index": 728,
+        "env": "E03",
+        "subject": "S27",
+        "action": "A27",
+        "clip_id": "E03_S27_A27"
+      },
+      {
+        "clip_index": 729,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A01",
+        "clip_id": "E03_S28_A01"
+      },
+      {
+        "clip_index": 730,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A02",
+        "clip_id": "E03_S28_A02"
+      },
+      {
+        "clip_index": 731,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A03",
+        "clip_id": "E03_S28_A03"
+      },
+      {
+        "clip_index": 732,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A04",
+        "clip_id": "E03_S28_A04"
+      },
+      {
+        "clip_index": 733,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A05",
+        "clip_id": "E03_S28_A05"
+      },
+      {
+        "clip_index": 734,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A06",
+        "clip_id": "E03_S28_A06"
+      },
+      {
+        "clip_index": 735,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A07",
+        "clip_id": "E03_S28_A07"
+      },
+      {
+        "clip_index": 736,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A08",
+        "clip_id": "E03_S28_A08"
+      },
+      {
+        "clip_index": 737,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A09",
+        "clip_id": "E03_S28_A09"
+      },
+      {
+        "clip_index": 738,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A10",
+        "clip_id": "E03_S28_A10"
+      },
+      {
+        "clip_index": 739,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A11",
+        "clip_id": "E03_S28_A11"
+      },
+      {
+        "clip_index": 740,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A12",
+        "clip_id": "E03_S28_A12"
+      },
+      {
+        "clip_index": 741,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A13",
+        "clip_id": "E03_S28_A13"
+      },
+      {
+        "clip_index": 742,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A14",
+        "clip_id": "E03_S28_A14"
+      },
+      {
+        "clip_index": 743,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A15",
+        "clip_id": "E03_S28_A15"
+      },
+      {
+        "clip_index": 744,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A16",
+        "clip_id": "E03_S28_A16"
+      },
+      {
+        "clip_index": 745,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A17",
+        "clip_id": "E03_S28_A17"
+      },
+      {
+        "clip_index": 746,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A18",
+        "clip_id": "E03_S28_A18"
+      },
+      {
+        "clip_index": 747,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A19",
+        "clip_id": "E03_S28_A19"
+      },
+      {
+        "clip_index": 748,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A20",
+        "clip_id": "E03_S28_A20"
+      },
+      {
+        "clip_index": 749,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A21",
+        "clip_id": "E03_S28_A21"
+      },
+      {
+        "clip_index": 750,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A22",
+        "clip_id": "E03_S28_A22"
+      },
+      {
+        "clip_index": 751,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A23",
+        "clip_id": "E03_S28_A23"
+      },
+      {
+        "clip_index": 752,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A24",
+        "clip_id": "E03_S28_A24"
+      },
+      {
+        "clip_index": 753,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A25",
+        "clip_id": "E03_S28_A25"
+      },
+      {
+        "clip_index": 754,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A26",
+        "clip_id": "E03_S28_A26"
+      },
+      {
+        "clip_index": 755,
+        "env": "E03",
+        "subject": "S28",
+        "action": "A27",
+        "clip_id": "E03_S28_A27"
+      },
+      {
+        "clip_index": 756,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A01",
+        "clip_id": "E03_S29_A01"
+      },
+      {
+        "clip_index": 757,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A02",
+        "clip_id": "E03_S29_A02"
+      },
+      {
+        "clip_index": 758,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A03",
+        "clip_id": "E03_S29_A03"
+      },
+      {
+        "clip_index": 759,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A04",
+        "clip_id": "E03_S29_A04"
+      },
+      {
+        "clip_index": 760,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A05",
+        "clip_id": "E03_S29_A05"
+      },
+      {
+        "clip_index": 761,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A06",
+        "clip_id": "E03_S29_A06"
+      },
+      {
+        "clip_index": 762,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A07",
+        "clip_id": "E03_S29_A07"
+      },
+      {
+        "clip_index": 763,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A08",
+        "clip_id": "E03_S29_A08"
+      },
+      {
+        "clip_index": 764,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A09",
+        "clip_id": "E03_S29_A09"
+      },
+      {
+        "clip_index": 765,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A10",
+        "clip_id": "E03_S29_A10"
+      },
+      {
+        "clip_index": 766,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A11",
+        "clip_id": "E03_S29_A11"
+      },
+      {
+        "clip_index": 767,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A12",
+        "clip_id": "E03_S29_A12"
+      },
+      {
+        "clip_index": 768,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A13",
+        "clip_id": "E03_S29_A13"
+      },
+      {
+        "clip_index": 769,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A14",
+        "clip_id": "E03_S29_A14"
+      },
+      {
+        "clip_index": 770,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A15",
+        "clip_id": "E03_S29_A15"
+      },
+      {
+        "clip_index": 771,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A16",
+        "clip_id": "E03_S29_A16"
+      },
+      {
+        "clip_index": 772,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A17",
+        "clip_id": "E03_S29_A17"
+      },
+      {
+        "clip_index": 773,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A18",
+        "clip_id": "E03_S29_A18"
+      },
+      {
+        "clip_index": 774,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A19",
+        "clip_id": "E03_S29_A19"
+      },
+      {
+        "clip_index": 775,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A20",
+        "clip_id": "E03_S29_A20"
+      },
+      {
+        "clip_index": 776,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A21",
+        "clip_id": "E03_S29_A21"
+      },
+      {
+        "clip_index": 777,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A22",
+        "clip_id": "E03_S29_A22"
+      },
+      {
+        "clip_index": 778,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A23",
+        "clip_id": "E03_S29_A23"
+      },
+      {
+        "clip_index": 779,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A24",
+        "clip_id": "E03_S29_A24"
+      },
+      {
+        "clip_index": 780,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A25",
+        "clip_id": "E03_S29_A25"
+      },
+      {
+        "clip_index": 781,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A26",
+        "clip_id": "E03_S29_A26"
+      },
+      {
+        "clip_index": 782,
+        "env": "E03",
+        "subject": "S29",
+        "action": "A27",
+        "clip_id": "E03_S29_A27"
+      },
+      {
+        "clip_index": 783,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A01",
+        "clip_id": "E03_S30_A01"
+      },
+      {
+        "clip_index": 784,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A02",
+        "clip_id": "E03_S30_A02"
+      },
+      {
+        "clip_index": 785,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A03",
+        "clip_id": "E03_S30_A03"
+      },
+      {
+        "clip_index": 786,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A04",
+        "clip_id": "E03_S30_A04"
+      },
+      {
+        "clip_index": 787,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A05",
+        "clip_id": "E03_S30_A05"
+      },
+      {
+        "clip_index": 788,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A06",
+        "clip_id": "E03_S30_A06"
+      },
+      {
+        "clip_index": 789,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A07",
+        "clip_id": "E03_S30_A07"
+      },
+      {
+        "clip_index": 790,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A08",
+        "clip_id": "E03_S30_A08"
+      },
+      {
+        "clip_index": 791,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A09",
+        "clip_id": "E03_S30_A09"
+      },
+      {
+        "clip_index": 792,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A10",
+        "clip_id": "E03_S30_A10"
+      },
+      {
+        "clip_index": 793,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A11",
+        "clip_id": "E03_S30_A11"
+      },
+      {
+        "clip_index": 794,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A12",
+        "clip_id": "E03_S30_A12"
+      },
+      {
+        "clip_index": 795,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A13",
+        "clip_id": "E03_S30_A13"
+      },
+      {
+        "clip_index": 796,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A14",
+        "clip_id": "E03_S30_A14"
+      },
+      {
+        "clip_index": 797,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A15",
+        "clip_id": "E03_S30_A15"
+      },
+      {
+        "clip_index": 798,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A16",
+        "clip_id": "E03_S30_A16"
+      },
+      {
+        "clip_index": 799,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A17",
+        "clip_id": "E03_S30_A17"
+      },
+      {
+        "clip_index": 800,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A18",
+        "clip_id": "E03_S30_A18"
+      },
+      {
+        "clip_index": 801,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A19",
+        "clip_id": "E03_S30_A19"
+      },
+      {
+        "clip_index": 802,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A20",
+        "clip_id": "E03_S30_A20"
+      },
+      {
+        "clip_index": 803,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A21",
+        "clip_id": "E03_S30_A21"
+      },
+      {
+        "clip_index": 804,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A22",
+        "clip_id": "E03_S30_A22"
+      },
+      {
+        "clip_index": 805,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A23",
+        "clip_id": "E03_S30_A23"
+      },
+      {
+        "clip_index": 806,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A24",
+        "clip_id": "E03_S30_A24"
+      },
+      {
+        "clip_index": 807,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A25",
+        "clip_id": "E03_S30_A25"
+      },
+      {
+        "clip_index": 808,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A26",
+        "clip_id": "E03_S30_A26"
+      },
+      {
+        "clip_index": 809,
+        "env": "E03",
+        "subject": "S30",
+        "action": "A27",
+        "clip_id": "E03_S30_A27"
+      }
+    ]
+  },
+  "p2": {
+    "delivery": "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\gemini\\UnsupervisedGTProtoAblation\\DELIVERY_P2.md",
+    "sources": [
+      "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\gemini\\UnsupervisedGTProtoAblation\\p2_model.py",
+      "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\gemini\\UnsupervisedGTProtoAblation\\p2_io.py",
+      "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\gemini\\UnsupervisedGTProtoAblation\\gt_manifold_cluster.py",
+      "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\gemini\\UnsupervisedGTProtoAblation\\train_unsup_proto.py"
+    ],
+    "backbone": "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\gemini\\FreqTimeSpecNet\\models.py",
+    "parameters": 101216,
+    "module_types": [
+      "AdaptiveAvgPool2d",
+      "ChannelGate",
+      "Conv1d",
+      "Conv2d",
+      "Dropout",
+      "Flatten",
+      "FreqTimeNet",
+      "GELU",
+      "GroupNorm",
+      "LayerNorm",
+      "Linear",
+      "MaxPool2d",
+      "MixStyle",
+      "ModuleList",
+      "SeparableStage",
+      "Sequential",
+      "Sigmoid",
+      "TemporalBlock"
+    ],
+    "architecture": "FreqTimeNet(\n  (stem): Sequential(\n    (0): ChannelGate(\n      (0): AdaptiveAvgPool2d(output_size=1)\n      (1): Flatten(start_dim=1, end_dim=-1)\n      (2): Linear(in_features=5, out_features=16, bias=True)\n      (3): GELU(approximate='none')\n      (4): Linear(in_features=16, out_features=5, bias=True)\n      (5): Sigmoid()\n    )\n    (1): Sequential(\n      (0): Conv2d(5, 24, kernel_size=(1, 1), stride=(1, 1), bias=False)\n      (1): GroupNorm(8, 24, eps=1e-05, affine=True, bias=True)\n      (2): GELU(approximate='none')\n    )\n  )\n  (stage1): SeparableStage(\n    (freq): Sequential(\n      (0): Conv2d(24, 32, kernel_size=(3, 1), stride=(1, 1), padding=(1, 0), bias=False)\n      (1): GroupNorm(8, 32, eps=1e-05, affine=True, bias=True)\n      (2): GELU(approximate='none')\n    )\n    (time): Sequential(\n      (0): Conv2d(32, 32, kernel_size=(1, 3), stride=(1, 1), padding=(0, 1), bias=False)\n      (1): GroupNorm(8, 32, eps=1e-05, affine=True, bias=True)\n    )\n    (skip): Sequential(\n      (0): Conv2d(24, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)\n      (1): GroupNorm(8, 32, eps=1e-05, affine=True, bias=True)\n    )\n    (out): Sequential(\n      (0): GELU(approximate='none')\n      (1): MaxPool2d(kernel_size=(2, 2), stride=(2, 2), padding=0, dilation=1, ceil_mode=False)\n    )\n  )\n  (stage2): SeparableStage(\n    (freq): Sequential(\n      (0): Conv2d(32, 48, kernel_size=(3, 1), stride=(1, 1), padding=(1, 0), bias=False)\n      (1): GroupNorm(8, 48, eps=1e-05, affine=True, bias=True)\n      (2): GELU(approximate='none')\n    )\n    (time): Sequential(\n      (0): Conv2d(48, 48, kernel_size=(1, 3), stride=(1, 1), padding=(0, 1), bias=False)\n      (1): GroupNorm(8, 48, eps=1e-05, affine=True, bias=True)\n    )\n    (skip): Sequential(\n      (0): Conv2d(32, 48, kernel_size=(1, 1), stride=(1, 1), bias=False)\n      (1): GroupNorm(8, 48, eps=1e-05, affine=True, bias=True)\n    )\n    (out): Sequential(\n      (0): GELU(approximate='none')\n      (1): MaxPool2d(kernel_size=(2, 1), stride=(2, 1), padding=0, dilation=1, ceil_mode=False)\n    )\n  )\n  (style): ModuleList(\n    (0-1): 2 x MixStyle()\n  )\n  (freq_project): Sequential(\n    (0): GroupNorm(8, 288, eps=1e-05, affine=True, bias=True)\n    (1): Conv1d(288, 64, kernel_size=(1,), stride=(1,))\n  )\n  (band_score): Sequential(\n    (0): Conv2d(48, 32, kernel_size=(1, 1), stride=(1, 1))\n    (1): GELU(approximate='none')\n    (2): Conv2d(32, 1, kernel_size=(1, 1), stride=(1, 1))\n  )\n  (value): Conv2d(48, 64, kernel_size=(1, 1), stride=(1, 1))\n  (temporal): Sequential(\n    (0): TemporalBlock(\n      (branches): ModuleList(\n        (0): Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(1,), groups=64, bias=False)\n        (1): Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(2,), dilation=(2,), groups=64, bias=False)\n        (2): Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(4,), dilation=(4,), groups=64, bias=False)\n      )\n      (project): Sequential(\n        (0): Conv1d(192, 96, kernel_size=(1,), stride=(1,), bias=False)\n        (1): GELU(approximate='none')\n        (2): Conv1d(96, 64, kernel_size=(1,), stride=(1,), bias=False)\n        (3): GroupNorm(8, 64, eps=1e-05, affine=True, bias=True)\n        (4): GELU(approximate='none')\n      )\n    )\n    (1): TemporalBlock(\n      (branches): ModuleList(\n        (0): Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(1,), groups=64, bias=False)\n        (1): Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(2,), dilation=(2,), groups=64, bias=False)\n        (2): Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(4,), dilation=(4,), groups=64, bias=False)\n      )\n      (project): Sequential(\n        (0): Conv1d(192, 96, kernel_size=(1,), stride=(1,), bias=False)\n        (1): GELU(approximate='none')\n        (2): Conv1d(96, 64, kernel_size=(1,), stride=(1,), bias=False)\n        (3): GroupNorm(8, 64, eps=1e-05, affine=True, bias=True)\n        (4): GELU(approximate='none')\n      )\n    )\n  )\n  (time_score): Conv1d(64, 1, kernel_size=(1,), stride=(1,))\n  (segment): Linear(in_features=64, out_features=16, bias=True)\n  (head): Sequential(\n    (0): LayerNorm((176,), eps=1e-05, elementwise_affine=True, bias=True)\n    (1): Dropout(p=0.2, inplace=False)\n    (2): Linear(in_features=176, out_features=27, bias=True)\n  )\n)",
+    "historical_feature_paths": {
+      "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\gemini\\SpecCNNProtoProbe\\spec2d_E01_E03.npz": true,
+      "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\gemini\\TimeFreqProtoProbe\\tf_features_E01_E03.npz": true
+    },
+    "input": "5 x 24 native frequency/time map + separate handcrafted TF branch. Stage 2B contains 50 x 18 pooled bands per width.",
+    "prototypes": "27 clusters, KMeans++ n_init=20 seed=42, source relative time means, Frobenius normalization + proper rotation, native geometric median write-back",
+    "routing": "Source-only OOF temperature/fusion/gamma selection, entropy confidence and geometric prototype mixture, 3-member mean logits",
+    "predictions": {
+      "E01": {
+        "path": "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\gemini\\UnsupervisedGTProtoAblation\\predictions\\unsup_geo_proto_E01.npz",
+        "fields": {
+          "version": [],
+          "held_room": [],
+          "smoke": [],
+          "epochs": [],
+          "seeds": [
+            3
+          ],
+          "source_rows": [
+            540
+          ],
+          "held_rows": [
+            270
+          ],
+          "target_frames": [
+            50
+          ],
+          "source_cluster_ids": [
+            540
+          ],
+          "cluster_sizes": [
+            27
+          ],
+          "oof_cnn": [
+            540,
+            27
+          ],
+          "oof_tf": [
+            540,
+            27
+          ],
+          "oof_fused": [
+            540,
+            27
+          ],
+          "held_cnn_members": [
+            3,
+            270,
+            27
+          ],
+          "held_tf": [
+            270,
+            27
+          ],
+          "held_fused": [
+            270,
+            27
+          ],
+          "held_fused_members": [
+            3,
+            270,
+            27
+          ],
+          "const_root_fused_rel": [
+            270,
+            50,
+            17,
+            3
+          ],
+          "pred_routed": [
+            270,
+            50,
+            17,
+            3
+          ],
+          "pred_routed_members": [
+            3,
+            270,
+            50,
+            17,
+            3
+          ],
+          "proto_rel": [
+            27,
+            17,
+            3
+          ],
+          "proto_root_offset": [
+            27,
+            3
+          ],
+          "source_const_root": [
+            3
+          ],
+          "D_proto": [
+            27,
+            27
+          ],
+          "calibration": []
+        },
+        "calibration": {
+          "cnn": {
+            "T": 1.5,
+            "gamma0": 1.0,
+            "inner_rel_mm": 114.6751848519,
+            "params": [
+              0.01,
+              0.4,
+              3.0
+            ]
+          },
+          "tf": {
+            "T": 0.5,
+            "gamma0": 0.6,
+            "inner_rel_mm": 114.4975276054,
+            "C": 0.03
+          },
+          "fusion": {
+            "alpha": 0.5,
+            "gamma0": 1.0,
+            "inner_rel_mm": 114.1648168063
+          },
+          "root": {
+            "T_rel": 1.0,
+            "gamma_xyz": [
+              0.0,
+              1.0,
+              1.0
+            ],
+            "inner_root_l2_mm": 174.01337114890765,
+            "strict_grid_min_mm": 174.01337114890765,
+            "tie_tolerance_mm": 0.05
+          }
+        }
+      },
+      "E02": {
+        "path": "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\gemini\\UnsupervisedGTProtoAblation\\predictions\\unsup_geo_proto_E02.npz",
+        "fields": {
+          "version": [],
+          "held_room": [],
+          "smoke": [],
+          "epochs": [],
+          "seeds": [
+            3
+          ],
+          "source_rows": [
+            540
+          ],
+          "held_rows": [
+            270
+          ],
+          "target_frames": [
+            50
+          ],
+          "source_cluster_ids": [
+            540
+          ],
+          "cluster_sizes": [
+            27
+          ],
+          "oof_cnn": [
+            540,
+            27
+          ],
+          "oof_tf": [
+            540,
+            27
+          ],
+          "oof_fused": [
+            540,
+            27
+          ],
+          "held_cnn_members": [
+            3,
+            270,
+            27
+          ],
+          "held_tf": [
+            270,
+            27
+          ],
+          "held_fused": [
+            270,
+            27
+          ],
+          "held_fused_members": [
+            3,
+            270,
+            27
+          ],
+          "const_root_fused_rel": [
+            270,
+            50,
+            17,
+            3
+          ],
+          "pred_routed": [
+            270,
+            50,
+            17,
+            3
+          ],
+          "pred_routed_members": [
+            3,
+            270,
+            50,
+            17,
+            3
+          ],
+          "proto_rel": [
+            27,
+            17,
+            3
+          ],
+          "proto_root_offset": [
+            27,
+            3
+          ],
+          "source_const_root": [
+            3
+          ],
+          "D_proto": [
+            27,
+            27
+          ],
+          "calibration": []
+        },
+        "calibration": {
+          "cnn": {
+            "T": 1.0,
+            "gamma0": 0.6,
+            "inner_rel_mm": 114.3902273201,
+            "params": [
+              0.01,
+              0.4,
+              1.0
+            ]
+          },
+          "tf": {
+            "T": 0.5,
+            "gamma0": 1.0,
+            "inner_rel_mm": 112.8233570426,
+            "C": 0.03
+          },
+          "fusion": {
+            "alpha": 0.25,
+            "gamma0": 1.0,
+            "inner_rel_mm": 112.4176774847
+          },
+          "root": {
+            "T_rel": 1.0,
+            "gamma_xyz": [
+              0.0,
+              1.0,
+              1.0
+            ],
+            "inner_root_l2_mm": 200.07647856010163,
+            "strict_grid_min_mm": 200.07647856010163,
+            "tie_tolerance_mm": 0.05
+          }
+        }
+      },
+      "E03": {
+        "path": "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\gemini\\UnsupervisedGTProtoAblation\\predictions\\unsup_geo_proto_E03.npz",
+        "fields": {
+          "version": [],
+          "held_room": [],
+          "smoke": [],
+          "epochs": [],
+          "seeds": [
+            3
+          ],
+          "source_rows": [
+            540
+          ],
+          "held_rows": [
+            270
+          ],
+          "target_frames": [
+            50
+          ],
+          "source_cluster_ids": [
+            540
+          ],
+          "cluster_sizes": [
+            27
+          ],
+          "oof_cnn": [
+            540,
+            27
+          ],
+          "oof_tf": [
+            540,
+            27
+          ],
+          "oof_fused": [
+            540,
+            27
+          ],
+          "held_cnn_members": [
+            3,
+            270,
+            27
+          ],
+          "held_tf": [
+            270,
+            27
+          ],
+          "held_fused": [
+            270,
+            27
+          ],
+          "held_fused_members": [
+            3,
+            270,
+            27
+          ],
+          "const_root_fused_rel": [
+            270,
+            50,
+            17,
+            3
+          ],
+          "pred_routed": [
+            270,
+            50,
+            17,
+            3
+          ],
+          "pred_routed_members": [
+            3,
+            270,
+            50,
+            17,
+            3
+          ],
+          "proto_rel": [
+            27,
+            17,
+            3
+          ],
+          "proto_root_offset": [
+            27,
+            3
+          ],
+          "source_const_root": [
+            3
+          ],
+          "D_proto": [
+            27,
+            27
+          ],
+          "calibration": []
+        },
+        "calibration": {
+          "cnn": {
+            "T": 1.0,
+            "gamma0": 0.6,
+            "inner_rel_mm": 114.8476121068,
+            "params": [
+              0.01,
+              0.4,
+              1.0
+            ]
+          },
+          "tf": {
+            "T": 0.5,
+            "gamma0": 0.8,
+            "inner_rel_mm": 114.5422648063,
+            "C": 0.03
+          },
+          "fusion": {
+            "alpha": 0.5,
+            "gamma0": 1.0,
+            "inner_rel_mm": 114.0447829011
+          },
+          "root": {
+            "T_rel": 1.0,
+            "gamma_xyz": [
+              0.0,
+              1.0,
+              1.0
+            ],
+            "inner_root_l2_mm": 154.58954148575833,
+            "strict_grid_min_mm": 154.56631260415043,
+            "tie_tolerance_mm": 0.05
+          }
+        }
+      }
+    }
+  },
+  "fix": {
+    "path": "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\gemini\\V5_Stage2B_Fix_DetLimit\\full",
+    "files": [
+      "full_partial_clip_metrics.csv",
+      "full_verdict.txt",
+      "full_verdict_initial_error.txt",
+      "gate_decision.txt",
+      "holm_stats.csv",
+      "loro_anticheat.csv",
+      "loro_per_action.csv",
+      "loro_per_subject.csv",
+      "loro_summary.csv",
+      "stage2b_fix_audit.txt"
+    ],
+    "prediction_candidates": [],
+    "per_action": "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\gemini\\V5_Stage2B_Fix_DetLimit\\full\\loro_per_action.csv"
+  },
+  "joint_mapping": {
+    "JOINTS": [
+      "pelvis",
+      "right_hip",
+      "right_knee",
+      "right_ankle",
+      "left_hip",
+      "left_knee",
+      "left_ankle",
+      "spine",
+      "thorax",
+      "neck",
+      "head",
+      "left_shoulder",
+      "left_elbow",
+      "left_wrist",
+      "right_shoulder",
+      "right_elbow",
+      "right_wrist"
+    ],
+    "PARENTS": [
+      0,
+      1,
+      2,
+      0,
+      4,
+      5,
+      0,
+      7,
+      8,
+      9,
+      8,
+      11,
+      12,
+      8,
+      14,
+      15
+    ],
+    "LEFT": [
+      4,
+      5,
+      6,
+      11,
+      12,
+      13
+    ],
+    "RIGHT": [
+      1,
+      2,
+      3,
+      14,
+      15,
+      16
+    ],
+    "source": "D:\\OUC\\summer_vocation\\dataset\\try3\\benchmark_research\\gemini\\V5_Stage1_KinematicAndSSMProbe\\gt_kinematics.py",
+    "median_limb_edge_mm": [
+      [
+        102.71981048583984,
+        382.53936767578125,
+        381.77783203125,
+        156.11097717285156,
+        252.10110473632812,
+        252.0758819580078
+      ],
+      [
+        102.71980285644531,
+        383.8445129394531,
+        379.4337158203125,
+        157.11868286132812,
+        252.22372436523438,
+        251.96095275878906
+      ]
+    ]
+  },
+  "d1_asset_gaps": [
+    "Stage 2B manifest has no lag=0 amplitude bands",
+    "P2 native 5x24 maps and TF branches are not fields in the Stage 2B pack",
+    "P2 training uses source absolute root-YZ supervision absent from the root-relative packs"
+  ]
+}

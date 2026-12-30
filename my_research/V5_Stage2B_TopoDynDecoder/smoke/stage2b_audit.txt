@@ -1,0 +1,10 @@
+SMOKE_ONLY_N3_NOT_FOR_STATS
+device=cuda (NVIDIA GeForce RTX 5060 Laptop GPU)
+parameters={'full_topo_dyn': 104495, 'amp_topo_dyn': 104495, 'spec_only_no_S': 97519, 'no_topo_loss': 104495, 'lag0_misaligned': 104495, 'no_gate_coupled': 82043}
+Frozen primitives: decode, conjugates, real_features, cir_sequences, folded, _dense_bands, similarity, geomed, align_pose
+Stage 2A comparisons (fresh raw MAT, float32): [{'clip': 'E01/S01/A01', 'errors': {'S_dyn_cir_m4': 0.0, 'S_unit_full_m4': 0.0, 'S_amp_db_m4': 0.0, 'gt_rel_50': 0.0}}, {'clip': 'E02/S11/A01', 'errors': {'S_dyn_cir_m4': 0.0, 'S_unit_full_m4': 0.0, 'S_amp_db_m4': 0.0, 'gt_rel_50': 0.0}}, {'clip': 'E03/S21/A01', 'errors': {'S_dyn_cir_m4': 0.0, 'S_unit_full_m4': 0.0, 'S_amp_db_m4': 0.0, 'gt_rel_50': 0.0}}]
+No action IDs provided to fit/scaling/model; grouping performed only after inference.
+Fold scales: 36 log1p Doppler channels and 70 raw diagonal means (no S arm: Doppler only).
+GT and predictions use original Y direction; train meters, evaluate mm; rigid PA excludes reflections and scaling.
+Dynamic metrics use original test chronology; inputs permuted in controls without undoing output time axes.
+Training median: all 50 frames of training-fold clips, jointwise 3D corrected Weiszfeld.

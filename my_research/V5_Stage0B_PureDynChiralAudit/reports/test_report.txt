@@ -1,0 +1,14 @@
+PASS 8/8
+test_anticheat_shuffle_reproducible (test_stage0b.Stage0B.test_anticheat_shuffle_reproducible) ... ok
+test_bn_in_free (test_stage0b.Stage0B.test_bn_in_free) ... ok
+test_chiral_operator_invariants (test_stage0b.Stage0B.test_chiral_operator_invariants) ... ok
+test_clutterfree_clip_independence (test_stage0b.Stage0B.test_clutterfree_clip_independence) ... ok
+test_loao_chiral_pair_disjoint (test_stage0b.Stage0B.test_loao_chiral_pair_disjoint) ... ok
+test_no_e04_and_zero_mat (test_stage0b.Stage0B.test_no_e04_and_zero_mat) ... ok
+test_p2_alignment_exact (test_stage0b.Stage0B.test_p2_alignment_exact) ... ok
+test_strict_zero_mean_and_pelvis_zero (test_stage0b.Stage0B.test_strict_zero_mean_and_pelvis_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.050s
+
+OK

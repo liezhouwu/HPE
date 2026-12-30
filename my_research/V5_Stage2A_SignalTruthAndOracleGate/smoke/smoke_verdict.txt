@@ -1,0 +1,17 @@
+SMOKE_ONLY_N3_NOT_FOR_STATS
+status=COMPLETE
+wall_s=63.312
+peak_working_set_mib=760.676
+cache_bytes=4403878
+cache_mib=4.200
+downsampled=false
+oracle_clips=810; wifi_clips=81; unique_mat_reads=24057; unique_gt_reads=810; duplicate_reads=0
+doppler_flip_max_abs=7.771561172376096e-16
+active_skipped={'all_pairs': 0, 'active_only_clipmed': 0, 'active_only_60mm': 21} of 81
+Module B smoke cross-clip same-room/different-subject controls are unavailable with one subject per room.
+Stage 1 has no archived per-frame velocity estimates: Stage 2A v is a band-power proxy, not a fitted speed model.
+Reference gmed is computed from its 50 frames. Constant prototypes are subject-balanced source-clip geometry medians. W16 uses rank-matched overlap averages and window-domain random controls.
+LORO x LOAO uses action only to exclude candidates. LORO same-action rate is post-hoc. Raw arms use negative squared Euclidean distances.
+Historical supplied reference only: ours_v2 same-action=27.90%, Rel=112.111 mm; no historical files opened for those numbers.
+Manual CMD / Anaconda Prompt command (not launched by smoke):
+"D:/myapp/anaconda/anaconda_app/envs/pytorch/python.exe" -B "D:/OUC/summer_vocation/dataset/try3/benchmark_research/gemini/V5_Stage2A_SignalTruthAndOracleGate/scripts/run_stage2a.py" --mode full --resume --workers 4

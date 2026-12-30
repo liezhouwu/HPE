@@ -1,0 +1,14 @@
+status=COMPLETE
+mode=full
+reports_recovered=True
+clips=810
+subjects=30
+saved_metric_rows=65610
+per_action_rows=2916
+holm_rows=22
+opened_mat_count=0
+recovery_opened_npz_count=0
+original_attempt_wall_s=802.693
+recovery_wall_s=8.28967299987562
+source=full_partial_clip_metrics.csv
+original_error_log=full_verdict_initial_error.txt

@@ -1,0 +1,42 @@
+SMOKE_ONLY_N3_NOT_FOR_STATS
+PASS 5/14; SKIP 0
+test_01_path_isolation (test_stage2b.Acceptance.test_01_path_isolation) ... PASS
+test_02_no_batch_or_instance_norm (test_stage2b.Acceptance.test_02_no_batch_or_instance_norm) ... PASS
+test_03_pelvis_and_zero_mean_dynamic (test_stage2b.Acceptance.test_03_pelvis_and_zero_mean_dynamic) ... PASS
+test_04_parameter_budget_batch_independence (test_stage2b.Acceptance.test_04_parameter_budget_batch_independence) ... PASS
+test_05_lag_center_window_and_flip (test_stage2b.Acceptance.test_05_lag_center_window_and_flip) ... PASS
+test_06_stage2a_readonly_reference (test_stage2b.Acceptance.test_06_stage2a_readonly_reference) ... FAIL
+
+======================================================================
+ERROR: test_06_stage2a_readonly_reference (test_stage2b.Acceptance.test_06_stage2a_readonly_reference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2B_TopoDynDecoder\scripts\test_stage2b.py", line 79, in test_06_stage2a_readonly_reference
+    results = type(self).reference()
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2B_TopoDynDecoder\scripts\run_stage2b.py", line 153, in compare
+    reference.extend(reference_check(fresh))
+                     ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2B_TopoDynDecoder\scripts\features.py", line 149, in reference_check
+    pack = get_fresh(key)
+           ^^^^^^^^^^^^^^
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2B_TopoDynDecoder\scripts\run_stage2b.py", line 151, in fresh
+    audited_packs[key] = extract(key,budget.check)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2B_TopoDynDecoder\scripts\features.py", line 65, in extract
+    with raw_path(key, f'frame{i+1:03}.mat').open('rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2B_TopoDynDecoder\scripts\core.py", line 70, in raw_path
+    return canonical(p) if resolve else p
+           ^^^^^^^^^^^^
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2B_TopoDynDecoder\scripts\core.py", line 40, in canonical
+    p = guard(Path(path).absolute())
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2B_TopoDynDecoder\scripts\core.py", line 35, in guard
+    raise RuntimeError(f'Forbidden path: {p}')
+RuntimeError: Forbidden path: D:\OUC\summer_vocation\dataset\my_dataset\E01\S01\A01\wifi-csi\frame040.mat
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.887s
+
+FAILED (errors=1)

@@ -1,0 +1,5 @@
+Stage 2B Fix: directional evidence (delta > 0 and family Holm p < .05); not a next-stage unlock.
+F1, seed=mean: 3/6 pass, 0 incomplete
+F2, seed=mean: 2/5 pass, 0 incomplete
+F1, seed=42: 3/6 pass, 0 incomplete
+F2, seed=42: 1/5 pass, 0 incomplete

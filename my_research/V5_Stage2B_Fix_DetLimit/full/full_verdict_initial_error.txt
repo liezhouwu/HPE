@@ -1,0 +1,16 @@
+status=FAILED
+wall_s=802.693
+opened_mat_count=0
+Traceback (most recent call last):
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2B_Fix_DetLimit\scripts\run_detlimit.py", line 200, in main
+    run(args,out,device,budget,boundary,rows)
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2B_Fix_DetLimit\scripts\run_detlimit.py", line 158, in run
+    persons,summary=output(out,rows,selected,smoke=smoke)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2B_Fix_DetLimit\scripts\evaluation.py", line 91, in output
+    csv_out(out/'loro_per_action.csv',aggregate(one+means,action_keys+['seed']))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2B_Fix_DetLimit\scripts\evaluation.py", line 47, in aggregate
+    for key,values in sorted(bins.items()):
+                      ^^^^^^^^^^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'str' and 'int'

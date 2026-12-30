@@ -1,0 +1,67 @@
+{
+  "status": "ARCHIVE_ONLY_EXACT_ABLATIONS_BLOCKED",
+  "mode": "smoke",
+  "rooms": [
+    "E01"
+  ],
+  "original_seeds": [
+    42,
+    43,
+    44
+  ],
+  "reference_protocol": "archived fused ensemble",
+  "n_subjects": 10,
+  "bn_modules": 0,
+  "instance_norm_modules": 0,
+  "arms": {
+    "D1_ref_P2": {
+      "status": "ARCHIVED",
+      "parameters": 101216,
+      "controls": {
+        "normal": {
+          "Rel": 112.77289702114813,
+          "PA": 99.11979946404735,
+          "rPA": 103.95290491043548,
+          "static_err": 93.004324721994,
+          "dyn_res_err": 57.94989865700146
+        },
+        "gmed_self": {
+          "Rel": 112.77289702114813,
+          "PA": 99.11979946404733,
+          "rPA": 103.95290491043548,
+          "static_err": 93.004324721994,
+          "dyn_res_err": 57.94989865700145
+        },
+        "output_time_reverse": {
+          "Rel": 112.77289702114813,
+          "PA": 99.11979946404735,
+          "rPA": 103.95290491043548,
+          "static_err": 93.004324721994,
+          "dyn_res_err": 57.94989865700146
+        },
+        "input_frame_shuffle": null,
+        "A06_static_err": 83.61223187352304
+      },
+      "predictions": "d1_ref_p2_smoke_predictions.npz",
+      "wall_s": 4.146635199896991,
+      "input_shuffle_blocker": "Archive has predictions/logits, with no executable trained weights."
+    },
+    "D1_lag0_amp_P2head": {
+      "status": "BLOCKED_MISSING_INPUT",
+      "reason": "Native P2 requires 5-channel 24-bin maps, a separate TF branch, and source absolute root-YZ training targets. The authorized cache holds 18-band pooled root-relative features. Lag=0 amplitude arrays are also absent."
+    },
+    "D1_lag4_amp_P2head": {
+      "status": "BLOCKED_MISSING_INPUT",
+      "reason": "Native P2 requires 5-channel 24-bin maps, a separate TF branch, and source absolute root-YZ training targets. The authorized cache holds 18-band pooled root-relative features."
+    },
+    "D1_lag4_conj_raw_P2head": {
+      "status": "BLOCKED_MISSING_INPUT",
+      "reason": "Native P2 requires 5-channel 24-bin maps, a separate TF branch, and source absolute root-YZ training targets. The authorized cache holds 18-band pooled root-relative features."
+    },
+    "D1_lag4_conj_clutterfree_P2head": {
+      "status": "BLOCKED_MISSING_INPUT",
+      "reason": "Native P2 requires 5-channel 24-bin maps, a separate TF branch, and source absolute root-YZ training targets. The authorized cache holds 18-band pooled root-relative features."
+    }
+  },
+  "opened_mat_count": 0
+}

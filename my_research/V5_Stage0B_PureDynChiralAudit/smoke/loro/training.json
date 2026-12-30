@@ -1,0 +1,53 @@
+{
+  "jobs": [
+    {
+      "arm": "Dyn_amp_m4",
+      "seed": 42,
+      "prediction_file": "Dyn_amp_m4_seed42.npz",
+      "folds": [
+        {
+          "fold": "E01",
+          "fit_s": 4.981625400017947,
+          "oof_s": 1.6747190996538848,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 15
+        }
+      ]
+    },
+    {
+      "arm": "Dyn_conj_raw_m4",
+      "seed": 42,
+      "prediction_file": "Dyn_conj_raw_m4_seed42.npz",
+      "folds": [
+        {
+          "fold": "E01",
+          "fit_s": 1.6712901999708265,
+          "oof_s": 1.7441425998695195,
+          "alpha": 0.0,
+          "parameters": 81587,
+          "epochs": 15
+        }
+      ]
+    },
+    {
+      "arm": "Dyn_conj_clutterfree_m4",
+      "seed": 42,
+      "prediction_file": "Dyn_conj_clutterfree_m4_seed42.npz",
+      "folds": [
+        {
+          "fold": "E01",
+          "fit_s": 1.6578575999010354,
+          "oof_s": 1.6949829002842307,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 15
+        }
+      ]
+    }
+  ],
+  "wall_s": 17.761902500176802,
+  "device": "cuda",
+  "loss": "mean Euclidean joint error in meters",
+  "alpha_fit": "source-room OOF MPJPE"
+}

@@ -1,0 +1,17 @@
+SMOKE_ONLY_N3_NOT_FOR_STATS
+PASS 10/10; SKIP 0
+test_01_scope_zero_mat_and_historical_read_only (test_detlimit.Acceptance.test_01_scope_zero_mat_and_historical_read_only) ... PASS
+test_02_manifest_and_required_keys (test_detlimit.Acceptance.test_02_manifest_and_required_keys) ... PASS
+test_03_bn_and_in_forbidden (test_detlimit.Acceptance.test_03_bn_and_in_forbidden) ... PASS
+test_04_pelvis_and_batch_independence_all_arms (test_detlimit.Acceptance.test_04_pelvis_and_batch_independence_all_arms) ... PASS
+test_05_convex_weights_and_zero_mean_dynamic (test_detlimit.Acceptance.test_05_convex_weights_and_zero_mean_dynamic) ... PASS
+test_06_no_held_out_or_label_dependence (test_detlimit.Acceptance.test_06_no_held_out_or_label_dependence) ... PASS
+test_07_distance_loss_rejects_micro_motion (test_detlimit.Acceptance.test_07_distance_loss_rejects_micro_motion) ... PASS
+test_08_static_and_dynamic_decomposition (test_detlimit.Acceptance.test_08_static_and_dynamic_decomposition) ... PASS
+test_09_synchronous_permutations_and_no_s (test_detlimit.Acceptance.test_09_synchronous_permutations_and_no_s) ... PASS
+test_10_swa_sign_flip_and_holm (test_detlimit.Acceptance.test_10_swa_sign_flip_and_holm) ... PASS
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.382s
+
+OK

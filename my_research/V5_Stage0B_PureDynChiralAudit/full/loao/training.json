@@ -1,0 +1,231 @@
+{
+  "jobs": [
+    {
+      "arm": "Dyn_conj_clutterfree_m4",
+      "seed": 42,
+      "prediction_file": "Dyn_conj_clutterfree_m4_seed42.npz",
+      "folds": [
+        {
+          "fold": "E01_pair01",
+          "fit_s": 2.335426199948415,
+          "oof_s": 2.514208500040695,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E01_pair02",
+          "fit_s": 2.375753300031647,
+          "oof_s": 2.612636199919507,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E01_pair03",
+          "fit_s": 2.3152147999498993,
+          "oof_s": 2.5204121998976916,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E01_pair04",
+          "fit_s": 2.237769400002435,
+          "oof_s": 2.5897754000034183,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E01_pair05",
+          "fit_s": 2.230682000052184,
+          "oof_s": 2.4074874001089483,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E01_pair06",
+          "fit_s": 2.289068100042641,
+          "oof_s": 2.5110500000882894,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E01_pair07",
+          "fit_s": 2.2703493998851627,
+          "oof_s": 2.516069500008598,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E01_pair08",
+          "fit_s": 2.334733400028199,
+          "oof_s": 2.3895529001019895,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E01_pair09",
+          "fit_s": 2.331804499961436,
+          "oof_s": 2.2768470000009984,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E02_pair01",
+          "fit_s": 2.181152499979362,
+          "oof_s": 2.4689709001686424,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E02_pair02",
+          "fit_s": 2.3964649999979883,
+          "oof_s": 2.4417959998827428,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E02_pair03",
+          "fit_s": 2.437730500008911,
+          "oof_s": 2.6023892001248896,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E02_pair04",
+          "fit_s": 2.2943877999205142,
+          "oof_s": 2.3021174997556955,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E02_pair05",
+          "fit_s": 2.3898708999622613,
+          "oof_s": 2.49111060006544,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E02_pair06",
+          "fit_s": 2.4499558999668807,
+          "oof_s": 2.529164999956265,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E02_pair07",
+          "fit_s": 2.252788599813357,
+          "oof_s": 2.501426399918273,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E02_pair08",
+          "fit_s": 2.397146899951622,
+          "oof_s": 2.664231100352481,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E02_pair09",
+          "fit_s": 2.365720700006932,
+          "oof_s": 2.52705239970237,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E03_pair01",
+          "fit_s": 2.7174406000413,
+          "oof_s": 2.5354673999827355,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E03_pair02",
+          "fit_s": 2.3386031000409275,
+          "oof_s": 2.5548890000209212,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E03_pair03",
+          "fit_s": 2.134119699941948,
+          "oof_s": 2.505841800244525,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E03_pair04",
+          "fit_s": 2.3429068999830633,
+          "oof_s": 2.313098599901423,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E03_pair05",
+          "fit_s": 2.3162855999544263,
+          "oof_s": 2.4881058998871595,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E03_pair06",
+          "fit_s": 2.270966599928215,
+          "oof_s": 2.3776174997910857,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E03_pair07",
+          "fit_s": 2.2464332999661565,
+          "oof_s": 2.5902758999727666,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E03_pair08",
+          "fit_s": 2.4711009999737144,
+          "oof_s": 2.5900077999103814,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        },
+        {
+          "fold": "E03_pair09",
+          "fit_s": 2.4123261999338865,
+          "oof_s": 2.527221799828112,
+          "alpha": 0.0,
+          "parameters": 81715,
+          "epochs": 25
+        }
+      ]
+    }
+  ],
+  "wall_s": 152.3862254000269,
+  "device": "cuda",
+  "loss": "mean Euclidean joint error in meters",
+  "alpha_fit": "source-room OOF MPJPE"
+}

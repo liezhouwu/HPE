@@ -1,0 +1,17 @@
+family,test,eligible_subjects,n,delta,wins,p,holm_p,positive_evidence
+A,unit_full/normal vs amp_db: partial Rel rho,30,30,0.05278842927174684,28,9.999000099990002e-05,0.0005999400059994001,True
+A,unit_full/normal vs time_reverse: partial Rel rho,30,30,0.23000575712385848,30,9.999000099990002e-05,0.0005999400059994001,True
+A,unit_full/normal vs shuffle: partial Rel rho,30,30,0.37526962061304653,30,9.999000099990002e-05,0.0005999400059994001,True
+A,dyn_cir/normal vs amp_db: partial Rel rho,30,30,0.0728429366890515,29,9.999000099990002e-05,0.0005999400059994001,True
+A,dyn_cir/normal vs time_reverse: partial Rel rho,30,30,0.22891198800874016,30,9.999000099990002e-05,0.0005999400059994001,True
+A,dyn_cir/normal vs shuffle: partial Rel rho,30,30,0.39819782883644644,30,9.999000099990002e-05,0.0005999400059994001,True
+B,LORO: wifi_Sv_combo nn1_rel_mm vs wifi_Sv_combo const_rel_mm,30,30,-47.80637048000801,0,9.999000099990002e-05,0.0005999400059994001,False
+B,LORO: wifi_Sv_combo nn1_rel_mm vs wifi_Sv_combo gmed_ref_rel_mm,30,30,-12.365355913631541,0,9.999000099990002e-05,0.0005999400059994001,False
+B,LORO: wifi_Sv_combo nn1_rel_mm vs wifi_Sv_combo reverse_ref_rel_mm,30,30,1.7281426669374382,25,9.999000099990002e-05,0.0005999400059994001,True
+B,LORO: wifi_Sv_combo nn1_rel_mm vs wifi_Sv_combo rand_nn1_rel_mm,30,30,5.558712039428943,21,0.001999800019998,0.003999600039996,True
+B,LORO: wifi_Sv_combo nn1_rel_mm vs wifi_S_amp_only nn1_rel_mm,30,30,1.1394982917042957,16,0.48105189481051897,0.48105189481051897,False
+B,LORO: wifi_Sv_combo min_rel_at10_mm vs wifi_Sv_combo rand_min_rel_at10_mm,30,30,8.058948815604149,28,9.999000099990002e-05,0.0005999400059994001,True
+C,LORO_x_LOAO: wifi_Sv_combo nn1_rel_mm vs wifi_Sv_combo const_rel_mm,30,30,-50.377683818721714,0,9.999000099990002e-05,0.00039996000399960006,False
+C,LORO_x_LOAO: wifi_subwin_W16 nn1_rel_mm vs wifi_subwin_W16 const_rel_mm,30,30,-31.827043645630607,0,9.999000099990002e-05,0.00039996000399960006,False
+C,LORO_x_LOAO: wifi_Sv_combo min_rel_at10_mm vs wifi_Sv_combo rand_min_rel_at10_mm,30,30,1.5515080403576667,19,0.046995300469953004,0.09399060093990601,False
+C,LORO_x_LOAO: wifi_Sv_combo nn1_rel_mm vs wifi_Sv_combo_shuffle nn1_rel_mm,30,30,2.695628540624143,20,0.0801919808019198,0.09399060093990601,False

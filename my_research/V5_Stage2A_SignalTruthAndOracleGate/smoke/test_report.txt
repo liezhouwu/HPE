@@ -1,0 +1,18 @@
+PASS 12/12
+test_cache_scope_identity_and_idempotent_resume (test_stage2a.Stage2A.test_cache_scope_identity_and_idempotent_resume) ... ok
+test_candidates_and_test_metadata_never_pass_to_ranker (test_stage2a.Stage2A.test_candidates_and_test_metadata_never_pass_to_ranker) ... ok
+test_corrected_weiszfeld_overlap_and_outlier (test_stage2a.Stage2A.test_corrected_weiszfeld_overlap_and_outlier) ... ok
+test_doppler_flip_and_bad_amplitude (test_stage2a.Stage2A.test_doppler_flip_and_bad_amplitude) ... ok
+test_ground_truth_distance_active_masks_and_small_skip (test_stage2a.Stage2A.test_ground_truth_distance_active_masks_and_small_skip) ... ok
+test_negative_four_window_center_and_edges (test_stage2a.Stage2A.test_negative_four_window_center_and_edges) ... ok
+test_permutation_consistency (test_stage2a.Stage2A.test_permutation_consistency) ... ok
+test_scaled_and_rigid_alignment (test_stage2a.Stage2A.test_scaled_and_rigid_alignment) ... ok
+test_scope_blocks_forbidden_paths (test_stage2a.Stage2A.test_scope_blocks_forbidden_paths) ... ok
+test_sign_flip_holm (test_stage2a.Stage2A.test_sign_flip_holm) ... ok
+test_speed_shift_sign (test_stage2a.Stage2A.test_speed_shift_sign) ... ok
+test_subwindow_vectorization_and_stitching (test_stage2a.Stage2A.test_subwindow_vectorization_and_stitching) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.769s
+
+OK

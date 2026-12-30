@@ -1,0 +1,16 @@
+PASS 10/10
+test_bn_in_free (test_stage0.Stage0.test_bn_in_free) ... ok
+test_cache_manifest_integrity (test_stage0.Stage0.test_cache_manifest_integrity) ... ok
+test_chiral_operator_invariants (test_stage0.Stage0.test_chiral_operator_invariants) ... ok
+test_clutterfree_no_cross_clip_leak (test_stage0.Stage0.test_clutterfree_no_cross_clip_leak) ... ok
+test_kcodebook_no_leak (test_stage0.Stage0.test_kcodebook_no_leak) ... ok
+test_no_e04_touch (test_stage0.Stage0.test_no_e04_touch) ... ok
+test_pa_and_rpa_distinct (test_stage0.Stage0.test_pa_and_rpa_distinct) ... ok
+test_paired_signflip_holm (test_stage0.Stage0.test_paired_signflip_holm) ... ok
+test_weiszfeld_gmed_accuracy (test_stage0.Stage0.test_weiszfeld_gmed_accuracy) ... ok
+test_zero_mat_read (test_stage0.Stage0.test_zero_mat_read) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.455s
+
+OK

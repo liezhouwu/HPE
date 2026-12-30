@@ -1,0 +1,40 @@
+{
+  "status": "COMPLETE",
+  "mode": "smoke",
+  "clips": 81,
+  "subjects": 3,
+  "opened_mat_count": 0,
+  "valid_npz_count": 810,
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "parameters": {
+    "coupled_notopo": 82043,
+    "coupled_dist_l1": 82043,
+    "coupled_proto_convex": 83083,
+    "coupled_spec_only": 81659,
+    "coupled_amp_only": 82043
+  },
+  "wall_s": 20.960547599941492,
+  "peak_rss_mib": 1980.94921875,
+  "peak_cuda_allocated_mib": 142.59033203125,
+  "peak_cuda_reserved_mib": 170.0,
+  "cache_verify_wall_s": 1.2839724000077695,
+  "feature_extract_s": 0.0,
+  "protocol_wall_s": 13.357585199875757,
+  "fit_wall_s": 5.3272915000561625,
+  "prototype_wall_s": 0.2686924997251481,
+  "epoch_mean_s": 0.022099945450088743,
+  "train_jobs": 15,
+  "preloaded_pose_shape": [
+    81,
+    50,
+    17,
+    3
+  ],
+  "full_estimate": {
+    "cache_verify_s": 1.2839724000077695,
+    "training_s": 507.19374807953665,
+    "eval_and_fold_overhead_s": 240.90881099458784,
+    "total_s": 749.3865314741322
+  },
+  "full_command": "\"D:/myapp/anaconda/anaconda_app/envs/pytorch/python.exe\" -B \"D:/OUC/summer_vocation/dataset/try3/benchmark_research/gemini/V5_Stage2B_Fix_DetLimit/scripts/run_detlimit.py\" --mode full --device auto"
+}

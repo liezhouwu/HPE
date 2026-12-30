@@ -1,0 +1,17 @@
+SMOKE_ONLY_N3_NOT_FOR_STATS
+device=cuda (NVIDIA GeForce RTX 5060 Laptop GPU)
+parameters={'coupled_notopo': 82043, 'coupled_dist_l1': 82043, 'coupled_proto_convex': 83083, 'coupled_spec_only': 81659, 'coupled_amp_only': 82043}
+cache_in=D:/OUC/summer_vocation/dataset/try3/benchmark_research/gemini/V5_Stage2B_TopoDynDecoder/cache_s2b_rawmat
+manifest=PASS; source fingerprint, owner, frame grids, lag, pooling, dtype and keys match
+validated_npz_count=810; selected_clips=81; forbidden_clips=0
+opened_mat_count=0
+cache_keys=['spec_32_conj_m4', 'spec_128_conj_m4', 'spec_32_amp_m4', 'spec_128_amp_m4', 'spec_32_conj_0', 'spec_128_conj_0', 'S_dyn_cir_m4', 'S_unit_full_m4', 'S_amp_db_m4', 'S_dyn_cir_0', 'S_unit_full_0', 'gt_rel_50', 'gt_v_50']
+All arrays validated for shape, dtype, finite values, ZIP integrity; required fields used verbatim.
+Stage 2B sidecars not read; no data outside manifest/compact packs used for training.
+Only fold-global 36-channel spectra are affine scaled; S_z follows the registered deterministic operation.
+AMP duplicates amplitude S to match main parameter count; SPEC has one pair channel (offset).
+Original GT Y direction; train m, evaluate mm; 16 nonpelvis joints used by distance loss and motion RMS.
+No action labels passed to scaling, prototypes, training, SWA or inference; used after inference for reporting.
+Historical references (text only): ours_v2 Rel=112.111 / PA=97.943; P2 Rel=112.536 / PA=98.477 mm.
+prototype_folds=[{'room': 'E01', 'seed': 42, 'k': 16, 'n_train': 54, 'cluster_sizes': [2, 2, 7, 2, 2, 2, 5, 4, 4, 3, 9, 2, 1, 2, 5, 2]}, {'room': 'E02', 'seed': 42, 'k': 16, 'n_train': 54, 'cluster_sizes': [6, 3, 8, 2, 2, 4, 2, 4, 2, 4, 2, 4, 2, 2, 4, 3]}, {'room': 'E03', 'seed': 42, 'k': 16, 'n_train': 54, 'cluster_sizes': [5, 2, 4, 6, 5, 3, 2, 2, 2, 2, 2, 2, 3, 1, 12, 1]}]
+prototype_summary=[{'group': 'all_27', 'proto_entropy_norm': 0.9079435706234144, 'proto_max_weight': 0.16062632074326644}, {'group': 'large_18', 'proto_entropy_norm': 0.9089292648889291, 'proto_max_weight': 0.1595967698980261}, {'group': 'non_periodic_14', 'proto_entropy_norm': 0.908840707624556, 'proto_max_weight': 0.1596816646910849}, {'group': 'periodic_4', 'proto_entropy_norm': 0.9092392153142349, 'proto_max_weight': 0.15929963812232018}, {'group': 'static_root_9', 'proto_entropy_norm': 0.9059721820923845, 'proto_max_weight': 0.16268542243374717}]

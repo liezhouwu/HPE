@@ -1,0 +1,37 @@
+SMOKE_ONLY_N3_NOT_FOR_STATS
+status=ERROR
+wall_s=34.085
+Traceback (most recent call last):
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2A_SignalTruthAndOracleGate\scripts\run_stage2a.py", line 226, in main
+    workflow(args,target,deadline)
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2A_SignalTruthAndOracleGate\scripts\run_stage2a.py", line 144, in workflow
+    collect((j.result() for j in futures),selected)
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2A_SignalTruthAndOracleGate\scripts\run_stage2a.py", line 136, in collect
+    for k,pack,meta,resume in jobs:
+                              ^^^^
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2A_SignalTruthAndOracleGate\scripts\run_stage2a.py", line 144, in <genexpr>
+    collect((j.result() for j in futures),selected)
+             ^^^^^^^^^^
+  File "D:\myapp\anaconda\anaconda_app\envs\pytorch\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\myapp\anaconda\anaconda_app\envs\pytorch\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "D:\myapp\anaconda\anaconda_app\envs\pytorch\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2A_SignalTruthAndOracleGate\scripts\run_stage2a.py", line 127, in one
+    pack,meta = fresh(k,gt_bank[k],flip=flip)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2A_SignalTruthAndOracleGate\scripts\features.py", line 63, in fresh
+    with raw_path(key,f'frame{i+1:03}.mat').open('rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2A_SignalTruthAndOracleGate\scripts\core.py", line 76, in raw_path
+    return canonical(path)
+           ^^^^^^^^^^^^^^^
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2A_SignalTruthAndOracleGate\scripts\core.py", line 46, in canonical
+    p = guard(Path(path).absolute())
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OUC\summer_vocation\dataset\try3\benchmark_research\gemini\V5_Stage2A_SignalTruthAndOracleGate\scripts\core.py", line 41, in guard
+    raise RuntimeError(f'Forbidden path: {p}')
+RuntimeError: Forbidden path: D:\OUC\summer_vocation\dataset\my_dataset\E01\S01\A01\wifi-csi\frame040.mat

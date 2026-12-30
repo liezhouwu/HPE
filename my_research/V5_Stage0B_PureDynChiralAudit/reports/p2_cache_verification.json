@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "clips": 810,
+  "subjects": 30,
+  "field": "pred_routed pelvis-relative",
+  "rel_pa_rpa_mm": [
+    112.53572900564367,
+    98.47741298421812,
+    103.63265831515693
+  ],
+  "gmed_self_rel_mm": 112.53572900564367,
+  "p2_max_temporal_delta_mm": 0.0,
+  "zero_dyn_res_err_mm": 57.40728335330535,
+  "d_gt_max_abs_time_mean_mm": 259.9154200334679,
+  "cache_source_hash": "4a752350751a5063cee2d88d163089eeb43a11b8fdffd57a747798a48c64cb4c",
+  "opened_mat_count": 0
+}

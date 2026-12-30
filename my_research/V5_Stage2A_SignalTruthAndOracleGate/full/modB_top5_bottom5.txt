@@ -1,0 +1,128 @@
+Action ranking by median subject partial Rel rho, lag=-4 / min_gap=10 / normal. Gain = random eligible-pair mean minus NN-1.
+periodic_4 is explicitly flagged; rows may overlap if fewer than 10 scored actions.
+
+unit_full / all_pairs (scored actions=18)
+Top-5
+A25 periodic_4 partial_rho_rel=0.689067 gain_mm=37.978907 n=30
+A12 periodic_4 partial_rho_rel=0.642294 gain_mm=79.100449 n=30
+A24 non_periodic_14 partial_rho_rel=0.531467 gain_mm=38.699636 n=30
+A19 periodic_4 partial_rho_rel=0.479158 gain_mm=55.185613 n=30
+A04 non_periodic_14 partial_rho_rel=0.462809 gain_mm=29.145105 n=30
+Bottom-5
+A06 non_periodic_14 partial_rho_rel=0.182764 gain_mm=19.454971 n=30
+A26 non_periodic_14 partial_rho_rel=0.192629 gain_mm=32.492987 n=30
+A22 non_periodic_14 partial_rho_rel=0.310840 gain_mm=31.184970 n=30
+A21 non_periodic_14 partial_rho_rel=0.339639 gain_mm=39.148713 n=30
+A05 non_periodic_14 partial_rho_rel=0.354083 gain_mm=24.938106 n=30
+
+unit_full / active_only_clipmed (scored actions=18)
+Top-5
+A25 periodic_4 partial_rho_rel=0.679956 gain_mm=36.139488 n=30
+A24 non_periodic_14 partial_rho_rel=0.581784 gain_mm=36.110991 n=30
+A09 non_periodic_14 partial_rho_rel=0.579273 gain_mm=19.841611 n=30
+A10 non_periodic_14 partial_rho_rel=0.483549 gain_mm=17.093130 n=30
+A15 non_periodic_14 partial_rho_rel=0.452580 gain_mm=43.093493 n=30
+Bottom-5
+A01 non_periodic_14 partial_rho_rel=0.142769 gain_mm=3.101704 n=30
+A06 non_periodic_14 partial_rho_rel=0.144766 gain_mm=9.999495 n=30
+A26 non_periodic_14 partial_rho_rel=0.181235 gain_mm=25.782301 n=30
+A19 periodic_4 partial_rho_rel=0.251409 gain_mm=34.832511 n=30
+A21 non_periodic_14 partial_rho_rel=0.293375 gain_mm=26.262948 n=30
+
+unit_full / active_only_60mm (scored actions=18)
+Top-5
+A25 periodic_4 partial_rho_rel=0.566771 gain_mm=32.162504 n=30
+A24 non_periodic_14 partial_rho_rel=0.546135 gain_mm=35.110425 n=30
+A12 periodic_4 partial_rho_rel=0.494061 gain_mm=64.410274 n=30
+A15 non_periodic_14 partial_rho_rel=0.485396 gain_mm=57.337184 n=30
+A23 non_periodic_14 partial_rho_rel=0.472833 gain_mm=24.976920 n=30
+Bottom-5
+A06 non_periodic_14 partial_rho_rel=0.191267 gain_mm=13.210940 n=30
+A01 non_periodic_14 partial_rho_rel=0.196093 gain_mm=5.437691 n=20
+A26 non_periodic_14 partial_rho_rel=0.224364 gain_mm=29.855377 n=30
+A21 non_periodic_14 partial_rho_rel=0.323467 gain_mm=31.912645 n=30
+A19 periodic_4 partial_rho_rel=0.337120 gain_mm=44.412518 n=30
+
+dyn_cir / all_pairs (scored actions=18)
+Top-5
+A25 periodic_4 partial_rho_rel=0.702878 gain_mm=36.858599 n=30
+A24 non_periodic_14 partial_rho_rel=0.640660 gain_mm=37.374400 n=30
+A12 periodic_4 partial_rho_rel=0.637112 gain_mm=78.290173 n=30
+A16 periodic_4 partial_rho_rel=0.614736 gain_mm=58.683027 n=30
+A04 non_periodic_14 partial_rho_rel=0.548836 gain_mm=26.668758 n=30
+Bottom-5
+A06 non_periodic_14 partial_rho_rel=0.190335 gain_mm=19.412968 n=30
+A26 non_periodic_14 partial_rho_rel=0.266679 gain_mm=30.612026 n=30
+A19 periodic_4 partial_rho_rel=0.376861 gain_mm=53.143105 n=30
+A05 non_periodic_14 partial_rho_rel=0.389838 gain_mm=23.015896 n=30
+A20 non_periodic_14 partial_rho_rel=0.397786 gain_mm=40.086354 n=30
+
+dyn_cir / active_only_clipmed (scored actions=18)
+Top-5
+A25 periodic_4 partial_rho_rel=0.690773 gain_mm=34.104167 n=30
+A15 non_periodic_14 partial_rho_rel=0.626665 gain_mm=42.328459 n=30
+A09 non_periodic_14 partial_rho_rel=0.597240 gain_mm=19.619588 n=30
+A24 non_periodic_14 partial_rho_rel=0.594499 gain_mm=35.048982 n=30
+A12 periodic_4 partial_rho_rel=0.512998 gain_mm=55.707652 n=30
+Bottom-5
+A06 non_periodic_14 partial_rho_rel=0.130230 gain_mm=6.635342 n=30
+A01 non_periodic_14 partial_rho_rel=0.150752 gain_mm=2.622182 n=30
+A19 periodic_4 partial_rho_rel=0.234896 gain_mm=33.581097 n=30
+A26 non_periodic_14 partial_rho_rel=0.243534 gain_mm=27.022644 n=30
+A21 non_periodic_14 partial_rho_rel=0.352104 gain_mm=24.485920 n=30
+
+dyn_cir / active_only_60mm (scored actions=18)
+Top-5
+A25 periodic_4 partial_rho_rel=0.619205 gain_mm=30.481544 n=30
+A16 periodic_4 partial_rho_rel=0.588043 gain_mm=54.165276 n=30
+A15 non_periodic_14 partial_rho_rel=0.581798 gain_mm=55.740806 n=30
+A24 non_periodic_14 partial_rho_rel=0.567716 gain_mm=34.357797 n=30
+A12 periodic_4 partial_rho_rel=0.523217 gain_mm=63.933362 n=30
+Bottom-5
+A01 non_periodic_14 partial_rho_rel=0.183399 gain_mm=4.973933 n=20
+A06 non_periodic_14 partial_rho_rel=0.184072 gain_mm=11.440350 n=30
+A19 periodic_4 partial_rho_rel=0.323040 gain_mm=43.353098 n=30
+A26 non_periodic_14 partial_rho_rel=0.330306 gain_mm=31.145452 n=30
+A20 non_periodic_14 partial_rho_rel=0.367388 gain_mm=34.842655 n=30
+
+amp_db / all_pairs (scored actions=18)
+Top-5
+A12 periodic_4 partial_rho_rel=0.617063 gain_mm=76.623517 n=30
+A25 periodic_4 partial_rho_rel=0.522307 gain_mm=35.746220 n=30
+A09 non_periodic_14 partial_rho_rel=0.469849 gain_mm=19.238687 n=30
+A27 non_periodic_14 partial_rho_rel=0.407464 gain_mm=47.528313 n=30
+A04 non_periodic_14 partial_rho_rel=0.388126 gain_mm=26.527475 n=30
+Bottom-5
+A26 non_periodic_14 partial_rho_rel=0.160609 gain_mm=32.341167 n=30
+A06 non_periodic_14 partial_rho_rel=0.174128 gain_mm=17.029128 n=30
+A22 non_periodic_14 partial_rho_rel=0.224276 gain_mm=29.256604 n=30
+A21 non_periodic_14 partial_rho_rel=0.257863 gain_mm=37.549918 n=30
+A16 periodic_4 partial_rho_rel=0.260222 gain_mm=55.915833 n=30
+
+amp_db / active_only_clipmed (scored actions=18)
+Top-5
+A25 periodic_4 partial_rho_rel=0.587009 gain_mm=32.977267 n=30
+A09 non_periodic_14 partial_rho_rel=0.540413 gain_mm=18.682298 n=30
+A24 non_periodic_14 partial_rho_rel=0.514475 gain_mm=35.415007 n=30
+A10 non_periodic_14 partial_rho_rel=0.486071 gain_mm=17.286386 n=30
+A12 periodic_4 partial_rho_rel=0.448637 gain_mm=47.313022 n=30
+Bottom-5
+A06 non_periodic_14 partial_rho_rel=0.066442 gain_mm=9.013688 n=30
+A01 non_periodic_14 partial_rho_rel=0.189556 gain_mm=2.330015 n=30
+A26 non_periodic_14 partial_rho_rel=0.218548 gain_mm=26.668417 n=30
+A19 periodic_4 partial_rho_rel=0.231534 gain_mm=33.485012 n=30
+A21 non_periodic_14 partial_rho_rel=0.233818 gain_mm=22.460332 n=30
+
+amp_db / active_only_60mm (scored actions=18)
+Top-5
+A24 non_periodic_14 partial_rho_rel=0.502634 gain_mm=34.552169 n=30
+A10 non_periodic_14 partial_rho_rel=0.493166 gain_mm=14.493165 n=17
+A09 non_periodic_14 partial_rho_rel=0.479111 gain_mm=16.659818 n=16
+A12 periodic_4 partial_rho_rel=0.476555 gain_mm=59.540862 n=30
+A25 periodic_4 partial_rho_rel=0.431519 gain_mm=29.319711 n=30
+Bottom-5
+A06 non_periodic_14 partial_rho_rel=0.085529 gain_mm=11.804914 n=30
+A26 non_periodic_14 partial_rho_rel=0.172661 gain_mm=30.013841 n=30
+A01 non_periodic_14 partial_rho_rel=0.198885 gain_mm=4.282223 n=20
+A21 non_periodic_14 partial_rho_rel=0.259099 gain_mm=30.288499 n=30
+A19 periodic_4 partial_rho_rel=0.261188 gain_mm=40.182489 n=30

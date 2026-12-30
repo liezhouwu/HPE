@@ -1,0 +1,16 @@
+Stage 1 audit (read-only)
+full/ files: decision.json, metrics_summary.json, mod1_paired_holm.csv, mod1_ssm_per_subject.csv, mod1_ssm_summary.csv, mod2_attr_loao_loro.csv, mod2_attr_paired_holm.csv, mod2_attr_per_subject.csv, mod2_fold_audit.csv, mod2_frame_dyn.csv, mod2_frame_dyn_summary.csv, mod2_gt_oracle.csv, mod2_hyperparameters.csv, mod2_pose_loao.csv, mod2_pose_paired_holm.csv, mod2_root_axis_proxy.csv, opened_files_manifest.json, report.md, ssm_examples.png
+Per-clip 50x50 SSM / 276-frame arrays: MISSING (CSV headers also checked; frame_dyn CSV is clip-level metrics)
+Stage 1 added test source: FOUND: test_dense_lag_windows_share_exact_band_extraction, test_pose_main_errors_use_all_50_target_frames
+Stage 1 persisted 10-test log: MISSING
+AST-checked frozen Stage 1 decoder, conjugate/CIR/Doppler/cosine and geometry/statistics primitives.
+Invalid amp => phase set to zero, linear amplitude and legacy dB set to zero; valid amplitude uses 10^(dB/20), valid legacy dB is max(dB,0).
+SSM: 10-packet means; unit conjugate normalized by |cross|+1e-12; log1p(|cross|)*unit => Hann(114) IFFT => temporal centering; cosine after real/imag packing. Amp SSM: cosine of nonnegative legacy dB envelopes.
+32_conj/128_conj are Stage 1 18 log1p folded-power channels, not archived per-frame scalar curves. S2A uses their fixed channel mean; GT is log1p(RMS(nonpelvis root-relative joint speeds, gradient dt=.1)). Pooling uses clipped +/-2 dense-frame mean for both modalities.
+lag=-4 uses CSI[t+4], center 10*(t+4)+5; no cross-clip windows.
+GT only oracle reads the complete scoped 810 GT files; WiFi smoke always freshly extracts raw MAT. No external cache is read.
+all_27: A01,A02,A03,A04,A05,A06,A07,A08,A09,A10,A11,A12,A13,A14,A15,A16,A17,A18,A19,A20,A21,A22,A23,A24,A25,A26,A27
+large_18: A01,A04,A05,A06,A09,A10,A12,A15,A16,A19,A20,A21,A22,A23,A24,A25,A26,A27
+periodic_4: A12,A16,A19,A25
+non_periodic_14: A01,A04,A05,A06,A09,A10,A15,A20,A21,A22,A23,A24,A26,A27
+static_root_9: A02,A03,A07,A08,A11,A13,A14,A17,A18

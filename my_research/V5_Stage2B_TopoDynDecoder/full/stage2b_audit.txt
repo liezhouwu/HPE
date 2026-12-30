@@ -1,0 +1,9 @@
+device=cuda (NVIDIA GeForce RTX 5060 Laptop GPU)
+parameters={'full_topo_dyn': 104495, 'amp_topo_dyn': 104495, 'spec_only_no_S': 97519, 'no_topo_loss': 104495, 'lag0_misaligned': 104495, 'no_gate_coupled': 82043}
+Frozen primitives: decode, conjugates, real_features, cir_sequences, folded, _dense_bands, similarity, geomed, align_pose
+Stage 2A numerical comparison not available / only executed by test and smoke modes.
+No action IDs provided to fit/scaling/model; grouping performed only after inference.
+Fold scales: 36 log1p Doppler channels and 70 raw diagonal means (no S arm: Doppler only).
+GT and predictions use original Y direction; train meters, evaluate mm; rigid PA excludes reflections and scaling.
+Dynamic metrics use original test chronology; inputs permuted in controls without undoing output time axes.
+Training median: all 50 frames of training-fold clips, jointwise 3D corrected Weiszfeld.

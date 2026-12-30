@@ -1,0 +1,17 @@
+device=cuda (NVIDIA GeForce RTX 5060 Laptop GPU)
+parameters={'coupled_notopo': 82043, 'coupled_dist_l1': 82043, 'coupled_proto_convex': 83083, 'coupled_spec_only': 81659, 'coupled_amp_only': 82043}
+cache_in=D:/OUC/summer_vocation/dataset/try3/benchmark_research/gemini/V5_Stage2B_TopoDynDecoder/cache_s2b_rawmat
+manifest=PASS; source fingerprint, owner, frame grids, lag, pooling, dtype and keys match
+validated_npz_count=810; selected_clips=810; forbidden_clips=0
+opened_mat_count=0
+cache_keys=['spec_32_conj_m4', 'spec_128_conj_m4', 'spec_32_amp_m4', 'spec_128_amp_m4', 'spec_32_conj_0', 'spec_128_conj_0', 'S_dyn_cir_m4', 'S_unit_full_m4', 'S_amp_db_m4', 'S_dyn_cir_0', 'S_unit_full_0', 'gt_rel_50', 'gt_v_50']
+All arrays validated for shape, dtype, finite values, ZIP integrity; required fields used verbatim.
+Stage 2B sidecars not read; no data outside manifest/compact packs used for training.
+Only fold-global 36-channel spectra are affine scaled; S_z follows the registered deterministic operation.
+AMP duplicates amplitude S to match main parameter count; SPEC has one pair channel (offset).
+Original GT Y direction; train m, evaluate mm; 16 nonpelvis joints used by distance loss and motion RMS.
+No action labels passed to scaling, prototypes, training, SWA or inference; used after inference for reporting.
+Historical references (text only): ours_v2 Rel=112.111 / PA=97.943; P2 Rel=112.536 / PA=98.477 mm.
+prototype_folds=not persisted before the original report failure (no reconstruction attempted)
+prototype_summary=[{'group': 'all_27', 'proto_entropy_norm': 0.4793208397636025, 'proto_max_weight': 0.543278297364957}, {'group': 'large_18', 'proto_entropy_norm': 0.44841865194181457, 'proto_max_weight': 0.5751100041524128}, {'group': 'non_periodic_14', 'proto_entropy_norm': 0.4526780707898087, 'proto_max_weight': 0.5690107208277498}, {'group': 'periodic_4', 'proto_entropy_norm': 0.4335106859738349, 'proto_max_weight': 0.5964574957887331}, {'group': 'static_root_9', 'proto_entropy_norm': 0.5411252154071785, 'proto_max_weight': 0.4796148837900456}]
+Report recovery: verified complete saved clip/arm/condition/seed grid; no cache reads or training.

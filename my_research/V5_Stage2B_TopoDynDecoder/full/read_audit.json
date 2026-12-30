@@ -1,0 +1,10 @@
+{
+  "clips": 810,
+  "freshly_written": 729,
+  "resumed": 81,
+  "unique_mat_reads": 216513,
+  "unique_gt_reads": 729,
+  "duplicate_reads": 0,
+  "aggregate_mat_and_gt_io_s": 450.2230305010453,
+  "aggregate_feature_compute_s": 900.0972953985911
+}

@@ -1,0 +1,6 @@
+FULL_N30
+Paired subject-equal two-sided 10,000 sign flips, per-family Holm. Positive delta favors the main arm.
+Protocol gives no global unlock rule. Per-test directional evidence below uses Holm p < 0.05 as a reporting threshold.
+Family A: 6/6 directional comparisons pass; 0 comparisons have incomplete subjects.
+Family B: 3/6 directional comparisons pass; 0 comparisons have incomplete subjects.
+Family C: 0/4 directional comparisons pass; 0 comparisons have incomplete subjects.

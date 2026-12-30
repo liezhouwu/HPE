@@ -1,0 +1,20 @@
+SMOKE_ONLY_N3_NOT_FOR_STATS
+status=COMPLETE
+mode=smoke
+clips=81
+subjects=3
+device=NVIDIA GeForce RTX 5060 Laptop GPU
+parameters={'full_topo_dyn': 104495, 'amp_topo_dyn': 104495, 'spec_only_no_S': 97519, 'no_topo_loss': 104495, 'lag0_misaligned': 104495, 'no_gate_coupled': 82043}
+wall_s=67.43435660004616
+peak_rss_mib=2002.54296875
+cache_mib=6.594629287719727
+preload_mib=6.3343048095703125
+extraction_wall_s=40.08017640002072
+extraction_fresh_clip_worker_mean_s=1.9579845839381265
+peak_cuda_allocated_mib=147.087890625
+timing={'loro': {'wall_s': 13.232986700022593, 'train_wall_s': 8.051916899858043, 'epoch_mean_s': 0.02901432526208498, 'train_jobs': 18, 'smoke_train_batches': 2}, 'loao': {'wall_s': 5.843731899978593, 'train_wall_s': 4.944094299804419, 'epoch_mean_s': 0.02658285371625773, 'train_jobs': 18, 'smoke_train_batches': 2}}
+estimated_full_s=3698.4114617817313
+estimate_components_s={'extract_s': 426.1983999982476, 'loro_fit_s': 799.0545177178203, 'loro_other_s': 155.43209400493652, 'loao_fit_s': 2196.2753740372136, 'loao_other_s': 121.45107602351345}
+full_command="D:/myapp/anaconda/anaconda_app/envs/pytorch/python.exe" -B "D:/OUC/summer_vocation/dataset/try3/benchmark_research/gemini/V5_Stage2B_TopoDynDecoder/scripts/run_stage2b.py" --mode full --resume --workers 4 --device auto
+skip_loao=False
+Estimate is a linear extrapolation, not a measured full runtime. Add --skip-loao for LORO only.

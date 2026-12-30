@@ -1,0 +1,21 @@
+SMOKE_ONLY_N3_NOT_FOR_STATS
+PASS 14/14; SKIP 0
+test_01_path_isolation (test_stage2b.Acceptance.test_01_path_isolation) ... PASS
+test_02_no_batch_or_instance_norm (test_stage2b.Acceptance.test_02_no_batch_or_instance_norm) ... PASS
+test_03_pelvis_and_zero_mean_dynamic (test_stage2b.Acceptance.test_03_pelvis_and_zero_mean_dynamic) ... PASS
+test_04_parameter_budget_batch_independence (test_stage2b.Acceptance.test_04_parameter_budget_batch_independence) ... PASS
+test_05_lag_center_window_and_flip (test_stage2b.Acceptance.test_05_lag_center_window_and_flip) ... PASS
+test_06_stage2a_readonly_reference (test_stage2b.Acceptance.test_06_stage2a_readonly_reference) ... PASS
+test_07_scaler_ignores_heldout (test_stage2b.Acceptance.test_07_scaler_ignores_heldout) ... PASS
+test_08_action_blind_interfaces (test_stage2b.Acceptance.test_08_action_blind_interfaces) ... PASS
+test_09_losses_finite_gradients_and_static_mask (test_stage2b.Acceptance.test_09_losses_finite_gradients_and_static_mask) ... PASS
+test_10_controls_permute_both_axes_and_no_s_isolation (test_stage2b.Acceptance.test_10_controls_permute_both_axes_and_no_s_isolation) ... PASS
+test_11_folds_hold_room_and_action (test_stage2b.Acceptance.test_11_folds_hold_room_and_action) ... PASS
+test_12_cache_manifest_integrity_and_resume (test_stage2b.Acceptance.test_12_cache_manifest_integrity_and_resume) ... PASS
+test_13_sign_flip_and_holm (test_stage2b.Acceptance.test_13_sign_flip_and_holm) ... PASS
+test_14_evaluation_units_and_static_dynamics (test_stage2b.Acceptance.test_14_evaluation_units_and_static_dynamics) ... PASS
+
+----------------------------------------------------------------------
+Ran 14 tests in 5.362s
+
+OK
